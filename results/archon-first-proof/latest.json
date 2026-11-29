@@ -1,6 +1,6 @@
 {
   "entry_id": "archon-first-proof",
-  "timestamp": "2026-11-22T09:23:05Z",
+  "timestamp": "2026-11-29T09:53:04Z",
   "commit": "35550f2bc0a58289bbe2342a64f10a46ada0f52f",
   "lean_toolchain": "leanprover/lean4:v4.28.0",
   "mathlib_tag": "v4.28.0",
@@ -17,7 +17,7 @@
   "tools": {
     "comparator": "10033e381ff7f2146859e21ab99ce01f9ed61c36",
     "lean4export": "048394e1afeeb52b0fa27bcf3f1ade2ff0f0ab6d",
-    "nanoda": "0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929",
+    "nanoda": "90b9055e25a4e4a3fd0ad324649af8576dfa5754",
     "landrun": "5283024a2f49b28046c3b4a06d7d775c058d4d80"
   },
   "theorems": [
