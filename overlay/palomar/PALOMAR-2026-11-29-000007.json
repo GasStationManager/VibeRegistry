@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000007",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000007",
+  "version": 1,
+  "title": "Complete Tree Extremality and Wiener-Transmission Decomposition for the Random-Walk Hitting Time Index",
+  "abstract": "Complete Lean 4 + Mathlib formalization resolving both open tree-extremality conjectures for Palacios's random-walk hitting time index HT(G) = sum_{{u,v}} max(E_u T_v, E_v T_u). Starting from first-step Markov harmonic equations without external probability axioms, we prove existence and uniqueness of expected hitting times on every finite tree T, establish the exact decomposition HT(T) = (|V| - 1) W(T) + G(pi_T) into the Wiener index and the Gini mean difference of vertex transmissions, and prove that for every n-vertex tree T, HT(S_n) <= HT(T) <= HT(P_n) with equality on the left iff T is isomorphic to the star graph S_n and equality on the right iff T is isomorphic to the path graph P_n, together with exact quartic closed forms for HT(P_{2m}) and HT(P_{2m+1}).",
+  "authors": [
+    "Ying Chen"
+  ],
+  "repository": "https://github.com/yingchen066/hitting-time-index-lean",
+  "commit": "356af308d36399b4c058def87c52bada56097373",
+  "project_path": null,
+  "declarations": [
+    "HittingTimeChallenge.existsUnique_isMarkovHittingTime_of_isTree",
+    "HittingTimeChallenge.hittingTimeIndex_eq_wiener_add_transmissionGini",
+    "HittingTimeChallenge.tree_hittingTimeIndex_extremality",
+    "HittingTimeChallenge.hittingTimeIndex_pathGraph_even",
+    "HittingTimeChallenge.hittingTimeIndex_pathGraph_odd"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020": [
+      "05C81",
+      "05C05",
+      "05C12",
+      "05C35",
+      "60J10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T01:41:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "356af308d36399b4c058def87c52bada56097373",
+        "fork_repository": "PalomarArchive/yingchen066--hitting-time-index-lean--e0f76cb4cabc",
+        "source_repository": "yingchen066/hitting-time-index-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:41e60cd1080499e9db5e91f247630750f5957bb5d5a91d9ebec16212e20ce3d1"
+}

@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000061",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000061",
+  "version": 1,
+  "title": "Erdos Combinatorial Number Theory Formalizations (#1, #30, #329, #350, #470)",
+  "abstract": "Lean 4 formalizations of five classical research-level theorems from the Erdős problem collection, aligned with Google DeepMind's formal-conjectures benchmark: (1) Erdős #1 (Erdős–Moser 1956 variance lower bound and its asymptotic form for sum-distinct sets), (2) Erdős #30 (Lindström 1969 upper bound h(N) ≤ √N + N^(1/4) + 1 for finite Sidon sets), (3) Erdős #329 (Erdős–Turán 1941 upper bound ≤ 1 and Erdős's constructive lower bound ≥ 1/2 for the upper density of infinite Sidon sets), (4) Erdős #350 (Ryavec 1970 reciprocal sum bound < 2 and the Hanson–Steele–Stenger 1977 strengthening for all s > 0), and (5) Erdős #470 (abundancy index bound < 4 for weird numbers assuming no odd weird numbers exist).",
+  "authors": [
+    "aimer-qz"
+  ],
+  "repository": "https://github.com/aimer-qz/erdos-406-lean4-certified",
+  "commit": "b3f9d6461e07c49ba54d0f34daf7b46116135dfc",
+  "project_path": null,
+  "declarations": [
+    "PalomarErdos.erdos_1_moser_1956",
+    "PalomarErdos.erdos_1_lb",
+    "PalomarErdos.erdos_30_lindstrom",
+    "PalomarErdos.erdos_329_turan_1941",
+    "PalomarErdos.erdos_329_lower_bound",
+    "PalomarErdos.erdos_350",
+    "PalomarErdos.erdos_350_strengthening",
+    "PalomarErdos.erdos_470_abundancy_index"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B75",
+      "11B83",
+      "11A25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T10:15:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b3f9d6461e07c49ba54d0f34daf7b46116135dfc",
+        "fork_repository": "PalomarArchive/aimer-qz--erdos-406-lean4-certified--bdcaa3694706",
+        "source_repository": "aimer-qz/erdos-406-lean4-certified"
+      }
+    ]
+  },
+  "statement_hash": "sha256:49ef468cc767d15601f1469e63649e9ce5d196d369b9d83f2eeb132b9b7f2336"
+}

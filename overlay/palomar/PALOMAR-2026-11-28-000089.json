@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-28-000089",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-28-000089",
+  "version": 3,
+  "title": "Six lower bounds on hypergraph Ramsey numbers",
+  "abstract": "A Lean 4 proof of the six lower bounds of Lysenstøen (arXiv:2611.25143) on hypergraph Ramsey numbers: R(4,5;3) ≥ 38, R(4,6;3) ≥ 71 and R(5,5;3) ≥ 99 (Theorem 1), R(5,6;4) ≥ 201 and R(6,6;4) ≥ 601 (Theorem 2) and R(6,6;5) ≥ 84 (Theorem 3). Each is proved by an explicit colouring: of the triples of 37, 70 or 98 points, of the 4-subsets of the projective lines over the fields with 199 and 599 elements, and of the 5-subsets of the integers modulo 83. The Lean kernel searches each colouring exhaustively, and the soundness of each search is proved once for every table. No symmetry of a colouring is assumed or proved: the 200-point, 600-point and 83-point colourings are defined by normalising points in increasing order, and the search covers every configuration that five or six points can produce. The bounds are stated as the existence of a colouring of the t-subsets of Fin n; the three diagonal ones are also stated in the form of formal-conjectures' hypergraphRamsey.",
+  "authors": [
+    "David I. Goldstick"
+  ],
+  "repository": "https://github.com/innov8ion/hypergraph-ramsey-bounds",
+  "commit": "6b7d1a9611f2673d281dac824b8881ce857ff3f2",
+  "project_path": null,
+  "declarations": [
+    "RamseyBounds.ramsey_4_5_3",
+    "RamseyBounds.ramsey_4_6_3",
+    "RamseyBounds.ramsey_5_5_3",
+    "RamseyBounds.ramsey_5_6_4",
+    "RamseyBounds.ramsey_6_6_4",
+    "RamseyBounds.ramsey_6_6_5",
+    "RamseyBounds.not_forall_exists_monochromatic_98",
+    "RamseyBounds.not_forall_exists_monochromatic_600",
+    "RamseyBounds.not_forall_exists_monochromatic_83"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D10",
+      "05C55",
+      "05C65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T22:31:48Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6b7d1a9611f2673d281dac824b8881ce857ff3f2",
+        "fork_repository": "PalomarArchive/innov8ion--hypergraph-ramsey-bounds--57a55a935130",
+        "source_repository": "innov8ion/hypergraph-ramsey-bounds"
+      }
+    ]
+  },
+  "statement_hash": "sha256:96c3b293ff9e2afbf12454577600396f935d5766cab94457476bf6773ee1606a"
+}

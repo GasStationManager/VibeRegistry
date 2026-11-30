@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000015",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000015",
+  "version": 1,
+  "title": "The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one",
+  "abstract": "A complete deterministic automaton with n states is synchronizing if some word maps all states to a single state; the least length of such a word is its reset threshold rt(A). The Černý (1969) conjecture states that rt(A) <= (n - 1)^2 for every synchronizing n-state automaton, attained by the Černý automata C_n. An automaton is quasi-Eulerian of degree d (Berlinkov, 2012, 2013) if there exist positive letter weights summing to one, a set X of d exceptional states, and a state s outside X such that every edge starting in X ends in X union {s} and every state outside X union {s} receives total in-weight one.\nThis formalization proves the Černý (1969) conjecture for all synchronizing quasi-Eulerian automata of degree one (Theorem 4.1: rt(A) <= (n - 1)^2 for n >= 2), together with the sharpness statement that C_n is synchronizing, quasi-Eulerian of degree one, and has rt(C_n) = (n - 1)^2. It proves the more general stationary-vector theorem (Theorem 3.1): rt(A) <= (n - 1)^2 for every synchronizing n-state automaton (n >= 2) whose transition matrix, weighted by some positive (possibly irrational) letter weights, admits a positive stationary vector that is constant on all states except one, improving Berlinkov's bound 2n(n - 1). For synchronizing quasi-Eulerian automata of degree two, it proves rt(A) <= (n - 1)^2 whenever the automaton is not strongly connected (Theorem 5.1, n >= 3), whenever the two exceptional states form a block of a congruence (Proposition 5.6, with rt(A) <= (n - 2)^2 + 1 in the strongly connected case), and, for strongly connected binary automata, in 46 of the 49 edge configurations at the two exceptional states up to renaming, covering every configuration of 12 of the 14 stationary-vector classes (Theorem 5.9).\nWhat remains open: the general Černý conjecture, the three excluded binary degree-two configurations for n >= 13, strongly connected degree-two automata over three or more letters outside the covered families, and degree d >= 3. Every proved result depends only on Lean's three standard axioms (propext, Classical.choice, Quot.sound), with no cited axioms and no external computer checks.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian",
+  "commit": "00aa272a3be344201b0523342ad054134321420f",
+  "project_path": "lean",
+  "declarations": [
+    "CernyQE.thm_3_1",
+    "CernyQE.thm_4_1",
+    "CernyQE.thm_4_1_attained",
+    "CernyQE.thm_5_1",
+    "CernyQE.prop_5_6",
+    "CernyQE.prop_5_6_sc",
+    "CernyQE.thm_5_9",
+    "CernyQE.count_46_of_49",
+    "CernyQE.count_12_classes"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.FL",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68Q45",
+      "05C20",
+      "60J10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T02:24:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "00aa272a3be344201b0523342ad054134321420f",
+        "fork_repository": "PalomarArchive/david44hello--paper_cerny-1969-conjecture-quasi-eulerian--5550bdddff01",
+        "source_repository": "david44hello/paper_cerny-1969-conjecture-quasi-eulerian"
+      }
+    ]
+  },
+  "statement_hash": "sha256:17b6a98965ad5b9bc261111d31ca19db7e7b6f103f8699bd0a54ced6b33d2b9c"
+}

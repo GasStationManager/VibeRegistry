@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000048",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000048",
+  "version": 1,
+  "title": "Wilf's Conjecture for Embedding Dimension at Most Three (Fröberg–Gottlieb–Häggkvist 1987) in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization of Theorem 20 of Fröberg, Gottlieb, and Häggkvist (1987): every numerical semigroup S <= N of embedding dimension e(S) <= 3 satisfies Wilf's inequality c(S) <= e(S) * n(S). Matches WilfNumericalSemigroupConjecture.wilf_conjecture_embedding_dim_le_three from google-deepmind/formal-conjectures verbatim.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/wilf-dim3-lean",
+  "commit": "973ff6b0739185504dfb10fcfea53814369b6c83",
+  "project_path": null,
+  "declarations": [
+    "WilfNumericalSemigroupConjecture.wilf_conjecture_embedding_dim_le_three"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "20M14",
+      "11D07"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T08:19:34Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "973ff6b0739185504dfb10fcfea53814369b6c83",
+        "fork_repository": "PalomarArchive/yooeonwoo--wilf-dim3-lean--76d4ba446138",
+        "source_repository": "yooeonwoo/wilf-dim3-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:dbda3f6847954249926abf1f8591ffd47268a32f2913cdb0ed5620ef1dae7513"
+}

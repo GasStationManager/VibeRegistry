@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000041",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000041",
+  "version": 1,
+  "title": "Disproof of Hajós' Conjecture (Catlin 1979) in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization disproving Hajós' conjecture (1961) via Paul Catlin's (1979) 13-vertex counterexample at k = 7: a finite simple graph with chromatic number at least 7 containing no subdivision of K_7.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/hajos-conjecture-disproof-lean",
+  "commit": "114c10fe0ab64482385918e2eccfdd76cc60e4f0",
+  "project_path": null,
+  "declarations": [
+    "HajosConjecture.hajos_conjecture"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C83"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T07:19:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "114c10fe0ab64482385918e2eccfdd76cc60e4f0",
+        "fork_repository": "PalomarArchive/yooeonwoo--hajos-conjecture-disproof-lean--9d08e8d718bd",
+        "source_repository": "yooeonwoo/hajos-conjecture-disproof-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:12953d4f4503db212544d01639cf2043c461d9e09944f3d3a748b43305865d9b"
+}

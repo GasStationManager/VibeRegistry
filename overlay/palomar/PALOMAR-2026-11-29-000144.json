@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000144",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000144",
+  "version": 1,
+  "title": "Sharp volume and inradius bounds for distance-product solids",
+  "abstract": "For finitely many Euclidean marks with positive weights summing to one in dimension d ≥ 3, the sublevel set of their weighted geometric mean of distances at threshold R > 0 has volume at most that of the radius-R ball, with equality exactly for coincident marks. The capacity proof takes six named analytic hypotheses and the flux proof takes eight. In three dimensions, seven named hypotheses give a sharp first-order inradius bound as the volume deficit tends to zero. Equally weighted approaching marks prove unconditionally that every coefficient smaller than one fails.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_erdos-1974-distance-product",
+  "commit": "3991a792a8a61ab26d8e8111c09f44c50c5d472a",
+  "project_path": "lean",
+  "declarations": [
+    "ErdosVolume.volume_capacity",
+    "ErdosVolume.Flux.direct_bound_eq",
+    "ErdosVolume.Paper.sharp_stability_given",
+    "ErdosVolume.sharp_coefficient"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.AP"
+    ],
+    "msc2020": [
+      "31B15",
+      "49Q10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T23:56:55Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3991a792a8a61ab26d8e8111c09f44c50c5d472a",
+        "fork_repository": "PalomarArchive/david44hello--paper_erdos-1974-distance-product--93a36d021eeb",
+        "source_repository": "david44hello/paper_erdos-1974-distance-product"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d30f631831aeb335c43bbfd66453f02ae4812a5267581939a1ea0194badd2367"
+}

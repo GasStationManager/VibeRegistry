@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000034",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000034",
+  "version": 1,
+  "title": "Eight positive roots for a shifted product of two trinomials",
+  "abstract": "A nonzero polynomial 1 + f*g with real factors of at most three terms each has at most eight distinct positive real roots in every degree. Together with hedanbaomi’s eight-root construction, the upper bound determines the exact maximum.",
+  "authors": [
+    "Sarvesh Kapre"
+  ],
+  "repository": "https://github.com/sarveshkapre/eight-positive-roots",
+  "commit": "6d650fe316d1d3160f038f885e4b77d25a7e8c8a",
+  "project_path": null,
+  "declarations": [
+    "SparseRootBound.eight_positive_roots"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA"
+    ],
+    "msc2020": [
+      "26C10",
+      "12D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T06:17:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6d650fe316d1d3160f038f885e4b77d25a7e8c8a",
+        "fork_repository": "PalomarArchive/sarveshkapre--eight-positive-roots--c00861eb15e8",
+        "source_repository": "sarveshkapre/eight-positive-roots"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0b7224d2b98c38a64beed5d209633ed3fe942ff1e2a653f18efdb23c71b25fc4"
+}

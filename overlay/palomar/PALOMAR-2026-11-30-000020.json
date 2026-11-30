@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-30-000020",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000020",
+  "version": 1,
+  "title": "Written on the Wall II Conjecture 72 is false (a 17-vertex counterexample)",
+  "abstract": "A pure-kernel Lean 4 disproof of Written on the Wall II Conjecture 72 of Graffiti.pc, which asserts tree(G) ≥ ⌈ecc_avg(G) + max_v λ(v)/3⌉ for every finite simple connected graph G, where tree(G) is the order of a largest induced tree, ecc_avg(G) the average eccentricity, and λ(v) the independence number of the open neighborhood of v. The counterexample G17 (graph6: Pr]CC?F?G@_F?N?N_Fw@~?N{) has 17 vertices and 49 edges, with tree(G17) = 6, ∑ ecc(v) = 74 (ecc_avg = 74/17), and max_v λ(v) = 5, giving ⌈74/17 + 5/3⌉ = ⌈307/51⌉ = 7 > 6. The Lean statement is the negation of the Formal Conjectures statement.",
+  "authors": [
+    "Christian Rolando"
+  ],
+  "repository": "https://github.com/LegatronX/wowii72-n17-lean",
+  "commit": "5275cee12c522e8041fd2fddeeae2b8bdfb3b5b6",
+  "project_path": null,
+  "declarations": [
+    "WrittenOnTheWallII.GraphConjecture72.conjecture72"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C12",
+      "05C05",
+      "05C69"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T03:00:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5275cee12c522e8041fd2fddeeae2b8bdfb3b5b6",
+        "fork_repository": "PalomarArchive/LegatronX--wowii72-n17-lean--81a1f38d23ba",
+        "source_repository": "LegatronX/wowii72-n17-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7afbacd92ddff07c1c870c56ffc769d21f7739538250bdb9a33e16877c67dc34"
+}

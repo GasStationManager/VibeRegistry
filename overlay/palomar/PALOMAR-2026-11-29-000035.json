@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000035",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000035",
+  "version": 1,
+  "title": "Sharp Finite-Field Kakeya Bound (Bukh–Chao 2021) in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization of the Bukh–Chao (2021) sharp lower bound for finite-field Kakeya sets: every Kakeya set K in F_q^n (n > 0) satisfies |K| >= q^n / (2 - 1/q)^(n - 1). Matches Kakeya.kakeya_finite from google-deepmind/formal-conjectures verbatim in namespace, universe polymorphism, and type.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/kakeya-finite-lean",
+  "commit": "98c3dce17c900edea26a1c29c7747f7aad519b00",
+  "project_path": null,
+  "declarations": [
+    "Kakeya.kakeya_finite"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05B25",
+      "11T06",
+      "52C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T06:21:20Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "98c3dce17c900edea26a1c29c7747f7aad519b00",
+        "fork_repository": "PalomarArchive/yooeonwoo--kakeya-finite-lean--f2cf50bc7bec",
+        "source_repository": "yooeonwoo/kakeya-finite-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:33fd3dccfbe4648c01df723b7bad194eb618bd27cf93c254f06ad3a493af2f9b"
+}

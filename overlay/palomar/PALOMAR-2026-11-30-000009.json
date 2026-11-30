@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-30-000009",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000009",
+  "version": 1,
+  "title": "The winner of the numbered kings elimination game (A334559)",
+  "abstract": "Place numbered kings on an n by n board in row order. Each surviving king, in turn, captures the highest-numbered king on a neighboring square when one is available. The proof gives the largest surviving label for every positive board size. It verifies a three-sweep description for n ≥ 5 and checks the four smaller boards separately.",
+  "authors": [
+    "Daryl Martis"
+  ],
+  "repository": "https://github.com/darylmartis/palomar-sequence-proofs",
+  "commit": "5d4643f39dcd1bfdca769eebc3b26c4abe52a7b9",
+  "project_path": "A334559",
+  "declarations": [
+    "OMA.S_oeis_a334559.main"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "91A46"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T01:00:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5d4643f39dcd1bfdca769eebc3b26c4abe52a7b9",
+        "fork_repository": "PalomarArchive/darylmartis--palomar-sequence-proofs--58282f622d32",
+        "source_repository": "darylmartis/palomar-sequence-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d8571eed032993626b65526b6a1b58a48bbcce0e5398f70c954ab687bd26c3e8"
+}

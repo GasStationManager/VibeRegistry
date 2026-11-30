@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000024",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000024",
+  "version": 1,
+  "title": "Ben Green's Open Problem 18: Solymosi's (2013) BMZ Corners Theorem in Lean 4",
+  "abstract": "A complete, sorry-free, universe-polymorphic Lean 4 / Mathlib formalization of József Solymosi's (2013) BMZ corners density theorem in finite groups (Ben Green's Open Problem 18): for every alpha > 0, there exist c > 0 and m0 such that every subset A of G x G of density at least alpha in a finite group G of order at least m0 contains at least c * |G|^3 nontrivial BMZ corners (x, y), (x * g, y), (x, g * y) in A with g != 1. This matches Green18.numBmzCorners and Green18.green_18.bmz_corners from google-deepmind/formal-conjectures verbatim in namespace, universe polymorphism, and type. The proof builds Solymosi's tripartite seed graph from {(x, y, x * y) : (x, y) in A}, shows the total triangle count equals |A| + numBmzCorners A, establishes edge-disjointness of the trivial triangles by group cancellation, and applies Mathlib's triangle removal lemma.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/green-open-problem-18-bmz-lean",
+  "commit": "ce5dc73b0ab4fc0c107ee5e5e20d44e6c5e18705",
+  "project_path": null,
+  "declarations": [
+    "Green18.green_18.bmz_corners"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.GR"
+    ],
+    "msc2020": [
+      "05D10",
+      "11B30",
+      "20D60"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T03:41:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ce5dc73b0ab4fc0c107ee5e5e20d44e6c5e18705",
+        "fork_repository": "PalomarArchive/yooeonwoo--green-open-problem-18-bmz-lean--5a9320d5a08f",
+        "source_repository": "yooeonwoo/green-open-problem-18-bmz-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:53ca04ed14ade532d974f674381bfe718ae12ec27df2648522812718d4122d17"
+}

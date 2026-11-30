@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000123",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000123",
+  "version": 1,
+  "title": "Effective irrationality measures for Gamma(1/4) and Gamma(1/3)",
+  "abstract": "Zero-hypothesis, table-free Lean 4 formalization of effective irrationality measures for Gamma(1/4) and Gamma(1/3): for every integer fraction p/q (q > 0) of natural logarithmic height h = log max(|p|, q) >= 10^6, |Gamma(1/4) - p/q| > exp(-909688988913294915201 * h) and |Gamma(1/3) - p/q| > exp(-486668488680482058001 * h), together with the corresponding eventual denominator bounds and irrationality-exponent supremum bounds. All classical inputs (CM period evaluations, canonical sigma growth via rotation orbits, Diaz's three-root inequality via integer resultants, and the Rosser-Schoenfeld Chebyshev estimate) and all disk margins up to the degree caps are proved inside Lean. The repository also contains an accompanying paper and 224-bit interval certificate establishing sharper exponents (701934971139715373915 and 319102607999910413669) whose Lean release endpoints depend only on the 897-cell numerical replay premise.",
+  "authors": [
+    "Prajay Basu"
+  ],
+  "repository": "https://github.com/prajaybasu/gamma-measure",
+  "commit": "8ffad0435afe6242861db27f26575a1fe916c532",
+  "project_path": null,
+  "declarations": [
+    "GammaMeasure.main"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J82",
+      "11J81",
+      "11J89"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T20:42:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8ffad0435afe6242861db27f26575a1fe916c532",
+        "fork_repository": "PalomarArchive/prajaybasu--gamma-measure--ea979850e8c8",
+        "source_repository": "prajaybasu/gamma-measure"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ed825e50ee0c59e6a0cddee83e0d31485768e7836ed4cb7492a9f8691dc6a309"
+}

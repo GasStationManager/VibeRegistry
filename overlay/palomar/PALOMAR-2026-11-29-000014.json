@@ -1,0 +1,64 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000014",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000014",
+  "version": 1,
+  "title": "Partial results for the A004290 record inequality",
+  "abstract": "For least decimal 0-1 multiples, the strict record comparison holds for exponents at most two, for admissible indices at most 9k, and for several divisor and residue families. No prime power in range ties the benchmark. The general inequality remains open.",
+  "authors": [
+    "Dickson Wu"
+  ],
+  "repository": "https://github.com/DicksonWu654/conjecture-attempts",
+  "commit": "5f6b982f8c753e59f96a893ae4ef71c92b427828",
+  "project_path": "A004290",
+  "declarations": [
+    "OeisA4290.benchmark_closed_form",
+    "OeisA4290.least_multiple_mem",
+    "OeisA4290.record_iff",
+    "OeisA4290.record_zero",
+    "OeisA4290.record_at_exponent_zero",
+    "OeisA4290.record_at_one",
+    "OeisA4290.record_at_two",
+    "OeisA4290.record_for_linear_range",
+    "OeisA4290.record_for_divisor",
+    "OeisA4290.record_of_base_divisor",
+    "OeisA4290.record_of_plus_divisor",
+    "OeisA4290.record_of_reachable",
+    "OeisA4290.record_of_double",
+    "OeisA4290.prime_power_no_tie_in_range",
+    "OeisA4290.record_for_prime_power_divisor"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11A63",
+      "11B13"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T02:16:36Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5f6b982f8c753e59f96a893ae4ef71c92b427828",
+        "fork_repository": "PalomarArchive/DicksonWu654--conjecture-attempts--1745ff598710",
+        "source_repository": "DicksonWu654/conjecture-attempts"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fee3cd869379b1f4e740350043e53ca4046d88a11dc3fd19bf7ae09513216128"
+}

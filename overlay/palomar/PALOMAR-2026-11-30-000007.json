@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-30-000007",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000007",
+  "version": 1,
+  "title": "The binary-complement permutation in Wythoff order (A344960)",
+  "abstract": "Complement every bit of the nth word in Wythoff order and find its position again. For every positive n this position is A345253(A348366(n+1)) minus one, as conjectured by Mikhail Kurkov. The proof identifies a word's label with a sum of Fibonacci numbers along its tree path and recovers the complemented path from the recurrence.",
+  "authors": [
+    "Daryl Martis"
+  ],
+  "repository": "https://github.com/darylmartis/palomar-sequence-proofs",
+  "commit": "5d4643f39dcd1bfdca769eebc3b26c4abe52a7b9",
+  "project_path": "A344960",
+  "declarations": [
+    "OMA.S_oeis_a344960.main"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A19",
+      "11B39"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T00:44:39Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5d4643f39dcd1bfdca769eebc3b26c4abe52a7b9",
+        "fork_repository": "PalomarArchive/darylmartis--palomar-sequence-proofs--58282f622d32",
+        "source_repository": "darylmartis/palomar-sequence-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fedf69b1142b8f8e378895b4b2d601b5e30bb2ed61f1ebc25c87c0f191b9536a"
+}

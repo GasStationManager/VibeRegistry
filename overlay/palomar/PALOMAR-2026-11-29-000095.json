@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000095",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000095",
+  "version": 1,
+  "title": "Minimal periodicity for the greedy 3-sumfree sequences seeded by 1, d−1, 2d−1",
+  "abstract": "For the greedy strict 3-sumfree sequence beginning with 1, d−1, 2d−1 and d ≥ 3, the least zero-based preperiod, least period, and additive shift are (5,1,5) at d=3, (7,3,27) at d=4, and (13,10,104) at d=5. For every d ≥ 6 they are (d+3,d,8d−3). The period and shift at d=4 and the shift for every d ≥ 6 refute the corresponding formulas of van Berkel and Bosma’s Conjecture 4.",
+  "authors": [
+    "Ricardo Pinho"
+  ],
+  "repository": "https://github.com/rpinho/math-certificates",
+  "commit": "e44e3f6a968ae538ba7ab0971f7dbc45dc853398",
+  "project_path": "conjectures/2609-16843-conj4/lean",
+  "declarations": [
+    "PalomarSumfree3.greedy_sequence_exists_uniquely",
+    "PalomarSumfree3.d3_minimal_periodicity",
+    "PalomarSumfree3.d4_minimal_periodicity",
+    "PalomarSumfree3.d5_minimal_periodicity",
+    "PalomarSumfree3.all_d_ge_6_minimal_periodicity",
+    "PalomarSumfree3.d4_refutes_conj4",
+    "PalomarSumfree3.all_d_ge_6_refutes_conj4"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B13",
+      "11B83"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T17:00:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e44e3f6a968ae538ba7ab0971f7dbc45dc853398",
+        "fork_repository": "PalomarArchive/rpinho--math-certificates--8f5f31e07a29",
+        "source_repository": "rpinho/math-certificates"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e4ea01b802b813b7913b4ce53628bdc91c9d0ac4089ae08ba78024d397a9dc85"
+}

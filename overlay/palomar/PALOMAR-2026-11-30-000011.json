@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-30-000011",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000011",
+  "version": 1,
+  "title": "The planar centrally symmetric Firey difference-body inequality",
+  "abstract": "Corollary 29 of Fradelizi, Manui, Meyer and Ndiaye bounds the area of the Firey difference body and establishes equality for a parallelogram with a vertex at the origin. The development also evaluates the constant at q = 2.",
+  "authors": [
+    "Eonwoo Yoo (yooeonwoo)"
+  ],
+  "repository": "https://github.com/yooeonwoo/lp-rogers-shephard-lean",
+  "commit": "591cc79c5125cebd90fcc62ad1d9cba81f6bb23d",
+  "project_path": null,
+  "declarations": [
+    "LpRogersShephard.volume_lpSum_le",
+    "LpRogersShephard.volume_lpSum_eq_of_isParallelogramAtOrigin"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.FA"
+    ],
+    "msc2020": [
+      "52A40",
+      "52A10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T01:24:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "591cc79c5125cebd90fcc62ad1d9cba81f6bb23d",
+        "fork_repository": "PalomarArchive/yooeonwoo--lp-rogers-shephard-lean--78fba3730518",
+        "source_repository": "yooeonwoo/lp-rogers-shephard-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:03ab2c1e1b4ac346853e1b0b59fc9575621543bb3052b5dd7e270d17a777911f"
+}

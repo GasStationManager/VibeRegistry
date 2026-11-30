@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000106",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000106",
+  "version": 1,
+  "title": "Erdős Problem 1009: Sauer's example",
+  "abstract": "For every r >= 1 there is a graph on n = 2r+4 vertices with floor(n^2/4)+2n−6 edges in which every family of edge-disjoint triangles has at most 2n−7 members (Sauer's example, reported in Erdős 1971).",
+  "authors": [
+    "Wentao Li"
+  ],
+  "repository": "https://github.com/VictorLiwentao/fc-palomar-proofs",
+  "commit": "134501db58bc96d64a6f267cc10baf7a8c218398",
+  "project_path": null,
+  "declarations": [
+    "Erdos1009.erdos_1009.variants.sauer"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T18:31:05Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "134501db58bc96d64a6f267cc10baf7a8c218398",
+        "fork_repository": "PalomarArchive/VictorLiwentao--fc-palomar-proofs--a9817d9f1552",
+        "source_repository": "VictorLiwentao/fc-palomar-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b5cef30932df6bdeab0969177596210f75152d1a5797e685ad9ea0f74d187e93"
+}

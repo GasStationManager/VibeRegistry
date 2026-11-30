@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000119",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000119",
+  "version": 1,
+  "title": "Norms of powers of a contraction with given spectrum: an explicit bound",
+  "abstract": "We formalize an explicit upper bound for the norm of the n-th power of a contraction on n-dimensional complex Hilbert space in terms of its eigenvalues. If T is an n x n complex matrix with operator norm at most 1 and l_1, ..., l_n are its eigenvalues counted with algebraic multiplicity, then ||T^n||^2 <= 1 - prod_{i,j} (1 - conj(l_i) l_j), and the product equals det(1 - conj(T) (x) T) (Kronecker product). The bound holds for every contraction, with no diagonalizability or distinct-eigenvalue hypothesis, and it is attained for every n >= 2 on every spectrum {a, 0, ..., 0} with |a| <= 1 by an explicit weighted shift. A corollary is ||T^n|| <= n r when every eigenvalue has modulus at most r. To our knowledge the explicit bound is new: it is not stated in Ptak (1979), Young (1979), Ptak-Young (1980) or Badea-Renard (2024). It can also be derived from Young (1979), equations (21), (22), (25), (28), via sigma_min(W) >= |det W| for a contraction W. The formal proof is independent of that route: the Cauchy determinant, a Loewner bound between the Vandermonde Gramian and the Cauchy (Szego-kernel) Gramian, the Schur product theorem, and then perturbation and continuity for repeated eigenvalues. The Cauchy determinant itself, over any field, is a supporting compared statement.",
+  "authors": [
+    "Stephanie Alexander"
+  ],
+  "repository": "https://github.com/stalex444/contraction-powers-eigenvalue-bound",
+  "commit": "671a2b023389b9bf7c7e0420dad561c83b83ee63",
+  "project_path": null,
+  "declarations": [
+    "ContractionPowerBound.norm_pow_sq_le_det_kron",
+    "ContractionPowerBound.norm_pow_sq_le_eigenvalues",
+    "ContractionPowerBound.det_kron_eq_prod_eigenvalues",
+    "ContractionPowerBound.exists_eigenvalue_enumeration",
+    "ContractionPowerBound.weightedShift_sharp",
+    "ContractionPowerBound.norm_pow_le_mul_of_roots",
+    "ContractionPowerBound.det_cauchy"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.FA",
+      "math.NA"
+    ],
+    "msc2020": [
+      "15A60",
+      "15A42",
+      "47A30",
+      "15A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T20:14:35Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "671a2b023389b9bf7c7e0420dad561c83b83ee63",
+        "fork_repository": "PalomarArchive/stalex444--contraction-powers-eigenvalue-bound--0145ab28ac99",
+        "source_repository": "stalex444/contraction-powers-eigenvalue-bound"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c914a460ff76d1cb62a6522009e90a1830d8bdb7d0f0ae089a126572f60a01de"
+}

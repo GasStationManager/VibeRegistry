@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000051",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000051",
+  "version": 1,
+  "title": "Erdős Problem 118 and Larson's Ordinal Partition Theorem at ω^(ω²) in Lean 4",
+  "abstract": "A complete, modular, sorry-free Lean 4 / Mathlib formalization resolving Erdős–Hajnal Problem 118 and Larson's (2000) ordinal partition theorem at α = ω^(ω²): proving both the positive partition relation ω^(ω²) → (ω^(ω²), 3)² and the negative partition relation ω^(ω²) ↛ (ω^(ω²), 5)², and hence disproving the Erdős–Hajnal question on partition ordinals. Matches both Erdos118.erdos_118 and the universe-polymorphic Erdos118.erdos_118.variants.larson from google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/118.lean) verbatim.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/erdos-118-larson-lean",
+  "commit": "b38c9138da37277e250485c8ad1f68ae9124428b",
+  "project_path": null,
+  "declarations": [
+    "Erdos118.erdos_118",
+    "Erdos118.erdos_118.variants.larson"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.LO",
+      "math.CO"
+    ],
+    "msc2020": [
+      "03E02",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T08:36:36Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b38c9138da37277e250485c8ad1f68ae9124428b",
+        "fork_repository": "PalomarArchive/yooeonwoo--erdos-118-larson-lean--b41dee8dc8e8",
+        "source_repository": "yooeonwoo/erdos-118-larson-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f0e9d0a3ace404892d5c26c892d28d0ad8f3af5331876210e4b01ecade1d9bdf"
+}

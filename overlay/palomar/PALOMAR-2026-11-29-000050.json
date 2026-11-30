@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000050",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000050",
+  "version": 1,
+  "title": "Dirac's Theorem on K_4 Subdivisions (Hajós' Conjecture for k <= 4) in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization of Dirac's theorem (1952) and the elementary cases k <= 3: every finite simple graph with chromatic number at least k (for k <= 4) contains a subdivision of K_k. Matches HajosConjecture.hajos_conjecture.variants.le_four from google-deepmind/formal-conjectures verbatim.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/hajos-dirac-lean",
+  "commit": "c5bd5f0f769bf7154f8263b9567e2590e5e53697",
+  "project_path": null,
+  "declarations": [
+    "HajosConjecture.hajos_conjecture.variants.le_four"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C83"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T08:32:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c5bd5f0f769bf7154f8263b9567e2590e5e53697",
+        "fork_repository": "PalomarArchive/yooeonwoo--hajos-dirac-lean--51a4a4e0d27c",
+        "source_repository": "yooeonwoo/hajos-dirac-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:43f9f6de15bef26bf38f2210e4596ae51563093c2b57e1720dda02c5abca5d6d"
+}

@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000140",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000140",
+  "version": 1,
+  "title": "Erdős Problem 189, parallelogram variant: in every finite colouring of the plane, one colour class contains parallelograms of every positive area",
+  "abstract": "A Lean 4 proof, with Mathlib, that for every finite colouring of the Euclidean plane there is one colour class that contains, for every real number A > 0, the four vertices a, b, c, d of a strictly convex, counter-clockwise parallelogram of area A: opposite sides lie on parallel lines and the area is |ab| |bc| sin of the oriented angle at b. The colouring is arbitrary; no measurability is assumed. This is the positive answer to the parallelogram variant of Erdős Problem 189, stated with the definition Erdos189For of google-deepmind/formal-conjectures, whose entry erdos_189.variants.parallelogram, as of November 2026, asserts the negative answer and is tagged research open. For rectangles the answer is negative (Kovač, arXiv:2309.09973), and Kovač lists the parallelogram question, due to Erdős and Graham, as an open problem (Problem 6). The proof uses finitely additive means on the real line that are invariant under translations and dilations, constructed from ultrafilters, a second-moment (Gram matrix) inequality, and a pigeonhole argument for pairs of points symmetric about a common centre; the parallelograms it produces may be very thin. Novelty has not been established beyond the searches reported in pull request #37124 of lefttosolve2/open-math-agents, which says: \"We searched the Erdős problems page, its forum and claims thread, the OMA pull requests and arXiv, and found no earlier proof of this unrestricted result.\"",
+  "authors": [
+    "avivorly"
+  ],
+  "repository": "https://github.com/avivorly/erdos-189-parallelogram",
+  "commit": "4984666baf3a77fb06415647cd0d19fe3a433dfc",
+  "project_path": null,
+  "declarations": [
+    "E189.positive"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "05D10",
+      "52C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T23:15:54Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4984666baf3a77fb06415647cd0d19fe3a433dfc",
+        "fork_repository": "PalomarArchive/avivorly--erdos-189-parallelogram--eb99e4dd610e",
+        "source_repository": "avivorly/erdos-189-parallelogram"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4eed304dd18b003c3c4a0292f4cfe79c95e73a78e0d233b42069eca46124094f"
+}

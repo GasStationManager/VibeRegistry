@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000118",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000118",
+  "version": 1,
+  "title": "Finite still lifes of eight Life-like rules are exactly those of Conway's Life",
+  "abstract": "In a Life-like cellular automaton B/R on the square lattice, a live cell survives when its number of live neighbours (among eight) is in R and a dead cell is born when it is in B; Conway's Game of Life is B3/S23. A still life is a configuration that one generation leaves unchanged. This project proves that for each of the eight rules B3[7]/S23[7][8] (Conway's rule with birth on 7, survival on 7, survival on 8, or any combination, among them DryLife B37/S23 and B37/S2378) a configuration with finitely many live cells is a still life of the rule if and only if it is a still life of Conway's Life. For the two rules without survival on 7 or 8 the equivalence holds for every configuration; for the four rules with survival on 8 finiteness is needed, since the whole plane is a still life of these rules and not of Conway's Life. The proof is elementary: a check of 3 x 3 blocks and, for the finite case, the last cell in reading order with at least 7 live neighbours. Consequently the sequences that count still lifes of Conway's Life (for example OEIS A019473) also count those of the eight rules.",
+  "authors": [
+    "Joel Cruz Cabrera"
+  ],
+  "repository": "https://github.com/joelcanary/life-like-still-lifes-lean",
+  "commit": "eeadfc5e59f252df360f9cad609d2a680959452c",
+  "project_path": null,
+  "declarations": [
+    "LifeLikeStillLifes.finite_stillLife_iff",
+    "LifeLikeStillLifes.b37s2378_finite_stillLife_iff",
+    "LifeLikeStillLifes.stillLife_iff_of_no_dense_survival",
+    "LifeLikeStillLifes.plane_counterexample"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "nlin.CG",
+      "math.CO"
+    ],
+    "msc2020": [
+      "37B15",
+      "68Q80"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T20:07:29Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "eeadfc5e59f252df360f9cad609d2a680959452c",
+        "fork_repository": "PalomarArchive/joelcanary--life-like-still-lifes-lean--b00b199d0b1e",
+        "source_repository": "joelcanary/life-like-still-lifes-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a8cdbc500686fdade05099a30b9f715a31021ba66ab2d0cfda932f7da88b23a2"
+}

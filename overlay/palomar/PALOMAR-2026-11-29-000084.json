@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000084",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000084",
+  "version": 1,
+  "title": "Dimension-independent Hlawka constants for Schatten norms",
+  "abstract": "For every Schatten p-norm with 1 < p < infinity, a finite Hlawka constant exists that does not depend on dimension, and at both endpoints (trace norm, p = 1; operator norm, p = infinity) no constant exists. For complex diagonal matrices and every real p >= 256, the sharp constant is an explicit maximum over a one-parameter cyclic family: it holds in every dimension and cannot be lowered in any dimension at least three. A third result proves the ordinary Hlawka inequality for all triples in every finite real coordinate space with its p-norm, for every real p from 2 through log(3)/log(3/2), inclusive.",
+  "authors": [
+    "Ezzeri Esa"
+  ],
+  "repository": "https://github.com/savarin/hlawka-schatten",
+  "commit": "7016578d181944149ce1c9887e48ad83f77827a8",
+  "project_path": null,
+  "declarations": [
+    "HlawkaSchatten.LpThreshold.hlawka_holds_below_exponent"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.FA",
+      "math.OA"
+    ],
+    "msc2020": [
+      "47A30",
+      "47B10",
+      "46B20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T15:08:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7016578d181944149ce1c9887e48ad83f77827a8",
+        "fork_repository": "PalomarArchive/savarin--hlawka-schatten--2a35a3d9f959",
+        "source_repository": "savarin/hlawka-schatten"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0ead88cb2146bffc7fda5e6da49b924e560e4d64270225819fbbf6ef825d7ddb"
+}

@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000072",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000072",
+  "version": 1,
+  "title": "Nine formulas for binary self-shuffles near powers of two (A193020)",
+  "abstract": "The number of distinct interleavings of two copies of a binary word has nine explicit formulas at arguments 2^k+j, for j from −5 through 3. A classification of output words by the gaps between marker digits proves the nine identities together.",
+  "authors": [
+    "Daryl Martis"
+  ],
+  "repository": "https://github.com/darylmartis/palomar-sequence-proofs",
+  "commit": "2c98f8281d008a762d6ad8b1f9e735fca28ee83c",
+  "project_path": "A193020",
+  "declarations": [
+    "OMA.S_oeis_a193020.main"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "68R15",
+      "05A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T13:04:31Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2c98f8281d008a762d6ad8b1f9e735fca28ee83c",
+        "fork_repository": "PalomarArchive/darylmartis--palomar-sequence-proofs--58282f622d32",
+        "source_repository": "darylmartis/palomar-sequence-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:884bfc2ac7d2029602c7c080979341586aa7bb37e2bc29184b7f11828338901d"
+}

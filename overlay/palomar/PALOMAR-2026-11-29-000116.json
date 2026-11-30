@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000116",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000116",
+  "version": 2,
+  "title": "A proof of the strong Clar-Fries conjecture and its converse for fusenes, in Lean 4",
+  "abstract": "A Lean 4 and Mathlib proof of the strong Clar-Fries conjecture and its converse for fusenes: the graphs of the carbon atoms and carbon-carbon bonds of polycyclic aromatic hydrocarbons, drawn in the plane, 2-connected, with every face other than the outer face a hexagon, every carbon atom having two or three neighbours and every atom with two neighbours lying on the outer face. For every fusene, Lean proves (A) for every maximum Clar set Y and every Kekule structure N in which every hexagonal face of Y is benzene-like, exchanging the single and double bonds within some of the faces of Y turns N into a Fries structure in which Y is still benzene-like (so every maximum Clar set consists of benzene-like hexagonal faces of some Fries structure), and (B) the benzene-like hexagonal faces of every Fries structure include a maximum Clar set (the strong Clar-Fries conjecture, Conjecture 2 of Fowler, Myrvold and Bird, 2012, whose working definition of a benzenoid is exactly a fusene). Fusenes are finite graphs with a rotation system satisfying Euler's formula; Kekule structures are Mathlib perfect matchings. The proofs use only the axioms propext, Classical.choice and Quot.sound.",
+  "authors": [
+    "Robert D. Barish"
+  ],
+  "repository": "https://github.com/RBarish-UTokyo/StrongClarFries-Fusenes-Lean4",
+  "commit": "433ed505ad9f1d62b99200627b71ab66c1750f14",
+  "project_path": null,
+  "declarations": [
+    "ClarFries.fusene_A",
+    "ClarFries.fusene_B"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "physics.chem-ph"
+    ],
+    "msc2020": [
+      "05C70",
+      "05C10",
+      "05C92",
+      "92E10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T05:19:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "433ed505ad9f1d62b99200627b71ab66c1750f14",
+        "fork_repository": "PalomarArchive/RBarish-UTokyo--StrongClarFries-Fusenes-Lean4--2f00f8dbe1d0",
+        "source_repository": "RBarish-UTokyo/StrongClarFries-Fusenes-Lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5d982a3dea122d2b6d497ada36eff493396a6448d55ed71db9825f76e64ded83"
+}

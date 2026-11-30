@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000133",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000133",
+  "version": 1,
+  "title": "Disproof of the Universal First-Index Turan Inequality for Inverse Matroid Kazhdan-Lusztig Polynomials",
+  "abstract": "Lean 4 formalization disproving the universal first-index Turan inequality q_1(M)^2 >= q_0(M) * q_2(M) for finite, simple, 3-connected matroids Q_M(t) at rank 5 (the smallest rank where q_2 can be nonzero, since deg Q_M <= floor((rk M - 1)/2); explicitly left open in Badalov, arXiv:2609.13417), and proving that the first-index Turan ratio q_1(M)^2 / (q_0(M) * q_2(M)) can be made arbitrarily small, via the Gabidulin MRD-coalescence matroid family G_{5, 8, q} for all prime powers q >= 16. Novelty is stated relative to the open problem in Badalov (arXiv:2609.13417) and the cited papers; broader priority across the wider literature is left open.",
+  "authors": [
+    "Jacob (@Jac0xb)"
+  ],
+  "repository": "https://github.com/Jac0xb/matroid-qm-turan-disproof-lean",
+  "commit": "7716ad620b62c3a5006da1bac850b42942620592",
+  "project_path": null,
+  "declarations": [
+    "QmTuran.exists_simple_threeConnected_rank5_invKL_not_logConcave_deg1",
+    "QmTuran.invKL_first_turan_ratio_arbitrarily_small"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T22:15:24Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7716ad620b62c3a5006da1bac850b42942620592",
+        "fork_repository": "PalomarArchive/Jac0xb--matroid-qm-turan-disproof-lean--e4fbb598c2ec",
+        "source_repository": "Jac0xb/matroid-qm-turan-disproof-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:75c7d042a900267e7d2f195452df6ed9b620e5107633b3948a6ad25ce162dfe7"
+}

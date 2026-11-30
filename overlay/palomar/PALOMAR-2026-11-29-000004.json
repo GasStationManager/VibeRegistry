@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000004",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000004",
+  "version": 1,
+  "title": "The Alon–Tarsi (1992) conjecture: for n > 2, congruences modulo divisors of (n!)^3 can prove it only at Drisko's orders",
+  "abstract": "Unconditional Lean 4 formalization of Theorems A, B, and C (and all 43 claims) of \"The Alon–Tarsi (1992) conjecture: for n > 2, congruences modulo divisors of (n!)^3 can prove it only at Drisko's orders\": for every even n >= 8, the obstruction integer c_n = (n!)^3 / gcd(|Δ_n|, (n!)^3) equals n - 1 when n - 1 is prime and 1 otherwise (Theorem A); for every even n >= 8 and prime q <= n - 2, the natural modulus M_q(n) = q^(v_q(n!) + v_q(n)) divides the reduced signed count D_n (Theorem B); and for every even n and prime q, the q-adic valuation of Δ_n = L^e_n - L^o_n satisfies v_q(Δ_n) >= v_q((n - 1)!) + sum_{N=1}^{n-1} f_q(n, N) >= v_q(n!(n - 1)!) + a(a - 1)/2 for a = floor(n/q), and at least v_2((n - 1)!) + n^2/4 for q = 2 (Theorem C). Both external results cited in the paper (Stones–Wanless 2012 Theorem 3.5 and Drisko 1997 Theorem 1) are proved directly from Lean's three standard axioms alone.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_alon-tarsi-1992-congruences",
+  "commit": "b39c496af36eb8e2ecc7cee8d50ff5df478baaba",
+  "project_path": "lean",
+  "declarations": [
+    "AlonTarsi.Paper.thm_A",
+    "AlonTarsi.Paper.thm_B",
+    "AlonTarsi.Paper.thm_C"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT",
+      "math.GR"
+    ],
+    "msc2020": [
+      "05B15",
+      "05C45",
+      "11A07",
+      "20D20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T01:24:35Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b39c496af36eb8e2ecc7cee8d50ff5df478baaba",
+        "fork_repository": "PalomarArchive/david44hello--paper_alon-tarsi-1992-congruences--5b502938f4a9",
+        "source_repository": "david44hello/paper_alon-tarsi-1992-congruences"
+      }
+    ]
+  },
+  "statement_hash": "sha256:50781b97f1b84f074a252fe88d688fc193c57f210f3b7244ba793b5c6fd4564e"
+}

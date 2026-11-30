@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000136",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000136",
+  "version": 1,
+  "title": "Higher moments for the random-quadric Nikodym construction over finite fields",
+  "abstract": "Unconditional Lean 4 formalization of a uniform upper bound on the minimum size of a Nikodym set in F_q^d for every fixed dimension d >= 3 and all sufficiently large odd prime powers q: there exists a Nikodym set N of size at most q^d - ((d - 1) / log 2 - eta) q^(d - 1) log q, confirming Tao's conjectured random-quadric bound with a single threshold uniform across characteristic and extension degree. The formalization also proves the required split quadratic character-sum bound 128 |S| sqrt(q) via Stepanov's polynomial method with no external mathematical hypotheses.",
+  "authors": [
+    "Prajay Basu"
+  ],
+  "repository": "https://github.com/prajaybasu/nikodym-higher-moments",
+  "commit": "cedbcd6b175399f2c52bb8301fb2686f7663c6e8",
+  "project_path": null,
+  "declarations": [
+    "Nikodym.main"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05B25",
+      "11T24"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T22:48:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cedbcd6b175399f2c52bb8301fb2686f7663c6e8",
+        "fork_repository": "PalomarArchive/prajaybasu--nikodym-higher-moments--a4f139f2ab8d",
+        "source_repository": "prajaybasu/nikodym-higher-moments"
+      }
+    ]
+  },
+  "statement_hash": "sha256:cfcfde048d9d80e46129ec1b47557e9933490529194803c0d9341b6df88a1421"
+}

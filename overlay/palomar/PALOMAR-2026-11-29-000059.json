@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000059",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000059",
+  "version": 1,
+  "title": "The quantum Zeno effect and quantum Zeno dynamics, bounded case",
+  "abstract": "A machine-checked proof of the quantum Zeno effect and of quantum Zeno dynamics for bounded generators, after Facchi and Pascazio (2008). In any complete normed algebra over R with a unit of norm 1, for any idempotent P and any A, (P exp(A/n) P)^n -> exp(PAP) P; when also norm(P) <= 1 there is the bound norm((P exp(A/n) P)^n - exp(PAP) P) <= 2 norm(A)^2 e^norm(A) / n for n >= 1. For a bounded H and an orthogonal projection P on a nonzero complex Hilbert space, (P exp(-i(t/n)H) P)^n -> exp(-it PHP) P in operator norm, with the bound 2 (|t| norm(H))^2 e^(|t| norm(H)) / n (Facchi and Pascazio, Section 5). For complex matrices, with U(s) = exp(-isH) and V_n = (P U(t/n) P)^n: V_n -> exp(-it PHP) P for any idempotent P; for an orthogonal projection P and a Hermitian H, a unit vector psi with P psi = psi is found in the range of P at all n measurements with probability norm(V_n psi)^2 -> 1; for any matrix rho with P rho P = rho and trace 1, positive or not, tr(V_n rho V_n^H) -> 1 and V_n rho V_n^H / tr(V_n rho V_n^H) -> exp(-it PHP) rho exp(it PHP), as plain trace statements; for a density matrix rho (positive semidefinite) tr(V_n rho V_n^H) is the survival probability, proved to be a real number in [0, 1] for every n, each V_n rho V_n^H is positive semidefinite, and the limit state is a density matrix; and the quantum Zeno effect |<psi, U(t/n) psi>|^(2n) -> 1. The proof compares X = P exp(A/n) P with Y = P exp(B/n) P = exp(B/n) P for B = PAP: the first-order terms cancel, the one-step difference is O(1/n^2), the powers X^k (k <= n) stay bounded for any idempotent because X^(k+1) = P (1 + (exp(A/n) - 1) P)^(k+1), and telescoping gives O(1/n). Controls compute the definition directly: for the qubit with H = sigma_x and psi = |0>, <psi, U(s) psi> = cos s, and for a three-level system with [H, P] != 0 the Zeno limit, both derived by diagonalizing.",
+  "authors": [
+    "Zayn Blore"
+  ],
+  "repository": "https://github.com/zblore/zeno-lean",
+  "commit": "4f322e63688fef0597a8f5c0e4cb7118b093e704",
+  "project_path": null,
+  "declarations": [
+    "Zeno.zeno_limit",
+    "Zeno.norm_zeno_sub_le",
+    "Zeno.zeno_dynamics",
+    "Zeno.tendsto_survival",
+    "Zeno.tendsto_survival_mixed",
+    "Zeno.tendsto_zeno_state",
+    "Zeno.tendsto_survival_density",
+    "Zeno.tendsto_zeno_state_density",
+    "Zeno.quantum_zeno",
+    "Zeno.norm_zeno_operator_sub_le",
+    "Zeno.tendsto_zeno_operator"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math-ph",
+      "math.FA"
+    ],
+    "msc2020": [
+      "81P15",
+      "47D06",
+      "46H30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T09:58:57Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4f322e63688fef0597a8f5c0e4cb7118b093e704",
+        "fork_repository": "PalomarArchive/zblore--zeno-lean--1c7566f0b981",
+        "source_repository": "zblore/zeno-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:89a12a34156a402bb9fa1332ca9fa6b12b1401ded24c535899327913d883e271"
+}

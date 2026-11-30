@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-30-000034",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000034",
+  "version": 1,
+  "title": "The suffix–prefix avoidance bound",
+  "abstract": "For two families of length-n words over q letters with no nonempty overlap from the first family to the second, their cardinality product is at most q^(2n)/(en). The development also proves Zakharov's finite-length factor.",
+  "authors": [
+    "Eonwoo Yoo (yooeonwoo)"
+  ],
+  "repository": "https://github.com/yooeonwoo/suffix-prefix-avoidance-lean",
+  "commit": "1886d8acfedaf06a2e5b4c5aeb6aff4fece25137",
+  "project_path": null,
+  "declarations": [
+    "SuffixPrefixAvoidance.suffix_prefix_avoidance_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A20",
+      "68R15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T04:56:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1886d8acfedaf06a2e5b4c5aeb6aff4fece25137",
+        "fork_repository": "PalomarArchive/yooeonwoo--suffix-prefix-avoidance-lean--ecdd2cc2fd72",
+        "source_repository": "yooeonwoo/suffix-prefix-avoidance-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2579a06e55bdecfee190615c86afcfae57cfc61e97364f3af4bc7ae5507ea6de"
+}

@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000016",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000016",
+  "version": 1,
+  "title": "Kaplansky's Direct Finiteness Theorem in Characteristic Zero in Lean 4",
+  "abstract": "A complete, sorry-free, universe-polymorphic Lean 4 / Mathlib formalization proving Kaplansky's (1969) direct finiteness theorem for group algebras over arbitrary fields of characteristic zero: for any field K with CharZero K and any group G, the group algebra MonoidAlgebra K G is Dedekind-finite (a * b = 1 implies b * a = 1). This matches Kaplansky.direct_finiteness_conjecture.variants.char_zero from google-deepmind/formal-conjectures verbatim in namespace, universe polymorphism, and type. Over C, the proof acts by left convolution on l^2(G, C), forms the orthogonal projection E onto the range of the idempotent 1 - b * a, and proves a finite-sum trace commutativity identity using right-translation equivariance to show E(delta_1) = 0 and hence 1 - b * a = 0. For an arbitrary characteristic-zero field K, adjoining the coefficients and an inverse of a nonzero entry of 1 - b * a yields a finitely generated Q-subalgebra specializing into C via Zariski's Lemma and IsAlgClosed.lift.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/kaplansky-direct-finiteness-char0-lean",
+  "commit": "2345f87a024048bc260abe527f7c533e443615db",
+  "project_path": null,
+  "declarations": [
+    "Kaplansky.direct_finiteness_conjecture.variants.char_zero"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.RA",
+      "math.GR",
+      "math.OA"
+    ],
+    "msc2020": [
+      "16S34",
+      "20C07",
+      "46L10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T02:31:26Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2345f87a024048bc260abe527f7c533e443615db",
+        "fork_repository": "PalomarArchive/yooeonwoo--kaplansky-direct-finiteness-char0-lean--8b097f7056d4",
+        "source_repository": "yooeonwoo/kaplansky-direct-finiteness-char0-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6f86ae65b046261e84624a33c70850a30503f418fc7b1e1c4bca3909d6f4149c"
+}

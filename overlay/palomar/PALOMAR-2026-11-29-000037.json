@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000037",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000037",
+  "version": 1,
+  "title": "Catlin's Counterexamples to Hajós' Conjecture (k >= 7) in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization of Paul Catlin's (1979) counterexamples to Hajós' conjecture for every k >= 7: for every natural number k >= 7, there exists a finite simple graph G with chromatic number at least k containing no subdivision of K_k.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/hajos-catlin-lean",
+  "commit": "10d39cdef899067c3c8f91499970ff7033b3d04b",
+  "project_path": null,
+  "declarations": [
+    "HajosConjecture.hajos_conjecture.variants.catlin"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C83"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T06:48:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "10d39cdef899067c3c8f91499970ff7033b3d04b",
+        "fork_repository": "PalomarArchive/yooeonwoo--hajos-catlin-lean--9a251b009d1e",
+        "source_repository": "yooeonwoo/hajos-catlin-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d2db55ff9a4d71e8b948bde46ff66114898b894e3c7a100e33784d889c9f0a5b"
+}

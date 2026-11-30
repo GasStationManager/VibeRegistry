@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000001",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000001",
+  "version": 1,
+  "title": "Partial progress on the K4-free case of Erdős Problem 151",
+  "abstract": "Assuming every triangle-free graph on 28 vertices has an independent set of size 8, we prove that the clique transversal number of a K4-free graph on n vertices is at most n minus H(n) whenever H(n) is at most 12 and n differs from 53. Here H(n) is the largest independent-set size guaranteed in every triangle-free graph on n vertices. The proof builds on neighborhood, degeneracy, and two-anchor reductions. Its main contributions are a three-anchor induced-path argument for H(n)=11 and a four-anchor argument using a star or an induced square for H(n)=12 and n≥54.",
+  "authors": [
+    "SanskarX10"
+  ],
+  "repository": "https://github.com/SanskarX10/palomar-erdos151",
+  "commit": "71e8ad9a24d8239e4a28acc28155cf387be6a9dd",
+  "project_path": null,
+  "declarations": [
+    "Erdos151.cliqueTransversal_partial"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C55",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T00:03:57Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "71e8ad9a24d8239e4a28acc28155cf387be6a9dd",
+        "fork_repository": "PalomarArchive/SanskarX10--palomar-erdos151--af2ceabb4218",
+        "source_repository": "SanskarX10/palomar-erdos151"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f2371a83d403636a057987eded2901fb8ed7cca40bf6134e74a9b258a1fb5657"
+}

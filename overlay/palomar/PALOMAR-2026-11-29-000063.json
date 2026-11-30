@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000063",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000063",
+  "version": 1,
+  "title": "Ramsey multiplicity of apices of trees and forests",
+  "abstract": "Proves the commonality of every positive apex extension of a finite tree or a forest of average degree at least one. The argument constructs finite entropy-maximizing conditional extensions and combines the two colours using the finite Goodman identity and Hölder's inequality. The number of labelled monochromatic copies is normalized by the number of vertex maps.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/tree-apices-commonality-lean",
+  "commit": "ed7433e801fffa49a13879a4b882c97ddc5e3863",
+  "project_path": null,
+  "declarations": [
+    "TreeApicesCommonality.forest_apex_key_inequality",
+    "TreeApicesCommonality.forest_apex_two_colour",
+    "TreeApicesCommonality.forest_apex_common",
+    "TreeApicesCommonality.tree_apex_common",
+    "TreeApicesCommonality.ramsey_multiplicity_upper_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C55",
+      "05C05",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T10:32:37Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ed7433e801fffa49a13879a4b882c97ddc5e3863",
+        "fork_repository": "PalomarArchive/yooeonwoo--tree-apices-commonality-lean--10de26b26a30",
+        "source_repository": "yooeonwoo/tree-apices-commonality-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b8191f027d3a9a0b0d6d126eed3496f395c15f405a07a255c8a0333b4f549fd8"
+}

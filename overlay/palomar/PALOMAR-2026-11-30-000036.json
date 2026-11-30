@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-30-000036",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000036",
+  "version": 1,
+  "title": "Nilpotency and Solvability of Finite Groups from Cyclic Subgroup Counts (Das-Dey-Sharma 2026) in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization proving two structural theorems on finite groups bounded by their number of cyclic subgroups cyc(G) and distinct prime divisors t = pi(G): cyc(G) < 5 * 2^(t - 2) implies G is nilpotent (Theorem 3.1), and cyc(G) < 2^(t + 1) implies G is solvable (the solvability consequence of Theorem 4.2). Matches CyclicSubgroups.nilpotent_of_cyc_lt and CyclicSubgroups.solvable_of_cyc_lt_two_pow_succ from google-deepmind/formal-conjectures verbatim.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/arxiv-2604-08040-cyclic-subgroups-lean",
+  "commit": "26dc706c7ff434f6e935b6b940855f09985fc12e",
+  "project_path": null,
+  "declarations": [
+    "CyclicSubgroups.nilpotent_of_cyc_lt",
+    "CyclicSubgroups.solvable_of_cyc_lt_two_pow_succ"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.GR"
+    ],
+    "msc2020": [
+      "20D15",
+      "20D10",
+      "20D60"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T05:04:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "26dc706c7ff434f6e935b6b940855f09985fc12e",
+        "fork_repository": "PalomarArchive/yooeonwoo--arxiv-2604-08040-cyclic-subgroups-lean--bd0fd11a397a",
+        "source_repository": "yooeonwoo/arxiv-2604-08040-cyclic-subgroups-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:eb2a19b30e67c7dacc782a29f9286038b1d3bbd1d38daba055f8d2c46d049b19"
+}

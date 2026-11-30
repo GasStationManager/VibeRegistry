@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000088",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000088",
+  "version": 1,
+  "title": "The Microscopic Weighting on a Metric Space (Roff–Willerton, Theorems 3.1(3) and 3.8) in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization of two results of Emily Roff and Simon Willerton, \"The microscopic weighting on a metric space\" (arXiv:2607.05349). For a finite metric space X with distance matrix D and similarity matrices Z(t) = (exp(-t d(x, y))), the weighting at scale t is w(t) = Z(t)^{-1} 1, and X admits a microscopic weighting when w(t) converges as t -> 0+. A gauging for D is a vector g with 1^T g = 1 and D g = c 1 for a scalar c, its concentration; D has finite concentration when a gauging exists. The formalization proves Theorem 3.1(3): a microscopic weighting is a gauging for D, so D has finite concentration; and Theorem 3.8 (Corollary 3.8 in version 2 of the paper): if D is invertible, then X admits a microscopic weighting if and only if D has finite concentration, and the microscopic weighting is then the unique gauging for D, equal to con(D) D^{-1} 1. It also proves that all gaugings of a symmetric matrix share one concentration (the remark after Definition 2.3), that Z(t) is invertible for all sufficiently small t > 0 (the identity theorem applied to the analytic function det Z(t), which tends to 1 as t -> infinity), the one-point property lim mu(t) = 1 of Theorem 3.1(1), and that the difference quotient (mu(t) - 1)/t of the magnitude function tends to con(D). The six definitions, kept in the upstream namespace Arxiv.«2607.05349», and the types of the statements of Theorem 3.1(3), of the equivalence in Theorem 3.8, and of the uniqueness of concentration are verbatim those of google-deepmind/formal-conjectures (FormalConjectures/Arxiv/2607.05349/MicroscopicWeighting.lean), where the two theorems are stated without proof. The compared theorems are declared in the namespace MicroscopicWeighting, and the library also proves them under their upstream names. The 449-line proof file replaces the paper's differentiation of the weight equation and its power-series (version 1) or perturbation (version 2) analysis by the exact first-order identity Z(t) = 11^T - t A(t), where A(t) is the matrix of difference quotients (1 - exp(-t d(x, y)))/t and A(t) -> D as t -> 0+.",
+  "authors": [
+    "Eonwoo Yoo (yooeonwoo)"
+  ],
+  "repository": "https://github.com/yooeonwoo/microscopic-weighting-lean",
+  "commit": "b5fecc91612eccf44a4a5a92213bbc3c5f13f42a",
+  "project_path": null,
+  "declarations": [
+    "MicroscopicWeighting.hasFiniteConcentration_of_hasMicroscopicWeighting",
+    "MicroscopicWeighting.hasMicroscopicWeighting_iff_of_isUnit",
+    "MicroscopicWeighting.microscopic_weighting_unique_gauging_of_isUnit",
+    "MicroscopicWeighting.concentration_unique"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.CO"
+    ],
+    "msc2020": [
+      "51F99",
+      "15A09"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T15:49:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b5fecc91612eccf44a4a5a92213bbc3c5f13f42a",
+        "fork_repository": "PalomarArchive/yooeonwoo--microscopic-weighting-lean--4fd108113ed7",
+        "source_repository": "yooeonwoo/microscopic-weighting-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:52d6a708b1fb957cdf14d2e37dc767a026c303e79b296ea32a9354f607c3328b"
+}

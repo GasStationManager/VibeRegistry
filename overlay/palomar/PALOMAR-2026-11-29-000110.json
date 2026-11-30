@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000110",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000110",
+  "version": 1,
+  "title": "Ward's conjecture on Griesmer codes",
+  "abstract": "Original Lean proofs of the Griesmer bound, formal polynomial vanishing, the shortening divisibility criterion, and Ward's conjecture over every finite field.",
+  "authors": [
+    "Eonwoo Yoo (yooeonwoo)"
+  ],
+  "repository": "https://github.com/yooeonwoo/ward-griesmer-lean",
+  "commit": "7eb00023856355cc9bafd39d8883a83454a45791",
+  "project_path": null,
+  "declarations": [
+    "WardGriesmer.ward_conjecture",
+    "WardGriesmer.griesmer_bound",
+    "WardGriesmer.shortening_divisibility_criterion",
+    "WardGriesmer.formal_polynomial_vanishing"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT"
+    ],
+    "msc2020": [
+      "94B05",
+      "11T71",
+      "11S05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T19:01:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7eb00023856355cc9bafd39d8883a83454a45791",
+        "fork_repository": "PalomarArchive/yooeonwoo--ward-griesmer-lean--02fdcea2cf2b",
+        "source_repository": "yooeonwoo/ward-griesmer-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:79f3c755b37860f85145b9c006c637e2336dd431ec86bee8dc77910f1636bd28"
+}

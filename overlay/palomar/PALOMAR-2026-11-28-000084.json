@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-28-000084",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-28-000084",
+  "version": 2,
+  "title": "Exact Dilation Valuations for Colored Binary Partitions",
+  "abstract": "Exact adjacent and two-step valuations for all positive even color counts, sharp thresholds, and the exact seven-color valuation for all k ≥ 5.",
+  "authors": [
+    "Sarvesh Kapre"
+  ],
+  "repository": "https://github.com/sarveshkapre/exact-dilation-valuations",
+  "commit": "ecb251cde16b80c650fd8d811921011fa73deb6b",
+  "project_path": null,
+  "declarations": [
+    "DilationChallenge.even",
+    "DilationChallenge.sharp",
+    "DilationChallenge.printed55",
+    "DilationChallenge.sevenResidues",
+    "DilationChallenge.printed56False",
+    "DilationChallenge.sevenAllScales"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11P83",
+      "05A17",
+      "11P81"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T03:54:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ecb251cde16b80c650fd8d811921011fa73deb6b",
+        "fork_repository": "PalomarArchive/sarveshkapre--exact-dilation-valuations--98b131ebf927",
+        "source_repository": "sarveshkapre/exact-dilation-valuations"
+      }
+    ]
+  },
+  "statement_hash": "sha256:60a6e3bf3fd564b990e256a5d17fdb5598a9b3246d6952edd0fe0f254b2f5b7e"
+}

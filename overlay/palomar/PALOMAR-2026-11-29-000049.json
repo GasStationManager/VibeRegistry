@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000049",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000049",
+  "version": 1,
+  "title": "Circular-arc graphs are chromatic-choosable (Rongchuan Tao's Theorem 1.1), a Lean formalization of Tao's proof",
+  "abstract": "A Lean 4 formalization of Theorem 1.1 of Rongchuan Tao, List colouring of circular-arc graphs (arXiv:2611.20947v1, 16 Nov 2026): for every finite circular-arc graph G, the chromatic number equals the list chromatic number, chi(G) = chi_L(G). This answers MathOverflow question 456166, which reports it as a conjecture of Prowse and Woodall (Graphs Combin. 19 (2003)). The theorem and its proof are Tao's; this entry contributes only the formalization, which follows his argument: Tao's Lemma 3.1 (an equal-size case of Schauz's coefficient formula, derived here from Mathlib's Lagrange.coeff_eq_sum), the graph polynomial over extended arcs, Mathlib's combinatorial Nullstellensatz, and Tao's arc-extension step (each arc extended to the next start of its colour class, encoded as a strict minimiser of the forward distance). Two statements are compared: isKChoosable_of_colorable (a k-colourable circular-arc graph, given by an indexed family of arcs of R/Z, is k-choosable, for every k) and tao_theorem_1_1 (chi(G) = chi_L(G) for the intersection graph of a set of distinct nonempty closed arcs of AddCircle 1, with Mathlib's chromatic number and a list chromatic number defined in the Challenge).",
+  "authors": [
+    "Ming-Chih Kao"
+  ],
+  "repository": "https://github.com/koolkao/left-to-solve-palomar",
+  "commit": "bbdd4cb8c01548be8d98aa43217ed905cc841142",
+  "project_path": "palomar/tao-circular-arc",
+  "declarations": [
+    "CircularArcChoosability.isKChoosable_of_colorable",
+    "CircularArcChoosability.tao_theorem_1_1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C31"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T08:27:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bbdd4cb8c01548be8d98aa43217ed905cc841142",
+        "fork_repository": "PalomarArchive/koolkao--left-to-solve-palomar--f48f6ecf0cc2",
+        "source_repository": "koolkao/left-to-solve-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8ee27ee61ba9a87537cc6d26e3e63cafbc9b6dba4b41f1a5e9fbee57a99f81ed"
+}

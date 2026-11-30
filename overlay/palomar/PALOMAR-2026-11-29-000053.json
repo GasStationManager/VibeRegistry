@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000053",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000053",
+  "version": 1,
+  "title": "Kelly's Tree Reconstruction Theorem (1957) in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization of Paul J. Kelly's (1957) tree reconstruction theorem: every finite tree on at least three vertices is determined up to isomorphism by its deck of vertex-deleted subgraphs. Matches ReconstructionConjecture.Hypomorphic and ReconstructionConjecture.reconstruction_conjecture.variants.tree from google-deepmind/formal-conjectures (FormalConjectures/Wikipedia/ReconstructionConjecture.lean) verbatim.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/kelly-tree-reconstruction-lean",
+  "commit": "f3134a84cf1defd4f8fb0c7551c6303b7c5fe257",
+  "project_path": null,
+  "declarations": [
+    "ReconstructionConjecture.reconstruction_conjecture.variants.tree"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C60",
+      "05C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T09:00:06Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f3134a84cf1defd4f8fb0c7551c6303b7c5fe257",
+        "fork_repository": "PalomarArchive/yooeonwoo--kelly-tree-reconstruction-lean--b0b286eed9c1",
+        "source_repository": "yooeonwoo/kelly-tree-reconstruction-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e830c698c071247fe9ab76724a4e2d68ebab810fa764261fd910c84f28981aee"
+}

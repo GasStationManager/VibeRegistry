@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-30-000024",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000024",
+  "version": 1,
+  "title": "Tischler's Theorems for Smale's Mean Value Problem (Real and Equal-Norm Roots) in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization of Tischler's (1989) sharp (d - 1) / d bounds for Smale's mean value problem in two cases: when p(X + z) - p(z) has only real roots, and when all its nonzero roots have equal modulus. Matches MeanValueProblem.mean_value_problem_of_real_roots and MeanValueProblem.mean_value_problem_of_roots_same_norm from google-deepmind/formal-conjectures verbatim.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/mean-value-tischler-lean",
+  "commit": "2c4d18576b95ee9ff916493bb37783e7122fc156",
+  "project_path": null,
+  "declarations": [
+    "MeanValueProblem.mean_value_problem_of_real_roots",
+    "MeanValueProblem.mean_value_problem_of_roots_same_norm"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CV",
+      "math.NA"
+    ],
+    "msc2020": [
+      "30C15",
+      "26C10",
+      "65H05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T03:51:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2c4d18576b95ee9ff916493bb37783e7122fc156",
+        "fork_repository": "PalomarArchive/yooeonwoo--mean-value-tischler-lean--a737393de6c5",
+        "source_repository": "yooeonwoo/mean-value-tischler-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:23c9c8b9e47301b45c03ace12e7c7348e8205e9ca1f2374b37a0df04d4b69f31"
+}

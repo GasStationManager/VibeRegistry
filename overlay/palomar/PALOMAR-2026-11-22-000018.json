@@ -2,21 +2,41 @@
   "source": "palomar",
   "upstream_id": "PALOMAR-2026-11-22-000018",
   "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-22-000018",
-  "version": 3,
+  "version": 5,
   "title": "Universal 81/29 Bound for Tuza's Triangle-Cover Conjecture",
-  "abstract": "Unconditional Lean 4 + Mathlib formalization proving 29 * tau(G) <= 81 * nu(G) (tau(G) <= (81 / 29) * nu(G) ~= 2.793103 * nu(G)) for every finite simple graph G, where nu(G) is the triangle packing number and tau(G) is the triangle transversal number, strictly improving Sichen Wang's 165/59 bound (arXiv:2609.13831). Main theorem: 1 of 1 in Lean (100%); companion 32-vertex gadget checked separately in exact rational Python. Extends Wang's MIT-licensed sichen-wang/tuza-lean library with helper-arborescence coupling, unmerged colored-family covers, and opposite-edge elimination, together with non-vacuity checks nu(K_4) = 1 and tau(K_4) = 2.",
+  "abstract": "Unconditional pure-kernel Lean 4 + Mathlib formalization proving 29 * tau(G) <= 81 * nu(G) (tau(G) <= (81/29) nu(G) ~= 2.793103 nu(G)) for every finite simple graph G, where nu(G) is the triangle packing number and tau(G) is the triangle transversal number, below Sichen Wang's 165/59 bound (arXiv:2609.13831). Extending Wang's MIT-licensed tuza-lean library, the package proves the 699/250 and 81/29 bounds, strictness and connected-component slack (Corollary 3), exact infinite-depth LP optimality and primal/dual uniqueness (Theorems 5-7, Proposition 8), infinite K_4 and K_5 sharpness families (Propositions 9-10), and the 32-vertex gadget H_{14,3,1}, rational LP ablation/slice certificates, and two-book Bell-partition checks (Proposition 11). Main results: 10 of 10 in pure-kernel Lean 4 (100%, all 10 compared in Palomar; Conjecture 1 open). Abstract claims: 9 of 9 (100%). Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. The companion paper and verification archive are available at https://mathdiscoveries.org/results/tuza-triangle-cover.",
   "authors": [
     "Tyler B. Hughes"
   ],
   "repository": "https://github.com/mathdiscoveries/tuza-triangle-cover",
-  "commit": "6b34fd8171036901c901e298d00a6df3b7333cbd",
+  "commit": "a033b2ab5e80ad4046a4978b68e187a3c95a6d5f",
   "project_path": null,
   "declarations": [
     "TuzaChallenge.tuza_bound_81_29_nat",
     "TuzaChallenge.tuza_bound_81_29",
     "TuzaChallenge.exists_small_triangle_transversal_81_29",
     "TuzaChallenge.nu_complete4",
-    "TuzaChallenge.tau_complete4"
+    "TuzaChallenge.tau_complete4",
+    "TuzaChallenge.tuza_bound_81_29_strict",
+    "TuzaChallenge.tuza_bound_81_29_components",
+    "TuzaChallenge.cor_strict",
+    "TuzaChallenge.tuza_bound_nat",
+    "TuzaChallenge.tuza_bound",
+    "TuzaChallenge.exists_small_triangle_transversal",
+    "TuzaChallenge.infinite_depth_lp_81_29_exact",
+    "TuzaChallenge.infinite_depth_lp_81_29_primal_unique",
+    "TuzaChallenge.dual_certificate_81_29_unique",
+    "TuzaChallenge.infinite_depth_lp_exact_699_250",
+    "TuzaChallenge.nu_disjointK4",
+    "TuzaChallenge.tau_disjointK4",
+    "TuzaChallenge.tuza_tight_disjointK4",
+    "TuzaChallenge.nu_disjointK5",
+    "TuzaChallenge.tau_disjointK5",
+    "TuzaChallenge.tuza_tight_disjointK5",
+    "TuzaChallenge.prop_gadget_part_i",
+    "TuzaChallenge.prop_gadget_part_ii",
+    "TuzaChallenge.prop_gadget_part_iii",
+    "TuzaChallenge.prop_gadget"
   ],
   "informal": {},
   "classification": {
@@ -29,7 +49,7 @@
     ]
   },
   "license": "",
-  "published_at": "2026-11-23T08:45:00Z",
+  "published_at": "2026-11-29T21:46:11Z",
   "status": "registered",
   "upstream_checks": {
     "comparator": true,
@@ -43,11 +63,11 @@
   "preservation": {
     "repositories": [
       {
-        "commit": "6b34fd8171036901c901e298d00a6df3b7333cbd",
+        "commit": "a033b2ab5e80ad4046a4978b68e187a3c95a6d5f",
         "fork_repository": "PalomarArchive/mathdiscoveries--tuza-triangle-cover--8d95833af7ef",
         "source_repository": "mathdiscoveries/tuza-triangle-cover"
       }
     ]
   },
-  "statement_hash": "sha256:70cb81290bf5a4b9bf4fd3c0116a1601e271d2705a6a84b7a075d496847d3530"
+  "statement_hash": "sha256:5f5db28b84ed22075537a93d20285eb5c03d5da21526cab504a5ab4215ebceca"
 }

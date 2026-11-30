@@ -1,0 +1,85 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000044",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000044",
+  "version": 1,
+  "title": "Asymptotic Properties of Arnold Tongues and Josephson Effect — Lean 4 Formalization",
+  "abstract": "Lean 4 formalization of the rotation number, Bessel asymptotics, and Arnold tongue boundaries of the Josephson equation in Klimenko and Romaskevich (arXiv:1305.6746v3). It verifies a counterexample to the damping-uniform estimate in Theorem 4 on the class of forcings analytic at every real point with fixed admissibility bounds, and proves the corrected uniform bound. The development proves stationary-phase expansions for one-sided slopes and a derivative estimate for the signed boundary gap. A single theorem gives one slowly oscillating Lipschitz forcing with exact Bessel, endpoint, and width limit sets, and exactly one transverse coincidence in every sufficiently late phase cell. The cosine forcing also has unique transverse coincidences in late phase cells.",
+  "authors": [
+    "Ali Aliev"
+  ],
+  "repository": "https://github.com/alialiev78/Klimenko_Romaskevich_Arnold_Tongues_Lean4",
+  "commit": "d22eeb19edcce01495feb38b7e8a049b3ca9e332",
+  "project_path": null,
+  "declarations": [
+    "Josephson.rotation_estimate",
+    "Josephson.bessel_estimate",
+    "Josephson.bessel_estimate_no_log",
+    "Josephson.integer_tongue_frontier",
+    "Josephson.unbounded_adjacencies",
+    "Josephson.phase_lock_iff_integer",
+    "Josephson.asymmetricForcing_hypotheses",
+    "Josephson.section5_rotation_estimate",
+    "Josephson.asymmetricForcing_violates_section5_bound",
+    "Josephson.forced_integer_tongue_section",
+    "Josephson.section5_bessel_estimate_corrected",
+    "Josephson.exists_admissible_forcing_with_localized_adjacencies",
+    "Josephson.exists_admissible_forcing_with_bessel_adjacency_comparison",
+    "Josephson.analyticAt_forcedPhaseBias",
+    "Josephson.exists_admissible_forcing_with_joint_bessel_width_and_adjacencies",
+    "Josephson.exists_admissible_forcing_with_aligned_bessel_interval",
+    "Josephson.exists_admissible_forcing_without_fixed_boundary_profiles",
+    "Josephson.tendsto_oneSided_forcing_sublevel_density",
+    "Josephson.abs_oneSidedBesselProfile_le_of_sublevel",
+    "Josephson.oneSided_forcingSlopeMass_le_of_sublevel",
+    "Josephson.forcedBesselJ_abs_le_inv_sqrt",
+    "Josephson.forcedBesselJ_stationary_phase_at_differentiable_zeros",
+    "Josephson.forcedBesselJ_oneSided_stationary_phase",
+    "Josephson.forcedPhaseBias_oneSided_stationary_phase",
+    "Josephson.analyticForcing_violates_uniform_section5_bound",
+    "Josephson.asymmetricForcing_stationary_phase_neg_arg",
+    "Josephson.analyticAt_phaseBias",
+    "Josephson.closed_discrete_boundary_coincidences",
+    "Josephson.besselJ_negative_argument_exact_asymptotic",
+    "Josephson.boundary_bias_trigonometric_asymptotic",
+    "Josephson.boundary_bias_printed_phase_false",
+    "Josephson.adjacency_near_phase_grid",
+    "Josephson.adjacency_exists_near_phase_grid",
+    "Josephson.asymmetricForcing_zeroBias_log_limit",
+    "Josephson.forcedBessel_gap_derivative_fixed_damping",
+    "Josephson.cosineForcing_unique_adjacencies"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "math.CA"
+    ],
+    "msc2020": [
+      "37E45",
+      "34E05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T07:47:55Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d22eeb19edcce01495feb38b7e8a049b3ca9e332",
+        "fork_repository": "PalomarArchive/alialiev78--Klimenko_Romaskevich_Arnold_Tongues_Lean4--638b6f82d4fd",
+        "source_repository": "alialiev78/Klimenko_Romaskevich_Arnold_Tongues_Lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4e26c8cd71b6f2129496e3744353fcc630205ab9b47b7058905a9827981f05fb"
+}

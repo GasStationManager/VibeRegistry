@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000047",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000047",
+  "version": 1,
+  "title": "Erdős Problem 503: Blokhuis's Upper Bound for Isosceles Sets in ℝⁿ (1984) in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization of A. Blokhuis's (1984) upper bound for Erdős Problem 503: every isosceles subset A of R^n (where every three distinct points form an isosceles triangle) is finite and has cardinality at most (n + 2).choose 2. Provides both the verbatim upstream statement Erdos503.erdos_503.variants.upper_bound from google-deepmind/formal-conjectures and the strengthened companion theorem Erdos503.erdos_503_finite_and_upper_bound explicitly proving A.Finite alongside A.ncard <= (n + 2).choose 2 (without relying on Set.ncard = 0 for infinite sets). The proof combines a quadratic-moment linear-independence bound for Euclidean and spherical two-distance sets with Gallai's (1967) theorem on rainbow-triangle-free edge colorings and induction on cardinality via orthogonal direction subspaces and cospherical homogeneous blocks.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/erdos-503-blokhuis-lean",
+  "commit": "933e52ac4f7d9a50a9ea76f8b402ba6adc3be962",
+  "project_path": null,
+  "declarations": [
+    "Erdos503.erdos_503.variants.upper_bound",
+    "Erdos503.erdos_503_finite_and_upper_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C10",
+      "05D05",
+      "51K05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T08:06:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "933e52ac4f7d9a50a9ea76f8b402ba6adc3be962",
+        "fork_repository": "PalomarArchive/yooeonwoo--erdos-503-blokhuis-lean--6b06864c4fec",
+        "source_repository": "yooeonwoo/erdos-503-blokhuis-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4898df82a584c1df4577a3ab58dcb03c8648a01169a79e85cc9f83368aa2449d"
+}

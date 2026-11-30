@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000073",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000073",
+  "version": 1,
+  "title": "A perfect difference set with a_n <= C n^3 / log n (upper side of Erdős Problem 1194)",
+  "abstract": "A Lean 4 proof that there is a perfect difference set A of positive integers and a constant C such that a_n <= C n^3 / log n for all n >= 2, where a_n is the larger element of the unique pair of A with difference n. This improves the bound a_n << n^3 of the greedy construction by a logarithm and answers Problem 1 of Cilleruelo and Nathanson (2008). It does not solve Erdős Problem 1194. The proof builds the set in stages; each stage uses a conflict-free transversal of a star system, obtained by a semi-random (nibble) argument.",
+  "authors": [
+    "Thomas Schulze"
+  ],
+  "repository": "https://github.com/schulzee/erdos1194-lean",
+  "commit": "49d84f2f09313a32b9ef977eae1bbfb6aa04a5ba",
+  "project_path": null,
+  "declarations": [
+    "Erdos1194.erdos_1194.variants.upper_bound_log"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B13",
+      "11B34",
+      "05B10",
+      "05D40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T13:16:05Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "49d84f2f09313a32b9ef977eae1bbfb6aa04a5ba",
+        "fork_repository": "PalomarArchive/schulzee--erdos1194-lean--c4cc15e7dbcc",
+        "source_repository": "schulzee/erdos1194-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:338e199ee9eccb0e13711190fe37ea21b3578d9d87a46387052647b4bca4bc04"
+}

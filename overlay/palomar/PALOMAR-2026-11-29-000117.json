@@ -1,0 +1,70 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000117",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000117",
+  "version": 1,
+  "title": "Two conjectures on the cd-index of the Boolean lattice are false",
+  "abstract": "The cd-index of the Boolean lattice B_n is the polynomial in c = a + b and d = ab + ba whose expansion is the ab-index of B_n. The coefficient of a word in the ab-index is the number of the permutations of length n with that descent word. S. Mahajan (arXiv:math/0211390, 2002) wrote beta(m_1, ..., m_k) for the coefficient of the word c^m_1 d c^m_2 d ... d c^m_k and made four conjectures, with numerical data to rank 14. Conjecture 1 says that for fixed i < j and l the sequence beta(i, ..., i, j, i, ..., i), with j at the position k = 1, ..., l, is reverse unimodal. Conjecture 3 says that beta(M, m_1, L, n_1, N) > beta(M, m_2, L, n_2, N) if the pair (m_1, n_1) is strictly better balanced than the pair (m_2, n_2). This formalization proves in Lean 4 that both conjectures are false. For i = 2, j = 3, l = 5 (rank 20) the five values are 20985240240, 18526714104, 18599890400, 18526714104, 20985240240. For M = (0), L = (0, 7), N empty and the pairs (5, 5) and (4, 6) (rank 26) the values are 1287894857340 and 1288645806880. The Lean proof shows that the cd-index exists and is unique for each n, proves a recursion for it for all n, and then the Lean kernel checks tables of coefficients. The source is a preprint. Conjecture 2 and Conjecture 4 are not refuted. No infinite family of counterexamples is proved. Lean does not define graded posets. It uses the classical count of permutations by descent set as the definition of the ab-index of the Boolean lattice. The proof does not use native_decide.",
+  "authors": [
+    "Mike Sellitto"
+  ],
+  "repository": "https://github.com/mikesellitto/cd-index-boolean-lattice",
+  "commit": "a66b4f38a4384346904968ab9e92ed1af4d17f07",
+  "project_path": "lean",
+  "declarations": [
+    "CdIndex.abIndex_apply",
+    "CdIndex.existsUnique_isCdIndex",
+    "CdIndex.isCdIndex_cdIndex",
+    "CdIndex.degree_mono",
+    "CdIndex.cdIndex_three",
+    "CdIndex.cdIndex_four",
+    "CdIndex.spikeList_2_3_5",
+    "CdIndex.beta_1_2",
+    "CdIndex.beta_3_2_2_2_2",
+    "CdIndex.beta_2_3_2_2_2",
+    "CdIndex.beta_2_2_3_2_2",
+    "CdIndex.beta_2_2_2_3_2",
+    "CdIndex.beta_2_2_2_2_3",
+    "CdIndex.beta_0_5_0_7_5",
+    "CdIndex.beta_0_4_0_7_6",
+    "CdIndex.conjecture1_2_3_5_false",
+    "CdIndex.conjecture1_false",
+    "CdIndex.strictlyBetterBalanced_5_5_4_6",
+    "CdIndex.beta_0_5_0_7_5_lt",
+    "CdIndex.conjecture3_false",
+    "CdIndex.specialCase_false"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A07",
+      "05A05",
+      "05E45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T20:03:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a66b4f38a4384346904968ab9e92ed1af4d17f07",
+        "fork_repository": "PalomarArchive/mikesellitto--cd-index-boolean-lattice--8a9a5b58db17",
+        "source_repository": "mikesellitto/cd-index-boolean-lattice"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b09642bd201fc461ac0376b5236bb2717f597cf9a164682ddf1e61fa6de6e948"
+}

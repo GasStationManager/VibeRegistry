@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-30-000003",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000003",
+  "version": 1,
+  "title": "Upper bound C1a <= 1.50266461343936 for Tao's Sidon autocorrelation constant via a 262144-step witness",
+  "abstract": "Lean 4 formalization of the upper bound C1a <= 24440309691768679463247675392 / 16264647129627086646956500225 = 1.5026646134393598... (and its rounding C1a <= 1.502664613439360) for Terence Tao's Optimization Constant 1a, the Sidon-set autocorrelation constant. The statement surface in Challenge.lean uses only canonical Mathlib and reproduces verbatim the definition Constant1a.C1a of google-deepmind/formal-conjectures (FormalConjectures/OptimizationConstants/1a.lean, commit 9097e2f90e66). The proof evaluates one explicit nonnegative step function with N = 262144 equal steps on [-1/4, 1/4] and integer heights at most 10^12 (sum S = 637664628343675). A measure-theoretic bridge shows C1a <= 2 N M / S^2 whenever every discrete autoconvolution value of the heights is at most M. The heights are stored as the base-2^99 digits of one natural number A. With M = 1165404781902727101480850, Lean's kernel checks by decide +kernel that adding 2^98 - 1 - M to every digit of A * A sets no guard bit, which bounds every autoconvolution value by M, and that A mod (2^99 - 1) = S. Only the standard axioms propext, Quot.sound and Classical.choice are used.",
+  "authors": [
+    "Will Kirschenman"
+  ],
+  "repository": "https://github.com/willk30/c1a-upper-bound-lean4",
+  "commit": "ad05c6944f7b8e7b8dbd34481a3c6126c244e162",
+  "project_path": null,
+  "declarations": [
+    "Constant1a.c1a_le_exact",
+    "Constant1a.c1a_le_1502664613439360"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.CO"
+    ],
+    "msc2020": [
+      "42A85",
+      "26D15",
+      "11B30",
+      "05B10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T00:16:31Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ad05c6944f7b8e7b8dbd34481a3c6126c244e162",
+        "fork_repository": "PalomarArchive/willk30--c1a-upper-bound-lean4--5735b15375c2",
+        "source_repository": "willk30/c1a-upper-bound-lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2fa6f51fe898052c7c27092263352dc5494469330194d1d35e31771e39b6a772"
+}

@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000076",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000076",
+  "version": 1,
+  "title": "Near-Linear Preprocessing for Reachability After Two Vertex Failures in DAGs and Reducible Flowgraphs",
+  "abstract": "Theorem 1.1 gives a deterministic word-RAM reachability oracle for a fixed source in a DAG or a reducible flowgraph. Construction takes O((n+m) log(n+2)) operations and O(n+m) peak working words, and the retained index takes O(n) words. Each query answers reachability after at most two vertex failures in O(1) operations.",
+  "authors": [
+    "Idris Ali Shaik"
+  ],
+  "repository": "https://github.com/shaikidris/paper-b-palomar",
+  "commit": "5712854c5c02f0b754587841d3674fbd1e545d53",
+  "project_path": null,
+  "declarations": [
+    "PaperB.Palomar.twoFailureOracleV14"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.DS"
+    ],
+    "msc2020": [
+      "68R10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T13:42:39Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5712854c5c02f0b754587841d3674fbd1e545d53",
+        "fork_repository": "PalomarArchive/shaikidris--paper-b-palomar--70c05ed62477",
+        "source_repository": "shaikidris/paper-b-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c4081bd56bd9060dce330ed3a904444065a94afafe61426ce61f8a8b6bbfdc3c"
+}

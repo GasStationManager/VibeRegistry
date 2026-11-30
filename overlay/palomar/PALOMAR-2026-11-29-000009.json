@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000009",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000009",
+  "version": 1,
+  "title": "Exact Matching in Subexponential Time",
+  "abstract": "Under the paper's stated permanent lower-bound hypothesis H(c), Lean 4 verifies test correctness and the evaluation-point count for quantitative low-degree integer polynomial identity testing (Theorem 1), together with the group-ring Pfaffian decision and witness-recovery reductions for Exact Matching (Papadimitriou–Yannakakis, 1982), polynomially bounded integer-weight perfect matching, and polynomial-order finite abelian-group perfect matching (Theorem 2(a)–(c)), proved from Lean's three standard axioms alone with no cited inputs. Deterministic Turing-machine running-time bounds and randomized/parallel complexity remarks are outside verification.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_papadimitriou-yannakakis-1982-exact-matching",
+  "commit": "6c9666009fbd0065fb4153a3f81bb78b4edb539a",
+  "project_path": "lean",
+  "declarations": [
+    "ExactMatching.Paper.thm_1_test_correct",
+    "ExactMatching.Paper.thm_1_eval_points",
+    "ExactMatching.Paper.thm_2a_decision_witness",
+    "ExactMatching.Paper.thm_2b_decision_witness",
+    "ExactMatching.Paper.thm_2c_decision_witness"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CC",
+      "math.CO",
+      "cs.DS"
+    ],
+    "msc2020": [
+      "68Q15",
+      "68W20",
+      "05C70",
+      "68Q25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T01:49:46Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6c9666009fbd0065fb4153a3f81bb78b4edb539a",
+        "fork_repository": "PalomarArchive/david44hello--paper_papadimitriou-yannakakis-1982-exact-matching--6fd8508ff9f3",
+        "source_repository": "david44hello/paper_papadimitriou-yannakakis-1982-exact-matching"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ac2ae69a993acfa82426b84114e4dbcd619837f3ed47d8798a8829bfe9d7e845"
+}

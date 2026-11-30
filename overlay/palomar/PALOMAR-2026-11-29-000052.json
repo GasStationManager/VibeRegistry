@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000052",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000052",
+  "version": 1,
+  "title": "Erdős Problem 243: the Sylvester tail under one-sided rates with iterated logarithms",
+  "abstract": "A partial result on Erdős Problem 243, in number theory (irrationality of reciprocal sums of doubly exponential sequences). Let a_0 < a_1 < ... be positive integers with a_n / a_{n-1}^2 -> 1 whose reciprocal sum is rational. The problem asks whether a_n = a_{n-1}^2 - a_{n-1} + 1 for all large n. The formalization proves this under the one-sided hypothesis a_n^2 / a_{n+1} <= 1 + 1/n + 1/(n log n) + 1/(n log n log log n) + ... + 1/(n log n ... log_k n) for all large n, for every fixed number k of iterated logarithms; no lower bound on the ratio is assumed. The case k = 1 extends a criterion of W. Cook (2026), which needs a summable excess over 1/n, to a case that his paper leaves undecided; the cases k >= 2 continue along the scale of iterated logarithms. The problem itself remains open.",
+  "authors": [
+    "Faruk Eren Çıracıoğlu"
+  ],
+  "repository": "https://github.com/erenciracioglu-dotcom/erdos-243-rate-variants",
+  "commit": "cec44979ed490cb9dde3d15e7dc331de46dbf7e3",
+  "project_path": null,
+  "declarations": [
+    "Erdos243.sylvester_tail_of_iterated_log_rate",
+    "Erdos243.sylvester_tail_of_log_log_rate"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72",
+      "11B37",
+      "40A05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T08:47:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cec44979ed490cb9dde3d15e7dc331de46dbf7e3",
+        "fork_repository": "PalomarArchive/erenciracioglu-dotcom--erdos-243-rate-variants--447300f4fa8a",
+        "source_repository": "erenciracioglu-dotcom/erdos-243-rate-variants"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f6ade6a5c4dfb91cb1a8c445e2f1b114365f57411c020b33e6814c6a68abe9ff"
+}

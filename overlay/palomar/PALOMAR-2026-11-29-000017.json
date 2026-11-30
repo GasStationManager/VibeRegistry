@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000017",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000017",
+  "version": 1,
+  "title": "The Cranston–Li–Su–Wang–Xu (2026) conjecture is true",
+  "abstract": "Let G be a finite multigraph (loops and parallel edges allowed) in which every vertex has even degree, and let A be a finite abelian group. A nowhere-zero A-flow assigns a nonzero element of A to each oriented edge with zero net boundary at every vertex; two flows differ by a step if their difference is a nonzero constant along a directed cycle and zero on all other edges. The Cranston–Li–Su–Wang–Xu (2026) conjecture (Conjecture 4.1) states that for every even graph G, (a) the reconfiguration graph of nowhere-zero A-flows is connected whenever |A| >= 4, and (b) the reconfiguration graph of nowhere-zero integer k-flows is connected for every integer k >= 4.\nThis formalization proves both parts of the conjecture in full (Theorem 1.1(a) / Theorem 2.3 and Theorem 1.1(b) / Theorem 7.1), together with the two main structural theorems behind them: Theorem 2.2 (every even graph of maximum degree at most 4 is A-flow-connected for every finite abelian group A) and Theorem 2.4 (for every m >= 4, any two nowhere-zero Z_m-flows of an even graph are joined by steps with values in {1, -1, 2, -2}, which then lift to integer k-flows). Every proved result depends only on Lean's three standard axioms (propext, Classical.choice, Quot.sound), with no cited axioms and no external computer checks.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_cranston-li-su-wang-xu-2026-conjecture",
+  "commit": "02a44014fe3deac65b03eb67f985416f33a8ffa5",
+  "project_path": "lean",
+  "declarations": [
+    "EulerFlow.thm_1_1_a",
+    "EulerFlow.thm_1_1_b",
+    "EulerFlow.thm_2_2",
+    "EulerFlow.thm_2_4"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cs.DM"
+    ],
+    "msc2020": [
+      "05C21",
+      "05C45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T02:42:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "02a44014fe3deac65b03eb67f985416f33a8ffa5",
+        "fork_repository": "PalomarArchive/david44hello--paper_cranston-li-su-wang-xu-2026-conjecture--4f07886e0873",
+        "source_repository": "david44hello/paper_cranston-li-su-wang-xu-2026-conjecture"
+      }
+    ]
+  },
+  "statement_hash": "sha256:44992a051b97e70dbe01e0dbf035ece2907b0bdf5f30c39dede07ac844d65920"
+}

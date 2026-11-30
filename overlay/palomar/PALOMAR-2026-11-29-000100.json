@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000100",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000100",
+  "version": 1,
+  "title": "An infinite family of subcubic tree counterexamples to random sequential adsorption dominance",
+  "abstract": "On a 15-vertex subcubic tree, random sequential adsorption gives probability 64/3375 of at most six occupied vertices, while a uniformly sampled maximal independent set gives probability 1/55. This strict CDF reversal refutes Higuita-Diaz, López and Roldán-Correa’s Conjecture 5.2. Lean also proves the reversal at threshold 2m for a chain of m five-vertex units for every m ≥ 3. The finite search over smaller graphs and the two unicyclic examples are outside the compared formalization.",
+  "authors": [
+    "Ricardo Pinho"
+  ],
+  "repository": "https://github.com/rpinho/math-certificates",
+  "commit": "e44e3f6a968ae538ba7ab0971f7dbc45dc853398",
+  "project_path": "conjectures/2611-14718-conj52/lean",
+  "declarations": [
+    "SubcubicConj52.fifteen_vertex_counterexample",
+    "SubcubicConj52.conj52_disproof_F3",
+    "SubcubicConj52.tree_chain_counterexamples",
+    "SubcubicConj52.NstatTotal_pos",
+    "SubcubicConj52.remOrder_lt"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "math.CO"
+    ],
+    "msc2020": [
+      "60C05",
+      "05C69"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T17:42:03Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e44e3f6a968ae538ba7ab0971f7dbc45dc853398",
+        "fork_repository": "PalomarArchive/rpinho--math-certificates--8f5f31e07a29",
+        "source_repository": "rpinho/math-certificates"
+      }
+    ]
+  },
+  "statement_hash": "sha256:488456e73eae399039158846d6ce8e62920a0f224b4f06c4439d5fe497f24fcf"
+}

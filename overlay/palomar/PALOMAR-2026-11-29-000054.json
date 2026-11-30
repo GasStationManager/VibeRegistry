@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000054",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000054",
+  "version": 1,
+  "title": "Smyth's Theorem and Odd-Coefficient Non-Reciprocal Mahler Measure Bounds in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization of both solved Mahler measure lower bounds in Lehmer's problem from google-deepmind/formal-conjectures (FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean): Smyth's (1971) theorem that every irreducible non-reciprocal integer polynomial f with M(f) > 1 satisfies M(f) >= M(X^3 - X - 1) (the plastic constant), and the sharp golden-ratio lower bound M(f) >= M(X^2 - X - 1) = (1 + sqrt(5))/2 for every non-reciprocal integer polynomial (f* != +-f) all of whose coefficients up to deg(f) are odd.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/lehmer-mahler-measure-lean",
+  "commit": "4b782d4c5db5894a119627cd977b677b682be971",
+  "project_path": null,
+  "declarations": [
+    "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal",
+    "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.odd"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11R06",
+      "11C08"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T09:05:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4b782d4c5db5894a119627cd977b677b682be971",
+        "fork_repository": "PalomarArchive/yooeonwoo--lehmer-mahler-measure-lean--ef86a7853bd2",
+        "source_repository": "yooeonwoo/lehmer-mahler-measure-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4a5e0f2de013e6f1950778a8e5963dde3bd0095c275060ebc5161863c2d58c13"
+}

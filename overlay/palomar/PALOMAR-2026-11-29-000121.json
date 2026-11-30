@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000121",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000121",
+  "version": 1,
+  "title": "Keusch's 1-2-3 conjecture",
+  "abstract": "Every finite simple graph without an isolated edge admits edge weights in {1, 2, 3} that distinguish adjacent weighted degrees. The development formalizes Keusch’s proof and proves both sharpness examples.",
+  "authors": [
+    "Eonwoo Yoo (yooeonwoo)"
+  ],
+  "repository": "https://github.com/yooeonwoo/one-two-three-conjecture-lean",
+  "commit": "ce9d868ab06da017742a70b94dfe036adc1e279f",
+  "project_path": null,
+  "declarations": [
+    "OneTwoThreeConjecture.one_two_three_conjecture",
+    "OneTwoThreeConjecture.one_two_three_conjecture.variants.isolated_edge_necessary",
+    "OneTwoThreeConjecture.one_two_three_conjecture.variants.two_weights_insufficient"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C78",
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T20:30:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ce9d868ab06da017742a70b94dfe036adc1e279f",
+        "fork_repository": "PalomarArchive/yooeonwoo--one-two-three-conjecture-lean--3d8d9161fde2",
+        "source_repository": "yooeonwoo/one-two-three-conjecture-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4be954da1e6e6008f9bf71fbf1bdbd66fe0d4be761e6258710ee0b13b4d272c1"
+}

@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000127",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000127",
+  "version": 1,
+  "title": "Base-five suffixes of Fibonacci numbers and their 77-gap pattern (A321170)",
+  "abstract": "For every m at least four, 5^m has one-based rank 39+77(m−4) among positive indices n for which F_n ends in the base-five digits of n. A congruence classification and lift determine all terms through 5^(m+1), with the gaps specified by a pattern of length 77.",
+  "authors": [
+    "Daryl Martis"
+  ],
+  "repository": "https://github.com/darylmartis/palomar-sequence-proofs",
+  "commit": "19c368bdf678719178273524aa1448bd64e67b18",
+  "project_path": "A321170",
+  "declarations": [
+    "OMA.S_oeis_a321170.main"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B39",
+      "11A07"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T21:11:57Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "19c368bdf678719178273524aa1448bd64e67b18",
+        "fork_repository": "PalomarArchive/darylmartis--palomar-sequence-proofs--58282f622d32",
+        "source_repository": "darylmartis/palomar-sequence-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e5246c51487eb5166d4c0720f12a1ec80ea7718baea0bd19d2bf92b03eda72cb"
+}

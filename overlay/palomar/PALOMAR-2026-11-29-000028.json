@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000028",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000028",
+  "version": 1,
+  "title": "Erdős Problem 148: Double Exponential Lower Bound for Egyptian Fractions in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization proving the double exponential lower bound for Erdős Problem 148 (Konyagin, 2014): the number F(k) of k-element sets of positive integers whose reciprocals sum to 1 satisfies F(k) >= exp(exp((log 2 * log 3 / 3 + o(1)) * k / log k)) as k -> infinity. This matches Erdos148.F and Erdos148.erdos_148.variants.lower_bound from google-deepmind/formal-conjectures verbatim in both namespace and type. The proof builds active-denominator Egyptian fraction chains of the form 2^r * 21 * (2^m - 1) using base-4 shifts and 2-adic distinctness, produces 2^pi(x) distinct prime factors of 2^M - 1 via cyclotomic polynomials without Zsigmondy's theorem, splits the active denominator across subset-product odd divisors, proves finiteness of k-term representations, and applies Mathlib Chebyshev bounds. The construction has a larger leading asymptotic exponent constant (2 * (log 2)^2 / 3 > log 2 * log 3 / 3), and the proof uses the positive gap between the two constants to absorb lower-order losses and obtain the stated theorem at Konyagin's constant (log 2 * log 3) / 3 with o = 0.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/erdos-148-lower-bound-lean",
+  "commit": "37f6dda171aa9307bb5ea8988eae2ca9df1da6e4",
+  "project_path": null,
+  "declarations": [
+    "Erdos148.erdos_148.variants.lower_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D68",
+      "11A41",
+      "11N05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T04:33:26Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "37f6dda171aa9307bb5ea8988eae2ca9df1da6e4",
+        "fork_repository": "PalomarArchive/yooeonwoo--erdos-148-lower-bound-lean--418f6550aac1",
+        "source_repository": "yooeonwoo/erdos-148-lower-bound-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5490e42fe5b4fa0fe487ab37a420658d3f5fe4e56024d755827c0124346c9dd9"
+}

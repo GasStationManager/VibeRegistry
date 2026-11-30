@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-30-000014",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000014",
+  "version": 1,
+  "title": "Counting four-column patterns with one matching king-move neighbor (A221589)",
+  "abstract": "Color an n-by-4 grid with four colors and mark each cell that has exactly one neighbor of the same color, counting diagonal neighbors as well. The theorem proves Colin Barker's generating function for the number of distinct markings at every positive height and his explicit count for heights greater than four. A finite automaton recognizes the possible markings row by row.",
+  "authors": [
+    "Daryl Martis"
+  ],
+  "repository": "https://github.com/darylmartis/palomar-sequence-proofs",
+  "commit": "5d4643f39dcd1bfdca769eebc3b26c4abe52a7b9",
+  "project_path": "A221589",
+  "declarations": [
+    "OMA.S_oeis_a221589.main"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A15",
+      "68Q45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T01:37:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5d4643f39dcd1bfdca769eebc3b26c4abe52a7b9",
+        "fork_repository": "PalomarArchive/darylmartis--palomar-sequence-proofs--58282f622d32",
+        "source_repository": "darylmartis/palomar-sequence-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b2305de7dcb2eae73b2facb22c9bd641cbfd8f792ff372dad649db5a62b38651"
+}

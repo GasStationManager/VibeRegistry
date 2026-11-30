@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000029",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000029",
+  "version": 1,
+  "title": "Erdős Problem 628 (k = 5, a = b = 3): Brown–Jung Theorem (1969) in Lean 4",
+  "abstract": "A complete, sorry-free Lean 4 / Mathlib formalization of the k = 5, a = b = 3 case of the Erdős–Lovász Tihany conjecture, proved by W. G. Brown and H. A. Jung (1969): every finite K_5-free graph G with chromatic number 5 admits a vertex partition V = S ⊔ S^c such that both induced subgraphs G[S] and G[S^c] have chromatic number at least 3. This matches Erdos628.erdos_628.variants.k_5_a_3_b_3 from google-deepmind/formal-conjectures verbatim in namespace, universe polymorphism, and type. The 221-line proof splits into the K_4-free case (extending a 3-coloring of a shortest odd cycle to a 4-coloring of G via two-step gap constraints) and the K_4 case (locating a triangular face with no extra common neighbor outside the fourth vertex of the K_4, avoiding either K_5 or two disjoint triangles).",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/erdos-628-k5-lean",
+  "commit": "363767db622a538bab576b0307f54149e388cd77",
+  "project_path": null,
+  "declarations": [
+    "Erdos628.erdos_628.variants.k_5_a_3_b_3"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C38"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T04:38:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "363767db622a538bab576b0307f54149e388cd77",
+        "fork_repository": "PalomarArchive/yooeonwoo--erdos-628-k5-lean--90fa7afa7911",
+        "source_repository": "yooeonwoo/erdos-628-k5-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:98a122ef6c847c84664ce94bc6083e6d6184b8e99b7b1dc2da5f49124d777362"
+}

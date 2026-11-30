@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000006",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000006",
+  "version": 1,
+  "title": "The Esperet–Hendrey–Lagoutte–Marseloo–Norin–Steiner (2025) flow reconfiguration problem: a positive answer (k = 40)",
+  "abstract": "Unconditional Lean 4 formalization of Theorems 1.1–1.3 (and all supporting lemmas and remarks) of \"The Esperet–Hendrey–Lagoutte–Marseloo–Norin–Steiner (2025) flow reconfiguration problem: a positive answer (k = 40)\": the integer flow reconfiguration graph I_k(G) (loopless) and modular graph M_k(G) (loops allowed) are connected for every finite bridgeless multigraph G whenever k is a positive multiple of 40, 48, or 66 (in particular k = 40, resolving Problem 1.2 of Esperet et al. 2025), and F(G, Γ) is connected for every non-cyclic-prime-power finite abelian group Γ whose order has a divisor 4 <= d <= |Γ|/10 (lowering the smallest known universal group order from 256 to 40). Both quoted background results (Seymour–Tutte 6-flow Theorem 1.4 and Jaeger–Linial–Payan–Tarsi well-colouring Theorem 3.8) are proved from scratch from Lean's three standard axioms alone.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_esperet-2025-flow-reconfiguration",
+  "commit": "e28a5e6aa5bee2c7037da1cc66509bf5905eb77b",
+  "project_path": "lean",
+  "declarations": [
+    "Flow.Paper.thm_1_1_a",
+    "Flow.Paper.thm_1_1_b",
+    "Flow.Paper.thm_1_1_k40",
+    "Flow.Paper.thm_1_2",
+    "Flow.Paper.thm_1_2_orders_40_44_48_50",
+    "Flow.Paper.thm_1_3"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C21",
+      "05C25",
+      "05C40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T01:38:03Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e28a5e6aa5bee2c7037da1cc66509bf5905eb77b",
+        "fork_repository": "PalomarArchive/david44hello--paper_esperet-2025-flow-reconfiguration--64c21460695b",
+        "source_repository": "david44hello/paper_esperet-2025-flow-reconfiguration"
+      }
+    ]
+  },
+  "statement_hash": "sha256:233ceb2ce05f93a0039128d185a959261fddf4f249798fc3e6a9c9060d760767"
+}

@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000096",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000096",
+  "version": 1,
+  "title": "Two counterexamples to formulas for greedy 2-sumfree sequences",
+  "abstract": "The strict greedy 2-sumfree sequence with seeds (4,11) has least preperiod 11, least period 10, and additive shift 33, whereas the formula in Conjecture 5 gives period 9. With seeds (5,10) the parameters are (6,6,24), whereas Conjecture 9 gives preperiod 7. Lean proves the parameters and refutes both predictions. A prior independent counterexample to Conjecture 9 used different seeds.",
+  "authors": [
+    "Ricardo Pinho"
+  ],
+  "repository": "https://github.com/rpinho/math-certificates",
+  "commit": "e44e3f6a968ae538ba7ab0971f7dbc45dc853398",
+  "project_path": "conjectures/2609-18522-conj5-9/lean",
+  "declarations": [
+    "conj5_disproof_S4_11",
+    "conj9_disproof_S5_10"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B13",
+      "11B83"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T17:04:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e44e3f6a968ae538ba7ab0971f7dbc45dc853398",
+        "fork_repository": "PalomarArchive/rpinho--math-certificates--8f5f31e07a29",
+        "source_repository": "rpinho/math-certificates"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8edab334f069934776f3a7f277805a600e9f729c9052b6b90d930582ef112cd6"
+}

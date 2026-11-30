@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000142",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000142",
+  "version": 1,
+  "title": "Quadratic four-colour recolouring bounds for bipartite 2-degenerate graphs",
+  "abstract": "For every finite bipartite graph of degeneracy at most two on n vertices, its proper four-colourings form a connected graph under single-vertex recolouring, with diameter at most 2n(n+1). The quadratic order is sharp. For every n ≥ 7 there is a planar bipartite example with diameter at least (n−7)²/8. For every n ≥ 33 there is a bipartite example of girth six with diameter at least (n−33)²/128. Both families have degeneracy exactly two.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_cereceda-2007-conjecture-bipartite-2-degenerate",
+  "commit": "23a7cab1404305268fdb596f426d67224a14f7e0",
+  "project_path": "lean",
+  "declarations": [
+    "Cereceda.thm_1_2",
+    "Cereceda.prop_1_3"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cs.DM"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C12"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T23:43:16Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "23a7cab1404305268fdb596f426d67224a14f7e0",
+        "fork_repository": "PalomarArchive/david44hello--paper_cereceda-2007-conjecture-bipartite-2-degenerate--0d87ad0ed025",
+        "source_repository": "david44hello/paper_cereceda-2007-conjecture-bipartite-2-degenerate"
+      }
+    ]
+  },
+  "statement_hash": "sha256:69b8b53af32aacdbdf699aed6fba408d073dd319ced92cebce8e42469283e879"
+}

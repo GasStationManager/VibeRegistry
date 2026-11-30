@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000013",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000013",
+  "version": 1,
+  "title": "How fast Smale's mean value constants (1981) approach 4",
+  "abstract": "Lean 4 formalization of the main upper bounds in \"How fast Smale's mean value constants (1981) approach 4\" (Dave Goel, v1.00): conditional Theorem 1.1 (K(d) <= (4/y) exp(-mu(y^(1/d)))) and Corollary 1.2 (K(d) < 4 - 4/log d for all d >= 8) given four explicit hypotheses (Betsakos 2013 Theorem 1.1, NIST DLMF 19.9.5, JordanCurveFact, and CoefficientUpperFact), conditional Proposition 3.4 asymptotic and explicit upper bounds given DLMF 19.9.5, and the unconditional finite Table 3 and majorant bounds for 8 <= d <= 20. All five registry targets use only Lean's three standard axioms. Across the full paper suite, standard lake comparator accepted 257 selected declarations while 34 declarations remain open (including unconditional forms of Theorem 1.1 and Corollary 1.2 and expanded-only Sections 4–5 bounds).",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_smale-1981-mean-value-rate",
+  "commit": "8ba15e3cee19fff560968a42246de9fb5299a1a5",
+  "project_path": "lean",
+  "declarations": [
+    "SmaleRate.Registry.thm_1_1_conditional",
+    "SmaleRate.Registry.cor_1_2_conditional",
+    "SmaleRate.Registry.prop_3_4_limit_conditional",
+    "SmaleRate.Registry.prop_3_4_upper_conditional",
+    "SmaleRate.Registry.cor_1_2_table3_and_majorant"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CV"
+    ],
+    "msc2020": [
+      "30C10",
+      "30C15",
+      "31A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T02:11:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8ba15e3cee19fff560968a42246de9fb5299a1a5",
+        "fork_repository": "PalomarArchive/david44hello--paper_smale-1981-mean-value-rate--c9f4f9799ca1",
+        "source_repository": "david44hello/paper_smale-1981-mean-value-rate"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d96c2adb323454ea10cae964cedde6224eafc115e56f3491ecdfdcf773a18da6"
+}

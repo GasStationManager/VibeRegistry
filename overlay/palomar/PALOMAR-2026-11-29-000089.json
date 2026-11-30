@@ -1,0 +1,65 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000089",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000089",
+  "version": 1,
+  "title": "Part (b) of the Equidistribution Conjecture for peak sets is false for n = 18 and s = 4",
+  "abstract": "An index i is a peak of a permutation a_1 ... a_n if a_(i-1) < a_i > a_(i+1). P(S; n) is the set of the permutations of length n whose set of peaks is S. Billey, Burdzy and Sagan (J. Integer Sequences 16 (2013), Article 13.6.1, Conjecture 19; arXiv:1209.0693, Conjecture 6.1) conjectured for fixed n and s: (a) each set S with s elements that maximizes #P(S; n) has a Turan composition, and (b) the maximizing compositions are precisely the compositions ((q+1)^m1, q^m2, (q+1)^m3) with as many of m1 and m3 positive as possible. This formalization proves in Lean 4 that part (b) is false for n = 18 and s = 4. The composition (4, 4, 3, 4, 4) has the form of part (b). Its set {4, 8, 11, 15} has #P = 7650451128320. The set {4, 7, 11, 15} has #P = 7682964258816, and this number is the maximum over all sets with 4 elements. Only part (b) is refuted, and only with the reading of the word \"precisely\" as an equality of sets. Part (a) is not refuted. The statement \"each maximizing composition has the form\" is not refuted. The last sentence of the conjecture, where s varies, is not refuted. No infinite family of counterexamples is proved. The Lean proof shows that a recurrence on the rank of the last entry counts the permutations with a given peak set for all n. Then the Lean kernel calculates the numbers. The proof does not use native_decide.",
+  "authors": [
+    "Mike Sellitto"
+  ],
+  "repository": "https://github.com/mikesellitto/peak-set-equidistribution",
+  "commit": "b68e1f5a584b6e52f03f7efeba5c9fd7bc05d953",
+  "project_path": "lean",
+  "declarations": [
+    "PeakSets.mem_peakSet",
+    "PeakSets.peakSet_paperExample",
+    "PeakSets.peakCount_two_four",
+    "PeakSets.peakCount_three_five",
+    "PeakSets.peakCount_empty_six",
+    "PeakSets.peakCount_4_7_11_15",
+    "PeakSets.peakCount_4_8_12_15",
+    "PeakSets.peakCount_4_8_11_15",
+    "PeakSets.peakCount_le_of_card_eq_four",
+    "PeakSets.kappa_4_8_11_15",
+    "PeakSets.kappa_4_7_11_15",
+    "PeakSets.isConjecturedForm_4_4_3_4_4",
+    "PeakSets.isMaximizer_4_7_11_15",
+    "PeakSets.not_isMaximizer_4_8_11_15",
+    "PeakSets.equidistributionB_18_4_false",
+    "PeakSets.equidistributionConjectureB_false"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A05",
+      "05A15",
+      "05A10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T15:57:30Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b68e1f5a584b6e52f03f7efeba5c9fd7bc05d953",
+        "fork_repository": "PalomarArchive/mikesellitto--peak-set-equidistribution--5c3b342eb6f8",
+        "source_repository": "mikesellitto/peak-set-equidistribution"
+      }
+    ]
+  },
+  "statement_hash": "sha256:dc3d042622abac0d2c27bea35edb814079c6ce32f83f312284327a25a640d757"
+}

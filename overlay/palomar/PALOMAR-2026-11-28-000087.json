@@ -1,0 +1,82 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-28-000087",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-28-000087",
+  "version": 2,
+  "title": "The Loop Equality: closed non-backtracking loops on every close-packed stacking",
+  "abstract": "On the tetrahedral bond network of any close-packed stacking (diamond, lonsdaleite, every polytype, and every aperiodic stacking), every site has the same number of closed non-backtracking loops of each length m, and this number is an explicit integer loopCount m (0 for odd m; 24, 48, 480, 3432, ... for m = 6, 8, 10, 12, ...), computed from the closed-walk counts (Domb numbers, in Bala's chain form) by the non-backtracking recursion of Hashimoto and Bass. The development also proves the closed-walk equality at every atom of every stacking, a local loop formula for any graph with q + 1 neighbours at every vertex and equal closed-walk counts, the values for m <= 34, and that the aperiodic Fibonacci stacking satisfies the equality with the same count. It also proves, for polygons (cycles) through a site that cross every bilayer at most twice, that their number of each length is the same in every stacking and at every site, finitely many and not all absent, also profile by profile (the half-turn surgery of Theorem A and Corollary A, with locality), and Theorem B, the flip formula, in counting form and in the form of #102's formula; and Theorem 5 (a) of #102 to length 17: at every site of every stacking the polygons through the site of each length up to 17 are as many as at diamond's site, and finitely many; and Theorem 5 (b) of #102 at length 18: the polygons of length 18 through a site are diamond's number minus #102's law term 12, 30, 42, 24 on the c/h letters of the four bilayers around the site. This formalises Theorem 1, Corollary A, Theorem B, Theorem 5 (a) and Theorem 5 (b) at length 18 of DICTO's paper #102.",
+  "authors": [
+    "DICTO"
+  ],
+  "repository": "https://github.com/DICTOR-Master/loop-equality-lean",
+  "commit": "c906e31826bd291082e8edb1abcb59f0ce88a0da",
+  "project_path": null,
+  "declarations": [
+    "DictoLoopEquality.nbLoops_finite",
+    "DictoLoopEquality.loop_equality",
+    "DictoLoopEquality.loop_count_eq",
+    "DictoLoopEquality.loopCount_values",
+    "DictoLoopEquality.loopCount_values_34",
+    "DictoLoopEquality.closedWalks_domb_small",
+    "DictoLoopEquality.loopCount_eq_iharaBass_small",
+    "DictoLoopEquality.W_closed",
+    "DictoLoopEquality.bond_iff",
+    "DictoLoopEquality.Graph.loops_ncard_eq_FD",
+    "DictoLoopEquality.fibonacci_isStacking",
+    "DictoLoopEquality.fibonacci_zero",
+    "DictoLoopEquality.fibonacci_one",
+    "DictoLoopEquality.fibonacci_layer_type",
+    "DictoLoopEquality.isH_eq_word",
+    "DictoLoopEquality.fibonacci_not_periodic",
+    "DictoLoopEquality.fibonacci_loop_equality",
+    "DictoLoopEquality.corollaryA1",
+    "DictoLoopEquality.polysAtMostTwice_finite",
+    "DictoLoopEquality.corollaryA_everySite",
+    "DictoLoopEquality.theoremB",
+    "DictoLoopEquality.polysAtMostTwice_diamond_six_pos",
+    "DictoLoopEquality.corollaryA_profile",
+    "DictoLoopEquality.corollaryA_everySite_profile",
+    "DictoLoopEquality.theoremB_symmetric",
+    "DictoLoopEquality.theorem5a_short",
+    "DictoLoopEquality.theorem5a_upto17",
+    "DictoLoopEquality.polysThrough_finite",
+    "DictoLoopEquality.theorem5b_18"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "05C38",
+      "05C30",
+      "05C81",
+      "05C63",
+      "52C23",
+      "68R15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T19:13:28Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c906e31826bd291082e8edb1abcb59f0ce88a0da",
+        "fork_repository": "PalomarArchive/DICTOR-Master--loop-equality-lean--808be43ae1b0",
+        "source_repository": "DICTOR-Master/loop-equality-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b8fb51a8242446f88cb87ae5784a809ab087cbbca9a6ad6f91ced773181b4cb8"
+}

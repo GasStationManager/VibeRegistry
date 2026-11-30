@@ -1,0 +1,81 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000033",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000033",
+  "version": 1,
+  "title": "Rosin's new lower bounds for mutually orthogonal Latin squares at 33 orders",
+  "abstract": "A Lean 4 proof of all 33 new lower bounds on N(n), the maximum number of mutually orthogonal Latin squares (MOLS) of order n, in Rosin (arXiv:2611.16299, Theorem 2.1 and Table 1): N(22) ≥ 4, N(45) ≥ 7, N(50) ≥ 7, N(54) ≥ 9, N(60) ≥ 6, N(72) ≥ 8, N(74) ≥ 6, N(78) ≥ 7, N(80) ≥ 10, N(85) ≥ 7, N(90) ≥ 8, N(92) ≥ 7, N(96) ≥ 11, N(98) ≥ 7, N(144) ≥ 14, N(162) ≥ 9, N(175) ≥ 7, N(183) ≥ 7, N(192) ≥ 9, N(207) ≥ 9, N(225) ≥ 9, N(288) ≥ 17, N(324) ≥ 11, N(328) ≥ 9, N(335) ≥ 9, N(427) ≥ 12, N(430) ≥ 11, N(442) ≥ 11, N(456) ≥ 11, N(469) ≥ 11, N(482) ≥ 7, N(486) ≥ 9 and N(494) ≥ 11. Each improves the 2024 compilation of Miller, Abel, Valkov and Fraser. The constructions were found by GPT-6 Astra and published as explicit squares. The Lean kernel re-checks every square and every pair. Rows and columns are checked with bit masks and the pigeonhole principle. For orthogonality of A and B the checker builds, for each row, the row that has the entry of B at the position given by the entry of A, proves that construction correct, and checks that these rows have distinct entries in every column. N(n) is formal-conjectures' Erdos724.maxMOLS, whose definitions are copied verbatim. N(22) ≥ 4 completes, with earlier results, N(n) ≥ 4 for all n > 10; that consequence is not formalized here.",
+  "authors": [
+    "David I. Goldstick"
+  ],
+  "repository": "https://github.com/innov8ion/mols-lower-bounds",
+  "commit": "abb3451614c488029811a966c95174667be94c9f",
+  "project_path": null,
+  "declarations": [
+    "MolsBounds.le_maxMOLS_22",
+    "MolsBounds.le_maxMOLS_45",
+    "MolsBounds.le_maxMOLS_50",
+    "MolsBounds.le_maxMOLS_54",
+    "MolsBounds.le_maxMOLS_60",
+    "MolsBounds.le_maxMOLS_72",
+    "MolsBounds.le_maxMOLS_74",
+    "MolsBounds.le_maxMOLS_78",
+    "MolsBounds.le_maxMOLS_80",
+    "MolsBounds.le_maxMOLS_85",
+    "MolsBounds.le_maxMOLS_90",
+    "MolsBounds.le_maxMOLS_92",
+    "MolsBounds.le_maxMOLS_96",
+    "MolsBounds.le_maxMOLS_98",
+    "MolsBounds.le_maxMOLS_144",
+    "MolsBounds.le_maxMOLS_162",
+    "MolsBounds.le_maxMOLS_175",
+    "MolsBounds.le_maxMOLS_183",
+    "MolsBounds.le_maxMOLS_192",
+    "MolsBounds.le_maxMOLS_207",
+    "MolsBounds.le_maxMOLS_225",
+    "MolsBounds.le_maxMOLS_288",
+    "MolsBounds.le_maxMOLS_324",
+    "MolsBounds.le_maxMOLS_328",
+    "MolsBounds.le_maxMOLS_335",
+    "MolsBounds.le_maxMOLS_427",
+    "MolsBounds.le_maxMOLS_430",
+    "MolsBounds.le_maxMOLS_442",
+    "MolsBounds.le_maxMOLS_456",
+    "MolsBounds.le_maxMOLS_469",
+    "MolsBounds.le_maxMOLS_482",
+    "MolsBounds.le_maxMOLS_486",
+    "MolsBounds.le_maxMOLS_494"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05B15",
+      "05B10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T06:12:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "abb3451614c488029811a966c95174667be94c9f",
+        "fork_repository": "PalomarArchive/innov8ion--mols-lower-bounds--2ccf66ee1fdb",
+        "source_repository": "innov8ion/mols-lower-bounds"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e845fc46287e051737f81f5f558d5bac5c3d719377d528f585bf4d947c26b0ea"
+}

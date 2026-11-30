@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000094",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000094",
+  "version": 1,
+  "title": "Resolution of Holland's problems on Bloch functions and singular Zygmund measures",
+  "abstract": "One even atomless singular probability measure has nonnegative Fourier coefficients, vanishing dyadic block sums, a little-Zygmund primitive and a little-Bloch Herglotz transform outside H². Its positive Fourier coefficients have divergent square sum and summable q-powers for every q > 2. This answers 8.13 affirmatively and disproves 5.69(a) (Theorem 1.1). Theorem 1.2 answers 5.69(b) affirmatively with the explicit quartic bound (constant 48) and gives the q > 3 and logarithmically weighted cubic bounds for Bloch functions with positive real part and arbitrary complex Taylor coefficients. Theorem 1.3 gives local dyadic weak-l² counting estimates, global power and log-weighted summability bounds, double-logarithmic partial square-sum growth (with little-o refinement under vanishing dyadic sums), and characterizes which decreasing dyadic envelopes force square summability for every probability measure with nonnegative Fourier coefficients.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_holland-1977-1984-bloch-zygmund",
+  "commit": "86ec5d5bebecb9a4f71167cb47b23942f405a6b0",
+  "project_path": "lean",
+  "declarations": [
+    "Holland.Paper.theorem_1_1",
+    "Holland.Paper.theorem_1_2",
+    "Holland.Paper.theorem_1_3"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.CV"
+    ],
+    "msc2020": [
+      "30H30",
+      "42A16",
+      "42A32",
+      "26A16"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T16:46:46Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "86ec5d5bebecb9a4f71167cb47b23942f405a6b0",
+        "fork_repository": "PalomarArchive/david44hello--paper_holland-1977-1984-bloch-zygmund--9d875a4c4d5e",
+        "source_repository": "david44hello/paper_holland-1977-1984-bloch-zygmund"
+      }
+    ]
+  },
+  "statement_hash": "sha256:068889ce45802191334c690b4a6aa18171e747bbe8f0cc1324624b2bdbbee3e1"
+}

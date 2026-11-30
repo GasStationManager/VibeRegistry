@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000055",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000055",
+  "version": 1,
+  "title": "El-Zahar–Sauer Theorem (1985): Hedetniemi's Conjecture for Chromatic Number at Most 4 in Lean 4",
+  "abstract": "A concise, self-contained, sorry-free Lean 4 / Mathlib formalization of the El-Zahar–Sauer (1985) theorem: for all finite simple graphs G and H with min(χ(G), χ(H)) ≤ 4, the tensor product satisfies χ(G × H) = min(χ(G), χ(H)). Matches HedetniemiConjecture.tensorProd and HedetniemiConjecture.hedetniemi_conjecture.variants.el_zahar_sauer from google-deepmind/formal-conjectures (FormalConjectures/Wikipedia/HedetniemiConjecture.lean) verbatim.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/hedetniemi-el-zahar-sauer-lean",
+  "commit": "dd9c0c3aa11da765e9ad0e9307e093a276f90e1a",
+  "project_path": null,
+  "declarations": [
+    "HedetniemiConjecture.hedetniemi_conjecture.variants.el_zahar_sauer"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C76"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T09:11:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "dd9c0c3aa11da765e9ad0e9307e093a276f90e1a",
+        "fork_repository": "PalomarArchive/yooeonwoo--hedetniemi-el-zahar-sauer-lean--d52ff8050be9",
+        "source_repository": "yooeonwoo/hedetniemi-el-zahar-sauer-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:654734ac4c59b6355c65e594f1a4673b4f1ec771ec306421ec7ee48b76617154"
+}

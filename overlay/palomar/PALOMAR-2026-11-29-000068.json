@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000068",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000068",
+  "version": 1,
+  "title": "Lean-Verified QUBO Encodings for Boolean Logic and Cryptography",
+  "abstract": "Lean formalization of Boolean-to-QUBO encodings and cryptographic circuit constructions from the two cited manuscripts. The selected submission compares the attaining real QUBO and auxiliary lower bound for the separate-clause weighted MaxSAT model, and the exact zero-energy semantics of the fixed-output XOR-AND circuit compiler.",
+  "authors": [
+    "Gregory Morse"
+  ],
+  "repository": "https://github.com/GregoryMorse/CryptoQUBO",
+  "commit": "8f28ee69e07744324bff196fd17709a1bf5bea42",
+  "project_path": "formal",
+  "declarations": [
+    "CryptoQUBO.xag_fixed_output_principal_verified",
+    "CryptoQUBO.older_k_sat_manuscript_separate_clause_optimum"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.LO",
+      "cs.CR"
+    ],
+    "msc2020": [
+      "03B35",
+      "90C20",
+      "94A60"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T11:34:12Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8f28ee69e07744324bff196fd17709a1bf5bea42",
+        "fork_repository": "PalomarArchive/GregoryMorse--CryptoQUBO--f667a05a19d3",
+        "source_repository": "GregoryMorse/CryptoQUBO"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2e9a5b58e93f8d07db10113fbf4ead1cabb0ff3c67b38a823c3d6b36739b39b2"
+}

@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000040",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000040",
+  "version": 1,
+  "title": "Blackburn’s conjecture on non-overlapping codes in Lean 4",
+  "abstract": "For every word length n ≥ 2 and all sufficiently large alphabet sizes q, the largest non-overlapping code has size max_{1 ≤ s < q} s^(n−1)(q−s). The project also proves Levenshtein’s bound, its equality characterization with the exact alphabet-part size, and the partition-code structure theorem.",
+  "authors": [
+    "Eonwoo Yoo"
+  ],
+  "repository": "https://github.com/yooeonwoo/blackburn-non-overlapping-lean",
+  "commit": "269493b26cf2cc22bbcb2b1b097e72b6995c3799",
+  "project_path": null,
+  "declarations": [
+    "BlackburnNonOverlapping.blackburn_conjecture",
+    "BlackburnNonOverlapping.levenshtein_bound",
+    "BlackburnNonOverlapping.levenshtein_equality"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "cs.DM",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B65",
+      "05A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T07:14:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "269493b26cf2cc22bbcb2b1b097e72b6995c3799",
+        "fork_repository": "PalomarArchive/yooeonwoo--blackburn-non-overlapping-lean--12118302ef3d",
+        "source_repository": "yooeonwoo/blackburn-non-overlapping-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c483062794aa12729551e707b23b3aa4113c060dfeda7585762f8b1227fcc264"
+}

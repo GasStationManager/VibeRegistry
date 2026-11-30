@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000030",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000030",
+  "version": 1,
+  "title": "Tammes problem for 18 points: T(18) <= 50.6542 degrees",
+  "abstract": "A Lean 4 proof that 18 points on the unit sphere of R^3 cannot all be pairwise at angular distance more than 50.6542 degrees, improving Robinson's (1961) upper bound of 50.68095 degrees. The proof checks a degree-8 Bachoc-Vallentin three-point semidefinite programming certificate with exact rational arithmetic in the Lean kernel (by decide), which shows that every 18 points pairwise at angle theta satisfy theta < arccos(317/500), about 50.65414 degrees, and then bounds arccos(317/500) <= 50.6542 degrees with Taylor and pi estimates.",
+  "authors": [
+    "yuiseki"
+  ],
+  "repository": "https://github.com/yuiseki/LeanTammesProblem",
+  "commit": "1dd8f49c74d82f730a890fc04d494f73797b311b",
+  "project_path": null,
+  "declarations": [
+    "LeanTammesProblem.tammes18_upper"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.OC"
+    ],
+    "msc2020": [
+      "52C17",
+      "90C22"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-29T05:02:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1dd8f49c74d82f730a890fc04d494f73797b311b",
+        "fork_repository": "PalomarArchive/yuiseki--LeanTammesProblem--24519dd9d64e",
+        "source_repository": "yuiseki/LeanTammesProblem"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1ec5e814af9eec6fac6727d36d791ecf5038c43d963bcbf8bd5a6d1cd4930ee2"
+}

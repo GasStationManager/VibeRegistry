@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-30-000040",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000040",
+  "version": 1,
+  "title": "Hamilton decompositions of dense regular graphs (Kühn–Osthus)",
+  "abstract": "A Lean 4 / Mathlib proof of the Hamilton decomposition conjecture of Nash-Williams above (1/2 + ε)n (Kühn–Osthus, JCTB 2014, Theorem 1.2): for every ε > 0 there is N such that every D-regular simple graph G on n ≥ N vertices with D ≥ (1/2 + ε)n decomposes into D/2 Hamilton cycles if D is even, and has a perfect matching M such that G − M decomposes into (D−1)/2 Hamilton cycles if D is odd (DenseHamDecomp.hamilton_decomposition_of_dense). A Hamilton decomposition into k cycles (HamiltonDecomposition G k) is a family of k subgraphs of G, each 2-regular and with a spanning cycle, such that every edge of G lies in exactly one of them; this definition and HasSpanningCycle are those of the registered entry PALOMAR-2026-11-22-000032, repeated verbatim in the Challenge. The proof shows that graphs of minimum degree (1/2 + ε)n are robust expanders and applies the Hamilton decomposition theorem for even-regular robust expanders proved in that entry, after removing a perfect matching when D is odd. N is not computed. Mathlib does not contain this result.",
+  "authors": [
+    "Juan Pablo Traverso Gianini"
+  ],
+  "repository": "https://github.com/jtraverso/dense-hamilton-decompositions",
+  "commit": "7243fec7887727e79d09ef3c87530e99556430e1",
+  "project_path": null,
+  "declarations": [
+    "DenseHamDecomp.hamilton_decomposition_of_dense"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C45",
+      "05C70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T05:31:03Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7243fec7887727e79d09ef3c87530e99556430e1",
+        "fork_repository": "PalomarArchive/jtraverso--dense-hamilton-decompositions--edb6d9068083",
+        "source_repository": "jtraverso/dense-hamilton-decompositions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0f6f721ddaf091e45bbde9a62fba0a02cd60b9bc4e760dc74653c0fd92b198e3"
+}

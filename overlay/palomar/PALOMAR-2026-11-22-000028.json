@@ -2,14 +2,14 @@
   "source": "palomar",
   "upstream_id": "PALOMAR-2026-11-22-000028",
   "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-22-000028",
-  "version": 1,
+  "version": 3,
   "title": "Two infinite families of base-6 Lychrel numbers",
-  "abstract": "Unconditional Lean 4 formalization of two explicit, strictly increasing, pairwise disjoint infinite families x(m) and y(m) (m >= 0) of base-6 Lychrel numbers under repeated base-6 reverse-and-add T(n) = n + rev_6(n). Family 1 has 110 + 2m base-6 digits (smallest seed x(0) with 86 decimal digits) and Family 2 has 108 + 2m base-6 digits (smallest seed y(0) with 84 decimal digits), with middle blocks linked by base-6 digit complement d |-> 5 - d. Both satisfy the exact period-12 self-similar recurrence T^[12](x(m)) = x(m + 3) and T^[12](y(m)) = y(m + 3) while avoiding all base-6 palindromes, proving unconditionally that infinitely many base-6 Lychrel numbers exist.",
+  "abstract": "Unconditional Lean 4 + Mathlib formalization of two explicit, disjoint infinite families x(m) (110+2m base-6 digits) and y(m) (108+2m digits) of base-6 Lychrel numbers under T(n)=n+rev_6(n), linked by digit complement d |-> 5-d. Both satisfy T^[12](x(m))=x(m+3) and T^[12](y(m))=y(m+3) without palindromes, giving six disjoint trajectories with exact count 12(D-110) below 6^D (D>=113), symbolic carry soundness, 12-step duality, and base-B (B>=2) automaton complement isomorphism. Main results: 9 of 10 in pure-kernel Lean 4 (90%, all 9 compared in Palomar: Theorems 1, 2, 5, 7, 8, Corollaries 3 and 9, Lemma 4, Proposition 6; 1 of 10 certificate-only, Proposition 10 external 287.7M-state BFS sweep; 0 written-only; Conjecture 11 open and not counted); abstract claims: 9 of 10 (90%). AI research agents built and directed by Tyler B. Hughes generated and checked this work; no human mathematician has yet refereed the proof. Companion paper, verification archive, and prior-work search logs: https://mathdiscoveries.org/results/lychrel-base-6-families.",
   "authors": [
     "Tyler B. Hughes"
   ],
   "repository": "https://github.com/mathdiscoveries/lychrel-base6",
-  "commit": "ab6878fe03baae8b2cc9516bcfbbf034e04dbcf8",
+  "commit": "89664a694d1fb3bd2b3186a644ab03f634e8323c",
   "project_path": null,
   "declarations": [
     "LychrelBase6.infinite_lychrel6",
@@ -21,7 +21,18 @@
     "LychrelBase6.yValue_step12",
     "LychrelBase6.yValue_strictMono",
     "LychrelBase6.yValue_zero_eq",
-    "LychrelBase6.xValue_disjoint_yValue"
+    "LychrelBase6.xValue_disjoint_yValue",
+    "LychrelBase6.xFam_cycle_and_no_pal",
+    "LychrelBase6.yFam_cycle_and_no_pal",
+    "LychrelBase6.sixSeedMap_pos_and_lychrel",
+    "LychrelBase6.stepForm_sound",
+    "LychrelBase6.stepFormN_xForm0_yForm0_duality",
+    "LychrelBase6.stepFormN_xForm0_yForm0_overflows",
+    "LychrelBase6.centerPath_phi",
+    "LychrelBase6.sixSeedMap_injective",
+    "LychrelBase6.mem_familyOrbitsFinset_iff",
+    "LychrelBase6.familyOrbitsFinset_card_of_ge",
+    "LychrelBase6.lychrel6_ncard_lt_pow_ge"
   ],
   "informal": {},
   "classification": {
@@ -34,7 +45,7 @@
     ]
   },
   "license": "",
-  "published_at": "2026-11-22T20:54:30Z",
+  "published_at": "2026-11-29T05:44:35Z",
   "status": "registered",
   "upstream_checks": {
     "comparator": true,
@@ -48,11 +59,11 @@
   "preservation": {
     "repositories": [
       {
-        "commit": "ab6878fe03baae8b2cc9516bcfbbf034e04dbcf8",
+        "commit": "89664a694d1fb3bd2b3186a644ab03f634e8323c",
         "fork_repository": "PalomarArchive/mathdiscoveries--lychrel-base6--df9a6b794a34",
         "source_repository": "mathdiscoveries/lychrel-base6"
       }
     ]
   },
-  "statement_hash": "sha256:0754ad561bb0b147ef62e7505709ea741d7db722bb34770a661b16b516441447"
+  "statement_hash": "sha256:c928b5aa74dbca21091f9b926a629c89575dede17205bcd54b136fd3744816ea"
 }

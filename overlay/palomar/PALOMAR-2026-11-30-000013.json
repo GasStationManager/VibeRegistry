@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-30-000013",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000013",
+  "version": 1,
+  "title": "Nontrivial bounds for Carbery's rectangle problem",
+  "abstract": "For a Lebesgue-measurable subset E of the closed unit square, let M(E) be the supremum of areas of axis-parallel rectangles with all four vertices in E, with value zero if none exists. Let F(α) be the infimum of M(E) over these sets of area exactly α. There exist absolute constants C>0 and 0<δ≤1 such that for every real 0<α<δ, α²/(2log(1/α)+log(log(1/α))+C) ≤ F(α) ≤ Cα²/log(log(log(1/α))),  with natural logarithms. In particular F(α)/α² tends to zero as α decreases to zero, so no positive absolute multiple of |E|² guarantees a rectangle of that area even for nonempty open subsets E of the unit square,  disproving a conjecture of Carbery, Christ, and Wright.",
+  "authors": [
+    "Vjekoslav Kovač"
+  ],
+  "repository": "https://github.com/VjekoKovac/lean-carbery-rectangle",
+  "commit": "40c986f4ba9ff97b56cfe010af2a84de3d7d48b1",
+  "project_path": null,
+  "declarations": [
+    "Carbery.rectangle_bounds"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.CO"
+    ],
+    "msc2020": [
+      "28A75",
+      "05B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-11-30T01:32:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "40c986f4ba9ff97b56cfe010af2a84de3d7d48b1",
+        "fork_repository": "PalomarArchive/VjekoKovac--lean-carbery-rectangle--adf4cb3b9e67",
+        "source_repository": "VjekoKovac/lean-carbery-rectangle"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a366cba3eb8ed10e029eab081c06796520de2073dc6e7b74e00240a735a7f8aa"
+}
