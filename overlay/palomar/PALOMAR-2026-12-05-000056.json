@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000056",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000056",
+  "version": 1,
+  "title": "The quantum MacWilliams identity (Shor-Laflamme, Rains) for qudits of any local dimension",
+  "abstract": "A machine-checked proof of the quantum MacWilliams identity. For n qudits of local dimension D, with the D^(2n) Weyl operators E = X^a1 Z^b1 (x) ... (x) X^an Z^bn as errors and any two complex matrices M1, M2, Rains' enumerators A_d = sum over weight-d errors of tr(E M1) tr(E^H M2) and B_d = sum over weight-d errors of tr(E M1 E^H M2) satisfy A(x, y) = B((x + (D^2 - 1) y)/D, (x - y)/D) for all complex x, y (Rains 1998, Theorem 18), and D^n B(x, y) = A(x + (D^2 - 1) y, x - y). For the orthogonal projector P onto a code of dimension K = tr P, 0 <= A_d(P, P) <= K B_d(P, P) in the order of C (Rains, Theorem 16 summed over the supports of weight d; Theorem 2 for qubits with the Pauli enumerators). For qubits with the Hermitian Pauli strings, A(x, y) = B((x + 3y)/2, (x - y)/2) (Rains, Theorem 7), and Shor and Laflamme's normalised identity, their eq. (6). The proof weights each error by x^(n - wt E) y^(wt E), computes the one-qudit kernel from the completeness of the Weyl basis (a character sum over ZMod D), takes the product over the qudits, and shows that A and B are the same contraction with its two parameters exchanged; the inequality is Cauchy-Schwarz for the Frobenius inner product, error by error. The theorems are classical and no priority is claimed.",
+  "authors": [
+    "Zayn Blore"
+  ],
+  "repository": "https://github.com/zblore/quantum-macwilliams-lean",
+  "commit": "f0c35e7287449fa888200512703c878604de0638",
+  "project_path": null,
+  "declarations": [
+    "QuantumMacWilliams.quantum_macwilliams",
+    "QuantumMacWilliams.quantum_macwilliams_inverse",
+    "QuantumMacWilliams.enumA_nonneg_and_le",
+    "QuantumMacWilliams.qubit_macwilliams",
+    "QuantumMacWilliams.pauliEnumA_nonneg_and_le",
+    "QuantumMacWilliams.qubit_macwilliams_inverse",
+    "QuantumMacWilliams.shor_laflamme"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "cs.IT"
+    ],
+    "msc2020": [
+      "81P73",
+      "94B65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T13:03:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f0c35e7287449fa888200512703c878604de0638",
+        "fork_repository": "PalomarArchive/zblore--quantum-macwilliams-lean--286d250ea1f5",
+        "source_repository": "zblore/quantum-macwilliams-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4ea9a8eb35576a5aa8d3c2540824d2e0778da67e8c2a1ffe2a8c3c06bdfe4181"
+}

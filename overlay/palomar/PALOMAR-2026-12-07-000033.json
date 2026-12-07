@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000033",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000033",
+  "version": 1,
+  "title": "Erdős Problem 611: the Bollobás–Erdős clique-transversal threshold",
+  "abstract": "A complete Lean 4 / Mathlib proof of the two solved variants of Erdős Problem 611 recorded in google-deepmind/formal-conjectures. A clique is an inclusion-maximal complete subgraph and tau(G) is the least number of vertices meeting every clique with at least two vertices. The Bollobás–Erdős theorem says that if every clique of an n-vertex graph G has at least n + 3 - 2 sqrt(n) vertices then tau(G) = 1; the matching construction (the complement of the corona of K_m) gives, for every m >= 2, an m^2-vertex graph whose cliques all have at least m^2 + 2 - 2m vertices but with tau(G) >= 2. The proof establishes, by an exchange argument and double counting, that every graph without a universal vertex has a clique of at most n + 2 - 2 sqrt(n) vertices, which is the Bollobás–Cockayne bound i(H) <= n + 2 - 2 sqrt(n) on the independent domination number of the complement H.",
+  "authors": [
+    "liuhua"
+  ],
+  "repository": "https://github.com/liuhua3251/erdos-611-clique-transversal",
+  "commit": "3b03dee34e0af2fa3961d581071a4f351b636a05",
+  "project_path": null,
+  "declarations": [
+    "Erdos611.erdos_611.variants.bollobas_erdos",
+    "Erdos611.erdos_611.variants.bollobas_erdos_sharp"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T11:52:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3b03dee34e0af2fa3961d581071a4f351b636a05",
+        "fork_repository": "PalomarArchive/liuhua3251--erdos-611-clique-transversal--1f7d33987326",
+        "source_repository": "liuhua3251/erdos-611-clique-transversal"
+      }
+    ]
+  },
+  "statement_hash": "sha256:79e435d14f37925e78f88be7637fa7f292d6c9abc3e5635f35b23f932013c1b3"
+}

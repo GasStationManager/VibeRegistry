@@ -1,0 +1,70 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000003",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000003",
+  "version": 1,
+  "title": "TwistLevelTwo: the Legendre twist of the level-two band sum",
+  "abstract": "For an odd prime p let b(n) = floor(n^2/p) and T(p) = sum_{0<n<p} (n/p) i^b(n), the Legendre twist of the level-two band sum. A quartic character is a character psi of ZMod p with values in C and psi(a)^2 = (a/p). The development proves the half sum of an odd character, S_psi(1/2) = (conj psi(2) - 2) B_(1,psi); the existence of a quartic character for p = 1 (mod 4), with psi(2) = i for p = 5 (mod 8), and psi(-1) = (-1)^((p-1)/4); for p = 1 (mod 4) and every quartic character psi, the quartic form T(p) = (1 + i) sum_{r in QR} psi(r) i^(-r); T(p) = 4 Re S_psi(1/4) and B_(1,psi chi_-4) = -2 S_psi(1/4) for p = 1 (mod 8) and every quartic psi; T(p) = -2i Re[(conj psi(2) - 2) B_(1,psi)] for p = 5 (mod 8) and every quartic psi, which is 2i(2k - t) when psi(2) = i and B_(1,psi) = k + it; and for p = 3 (mod 4), p > 3, the first form T(p) = (1 + i) sum_{s in QR} (-1)^s i^<s^2>, the identity 6 sum_{n in QR} b(n) = (p-1)(p-2) - 3(p-1) hB(p), the oddness of hB(p), and the congruences Re T = (2 - (2/p)) hB(p) and Im T = -1 (mod 4).",
+  "authors": [
+    "Joseph S. Farland"
+  ],
+  "repository": "https://github.com/jkfarland-bot/TwistLevelTwo",
+  "commit": "fafb802a23cf52e77bf3e374c04dfd754b1b286c",
+  "project_path": null,
+  "declarations": [
+    "TwistLevelTwo.alt_half",
+    "TwistLevelTwo.half_sum_odd",
+    "TwistLevelTwo.inv_apply_eq_conj",
+    "TwistLevelTwo.hsum_eq_bern",
+    "TwistLevelTwo.fibre_sum_C",
+    "TwistLevelTwo.exists_quartic",
+    "TwistLevelTwo.exists_quartic_two",
+    "TwistLevelTwo.chi_mul_quartic",
+    "TwistLevelTwo.quartic_neg_one",
+    "TwistLevelTwo.two_tw_one",
+    "TwistLevelTwo.tw_one_QR",
+    "TwistLevelTwo.tw_one_eight",
+    "TwistLevelTwo.bern4_one_eight",
+    "TwistLevelTwo.tw_five_eight",
+    "TwistLevelTwo.tw_five_eight_closed",
+    "TwistLevelTwo.tw_three_first",
+    "TwistLevelTwo.six_sum_QR_b",
+    "TwistLevelTwo.hB_odd",
+    "TwistLevelTwo.tw_eq_re_im",
+    "TwistLevelTwo.tw_three_congr"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11A15",
+      "11L10",
+      "11R29",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T00:25:37Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fafb802a23cf52e77bf3e374c04dfd754b1b286c",
+        "fork_repository": "PalomarArchive/jkfarland-bot--TwistLevelTwo--f5955632521b",
+        "source_repository": "jkfarland-bot/TwistLevelTwo"
+      }
+    ]
+  },
+  "statement_hash": "sha256:02b80301c09d3c5366064a811115da0c65896dfbb8b733f5bdfa4a0965374432"
+}

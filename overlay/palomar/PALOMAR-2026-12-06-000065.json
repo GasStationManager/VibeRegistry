@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000065",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000065",
+  "version": 1,
+  "title": "Exact Pell-width word calibration, optimizer switch and chiral spectral law",
+  "abstract": "The original calibrated word law gives a full first-regime count face, a unique tilt switch, fixed-width expected and almost-sure spectral exponents, and the fixed-contrast Pell limit.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c186-lean",
+  "commit": "d564db14532b13aababfca0d117764e4595ede06",
+  "project_path": "b73",
+  "declarations": [
+    "C186PellReview.fixed_contrast_scaling",
+    "C186PellReview.first_calibration_regime",
+    "C186PellReview.unique_secondary_tilt",
+    "C186Prop4.spectral_root"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "math.PR"
+    ],
+    "msc2020": [
+      "82B44",
+      "60K37",
+      "60F05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T19:39:41Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d564db14532b13aababfca0d117764e4595ede06",
+        "fork_repository": "PalomarArchive/VanGogh7777--c186-lean--bf3071844565",
+        "source_repository": "VanGogh7777/c186-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e9719dec62a2c4d67ffc47b4507ea233d97a68c552887daa502c37d435e4a918"
+}

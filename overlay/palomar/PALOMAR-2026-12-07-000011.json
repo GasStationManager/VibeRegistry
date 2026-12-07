@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000011",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000011",
+  "version": 1,
+  "title": "Tuza's covering-versus-packing bound for transitive triangles in tournaments",
+  "abstract": "In every tournament, the transitive triangles can be covered by at most twice as many arcs as an arc-disjoint packing of transitive triangles has members: tau_TT(T) <= 2 nu_TT(T). This is the tournament case of Tuza's Problem 32 (BRICS Lecture Series LS-01-1, 2001), which asks for the bound in every oriented graph. A balanced bipartition gives a cover with floor((n-1)^2/4) arcs; the proof shows that every tournament on n >= 4 vertices has ceil(floor((n-1)^2/4)/2) arc-disjoint transitive triangles, by averaging over relabellings of triangle and clique designs (group-divisible designs by residue class mod 12, Steiner triple systems for odd orders, explicit designs for the leftover orders) with exact positivity certificates. The proof was found and formalized with AI assistance.",
+  "authors": [
+    "wispiANt"
+  ],
+  "repository": "https://github.com/wispiANt/lean-proofs",
+  "commit": "fb4a5f8e9b24984dd2e8099c7a8b5876463679c5",
+  "project_path": "tuza-tournaments",
+  "declarations": [
+    "Tuza32.tuza_tournaments"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C20",
+      "05C70",
+      "05B07"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T03:32:12Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fb4a5f8e9b24984dd2e8099c7a8b5876463679c5",
+        "fork_repository": "PalomarArchive/wispiANt--lean-proofs--76327c5eaa20",
+        "source_repository": "wispiANt/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:79c5db8a2f01686a73a20ec36db3fa34acf4650f30a716bc0b03fcde58b4924c"
+}

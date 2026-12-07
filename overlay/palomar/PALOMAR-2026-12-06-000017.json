@@ -1,0 +1,101 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000017",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000017",
+  "version": 1,
+  "title": "From Chemical Heredity to Genetic Templates",
+  "abstract": "This Lean package proves 49 results for a model of chemical heredity and competition with genetic templates. Cycle affinities and weighted edge balances describe its thermodynamics. Shared and local volumes have different stationary storage capacities, and conditional copy bounds quantify inheritance across repeated divisions. For bounded-density phases with positive mobility exponent, the local doubling map contracts to first order at balance. Two site pairings preserve both daughters’ count and volume data and the separate law of their signed excesses. The probabilities that at least one daughter fails differ by one half. Encounter ranks bound competition outcomes, and the invasion series has a unique threshold between 3/5 and 2/3. For templates, the results relate finite-support fixation to copying fidelity and characterize takeover thresholds at integer throughput. The companion paper develops the continuous-time jump process and the probabilistic limits outside this formalization.",
+  "authors": [
+    "Michael Mislan"
+  ],
+  "repository": "https://github.com/lixiviant-ai/palomar-from-chemical-heredity-to-genetic-templates",
+  "commit": "3c26f98669f0cadae319bafcaed15849d299be16",
+  "project_path": null,
+  "declarations": [
+    "OriginOfLife.unit_mass_conservation",
+    "OriginOfLife.internal_cycles",
+    "OriginOfLife.cycle_affinity_law",
+    "OriginOfLife.shared_detailed_balance",
+    "OriginOfLife.local_detailed_balance",
+    "OriginOfLife.fixed_volume_cycle_defect",
+    "OriginOfLife.tangent_concavity",
+    "OriginOfLife.threshold_concentration",
+    "OriginOfLife.shared_capacity",
+    "OriginOfLife.local_capacity",
+    "OriginOfLife.washout_time_bound",
+    "OriginOfLife.single_slot_lyapunov",
+    "OriginOfLife.lyapunov_damping_positive",
+    "OriginOfLife.geometric_mean_dissipation",
+    "OriginOfLife.reflection_invariant_uniform",
+    "OriginOfLife.centered_mode_lyapunov",
+    "OriginOfLife.mission_copy_budget",
+    "OriginOfLife.nonempty_allocations",
+    "OriginOfLife.slot_survival_bound",
+    "OriginOfLife.copy_lower_bound",
+    "OriginOfLife.sublinear_growth_law",
+    "OriginOfLife.sublinear_share_contraction",
+    "OriginOfLife.contrast_multiplier",
+    "OriginOfLife.triangular_return_contraction",
+    "OriginOfLife.bulk_mirror_threshold",
+    "OriginOfLife.share_cut_loss",
+    "OriginOfLife.share_restoration_bound",
+    "OriginOfLife.marginal_invisibility",
+    "OriginOfLife.marginal_invisibility_gap",
+    "OriginOfLife.perturbed_ray_growth",
+    "OriginOfLife.flip_coefficient_pos",
+    "OriginOfLife.flip_gain",
+    "OriginOfLife.cube_expected_order",
+    "OriginOfLife.synchronized_newborn_advantage",
+    "OriginOfLife.aged_resident_reversal",
+    "OriginOfLife.invasion_series_summable",
+    "OriginOfLife.invasion_strictAnti",
+    "OriginOfLife.invasion_continuous",
+    "OriginOfLife.invasion_values",
+    "OriginOfLife.invasion_threshold",
+    "OriginOfLife.monomer_conservation",
+    "OriginOfLife.fixation_strict_mono",
+    "OriginOfLife.critical_specificity",
+    "OriginOfLife.integer_throughput_law",
+    "OriginOfLife.throughput_tie_polynomial",
+    "OriginOfLife.throughput_one_cliff",
+    "OriginOfLife.unit_throughput_no_advantage",
+    "OriginOfLife.critical_fidelity_root",
+    "OriginOfLife.throughput_two_root"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-bio.PE",
+      "math.PR"
+    ],
+    "msc2020": [
+      "92C40",
+      "92D15",
+      "60J28",
+      "80A30",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T05:30:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3c26f98669f0cadae319bafcaed15849d299be16",
+        "fork_repository": "PalomarArchive/lixiviant-ai--palomar-from-chemical-heredity-to-genetic-templates--7ea95481a5b5",
+        "source_repository": "lixiviant-ai/palomar-from-chemical-heredity-to-genetic-templates"
+      }
+    ]
+  },
+  "statement_hash": "sha256:79744bd5a084bf4651fa8bd847ed1be2b2570c917642a9c9c2ad8147ceccaaa7"
+}

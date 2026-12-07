@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000008",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000008",
+  "version": 1,
+  "title": "Exact Ear-Intersecting Kalai–Meagher Conjecture for Polygon Triangulations",
+  "abstract": "Standalone Lean 4.35.0 formalization resolving the exact ear-intersecting case of the Kalai–Meagher conjecture for triangulations of a convex n-gon across all n >= 4, settling the primary open problem of Leader and Tan (arXiv:2610.39116v1) and tightening their Theorem 3 finite upper bound T_{n-1} + T_{n-3} to the exact sharp bound T_{n-1} = C_{n-3} with full ear-star uniqueness. The two Palomar Comparator-checked headline theorems in Challenge.lean establish that for every convex n-gon with n >= 4 and every ear-intersecting family F of triangulations (every two triangulations in F share at least one ear diagonal cutting off a single apex vertex): (1) |F| <= catalan (n - 3) (earIntersecting_card_le), and (2) |F| = catalan (n - 3) if and only if F is the full ear-star consisting of all triangulations containing some fixed ear diagonal (earIntersecting_card_eq_iff). The proof is completely elementary and discrete, combining iterated forward-difference Catalan ear-avoidance weights and their discrete ratio envelopes, Borg's cross-intersection theorem via left-shifting and Abel summation, Frankl's reflection injection, Kruskal-Katona complementary-level shadow bounds, direct triangulation-level bidirectional adjacent ear compression, and exact small-n analysis for 4 <= n <= 14. Supporting library modules reprove classical building blocks (exact Catalan triangulation counts, Borg 2015 Theorem 2.1, Frankl reflection, and Kruskal-Katona complementary-level bounds) internally; these are not claimed as novel. Every proof uses only the three standard Lean axioms (propext, Classical.choice, Quot.sound) with zero sorry outside Challenge.lean and zero native_decide. The general diagonal-intersecting Kalai-Meagher conjecture (families sharing an arbitrary internal diagonal, not necessarily an ear) remains open.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/ear-intersecting-triangulations",
+  "commit": "5bae80a8218b2efc8a67aebf4c325e53d099900e",
+  "project_path": null,
+  "declarations": [
+    "EarIntersectingTriangulations.earIntersecting_card_le",
+    "EarIntersectingTriangulations.earIntersecting_card_eq_iff"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D05",
+      "05A15",
+      "05E45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T01:35:03Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5bae80a8218b2efc8a67aebf4c325e53d099900e",
+        "fork_repository": "PalomarArchive/truth-mines--ear-intersecting-triangulations--60134f7f1f26",
+        "source_repository": "truth-mines/ear-intersecting-triangulations"
+      }
+    ]
+  },
+  "statement_hash": "sha256:83f770fcdc712469127a66fddb3eefaea1ceaa8559eb82a07e5e90adc1a359bd"
+}

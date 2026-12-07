@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000060",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000060",
+  "version": 1,
+  "title": "Disproof, Equivalence, Explicit Counterexample, and Best-Constant Formula for the Hollenbeck-Verbitsky (2010) Conjecture",
+  "abstract": "This formalization proves in Lean 4.35.0 from Lean's three standard axioms alone (propext, Classical.choice, Quot.sound), with zero custom Lean axioms and no proof holes in lean/HVFalse/ or lean/RegistrySolution.lean, the nine headline theorems of the paper compared in lean/RegistryChallenge.lean against lean/RegistrySolution.lean, disproving the Hollenbeck-Verbitsky (2010) conjecture for every p in (4/3, 2) and characterizing the best constant on L^p(T): (1) Lemma 2 (lemma_2_rigidity, unconditional) establishing rigidity of (p/2)-subtrigonometric minorants phi <= Gamma on [-pi/p, pi/p] and [-pi, pi] and deducing the pointwise two-variable inequality TwoVar p s; (2) Proposition 5 and Remark 6 (proposition_5_saddle_valley, unconditional) establishing the sign change of H(p, u(p)) at p = 4/3, K > 0, H > 0, and Q_4(p) < 0 on (4/3, 2), the fourth-order parabolic saddle-valley expansion Gamma - e = Q_4(p) y^4 + O(y^6), negativity along the valley for small y != 0, and failure of TwoVar p (sec^2(pi/(2p))) for every p in (4/3, 2); (3) Proposition 7 (proposition_7_explicit_point_failure, unconditional) certifying Gamma - e < -4.1e-4 and its 10^{-18} enclosure at (p, s, y, t) = (3/2, 3.98, log(9/5), pi/2); (4) Proposition 4 (proposition_4_failure_criterion, given Cole's theorem HKVThm21 only) turning any single failure point Gamma(y, t) < e(t) (t in [-pi, pi], 0 < s <= sec^2(pi/(2p))) into failure of (HV) on L^p(T) with the conjectured constant C_{s,p}; (5) Theorem A (theorem_A_conjecture_false, given HKVThm21 only) proving failure of (HV) with C_{s,p} on [s_1(p), sec^2(pi/(2p))] for some s_1(p) in (0, sec^2(pi/(2p))) for every p in (4/3, 2); (6) Corollary 9 (corollary_9_failure_interval, given HKVThm21 only) proving failure of (HV) with C_{s, 3/2} on [3.98, 4] at p = 3/2; (7) Proposition 8 (proposition_8_explicit_counterexample, zero cited-paper hypotheses) proving unconditionally that the explicit analytic functions z, w satisfy w(0) = 0 and z, w in H^{3/2}(D) for every delta in (0, 2*pi), and proving given only the Arb-certified quadrature enclosure ExplicitIntegralEnclosure that f = z + w_bar in L^{3/2}(T) satisfies P_+ f = z, P_- f = w_bar, and violates (HV) with C = C_{3.98, 3/2} at (p, s) = (3/2, 3.98); (8) Theorem B and the exact p <= 4/3 range dichotomy (theorem_B_and_exact_range_dichotomy) proving unconditionally on trigonometric polynomials that TwoVar p s implies (HV) with C_{s,p}, proving full L^p(T) equivalence HVIneqLp <-> TwoVar given HKVThm21 and HV2000Riesz, and proving the threshold s_0(p), IsLeast characterization, and exact p <= 4/3 dichotomy given HKVThm21, HV2000Riesz, MelEq37, JagEq2, and MM2022LowerBound; and (9) Proposition 14 (proposition_14_best_constant, given HKVThm21, HV2000Riesz, and MM2022LowerBound) proving the variational best-constant formula C* = lambda*^{1/p} C_{s,p} on L^p(T). Outside RegistryChallenge.lean, the companion library HVFalse.Paper.Statements covers all 150 paper claims (including the six-point bracket upper bounds of Proposition 10 and the reductions of Propositions 10, 11, and 13 to their Arb-certified box inequalities).",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_hollenbeck-verbitsky-2010-conjecture",
+  "commit": "3b5081d30797a465b54d0b5226f392f2ed916846",
+  "project_path": "lean",
+  "declarations": [
+    "HVFalseRegistry.lemma_2_rigidity",
+    "HVFalseRegistry.proposition_5_saddle_valley",
+    "HVFalseRegistry.proposition_7_explicit_point_failure",
+    "HVFalseRegistry.proposition_4_failure_criterion",
+    "HVFalseRegistry.theorem_A_conjecture_false",
+    "HVFalseRegistry.corollary_9_failure_interval",
+    "HVFalseRegistry.proposition_8_explicit_counterexample",
+    "HVFalseRegistry.theorem_B_and_exact_range_dichotomy",
+    "HVFalseRegistry.proposition_14_best_constant"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CV",
+      "math.CA",
+      "math.FA"
+    ],
+    "msc2020": [
+      "42A50",
+      "30H10",
+      "31C10",
+      "32U05",
+      "65G20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T18:02:36Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3b5081d30797a465b54d0b5226f392f2ed916846",
+        "fork_repository": "PalomarArchive/david44hello--paper_hollenbeck-verbitsky-2010-conjecture--24c2a066c9db",
+        "source_repository": "david44hello/paper_hollenbeck-verbitsky-2010-conjecture"
+      }
+    ]
+  },
+  "statement_hash": "sha256:56faab11642420284677cb1c795560368cc30cfdb7aea083dc015cdd6de8befd"
+}

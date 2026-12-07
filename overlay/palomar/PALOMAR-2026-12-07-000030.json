@@ -1,0 +1,61 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000030",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000030",
+  "version": 1,
+  "title": "Exclusions for Ding's (1993) Clutter Conjecture: Common-Apex (Ranks 3-8) and Infinite Lehman-Minor Families",
+  "abstract": "This formalization proves in Lean 4 from Lean's three standard axioms alone (propext, Classical.choice, Quot.sound), with zero custom axioms, zero external hypotheses, zero native_decide, and zero sorry in lean/DingClutter/ and lean/RegistrySolution.lean, all 20 numbered results of the paper (11 flagship theorems, propositions, and headline corollaries compared directly in lean/RegistryChallenge.lean and lean/RegistrySolution.lean, backed by the full 20-declaration library DingClutter.Paper.Statements): (1) Section 3 foundations and examples: exact all-r >= 2 equivalence (Theorem 3.2) between the unweighted statement (every minor-minimal unweighted tau_r-gap clutter with no J_k minor for k >= 2 has a Lehman core) and the weighted r-idealness statement (every minor-minimal non-r-ideal clutter is either isomorphic to some J_k with k >= 2 or has a Lehman core and minimum edge size <= r), the infinite all-r >= 3 non-minimally-non-ideal Lehman-core family N_r* together with its explicit C_3^2 = J_2 triangle-minor collapse for all r >= 4 (Theorem 3.3), the 14-vertex 21-edge witness N_3* proved 2-ideal and minor-minimal non-3-ideal yet not minimally non-ideal via pure-kernel peeling certificates (Proposition 3.4), and the all-r >= 3 scalar gap bound r*tau(N) <= n + k - 2 (Theorem 3.5); (2) Section 4 universal common-apex theory and exclusions: exact-transversal packing, universal tau(N_0) = 1, multi-sink descent, quadratic rank floor r >= (Delta + 1)^2 + 2 >= 6, and sharpened order ceiling n <= (r - 1)*floor(r/2) + 1 (Theorem 4.1), boundary exclusion at Delta = 1, n = 3r - 2, |U_1| = r - 1 for r in {6, 7, 8, 9} and common-apex closure for r <= 7 using a self-contained fractional perfect matching decomposition on finite loopless multigraphs into half-integral extreme points (Theorem 4.3), universal |U_1| != 6 (forcing |U_1| >= 7 for all r >= 8) and exclusion of r = 8, |U_1| = 7 (Theorem 4.5), and complete common-apex exclusion tau(N_r) >= 2 across all six consecutive ranks r = 3..8 (Corollary 4.6); and (3) Section 5 all-rank Lehman-minor exclusions, all sharing the common hypothesis that N is minor-minimal non-r-ideal with minimum edge size r: sharp-order pure-deletion exclusions s <= 3, |D| >= 3, and s = 3 containment/order floors (Theorem 5.2), sharp-order (2, 1) noncycle and (2, 2) exclusions for all r >= 4 (Theorem 5.4), and nonsharp excess/avoidance/parity/uniqueness laws for an active root u in D and Lehman core M = N \\ D / C (Theorem 5.5), where a minimum-size cover B of M is called good at u if it meets every u-private ordinary trace on W = V \\ (D U C) and bad otherwise: quantitative excess bounds (under d = 1 or q = r + 1), exact-hitting and bad-cover avoidance for any list of at most r minimum covers containing at least one bad cover, thin three-cover odd-cycle exclusion (at q = r + 1, s = 3, d = 1, when cycle length k plus bad-cover witness-list length <= r), and wider odd-cycle (s = 2, d = 1, m = 2q - 1) unconditional even-run parity together with conditional shortest-trace uniqueness when q = r + 2 and the cycle has at least three odd maximal runs of bad edges. All 9 supporting numbered results (Lemmas 2.2-2.4, Example 3.1, Corollary 3.6, Lemmas 4.2, 4.4, 5.1, and 5.3) are likewise proved unconditionally from Lean's three standard axioms alone in DingClutter.Paper.Statements and compared in comparator/Challenge.lean.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_ding-clutter-common-apex-lehman",
+  "commit": "5e962a6dcb11ff3f7b8219670f5cb519749f85fd",
+  "project_path": "lean",
+  "declarations": [
+    "DingClutter.theorem_3_2_weighted_equivalence",
+    "DingClutter.theorem_3_3_NStar_family",
+    "DingClutter.proposition_3_4_N3star_minor_minimal",
+    "DingClutter.theorem_3_5_scalar_gap_bound",
+    "DingClutter.theorem_4_1_common_apex_structure",
+    "DingClutter.theorem_4_3_boundary_exclusion_r6789",
+    "DingClutter.theorem_4_5_U1_6_and_r8_exclusion",
+    "DingClutter.corollary_4_6_common_apex_exclusion_r3_to_r8",
+    "DingClutter.theorem_5_2_sharp_pure_deletion",
+    "DingClutter.theorem_5_4_sharp_dc_exclusions",
+    "DingClutter.theorem_5_5_nonsharp_excess_and_parity"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C65",
+      "90C27",
+      "90C57",
+      "05C70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T10:35:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5e962a6dcb11ff3f7b8219670f5cb519749f85fd",
+        "fork_repository": "PalomarArchive/david44hello--paper_ding-clutter-common-apex-lehman--f903c6b945e4",
+        "source_repository": "david44hello/paper_ding-clutter-common-apex-lehman"
+      }
+    ]
+  },
+  "statement_hash": "sha256:44d793a72956681966d8f8fca006dd8bbf61d5e970610d6aea62ed24f3ba913f"
+}

@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000064",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000064",
+  "version": 1,
+  "title": "A 12-Element Rank-3 Oriented Matroid with a Disconnected Realization Space",
+  "abstract": "Self-contained Lean 4.35.0 formalization constructing a realizable simple rank-3 oriented matroid on 12 elements whose realization space is disconnected, lowering the 13-element upper bound of Tsukamoto (Discrete & Computational Geometry 49(2), 2013; doi:10.1007/s00454-012-9456-y; arXiv:1201.2560) on Ringel's (1956) isotopy problem to 12 elements. Two explicit 3 x 12 integer matrices X1 and X2 define the same rank-3 chirotope chi12 across all 220 unordered triples, with no loops, no parallel or antiparallel elements, and exactly 16 vanishing brackets forming 13 lines of size at least 3. Projective frame normalization and iterated cross-product induction extract a continuous GL(3, R)-invariant parameter map sigma from Tsukamoto's quotient realization space R(chi12) = {X : chi_X = +-chi12} / GL(3, R) to R^2 such that the polynomial factor g(s, t) = s * t - s + 1 divides the nonvanishing bracket [2, 11, 12] and takes values 1/2 at [X1] and -1/2 at [X2]. Consequently R(chi12), the positive quotient R+(chi12), the relabeling quotient R(chi12) / Aut+-(chi12), and the unquotiented realization sets are all disconnected, and chi12 has trivial signed automorphism group. The compared headline theorem DisconnectedRealizationSpace.exists_twelve_point_disconnected_realization_space in Challenge.lean (together with the explicit constructive theorems in the solution modules) uses only the three standard Lean axioms (propext, Classical.choice, Quot.sound) with zero sorry outside Challenge.lean and zero native_decide.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/disconnected-realization-space",
+  "commit": "a664a44ba4281f764f7286134d2353adef857348",
+  "project_path": null,
+  "declarations": [
+    "DisconnectedRealizationSpace.exists_twelve_point_disconnected_realization_space"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C40",
+      "05B35",
+      "52C30",
+      "52C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T15:33:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a664a44ba4281f764f7286134d2353adef857348",
+        "fork_repository": "PalomarArchive/truth-mines--disconnected-realization-space--9dfb0020addd",
+        "source_repository": "truth-mines/disconnected-realization-space"
+      }
+    ]
+  },
+  "statement_hash": "sha256:72fa02ae9d0217a882a51642db4ece9faaac306324be7786c6b0adeed37b67b8"
+}

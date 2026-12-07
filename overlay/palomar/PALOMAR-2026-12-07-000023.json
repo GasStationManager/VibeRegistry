@@ -1,0 +1,61 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000023",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000023",
+  "version": 1,
+  "title": "Unconditional Core Theorems for López's (2002/2025) Sharp Threshold Problem for Constant Mean Curvature Graphs: Positive-Kernel Instability, Near-Circular Counterexample Geometry, Golden-Ratio Coarea Bound, and Slice-Adapted Circumradius Thresholds",
+  "abstract": "A complete Lean 4.35.0 formalization of the unconditional analytical, geometric, Fourier, and ODE core theorems of \"López's (2002/2025) Sharp Threshold Problem for Constant Mean Curvature Graphs Has a Negative Answer\" (Dave Goel). The standalone Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, statement-side Comparator scaffolding with 10 deliberate sorry placeholders) compares all ten flagship unconditional theorems against lean/RegistrySolution.lean from Lean's three standard axioms (propext, Classical.choice, Quot.sound) alone, with zero custom Lean axioms and zero sorry anywhere in lean/LopezCMC/ or lean/RegistrySolution.lean: (1) Non-vacuity check (hemisphere_is_cmc1_sol): the upper unit hemisphere v_0(x, y) = sqrt(1 - x^2 - y^2) is a classical C^2(B_1) cap C^0(closure B_1) solution of the normalized CMC-1 Dirichlet problem div(Dv / sqrt(1 + |Dv|^2)) = -2; (2) Theorem 1.1(1) core (thm_1_1_ellipse_core): near-circular ellipses E_eps satisfy |E_eps| = pi(1 - eps^2) < pi, L(E_eps) = 2pi(1 + eps^2/4) + O(eps^4), L(E_eps) - 2|E_eps| = (5/2)pi eps^2 + O(eps^4), delta_crit(cos 2 theta) = 15/8, and sqrt(11/8) - 3/2 < 0; (3) Theorem 1.1(2) core (thm_1_1_poisson_core): the real-analytic (C^omega) strictly convex Poisson-kernel family r_alpha(theta) = 1 - alpha^{7/2} P_{1-alpha}(theta) satisfies 0 < r_alpha <= 1 - (1/2) alpha^{9/2}, pairwise distance < 2 - alpha^{9/2} (diam <= 2 - alpha^{9/2} < 2), positive curvature kappa > 0 (the paper's 1 + O(alpha^{1/2}) curvature rate lies outside the compared theorem), |Omega_alpha| < pi, L(Omega_alpha) < 2pi, exact flux-energy cancellation at alpha^4, and boundary overhang (D_L r_alpha)(0) = -2 alpha^{7/2}((1 - alpha)/alpha^2 - log(1/alpha)), where both the overhang and the Dirichlet energy (1/2) int (D_L r_alpha)^2 are computed from the mean-zero projection of r_alpha (since dtnOp acts as the Fourier multiplier on modes m >= 1, removing the nonzero mean 1 - alpha^{7/2} as required by Green's identity); (4) Theorem 1.2(1) (thm_1_2_positive_kernel): for every 2pi-periodic f in C^2(R) with mean zero and a nonzero mode m >= 2, setting w = D_L f + mu_-(f) >= 0 gives the exact positive-kernel identity delta_crit(f) = (1/(4pi^2)) int int (pi - tau) sin(tau) w(theta) w(theta - tau) dtau dtheta > 0; (5) Lemma 3.1(1) (lem_3_1_jacobi_eigenfuncs): exact stereographic hemisphere Jacobi eigenfunctions u_m(t) solving the Jacobi ODE with u_m(1) = 1 and DtN eigenvalue (m^2 - 1)/m; (6) Theorem 1.3 (thm_1_3_golden_envelope and thm_1_3_golden_height_and_rmax): golden-ratio lower convex envelope phi** of phi(u) = sqrt(1 - u^2)/u, coarea ODE height bound M <= Psi(R), and 8-digit certified R_max in (0.85271153, 0.85271154), R_max^2 in (0.72711697, 0.72711698); (7) Theorem 1.4 & Appendix C (thm_1_4_circumradius_core and app_c_elem_circumradius_core): strict monotonicity and unique 8-digit roots R_crit in (0.87792173, 0.87792174) > sqrt(3)/2 and R_crit,elem in (0.87693602, 0.87693603) > sqrt(3)/2, exact supporting-line derivatives, and the uniform inward-slice cap height ceiling <= 1/2 - delta_2^2/2 (< 1/2); and (8) Lemma 5.1(1) (lem_5_1_half_cylinder_pde): explicit horizontal half-cylinder barrier PDE. The companion 22-declaration library (LopezCMC.Paper.Statements and comparator/) additionally proves all remaining unconditional lemmas (16 of 22 declarations unconditional) plus 6 bridge-conditional PDE existence/non-existence declarations (Theorems 1.1(1)--(2), 1.2(2), 1.3(2), 1.4, and Appendix C, all excluded from RegistryChallenge.lean) taking project-specific Prop hypotheses in LopezCMC/Defs/ExternalInputs.lean. In particular, the companion area bridge (GoldenExistenceBridgeProp) directly assumes classical CMC-1 solvability HasClassicalCMC1(Omega) from 0 < areaOmega < pi and the golden-ratio height inequality Psi(sqrt(areaOmega / pi)) < 1/2, and the companion circumradius bridges (CircumradiusExistenceBridgeProp and ElemCircumradiusBridgeProp) directly assume HasClassicalCMC1(Omega) from 0 < R < 0.89, the corresponding segment perimeter/area inequality (L_seg or A_seg), and the uniform inward-slice cap height ceiling; the classical literature results cited in the paper (Gilbarg-Trudinger elliptic regularity and continuity method, Sard-coarea, Barbosa-do Carmo surface isoperimetry, Krylov-Nirenberg-Schauder, Lyapunov-Schmidt) motivate those project-specific hypotheses in prose but are not themselves formalized in Lean.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_lopez-2002-2025-cmc-graph-thresholds",
+  "commit": "e2d7e0ee8e63f288fe98487ccdbaa7e2e119c5d3",
+  "project_path": "lean",
+  "declarations": [
+    "LopezCMCRegistry.hemisphere_is_cmc1_sol",
+    "LopezCMCRegistry.thm_1_1_ellipse_core",
+    "LopezCMCRegistry.thm_1_1_poisson_core",
+    "LopezCMCRegistry.thm_1_2_positive_kernel",
+    "LopezCMCRegistry.lem_3_1_jacobi_eigenfuncs",
+    "LopezCMCRegistry.thm_1_3_golden_envelope",
+    "LopezCMCRegistry.thm_1_3_golden_height_and_rmax",
+    "LopezCMCRegistry.thm_1_4_circumradius_core",
+    "LopezCMCRegistry.app_c_elem_circumradius_core",
+    "LopezCMCRegistry.lem_5_1_half_cylinder_pde"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DG",
+      "math.AP"
+    ],
+    "msc2020": [
+      "53A10",
+      "35J93",
+      "53C42",
+      "52A10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T06:51:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e2d7e0ee8e63f288fe98487ccdbaa7e2e119c5d3",
+        "fork_repository": "PalomarArchive/david44hello--paper_lopez-2002-2025-cmc-graph-thresholds--5fe9ddd84187",
+        "source_repository": "david44hello/paper_lopez-2002-2025-cmc-graph-thresholds"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5597894e8b80bc4e11ba6e420fca989243ab8c98f7172d48898889fd95f675fa"
+}

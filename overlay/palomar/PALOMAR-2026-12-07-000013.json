@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000013",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000013",
+  "version": 1,
+  "title": "Erdős Problem 148: the upper-bound constant 1/6 for the number of unit-fraction representations of 1",
+  "abstract": "Let f(k) be the number of solutions of 1 = 1/a_1 + ... + 1/a_k in positive integers a_1 ≤ ... ≤ a_k. This is Elsholtz and Planitzer's f_k(1,1), and it bounds the number F(k) of representations with distinct denominators in Erdős Problem 148. With Vardi's constant c_0 = 1.26408..., the best published bound is log f(k) ≤ (1/5 + o(1)) 2^k log c_0 (Elsholtz–Planitzer 2021). This project proves in Lean that log f(k) ≤ (1/6 + o(1)) 2^k log c_0: every c > (1/6) log c_0 has log f(k) ≤ c 2^k for all large k. It builds on the same authors' Lean proof of a constant below 3/16 (lean-math-results/erdos-148/below-3-16, registered as PALOMAR-2026-12-06-000016), whose write-up states the asymptotic constant 1/6 with a proof by hand. This project formalizes that limit: the five-term bound for every δ > 0, the lift iterated any number of times, the prefix counting for any number of final terms, and the final estimate. The proof was found and formalized by an AI system, and no specialist has refereed it.",
+  "authors": [
+    "abc1203"
+  ],
+  "repository": "https://github.com/abc1203/lean-math-results",
+  "commit": "b6005e248d46ae803d9696d3b3f914c91ae4751c",
+  "project_path": "erdos-148/one-sixth",
+  "declarations": [
+    "Erdos148.log_f_le_of_gt_one_sixth",
+    "Erdos148.finite_solutions_eventually"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D68",
+      "11D72"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T04:09:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b6005e248d46ae803d9696d3b3f914c91ae4751c",
+        "fork_repository": "PalomarArchive/abc1203--lean-math-results--d46740447259",
+        "source_repository": "abc1203/lean-math-results"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8aa6d18a73335203dfd41cadc5468a8c5507ad0635ae7132252b73a75335196c"
+}

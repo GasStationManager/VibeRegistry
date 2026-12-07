@@ -1,0 +1,76 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000062",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000062",
+  "version": 1,
+  "title": "Goldberg's space-filling pentahedra: all nineteen entries of his Table II fill space, every member of each family",
+  "abstract": "Michael Goldberg's Table II (1972, 1974) lists the nineteen known convex space-filling pentahedra, most of them families with free parameters. For each entry, and for every value of its parameters in Goldberg's open ranges (each family up to similarity), the pentahedron, defined as the convex hull of its corners, fills Euclidean 3-space in a strict sense: it is a compact convex body with non-empty interior, and countably many isometric copies cover space, have pairwise disjoint interiors and are locally finite. One rational member of a family is checked exactly by a tiling certificate evaluated in the kernel (rigid motions, a lattice, separating planes, volumes); conjugation by a linear map that commutes with the linear parts of the motions carries it to every member of 5-II-0, 5-III and 5-IV (the conjugated motions keep their orthogonal linear parts, and their translation vectors, lattice shifts included, are carried through the linear map); the other families follow from lemmas on truncated triangular prisms (slicing, disjointness, prisms with parallel ends), the split lemma (a space-filler cut into congruent parts) and a clipping lemma. Also: the cube's centre pyramid is the member r, s = 1, 0 of 5-III, and the trapezoid pyramid of the trapezo-rhombic dodecahedron is congruent to Goldberg's 5-II-0 with rhombus angle 120 degrees. This formalises Theorem 1 and Corollary 3 of DICTO's paper #129.",
+  "authors": [
+    "DICTO"
+  ],
+  "repository": "https://github.com/DICTOR-Master/goldberg-revisited-lean",
+  "commit": "e382312df86f2be0f90e3a60f234662a658fc3eb",
+  "project_path": null,
+  "declarations": [
+    "GoldbergRevisited.cubePyramid_fillsSpace",
+    "GoldbergRevisited.cubePyramid_tiles_Z3",
+    "GoldbergRevisited.goldberg5II0_fillsSpace",
+    "GoldbergRevisited.goldberg5II0_tiles_lattice",
+    "GoldbergRevisited.goldberg5II0_rhombus120_fillsSpace",
+    "GoldbergRevisited.trdTrapezoidPyramid_congruent",
+    "GoldbergRevisited.trdTrapezoidPyramid_fillsSpace",
+    "GoldbergRevisited.goldberg5III_fillsSpace",
+    "GoldbergRevisited.goldberg5III_tiles_lattice",
+    "GoldbergRevisited.goldberg5III_one_zero",
+    "GoldbergRevisited.goldberg5IV_fillsSpace",
+    "GoldbergRevisited.goldberg5IV_tiles_lattice",
+    "GoldbergRevisited.goldberg5V_fillsSpace",
+    "GoldbergRevisited.goldberg5VI0_fillsSpace",
+    "GoldbergRevisited.goldberg5VII_fillsSpace",
+    "GoldbergRevisited.goldberg5I_fillsSpace",
+    "GoldbergRevisited.goldberg5II1_fillsSpace",
+    "GoldbergRevisited.goldberg5VI1_fillsSpace",
+    "GoldbergRevisited.goldberg5VIII1_fillsSpace",
+    "GoldbergRevisited.goldberg5VIII0_fillsSpace",
+    "GoldbergRevisited.goldberg5IX_fillsSpace",
+    "GoldbergRevisited.goldberg5X_fillsSpace",
+    "GoldbergRevisited.goldberg5XI_fillsSpace",
+    "GoldbergRevisited.goldberg5XII_fillsSpace",
+    "GoldbergRevisited.goldberg5XIII1_fillsSpace",
+    "GoldbergRevisited.goldberg5XIII0_fillsSpace",
+    "GoldbergRevisited.goldberg5XIV1_fillsSpace",
+    "GoldbergRevisited.goldberg5XIV0_fillsSpace"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C22",
+      "52B10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T19:08:41Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e382312df86f2be0f90e3a60f234662a658fc3eb",
+        "fork_repository": "PalomarArchive/DICTOR-Master--goldberg-revisited-lean--ab53187bc806",
+        "source_repository": "DICTOR-Master/goldberg-revisited-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:380e916cc9d5736a90de5508a5a63b9d0c9df03c01739d434bc4ebf628dc4a34"
+}

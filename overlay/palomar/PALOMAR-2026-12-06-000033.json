@@ -1,0 +1,65 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000033",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000033",
+  "version": 1,
+  "title": "Switching and Sol Sharpness Examples for the Burns–Matveev (2021) Lorentzian 3-Sphere Problem",
+  "abstract": "This is a partial Lean 4.35.0 formalization of the paper \"The Burns–Matveev (2021) Lorentzian 3-sphere problem has a negative answer\" (Dave Goel, Focused v1.05). The standalone Mathlib-only Palomar challenge (lean/RegistryChallenge.lean) compares 13 genuinely unconditional sharpness counterexample declarations proved from Lean's three standard axioms (propext, Classical.choice, Quot.sound) alone, with zero custom Lean axioms, zero sorry anywhere in lean/BurnsMatveev/ or lean/RegistrySolution.lean, and zero global sphere-assumption records: (1) Proposition 1.3 (6 declarations): the explicit C^inf one-sided flat bump, strictly increasing profile tau, direct 3D coordinate Sinjukov PDE verification on all pieces (avoiding Bolsinov-Matveev 2011 Thm. 4 gluing), smooth collar transition diffeomorphisms and metric / Benenti pullbacks, Hausdorff noncompact simply connected glued manifold SwitchingManifold (with open chart embeddings), chartwise C^inf non-proportional projectively equivalent Lorentzian metrics, exact three-chamber spectral decomposition {3} -> {2, 3} -> {2} with no global constant root, and vanishing of every compatible triple of smooth global common Killing fields (Myers-Steenrod Lie-group discreteness stays in the paper); (2) Proposition 1.4 (6 declarations): explicit SL(2, Z) matrices P and A = P^2 and determinant -1 reflection matrices B_0 and B_1 in GL(2, Z), free SolPi1 action, universal quotient covering map R x R^2 -> SolSemiBundle, compact Hausdorff quotient, infinite deck group, Hom(SolPi1, R) = 0, absence of a normal infinite cyclic subgroup in SolIndexTwoPi1, full orientation- and time-orientation-preserving metric invariance of C^inf Lorentzian solG and solGbar, non-affine projective equivalence, upstairs all-initial-data geodesic completeness for both metrics, and vanishing of every smooth SolIndexTwoPi1-invariant common Killing field (rational homology 3-sphere via Hurewicz/universal coefficients/Poincare duality, abstract quotient metric descent and asphericity, Myers-Steenrod Lie-group discreteness, and Scott 1983 non-Seifert deduction stay in the paper); and (3) Remark 7.1 (1 declaration): the compact Hausdorff index-two flat Sol torus bundle SolIndexTwoBundle with covering deck group SolIndexTwoPi1, absence of a normal Z subgroup, invariant non-proportional flat affine Lorentzian pair, and upstairs geodesic completeness (Scott 1983 non-Seifert interpretation stays in the paper). The repository also contains a companion 44-declaration library (BurnsMatveev.Paper.Statements and comparator/) that additionally includes Remark 7.2 coordinate calculations, 17 standalone Sections 2-6 algebraic/ODE/analytic/ergodic engines, a constant-pair consistency witness, and 11 conditional global logical deductions for Theorem 1.1, Corollary 1.2, and Sections 3-6; those remaining 31 declarations are intentionally excluded from RegistryChallenge.lean because the 11 global rigidity deductions assume both published inputs (PublishedInputsS3) and substantial intermediate geometric conclusions from the paper (S3SmoothLorentzianFoundation), while the standalone Sections 2-6 engines and Remark 7.2 coordinate checks omit their global geometric instantiations and quotient/completeness consequences.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_burns-matveev-2021-lorentzian-3-sphere",
+  "commit": "9380734e9d044ed6839b02b41b4c47454692cf3a",
+  "project_path": "lean",
+  "declarations": [
+    "BurnsMatveevRegistry.prop_1_3_flatBump_smooth",
+    "BurnsMatveevRegistry.prop_1_3_tau_properties",
+    "BurnsMatveevRegistry.prop_1_3_sinjukov_verified",
+    "BurnsMatveevRegistry.prop_1_3_collar_pullbacks",
+    "BurnsMatveevRegistry.prop_1_3_manifold_topology",
+    "BurnsMatveevRegistry.prop_1_3_noncompact_sharpness",
+    "BurnsMatveevRegistry.prop_1_4_sol_matrices",
+    "BurnsMatveevRegistry.prop_1_4_sol_topology_and_cohomology",
+    "BurnsMatveevRegistry.prop_1_4_sol_projective_nonaffine",
+    "BurnsMatveevRegistry.prop_1_4_sol_geodesic_complete",
+    "BurnsMatveevRegistry.prop_1_4_sol_discrete_symmetry",
+    "BurnsMatveevRegistry.prop_1_4_sol_sharp",
+    "BurnsMatveevRegistry.rem_7_1_flat_sol"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DG",
+      "math.GT"
+    ],
+    "msc2020": [
+      "53C50",
+      "53A20",
+      "53C22",
+      "53B30",
+      "57K30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T10:09:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9380734e9d044ed6839b02b41b4c47454692cf3a",
+        "fork_repository": "PalomarArchive/david44hello--paper_burns-matveev-2021-lorentzian-3-sphere--d98cd7e49fb5",
+        "source_repository": "david44hello/paper_burns-matveev-2021-lorentzian-3-sphere"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4063a5a0ae71fcada8f775f8f8ef5ed1b6973754c6d7c3227e8edf3656b3b394"
+}

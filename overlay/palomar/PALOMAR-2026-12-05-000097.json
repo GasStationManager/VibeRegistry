@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000097",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000097",
+  "version": 1,
+  "title": "The general interval realization lemma for permutation division",
+  "abstract": "Lemma 2 of the revised paper Division of Explicit Finite Dynamical Systems Is NP-Complete constructs a finite permutation from weighted interval constraints on a grid with coprime axis lengths. This project verifies the exact signed target, the bijection with all quotient isomorphism classes, and the target state-count identity and bound.",
+  "authors": [
+    "Nuutti Kuosa"
+  ],
+  "repository": "https://github.com/nuuttikuosa/finite-dynamics-division-lean",
+  "commit": "70a2a578eaf37822a412b3bd18952ed37bf4f6e8",
+  "project_path": "lemma-two",
+  "declarations": [
+    "PalomarLemmaTwo.interval_realization",
+    "PalomarLemmaTwo.all_quotient_maps"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "37C25",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T23:57:53Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "70a2a578eaf37822a412b3bd18952ed37bf4f6e8",
+        "fork_repository": "PalomarArchive/nuuttikuosa--finite-dynamics-division-lean--f2bf5b626769",
+        "source_repository": "nuuttikuosa/finite-dynamics-division-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:82a81fbbb8c9094a2783f39382e1568f881817d7fad2615bf5e6362669659ef9"
+}

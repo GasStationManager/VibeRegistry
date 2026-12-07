@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000008",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000008",
+  "version": 1,
+  "title": "Exact physical compression equalities for a correlated catalyst",
+  "abstract": "We prove exact local and finite-index compression equalities for the Haar/cyclic protocol variant that selects an orbit element by minimizing the sum of absolute matrix-entry differences. This estimator can choose a different prepared target from the manuscript's trace-distance estimator. For the variant's joint state and entire catalyst, compression preserves quantum trace distance to every target-product reference and preserves target–catalyst mutual information, including after placement in the identity-coset block.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c126-lean",
+  "commit": "ad0df6244da85a3f3d16f2bf880756cddea0b66d",
+  "project_path": "compression",
+  "declarations": [
+    "C126Expanded.Compression.exact_local_compression",
+    "C126Expanded.Compression.exact_lifted_compression",
+    "C126ContinuousLawPhysicalStates.power_density",
+    "C126TypedCyclicActualCovariance.power_unitary",
+    "C126TypedCyclicActualCovariance.power_rawMul",
+    "C126TypedCyclicActualCovariance.power_rawOne",
+    "C126HaarChoiCoreDraft.pair_nonneg",
+    "C126ActualICProductBornRiskDraft.productPOVM_posSemidef",
+    "C126CompactOrbitAccuracyDraft.exists_nearest",
+    "C126FlaggedPhysicalTwirlCodec.units_laws"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph"
+    ],
+    "msc2020": [
+      "81P17",
+      "81P47"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T02:44:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ad0df6244da85a3f3d16f2bf880756cddea0b66d",
+        "fork_repository": "PalomarArchive/VanGogh7777--c126-lean--4629175aa505",
+        "source_repository": "VanGogh7777/c126-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:712ff7f23d5dbb79fd24804b8eb3aa12a77804b3e666305f4f8699a51740a3a1"
+}

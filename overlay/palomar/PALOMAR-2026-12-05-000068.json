@@ -1,0 +1,69 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000068",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000068",
+  "version": 1,
+  "title": "DilateRule: the finite layer of the dilate rule for incomplete Gauss sums",
+  "abstract": "For an odd prime p let psi(x) = e(x/p) on ZMod p, S(a) = sum_{n=1}^{(p-1)/2} (-1)^n psi(2^{-1} a n^2), y(a) = Im S(a)/sqrt p and rho the Legendre symbol. The development proves the sign form e(h n^2/2p) = (-1)^n psi(2^{-1} h n^2) for odd h; S(-a) = conj S(a) and the vanishing of odd moments of dilates; the Fourier coefficients sum_a S(a) chi^{-1}(a) = chi^{-1}(2) tau(chi^{-1}) H(chi^2); the orthogonality kernel and odd-character orthogonality; the exact truncated dual form: for a != 0 mod p, a finite set B of natural numbers prime to p and any weights w, sum_{chi odd} chi(8) tau(chi rho) (sum_b w(b) chi^{-1}(b)^2) chi(a) = ((p-1)/2) rho(2a) sum_b w(b) (psi(X_b) - rho(-1) psi(-X_b)) with X_b = b^2 (8a)^{-1}; the dilate mechanism: for even k and residues j_i, b_i, s_i mod p, sum_{a != 0} prod_i rho(2 j_i a) psi(s_i b_i^2 (8 j_i a)^{-1}) = rho(prod j_i) (p [sum s_i b_i^2 j_i^{-1} = 0 mod p] - 1). When every j_i is nonzero mod p, the dilations enter through the Legendre-symbol factor rho(prod j_i) and through the coincidence test sum s_i b_i^2 j_i^{-1} = 0 mod p, which decides the value; when some j_i is zero mod p, both sides are 0 (Lean takes 0^{-1} = 0), and the identity says nothing about the coincidence test. Further: the 2-adic constraint: for odd integers b_i and j_i and signs s_i in {-1, 1}, sum s_i b_i^2/j_i = 0 in Q forces sum s_i j_i = 0 mod 8; small boxes: for integers s_i, b_i, j_i with every j_i nonzero mod p and |sum s_i b_i^2 prod_{l != i} j_l| < p, a coincidence mod p is the same as a coincidence in Q; the vanishing criterion: if j has positive length and odd entries, and every sign vector t in {-1, 1}^k with sum t_i j_i = 0 mod 8 has all signs equal, then every finite truncation of the coincidence sum of j vanishes for every sign vector s in {-1, 1}^k; its instances (1, 1, 1, q) for q = 5 mod 8 and (1, j) for non-square j; and the evaluation of the odd-index series (2/pi^2) sum_{b odd} chi_4(b) chi_4(mb)/(m b^2) = chi_4(m)/(4m) for odd m. The limiting statements (the limit c(j) of the truncated coincidence sums, the identification of the square-dilate coincidence sum with that series, and the mixed-moment limits) are proved in the companion note, not in Lean.",
+  "authors": [
+    "Joseph S. Farland"
+  ],
+  "repository": "https://github.com/jkfarland-bot/DilateRule",
+  "commit": "5e39eeefcc559ad4096038848910b7a755ed005a",
+  "project_path": null,
+  "declarations": [
+    "DilateRule.sign_form",
+    "DilateRule.S_eq_gauss",
+    "DilateRule.S_neg",
+    "DilateRule.y_neg",
+    "DilateRule.odd_moment",
+    "DilateRule.fourier_coeff",
+    "DilateRule.kernel",
+    "DilateRule.odd_orth",
+    "DilateRule.dual_kernel",
+    "DilateRule.dual_form",
+    "DilateRule.dilate_mechanism",
+    "DilateRule.two_adic",
+    "DilateRule.small_coincidence",
+    "DilateRule.coinc_eq_zero",
+    "DilateRule.coinc_one_one_one",
+    "DilateRule.coinc_two_nonsquare",
+    "DilateRule.coinc_two_square",
+    "DilateRule.hasSum_odd_inv_sq",
+    "DilateRule.second_order"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11L05",
+      "11L03",
+      "11K65",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T16:29:34Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5e39eeefcc559ad4096038848910b7a755ed005a",
+        "fork_repository": "PalomarArchive/jkfarland-bot--DilateRule--3e5b9d6e7f7e",
+        "source_repository": "jkfarland-bot/DilateRule"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4494c11b87942ae3107b3512800ec4d19138a91624980549009bfb551bbcfe8f"
+}

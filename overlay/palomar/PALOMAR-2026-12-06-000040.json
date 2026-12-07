@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000040",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000040",
+  "version": 1,
+  "title": "Complexity of explicit finite dynamical system division",
+  "abstract": "NP-completeness for explicit successor tables and parsimonious sharp-P-completeness for counting quotient isomorphism classes of permutations, with squarefree coprime divisor cycles, squarefree target cycles and divisibility of the doubled target on hard instances.",
+  "authors": [
+    "Nuutti Kuosa"
+  ],
+  "repository": "https://github.com/nuuttikuosa/finite-dynamics-division-lean",
+  "commit": "f9f3d4aef711324368ed9d3b5adf33873d458439",
+  "project_path": "theorem-one-corollary-three",
+  "declarations": [
+    "PalomarDivisionCompleteness.theorem_one",
+    "PalomarDivisionCompleteness.corollary_three",
+    "PalomarDivisionCompleteness.restricted_reduction"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "cs.CC"
+    ],
+    "msc2020": [
+      "37B10",
+      "68Q17",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T11:52:35Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f9f3d4aef711324368ed9d3b5adf33873d458439",
+        "fork_repository": "PalomarArchive/nuuttikuosa--finite-dynamics-division-lean--f2bf5b626769",
+        "source_repository": "nuuttikuosa/finite-dynamics-division-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5691b38471b522b497e9142ecdaba5ec06d2bd1f75baf424552eb0cb5e3c8a95"
+}

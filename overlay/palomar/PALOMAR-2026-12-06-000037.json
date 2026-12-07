@@ -1,0 +1,69 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000037",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000037",
+  "version": 1,
+  "title": "Closing the Quantum Latin Square Cardinality Spectrum and Breaking Parity Obstructions for MCISQLS and MCOQLS",
+  "abstract": "Zero-Mathlib Lean 4.35.0 formalization (17 Palomar Comparator headline theorems, 8 constructive algebraic-field NonVacuity witnesses including the degree-16 4-step quadratic StarField tower Q5baI = Q(sqrt(5), b, a, i) = Q(zeta_5, 5^(-1/4), i) for D_5(11) and RatK = Q, and 3 AdversarialTests refutations = 28 audited declarations strictly within [propext, Classical.choice, Quot.sound]) supporting three linked 2026 frontiers in Quantum Combinatorial Design Theory: (1) QLS cardinality constructions and arithmetic assembly addressing the 101 open Table 6 values across v in {7, 9, 11, 23} (arXiv:2607.19969v2; building on arXiv:2608.12607v1), proving IsQLS and HasCardinality for unstarred Bjorck B_23 (B_23(sigma(r), j), c=528), starred Bjorck B_7 (c=41), and starred Petrescu P_7(1) (c=45) over any StarField satisfying the stated root equations, IsPuncturedArray + IsQLS(diagExt) for D_5(11) (phase zeta_5; real amplitudes b = 5^(-1/4), a = sqrt((5-sqrt(5))/10) outside Q(zeta_5) since N_{Q(sqrt(5))/Q}(+-1/sqrt(5)) = -1/5 < 0) and IsPuncturedArray for D_5(20) conditional on two unit-modulus 4-tuples (h, hd) whose inverse DFTs satisfy z^(5 - mult5 k) * dft4Inv I h k = dft4Inv I hd k (Lean alone admits degenerate 4-ray solutions such as h=1, hd=z^4; the 20 distinct rays for v=9 closure are proved outside Lean via an exact closed-form complex radical witness with |<u|v>|^2 in {0, 1/3} and 100-digit mpmath checks), IsONB for realO4_V (requiring the balance equation r0^2 c3^2 + r1^2 c1^2 = r0^2 s3^2 + r1^2 s1^2 and unit-circle/self-conjugacy equations) and IsQLS for comp34QLS7 (given input vectors already satisfying the prescribed 2- and 5-vector ONB hypotheses; cardinalities {37,38,39,40,42} remain paper/oracle results), the general (k+1, k) QLS Bridge IsQLS theorem (requiring entrywise phase-matching B(i,k) = ph(i) A(k,i) with star(ph(i))*ph(i) = 1 and placing C upper-left in V2, truncated A/B in V1, matched A(k,c-k) on lower-right diagonal in V1, and punctured D off-diagonal in lower-right V2; cardinality additivity is proved separately in QLDF/QuantumLatin.lean), and the finite Nat arithmetic covering lemma theorem_spectrum_all_101 over cited literature base squares; (2) parity-free MCISQLS(n) constructions across all congruence classes mod 4 (arXiv:2609.24653v1), proving IsMCISQLS for a rational 1-parameter family inside the specified Z_7-cyclic groupTensor ansatz matM7(a,b,c) at n=7 along the curve 3a^2 + b^2 + c^2 = 1, (a-b)c = a(a+b) (for star t = t and t, t-1, t+1, 2t^2-t+1 != 0, excluding integers 0, 1, -1; genus 0 is an external algebraic-geometry remark via birational inverse t = a/b; concrete RatK = Q witness at t=2), n=8 ((1/6)Z[i,sqrt(5),sqrt(6)]), n=9 ((1/6)Z[sqrt(5)] on Z_3 x Z_3), flat pure-rational +-1/3 n=11 over RatK = Q, and universal multiplicative closure MCISQLS(n) x MCISQLS(m) x MCQLS(m) -> MCISQLS(n*m); and (3) exact abelian and non-abelian obstructions and witnesses for IsConstruction32Pair (arXiv:2609.29070v1 Construction 3.2): universal even-cyclic Z_{2k} nonexistence, Lean-checked nonexistence on Z_3, Z_2 x Z_2, Z_5, all 7 non-abelian groups of order <= 12 (S_3, D_4, Q_8, D_5, A_4, D_6, Dic_3) plus F_21, universal two-sided FPF-automorphism equivalence, and explicit Construction 3.2 witnesses on F_9 = Z_3 x Z_3, Z_11, and non-abelian Heis(F_3) of order 27 (priority of the Heis(F_3) witness relative to prior literature on non-abelian orthomorphisms / equivalent formulations is unknown; linking IsConstruction32Pair to MCOQLS(n) cites arXiv:2609.29070v1; Z_7, Z_2 x Z_4, and Z_2^3 obstructions are certified by CaDiCaL DRAT proofs checked in Safe Rust outside Lean).",
+  "authors": [
+    "Alexander Stephen Donahue"
+  ],
+  "repository": "https://github.com/0thernes/quantum-latin-design-frontier",
+  "commit": "1a18d49c881894e3db5fa68ab3cf286294c3f089",
+  "project_path": "lean",
+  "declarations": [
+    "Palomar.theorem_qls23_card_528",
+    "Palomar.theorem_qls7_card_41",
+    "Palomar.theorem_qls7_card_45",
+    "Palomar.theorem_d5_card_11",
+    "Palomar.theorem_d5_card_20",
+    "Palomar.theorem_qls7_real_o4_and_comp34",
+    "Palomar.theorem_bridge_isQLS",
+    "Palomar.theorem_spectrum_all_101",
+    "Palomar.theorem_mcisqls_7_family",
+    "Palomar.theorem_mcisqls_7_ratK",
+    "Palomar.theorem_mcisqls_7_genus0_curve",
+    "Palomar.theorem_mcisqls_8_complex",
+    "Palomar.theorem_mcisqls_9_golden",
+    "Palomar.theorem_mcisqls_multiplicative_closure",
+    "Palomar.theorem_mcoqls_obstructions_and_witnesses",
+    "Palomar.theorem_mcisqls_11_flat",
+    "Palomar.theorem_mcoqls_nonabelian_frontier"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.CO",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "05B15",
+      "81P45",
+      "05B20",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T11:30:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1a18d49c881894e3db5fa68ab3cf286294c3f089",
+        "fork_repository": "PalomarArchive/0thernes--quantum-latin-design-frontier--a37f8d600091",
+        "source_repository": "0thernes/quantum-latin-design-frontier"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3d3cd81170ec8006214f472596a2fc639efe4033d6bc6deb58edfcd8da2692ff"
+}

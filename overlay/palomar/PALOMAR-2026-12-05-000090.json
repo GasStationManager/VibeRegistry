@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000090",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000090",
+  "version": 1,
+  "title": "Low-degree bounds for planted Subset Sum, modulo M and over the integers",
+  "abstract": "Planted Subset Sum: weights a = (a_1, …, a_n) uniform, a hidden x* ∈ {0,1}ⁿ uniform and independent of a, and the target T = ⟨x*, a⟩. An estimator of coordinate degree D is a real linear combination of functions of (a, T) that each depend on at most D of the n + 1 coordinates; polynomials of total degree at most D in the numbers, or in their binary digits, are examples. Modulo M (a_j, T ∈ ZMod M): the largest correlation of coordinate-degree-D estimators with the signs 2x*_i − 1 is √(n(M−1)V)/2ⁿ in the null norm, with V = Σ_{j<D} C(n, j), attained exactly (Theorem G); the planted second moment of a coordinate-degree-D function is at least 1 − Σ_{j<2D} C(n, j)/2ⁿ times its null second moment, which gives the recovery bound in the planted norm up to the factor (1 − Σ_{j<2D} C(n, j)/2ⁿ)^{−1/2} when Σ_{j<2D} C(n, j) < 2ⁿ (Theorem G′); the low-degree detection advantage is exactly √(1 + (M−1)V/4ⁿ) (Theorem H). Over the integers (T not reduced, M ≥ 1): estimators that are functions of T alone, or of the form g_i(T) + c_i(a) (which contains coordinate degree 1), have total correlation at most the trivial scale (Theorem I1). These are bounds against one class of estimators; they say nothing about other polynomial-time algorithms.",
+  "authors": [
+    "Attia Ahmed"
+  ],
+  "repository": "https://github.com/Attia-Ahmed/lowdegree-subsetsum-lean",
+  "commit": "ff9e17db68f15fe1f2581522860078837063b75d",
+  "project_path": null,
+  "declarations": [
+    "SubsetSumLowDegree.Modular.theoremG",
+    "SubsetSumLowDegree.Modular.theoremG_eq",
+    "SubsetSumLowDegree.Modular.theoremG'_norm",
+    "SubsetSumLowDegree.Modular.theoremG'",
+    "SubsetSumLowDegree.Modular.theoremH_le",
+    "SubsetSumLowDegree.Modular.theoremH",
+    "SubsetSumLowDegree.Integer.theoremI1_T",
+    "SubsetSumLowDegree.Integer.theoremI1_V1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CC",
+      "math.PR",
+      "math.ST"
+    ],
+    "msc2020": [
+      "68Q17",
+      "68Q87",
+      "62B10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T21:58:39Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ff9e17db68f15fe1f2581522860078837063b75d",
+        "fork_repository": "PalomarArchive/Attia-Ahmed--lowdegree-subsetsum-lean--07d255137b3a",
+        "source_repository": "Attia-Ahmed/lowdegree-subsetsum-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:63cf52c6caad6658f348709777bb28824a7c09c0635a13588b6ccb8dab1f4bbf"
+}

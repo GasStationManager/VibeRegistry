@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000037",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000037",
+  "version": 1,
+  "title": "Erdős Problem 1162: counts and orders of subgroups of the symmetric group",
+  "abstract": "A Lean proof that the number of subgroups of the symmetric group S_n is asymptotic to Amir Sarid's explicit leading term L_n, denoted here by M_n = n! G_R [y^R] (1 + y/6)^ε exp(y/2 + y²/6 + y⁴/384), where R = ⌊n/2⌋, ε = n mod 2 and G_R is the number of subspaces of the binary vector space of dimension R, and that the order of a uniformly chosen subgroup H satisfies a Gaussian law: (log₂ |H| − μ_n) / σ_n converges in distribution to the standard normal law, with explicit μ_n and σ_n, so log₂ |H| / n tends to 3/8 in probability. Every subgroup counts once, so conjugate subgroups count separately. The counting theorem proves the relative limit. The exponential error estimate is from Sarid's written argument. To our knowledge, as of the targeted public search on 2026-11-25, the proof of the Gaussian CDF limit for all subgroups with this normalization is new. Marquardt recorded the candidate count for both parities, the even-degree order heuristic and the concentration conjecture. The project also proves lower bounds for the subgroup count, the number at or below a standardized logarithmic threshold, and the number with log order per point near 3/8, all without an upper count.",
+  "authors": [
+    "Ryan Pettry"
+  ],
+  "repository": "https://github.com/plasma-ai/erdos-1162",
+  "commit": "06da04c85f98077d6ae3e5393f5b7a9915169efa",
+  "project_path": null,
+  "declarations": [
+    "Erdos1162.subgroup_count_asymptotic",
+    "Erdos1162.subgroup_order_gaussian",
+    "Erdos1162.subgroup_count_benchmark_lower",
+    "Erdos1162.subgroup_order_count_lower",
+    "Erdos1162.subgroup_order_gaussian_of_counting_asymptotic",
+    "Erdos1162.subgroup_order_concentration_count_lower",
+    "Erdos1162.subgroup_order_concentration_of_counting_asymptotic"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.GR",
+      "math.CO"
+    ],
+    "msc2020": [
+      "20B35",
+      "05A16"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T09:11:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "06da04c85f98077d6ae3e5393f5b7a9915169efa",
+        "fork_repository": "PalomarArchive/plasma-ai--erdos-1162--3beac8cce6e3",
+        "source_repository": "plasma-ai/erdos-1162"
+      }
+    ]
+  },
+  "statement_hash": "sha256:258c43e6f3c632114d6b5bf8b99622a78c104d4ff0770b9c5b9d2da246a41952"
+}

@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000014",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000014",
+  "version": 1,
+  "title": "Finite-ring CAR support feasibility",
+  "abstract": "Exact support feasibility for stationary noise in faithful finite-ring fermionic Gaussian states, with a same-support reversible linear realization.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c174-lean",
+  "commit": "a8657acc5f2738ffde8c8118110458baa762892c",
+  "project_path": null,
+  "declarations": [
+    "C174Headline.same_support_feasibility"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "quant-ph"
+    ],
+    "msc2020": [
+      "81S22",
+      "47N50"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T04:55:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a8657acc5f2738ffde8c8118110458baa762892c",
+        "fork_repository": "PalomarArchive/VanGogh7777--c174-lean--73262a6e1480",
+        "source_repository": "VanGogh7777/c174-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2d5e9bd798e82f2b4de85036030c06d5e4a695c5563f1d0f91311bfa57a7d2e1"
+}

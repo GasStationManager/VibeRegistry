@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000067",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000067",
+  "version": 1,
+  "title": "Clock rigidity from finite unmarked arrivals on hyperbolic surfaces",
+  "abstract": "For a fixed compact hyperbolic host and almost every pair of ports sampled from the actual quotient area laws, complete anonymous window containment forces equality on the nonnegative half-line of clocks of degree at most two with positive derivatives there. The competitor window has length 26D in the orientable case and 50D in general.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c179-lean",
+  "commit": "a75456f144592903e5ee441219ce81a6a8262122",
+  "project_path": null,
+  "declarations": [
+    "C179Clock.manuscript_headline"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DG"
+    ],
+    "msc2020": [
+      "53C22",
+      "57M50"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T19:54:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a75456f144592903e5ee441219ce81a6a8262122",
+        "fork_repository": "PalomarArchive/VanGogh7777--c179-lean--7f99d1e9db0f",
+        "source_repository": "VanGogh7777/c179-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4e4921c2f37e5afb010a0409d28efd8bbf4a51af2a0d72a6589f34f23fa67c7d"
+}

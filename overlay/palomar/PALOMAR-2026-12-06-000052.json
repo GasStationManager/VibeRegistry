@@ -1,0 +1,74 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000052",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000052",
+  "version": 2,
+  "title": "Lean formalization of “A characterization of graphs with regular distance-2 graphs”",
+  "abstract": "A complete Lean 4 / Mathlib formalization of E. Gaar and D. Krenn, \"A characterization of graphs with regular distance-2 graphs\" (Discrete Applied Mathematics 324 (2023), 181-218; arXiv:2005.14121v6, equivalent to the published version; corrected version arXiv:2005.14121v7). Two vertices are metamours if they are at distance 2; a graph is k-metamour-regular if every vertex has exactly k metamours. The formalization proves the characterizations of connected k-metamour-regular graphs for k = 0 (complete graphs), k = 1 (P4 and K_n minus a perfect matching), graphs with at most one metamour per vertex, and k = 2 (joins of complements of cycles, cycles C_n, and 17 exceptional graphs with at most 8 vertices), the structural Theorem 3.20 for graphs with maximum metamour-degree k in its corrected form (as in arXiv v7; case (c) and its clause (v) are false as published, and formal counterexamples to both are included), the generic construction (Proposition 3.19, Corollary 3.21), and the counting results for unlabeled graphs (Corollaries 3.3, 3.7, 3.8, 3.11, 3.18 and the tables obtained by the Euler transform). All proofs are kernel-checked; exhaustive case analyses use `decide` (no `native_decide`). See the repository README at https://github.com/dkrenn/characterization-distance2-2regular for a detailed overview.",
+  "authors": [
+    "Daniel Krenn"
+  ],
+  "repository": "https://github.com/dkrenn/characterization-distance2-2regular",
+  "commit": "e34d15c5468a0264e77229d91a309f92223bc090",
+  "project_path": "lean",
+  "declarations": [
+    "MetamourGraphs.theorem_3_1",
+    "MetamourGraphs.theorem_3_5",
+    "MetamourGraphs.theorem_3_9",
+    "MetamourGraphs.theorem_3_13",
+    "MetamourGraphs.corollary_3_15",
+    "MetamourGraphs.proposition_3_19",
+    "MetamourGraphs.theorem_3_20",
+    "MetamourGraphs.theorem_3_20_b",
+    "MetamourGraphs.theorem_3_20_c_i",
+    "MetamourGraphs.theorem_3_20_c_ii",
+    "MetamourGraphs.theorem_3_20_c_iii",
+    "MetamourGraphs.theorem_3_20_c_iv",
+    "MetamourGraphs.theorem_3_20_c_v",
+    "MetamourGraphs.theorem_3_20_c_vi",
+    "MetamourGraphs.theorem_3_20_c_counterexample",
+    "MetamourGraphs.theorem_3_20_c_v_counterexample",
+    "MetamourGraphs.corollary_3_21",
+    "MetamourGraphs.corollary_3_3",
+    "MetamourGraphs.corollary_3_7",
+    "MetamourGraphs.corollary_3_11",
+    "MetamourGraphs.corollary_3_18",
+    "MetamourGraphs.corollary_3_18_table"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C75",
+      "05C12",
+      "05C07",
+      "05C30",
+      "05C76",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T21:24:33Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e34d15c5468a0264e77229d91a309f92223bc090",
+        "fork_repository": "PalomarArchive/dkrenn--characterization-distance2-2regular--72f668006d1b",
+        "source_repository": "dkrenn/characterization-distance2-2regular"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6ad833ba2be375c5a2abb4a799ae5cd6129ae362471ca320b978c09952f87d70"
+}

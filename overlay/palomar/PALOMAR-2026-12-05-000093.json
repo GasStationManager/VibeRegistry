@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000093",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000093",
+  "version": 1,
+  "title": "Repeated prime supports along powers of quadratic numbers",
+  "abstract": "Let two roots have rational sum t, nonzero rational product e and quotient of infinite order, let V_n be their n-th power sum, and let D_n be the set of primes dividing the reduced numerator of 1 - V_n^2/(4e^n). Write w = t^2/e = A/B in lowest terms with A > 0. For real or split pairs (t^2 > 4e), two positive indices i and j satisfy D_i = D_j exactly when i = j or both lie in the fiber of index 1, which is a subset of {1, 2, 3, 5}: index 2 belongs to it exactly when B < 0 and A is 1, 2 or 4; index 3 exactly when A - B is 3^l or 2*3^l; index 5 exactly when (A, B) = (1, -1). The pairs with t = 1 and e = 1 - 3^(k+2) give infinitely many distinct invariants with first fiber {1, 2, 3}. For circular pairs (t^2 < 4e) with w = y^2 a positive rational square (equivalently e a rational square), one has y < 2 and y != 1; with g = gcd(i, j), D_i = D_j exactly when the relative indices i/g and j/g both pass an explicit arithmetic test T(y, g, k), which can hold only for k = 1, 2, 3 or 5. Every such fiber has at most two members, except the fiber {1, 2, 3, 5} of S = {3, 5} at y = 1/2. For every circular pair and h >= 1, write the reduced invariant at h as A_h/B_h with B_h >= 2. For every prime p = 2m + 1 >= 5, D_{2hp} = D_{2h} exactly when p = 5, h = 1 and w is 3/2 or 5/2. For q >= 3 coprime to p, B_h^m >= qp implies D_{qhp} != D_{qh}; and D_{qhp} != D_{qh} always holds when 2 <= q <= 13 and p >= 17, or when q = 3 and p >= 11.",
+  "authors": [
+    "Ruiyi Zhang"
+  ],
+  "repository": "https://github.com/ryzfsu/quadratic-powers-repeated-prime-supports",
+  "commit": "4c8a14d2e79eb2ac16c74eb9da5c77007b52c767",
+  "project_path": null,
+  "declarations": [
+    "LSE.repeated_prime_supports"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B39",
+      "11R11"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T22:26:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4c8a14d2e79eb2ac16c74eb9da5c77007b52c767",
+        "fork_repository": "PalomarArchive/ryzfsu--quadratic-powers-repeated-prime-supports--8932c64fabd3",
+        "source_repository": "ryzfsu/quadratic-powers-repeated-prime-supports"
+      }
+    ]
+  },
+  "statement_hash": "sha256:81e60fad071fb024d76014fbbed8df6c0f76c2167cb0e11605e5b0e5cacd12f7"
+}

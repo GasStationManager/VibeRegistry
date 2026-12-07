@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000031",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000031",
+  "version": 1,
+  "title": "Lehmer's exponent bound for Pell solutions with smooth second coordinate, and the least prime for Pell index 8",
+  "abstract": "Let a = (x, y) be a solution of the Pell equation x^2 - d y^2 = 1 with x > 1 and y > 0. The formalization proves Lehmer's bound: if every prime factor of the second coordinate of the n-th power of a is at most P, then n <= max(3, (P+1)/2). For an integer k >= 1, the Pell index of k is the exponent n such that 2k+1 is the first coordinate of the n-th power of the fundamental solution of x^2 - D y^2 = 1, where D is the squarefree part of 4k(k+1); it is the exponent at which the pair k, k+1 appears in Lehmer's form of Størmer's method for consecutive smooth numbers (one Pell equation for each squarefree D). The second theorem says that among the k of Pell index 8 the least value of the largest prime factor of k(k+1) is 97, attained at k = 9408. Its proof uses the first theorem to reduce the lower bound to sixteen Pell equations and exponents up to 45, which are checked by evaluation in the Lean kernel.",
+  "authors": [
+    "James Campbell Ross Stuart Kerr"
+  ],
+  "repository": "https://github.com/QuantQJ/palomar-pell-index",
+  "commit": "132ffbdb5b8b4a250d854891e697e1a34195e7a6",
+  "project_path": null,
+  "declarations": [
+    "PellExponent.smooth_index_le"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D09",
+      "11N25",
+      "11B83"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T09:48:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "132ffbdb5b8b4a250d854891e697e1a34195e7a6",
+        "fork_repository": "PalomarArchive/QuantQJ--palomar-pell-index--b0ba7a2bb4f1",
+        "source_repository": "QuantQJ/palomar-pell-index"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6e2fae8e396e654330a09b95ef53e9b5b5abad120e9697f5dd3f16475cd8d6b8"
+}

@@ -1,0 +1,74 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000092",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000092",
+  "version": 1,
+  "title": "BandIndex: the band index modulo four and half-range Jacobsthal sums",
+  "abstract": "For an odd prime p let b(n) = floor(n^2/p), m_j the number of n in (0, p) with b(n) = j (mod 4), T(p) the sum of i^b(n) over 0 < n < p, kappa = sum_{n <= (p-1)/4} (n/p), H = sum_{n <= (p-1)/2} (n/p), and hB(p) = -(1/p) sum_{a<p} a (a/p). The development proves the reflection floor((m-n)^2/m) + 2n = m + floor(n^2/m) for 0 <= n <= m, and for odd m the vanishing of the parity sum sum_{0<n<m} (-1)^floor(n^2/m) and Chamberland and Dilcher's identity sum_{j<=m} (-1)^(j+1) floor(sqrt(jm)) = (m+1)/2; the relation between the quarter and half sums of any character, with the transfer lemma for odd characters; H = 0 for p = 1 (mod 4), and 2 kappa = (1 + (2/p)) H and H = (2 - (2/p)) hB(p) for p = 3 (mod 4), p > 3; the collapse of b(n) modulo 4; the four counts m_j, hence T(p) = 2 kappa for p = 1 (mod 4) and T(p) = (2 - (2/p)) hB(p) + i for p = 3 (mod 4), p > 3; 2 kappa = (p-1)/2 (mod 4) for p = 1 (mod 4); and for the half-range Jacobsthal sums H_D(p) = sum_{x <= (p-1)/2} ((x^3 + Dx)/p) the reduction to nonresidues (for every odd p for H_1, for p = 3 (mod 4) for H_{-1}), and for p = 3 (mod 4), p > 3, the exact formula H_{-1} = H - (p-1)/2 + 8 (nu_2 - nu_3) and the congruences H_{-1} = (p+3)/2 + (2/p) hB (mod 8), H_1 = hB and H_{-1} = hB + 1 (mod 4).",
+  "authors": [
+    "Joseph S. Farland"
+  ],
+  "repository": "https://github.com/jkfarland-bot/BandIndex",
+  "commit": "f20ff9346c727cd29e24e8476107ed09b28f4e1e",
+  "project_path": null,
+  "declarations": [
+    "BandIndex.reflection",
+    "BandIndex.parity_sum",
+    "BandIndex.alt_sqrt_sum",
+    "BandIndex.collapse",
+    "BandIndex.sq_mod_four_mul",
+    "BandIndex.T_eq_counts",
+    "BandIndex.hsum_eq",
+    "BandIndex.transfer",
+    "BandIndex.half_eq_zero",
+    "BandIndex.two_kappa",
+    "BandIndex.half_eq_hB",
+    "BandIndex.counts_one",
+    "BandIndex.counts_three",
+    "BandIndex.counts_sum",
+    "BandIndex.level_two_one",
+    "BandIndex.level_two_three",
+    "BandIndex.T_one",
+    "BandIndex.T_three",
+    "BandIndex.two_kappa_modEq",
+    "BandIndex.Hj_one_reduction",
+    "BandIndex.Hj_neg_one_reduction",
+    "BandIndex.Hj_neg_one_exact",
+    "BandIndex.Hj_neg_one_modEq",
+    "BandIndex.Hj_mod_four"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11A15",
+      "11L10",
+      "11R29",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T22:12:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f20ff9346c727cd29e24e8476107ed09b28f4e1e",
+        "fork_repository": "PalomarArchive/jkfarland-bot--BandIndex--a1e39d733153",
+        "source_repository": "jkfarland-bot/BandIndex"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e9cfd49f4dbaaa53c54267464d04b94d89d37085b16ca2a14bc2f614c438287a"
+}

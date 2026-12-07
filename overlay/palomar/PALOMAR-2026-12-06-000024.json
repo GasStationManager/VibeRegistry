@@ -1,0 +1,106 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000024",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000024",
+  "version": 1,
+  "title": "Exact Phase-Controlled Entanglement through Radial Interactions on an Infinite Ammann–Beenker Graph",
+  "abstract": "**Can two spatially separated qubits become entangled without changing their occupation probabilities or allowing their states to spread through the network?** The sixteenth theorem gives an exact affirmative answer for a specified interaction on the infinite Ammann–Beenker graph.\n\nThe preceding theorem established arbitrarily large finite registers of localized qubits, but only independent product-state preparation. Here we select any two certified remote cells with disjoint complete neighborhoods. Each cell has two normalized compact modes, A and B, on separate rings of eight vertices. One excitation occupies each cell. The initial state is the product of the two normalized dark modes. Let |AA⟩ denote the state in which both cells occupy mode A, and similarly for the other three mode pairs. The balanced initial state ψ₀ is\n\nψ₀ = (|AA⟩ + |AB⟩ + |BA⟩ + |BB⟩) / 2.\n\nEach of the four logical measurement outcomes has probability 1/4.\n\nThe new ingredient is a genuine two-body interaction depending only on the physical distance d between particles, measured in units of the graph's edge length. It is not a change to the original one-particle hopping or potential. The interaction is real, bounded, continuous and of finite range.\n\nLet s = d² be the squared distance, and λ = 1 + √2 the inflation factor. Define the two constants κ = π λ² / 2 and θ = 2π / λ². The saturation function clips any real input x to the interval from −1 to +1:\n\nsat(x) = max(−1, min(1, x)).\n\nThe uncut radial decoder F is\n\nF(s) = sat(3 cos(κ s + θ)).\n\nChoose R equal to the distance between the cell centers plus four, sufficient to cover their cross-cell configurations. The range cutoff χ is\n\nχ(s) = max(0, min(1, R² + 1 − s)).\n\nFor a positive interaction strength J, the final interaction energy is simply\n\n**W(d) = J χ(d²) F(d²).**\n\nIts magnitude is at most J, and it vanishes at and beyond distance √(R² + 1).\n\nThe key mathematical result is that the uncut saturated cosine recovers the product of the integer-lift parity signs on **every actual vertex pair**. One inflation step and the bounded internal-space window make this exact distance decoder possible. The A and B rings have opposite relative parity. Thus the four logical modes AA, AB, BA and BB receive interaction energies (u, −u, −u, u), where u = ±J is determined by the product of the two center parity signs. The original additive free energies remain present.\n\nThe actual self-adjoint Hamiltonian on complex square-summable two-particle states preserves the computational space. Throughout the pulse, each logical probability stays exactly 1/4, the state has unit norm, and leakage is zero. The four coefficients change only by phases. In units where the reduced Planck constant ℏ = 1, the pure-state logical concurrence C(t), a standard measure of two-qubit entanglement at elapsed time t, is exactly\n\n**C(t) = |sin(2 J t)|.**\n\nFor a prescribed concurrence c between zero (a product state) and one (maximal entanglement), choose the pulse duration T(c) as\n\n**T(c) = arcsin(c) / (2 J).**\n\nA single constant pulse of this duration reaches exactly the requested concurrence. The maximum is achieved at T(1) = π / (4 J). Positive concurrence excludes any ordered product of one-particle states. The same logical result holds for two identical bosons or two identical fermions, using the cell-labelled exchange encodings. One excitation remains in each cell.\n\n**Scientific significance.** The result connects cut-and-project geometry to exact entanglement generation in a connected infinite network of compact modes, without an assumed collective spectral gap, new confining wells or individual vertex addressing during this pulse. The specific contribution is the radial parity decoder and its full-space realization; the abstract controlled-phase mechanism is standard. This is an ideal signed, nonmonotone interaction, not a naturally occurring force or demonstrated hardware. Pair selectivity in a larger occupied register, general gate control, robustness, resource scaling and advantages over periodic architectures remain open.\n\nAll 200 substantive Lean modules and all 54 selected statements passed Lean/Mathlib and independent Comparator verification, respectively, including Lean default, NanoDa and con-ron. Registry registration, independent human peer review and assessment of scientific novelty are separate and have not been completed.",
+  "authors": [
+    "Alessandro Odasso"
+  ],
+  "repository": "https://github.com/alexodas/spectral_geometry",
+  "commit": "3e454561ce8764bb0216a06058234e81fcf9c414",
+  "project_path": null,
+  "declarations": [
+    "SpectralGeometry.AmmannBeenker.admitted_zero",
+    "SpectralGeometry.AmmannBeenker.mate_involutive",
+    "SpectralGeometry.AmmannBeenker.canonicalPlateauHeight_ge_five",
+    "SpectralGeometry.AmmannBeenker.plateauPotential_normalized_norm_le",
+    "SpectralGeometry.AmmannBeenker.centralLift_admitted",
+    "SpectralGeometry.AmmannBeenker.exact_recurrent_natural_plateau_pairs",
+    "SpectralGeometry.AmmannBeenker.registerL2_summable_sq",
+    "SpectralGeometry.AmmannBeenker.registerL2_mem_of_sq",
+    "SpectralGeometry.AmmannBeenker.registerSlice_add",
+    "SpectralGeometry.AmmannBeenker.registerSlice_smul",
+    "SpectralGeometry.AmmannBeenker.registerAssemble_mem",
+    "SpectralGeometry.AmmannBeenker.registerProduct_summable",
+    "SpectralGeometry.AmmannBeenker.registerRight_summable",
+    "SpectralGeometry.AmmannBeenker.registerRightLinear_bound",
+    "SpectralGeometry.AmmannBeenker.registerSwap_mem",
+    "SpectralGeometry.AmmannBeenker.registerSwap_norm",
+    "SpectralGeometry.AmmannBeenker.registerRe_mem",
+    "SpectralGeometry.AmmannBeenker.registerIm_mem",
+    "SpectralGeometry.AmmannBeenker.registerJoin_mem",
+    "SpectralGeometry.AmmannBeenker.registerRe_add",
+    "SpectralGeometry.AmmannBeenker.registerIm_add",
+    "SpectralGeometry.AmmannBeenker.registerRe_smul",
+    "SpectralGeometry.AmmannBeenker.registerIm_smul",
+    "SpectralGeometry.AmmannBeenker.registerComplexLinear_bound",
+    "SpectralGeometry.AmmannBeenker.naturalPairBasis_orthonormal",
+    "SpectralGeometry.AmmannBeenker.naturalPairPlane_dimension",
+    "SpectralGeometry.AmmannBeenker.naturalExchangeBasis_orthonormal",
+    "SpectralGeometry.AmmannBeenker.naturalExchangePlane_dimension",
+    "SpectralGeometry.AmmannBeenker.radialParity_cases",
+    "SpectralGeometry.AmmannBeenker.radialDecoder_bounds",
+    "SpectralGeometry.AmmannBeenker.radialDecoder_continuous",
+    "SpectralGeometry.AmmannBeenker.radialDecoder_exact",
+    "SpectralGeometry.AmmannBeenker.registerDiagonal_mem",
+    "SpectralGeometry.AmmannBeenker.registerDiagonalLinear_bound",
+    "SpectralGeometry.AmmannBeenker.radialInteractionProfile_continuous",
+    "SpectralGeometry.AmmannBeenker.radialInteractionProfile_zero",
+    "SpectralGeometry.AmmannBeenker.radialPairWeight_bound",
+    "SpectralGeometry.AmmannBeenker.radialPairInteraction_apply",
+    "SpectralGeometry.AmmannBeenker.radialPairInteraction_bound",
+    "SpectralGeometry.AmmannBeenker.naturalRadialPairHamiltonian_selfAdjoint",
+    "SpectralGeometry.AmmannBeenker.naturalRadialPairHamiltonian_swap",
+    "SpectralGeometry.AmmannBeenker.radialRegisterRing_support_parity",
+    "SpectralGeometry.AmmannBeenker.radialCellRange_covers",
+    "SpectralGeometry.AmmannBeenker.radialPairInteraction_basis",
+    "SpectralGeometry.AmmannBeenker.naturalRadialPairHamiltonian_basis",
+    "SpectralGeometry.AmmannBeenker.naturalRadialPairPlane_orthogonal_invariant",
+    "SpectralGeometry.AmmannBeenker.radialOrderedPath_expansion",
+    "SpectralGeometry.AmmannBeenker.radialOrderedPath_probability",
+    "SpectralGeometry.AmmannBeenker.radialOrderedPath_concurrence",
+    "SpectralGeometry.AmmannBeenker.radialPulseDuration_exact",
+    "SpectralGeometry.AmmannBeenker.radialBalancedInput_initial",
+    "SpectralGeometry.AmmannBeenker.radialExchange_propagator",
+    "SpectralGeometry.AmmannBeenker.radialExchangePath_concurrence",
+    "SpectralGeometry.AmmannBeenker.naturalRadialPair_exact_entanglement"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.SP"
+    ],
+    "msc2020": [
+      "81P68",
+      "81Q10",
+      "47B36",
+      "05C50",
+      "52C23"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T07:29:43Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3e454561ce8764bb0216a06058234e81fcf9c414",
+        "fork_repository": "PalomarArchive/alexodas--spectral_geometry--d3c275959859",
+        "source_repository": "alexodas/spectral_geometry"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1c6ee316436ba86cd5795d92f859f19162df1d733a56af3513e08288d6ba83cc"
+}

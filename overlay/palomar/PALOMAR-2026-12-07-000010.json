@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000010",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000010",
+  "version": 1,
+  "title": "Lebedeva's Conjecture for Flat Orbifolds up to Dimension 3, Abelian Point Groups, and Cocompact Reduction",
+  "abstract": "This formalization proves unconditionally in Lean 4.35.0 from Lean's three standard axioms alone (propext, Classical.choice, Quot.sound), with zero custom Lean axioms, zero external mathematical hypotheses, and zero proof holes in lean/LebedevaOrbifolds/ or lean/RegistrySolution.lean, nine headline theorems on the count M(Gamma) of conjugacy classes of maximal finite subgroups of discrete isometric and cocompact crystallographic groups Gamma <= Isom(E^n) compared in lean/RegistryChallenge.lean against lean/RegistrySolution.lean: (1) cocompact reduction thm_2_1_cocompact with the Bieberbach-Zassenhaus theorem discharged unconditionally in Lean; (2) universal mutual-preservation midpoint disjointness and weighted packing thm_2_3_midpoint_disjoint; (3) the unconditional 0-dimensional singularity bound N(Gamma) <= 2^n (cor_zero_dim_le_two_pow); (4) the normal-abelian sector bound cor_2_4_normal_abelian (bounding the restricted weighted sum over maximal finite conjugacy classes whose linear image lies in a given normal abelian subgroup Nsub <= pointGroup Gamma by 2^n) and the full-group bound W(Gamma) <= 2^n when the entire point group is abelian (cor_2_4_abelian); (5) the unweighted Q-reducible fibration counting bound thm_2_6_fibration (asserting, given a proper nonzero G-invariant rational subspace of dimension n_1, the existence of cocompact crystallographic groups of dimensions n - n_1 and n_1 with surjective point-group quotients and counting bounds M(Gamma) <= sum_alpha M(Gamma_f alpha) <= M(Gamma_B) * B, obtained in the proof via the geometric quotient/preimage fibration construction); (6) minimal-dimension counterexample structure cor_1_3_minimal_counterexample; (7) the computer-free 3D cubic counting bound thm_2_11_dim3_cubic (establishing finiteness and M(Gamma) <= 7 for rationally irreducible 3D cocompact crystallographic groups, proved using a separately formalized 3D cubic point-group classification theorem in LebedevaOrbifolds/Proofs/CubicClassification.lean); and (8) the complete computer-free resolution of Lebedeva's conjecture M(Gamma) <= 2^n for every discrete Gamma <= Isom(E^n) with n <= 3 (thm_2_11_dim_le_3). Outside the 9-target RegistryChallenge.lean, the companion 33-target library (lean/LebedevaOrbifolds/Paper/Statements.lean and comparator/) proves 20 additional unconditional theorems (including Theorem 1.5 projection, Theorem 1.6(c) infinite 8k-dimensional split C_6 subwreath bound W <= 127^k, Proposition 2.5 I2_1 3 overlap, Example 2.7 P3_1 obstruction, Proposition 3.4 nine-grid disproof, and the three Conjecture 4.3 lower-bound families) and 4 declarations explicitly parameterized by named Prop hypotheses for Lebedeva (2015, Thm. 1.5) box rigidity and the dual-implementation 5,019-type BBNWZ computer census in dimensions 2 <= n <= 4.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_lebedeva-2015-conjecture-flat-orbifolds",
+  "commit": "dcc673eb979f46c50fd1c670781d8fb54e29964f",
+  "project_path": "lean",
+  "declarations": [
+    "LebedevaOrbifoldsRegistry.thm_2_1_cocompact",
+    "LebedevaOrbifoldsRegistry.thm_2_3_midpoint_disjoint",
+    "LebedevaOrbifoldsRegistry.cor_zero_dim_le_two_pow",
+    "LebedevaOrbifoldsRegistry.cor_2_4_normal_abelian",
+    "LebedevaOrbifoldsRegistry.cor_2_4_abelian",
+    "LebedevaOrbifoldsRegistry.thm_2_6_fibration",
+    "LebedevaOrbifoldsRegistry.cor_1_3_minimal_counterexample",
+    "LebedevaOrbifoldsRegistry.thm_2_11_dim3_cubic",
+    "LebedevaOrbifoldsRegistry.thm_2_11_dim_le_3"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.GR"
+    ],
+    "msc2020": [
+      "20H15",
+      "53C23",
+      "57R18",
+      "51F15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T03:13:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "dcc673eb979f46c50fd1c670781d8fb54e29964f",
+        "fork_repository": "PalomarArchive/david44hello--paper_lebedeva-2015-conjecture-flat-orbifolds--b200bbcce4d0",
+        "source_repository": "david44hello/paper_lebedeva-2015-conjecture-flat-orbifolds"
+      }
+    ]
+  },
+  "statement_hash": "sha256:948d283375dabc42a47725daf211ebfb07822a137c65ae4aa074eedb64dea4fc"
+}

@@ -1,0 +1,79 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000044",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000044",
+  "version": 1,
+  "title": "Bezdek's (2013) Spherical Cap Covering Inequality Holds on the 2- and 3-Sphere",
+  "abstract": "This formalization proves unconditionally in Lean 4 from Lean's three standard axioms alone (propext, Classical.choice, Quot.sound), with zero custom axioms, zero external mathematical hypotheses, and zero sorry in lean/BezdekCap/ and lean/RegistrySolution.lean, 28 mapped declarations covering all numbered main results and supporting statements of the paper: (1) Bezdek's (2013) sharp spherical cap covering inequality on S^2 and S^3 for all 0 < a <= pi/2 including cap-clipped pieces and equality cases (Theorem 1.1); (2) the concentric weighted-centroid inscribed ball theorem B_{S^3}(q, M(K)) <= K on S^3 (Theorem 1.2) together with exact cap volume, rim area, and M-functional properties; (3) the dimension-free centered contact lower bound on arbitrary real Hilbert spheres S(H) (dim H >= 2) for 0 < a <= pi/2, the finite-section Hilbert-sphere extension of Bezdek-Schneider for pi/2 <= a <= pi (including cap-clipped hemisphere covers at a = pi/2), and the strict +1/100 gap above the Steinhagen inradius-to-half-width ratio 1/c_d in every finite dimension d >= 4 (Theorem 1.3(a,b,c)); (4) the general-d (d >= 3) projection inequality isolating the -(d-3)/(1+s) defect (Theorem 1.4), the weighted spherical trace inequality (Proposition 2.1), the S^3 projection inequality (Lemma 3.1), general-d cone-cylinder dimensional descent (Remark 3.2), the balanced supporting contact family (Lemma 4.1), the finite-dimensional centered contact bound (Proposition 4.2), and the Hilbert-space bipolar inradius identity; and (5) self-contained unconditional Lean proofs of the two cited classical inequalities used in the paper (the critical (-1/N)-concave Borell-Brascamp-Lieb marginal theorem for all N >= 1 and the Bezdek-Schneider spherical volume-inradius inequality for all d >= 2).",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_bezdek-2013-spherical-cap-covering",
+  "commit": "67a026ccb58f5b7e149071ef74c443e577a9b414",
+  "project_path": "lean",
+  "declarations": [
+    "BezdekCapRegistry.clipped_unclipped_equiv",
+    "BezdekCapRegistry.theorem_1_1_s2s3",
+    "BezdekCapRegistry.theorem_1_1_eq_single_cap",
+    "BezdekCapRegistry.theorem_1_1_eq_lunes",
+    "BezdekCapRegistry.theorem_1_2_s3_ball",
+    "BezdekCapRegistry.MFunc_nonneg",
+    "BezdekCapRegistry.MFunc_countable_subadditive",
+    "BezdekCapRegistry.vol_s3_cap",
+    "BezdekCapRegistry.area_s3_cap_rim",
+    "BezdekCapRegistry.MFunc_full_cap",
+    "BezdekCapRegistry.contactWeight_eq_tan",
+    "BezdekCapRegistry.contactWeight_pi_div_two",
+    "BezdekCapRegistry.theorem_1_3a_hilbert_dim_free",
+    "BezdekCapRegistry.theorem_1_3b_hilbert_large_cap",
+    "BezdekCapRegistry.theorem_1_3c_steinhagen_gap",
+    "BezdekCapRegistry.theorem_1_3c_steinhagen_gap_ge_6",
+    "BezdekCapRegistry.theorem_1_4_higher_d",
+    "BezdekCapRegistry.proposition_2_1_bbl_trace",
+    "BezdekCapRegistry.lemma_3_1_s3_proj",
+    "BezdekCapRegistry.remark_3_2_dimensional_descent",
+    "BezdekCapRegistry.lemma_4_1_balanced_contact",
+    "BezdekCapRegistry.proposition_4_2_finite_dim_free",
+    "BezdekCapRegistry.hilbert_inradius_eq_dist_normal_hull",
+    "BezdekCapRegistry.bezdek_schneider_large_cap",
+    "BezdekCapRegistry.dimFreeBound_concavity_and_min",
+    "BezdekCapRegistry.bezdekSchneiderRatio_strictMonoOn",
+    "BezdekCapRegistry.borell_brascamp_lieb_marginal",
+    "BezdekCapRegistry.bezdek_schneider_vol_inradius"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.FA",
+      "math.CA"
+    ],
+    "msc2020": [
+      "52A55",
+      "52C17",
+      "52A40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T13:06:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "67a026ccb58f5b7e149071ef74c443e577a9b414",
+        "fork_repository": "PalomarArchive/david44hello--paper_bezdek-2013-spherical-cap-covering--44d86fac0594",
+        "source_repository": "david44hello/paper_bezdek-2013-spherical-cap-covering"
+      }
+    ]
+  },
+  "statement_hash": "sha256:52169edcaad903920a396bbbebcc6e2bc5d64e142f685abd61e7df96f8c05309"
+}

@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000006",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000006",
+  "version": 1,
+  "title": "A Certified Lower Bound of 0.38063623 for Erdős's Minimum Overlap Problem (Erdős Problem #36)",
+  "abstract": "A complete, self-contained proof and Lean 4 formalization establishing the record lower bound M(N)/N >= 38063623/100000000 = 0.38063623 for every positive integer N >= 1 in Erdős's Minimum Overlap Problem (Erdős Problem #36), and consequently liminf_{N -> infty} M(N)/N >= 0.38063623. This strictly improves upon the prior formally verified record 0.380580 (PALOMAR-2026-12-05-000043, [Uma2026]) by +5.623e-5 and upon the prior unformalized record 0.3806359418554163* ([Sam2026g]), while resolving the upstream lower-bound target Erdos36.erdos_36.variants.lower from FormalConjectures/ErdosProblems/36.lean. Using an exact finite-N discrete-to-continuous random-offset binning embedding and reflection symmetry to reduce to H = -2*mu_f >= 0, the proof covers H in [0, 1/2] across 16 Pure-h dual SDP leaves (up to n = 500 on the critical small-H leaves Leaf0–Leaf3, with even/odd block decomposition and exact integer Kronecker/Gershgorin word-tree PSD verification) and closes H >= 1/2 analytically via Moser's variance inequality (Regime III). Every arithmetic and analytical step is verified inside Lean 4's kernel (pure decide, zero native_decide, zero sorry, and strictly the three standard Lean axioms [propext, Classical.choice, Quot.sound]).",
+  "authors": [
+    "J. P. Samar"
+  ],
+  "repository": "https://github.com/jsamar/erdos36-lower-bound-lean4",
+  "commit": "6cd32947f50778308988f564845b4fe4eabb715a",
+  "project_path": null,
+  "declarations": [
+    "minOverlap_lower_bound",
+    "Erdos36.erdos_36_lower_liminf",
+    "Erdos36.erdos_36.variants.lower",
+    "Erdos36.erdos_36_lower_exists"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B75",
+      "11B30",
+      "05D99",
+      "42A05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T02:33:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6cd32947f50778308988f564845b4fe4eabb715a",
+        "fork_repository": "PalomarArchive/jsamar--erdos36-lower-bound-lean4--516eb9693159",
+        "source_repository": "jsamar/erdos36-lower-bound-lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f3aceb483efa67e934131b410191c315046d1e54596a5a8bf9c0225bc718dbf1"
+}

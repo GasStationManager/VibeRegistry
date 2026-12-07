@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000023",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000023",
+  "version": 1,
+  "title": "The Erdős–Hajnal property for the five-vertex path",
+  "abstract": "Every sufficiently large graph on n vertices without an induced five-vertex path has a clique or independent set of size at least n^c for some absolute c > 0.",
+  "authors": [
+    "nyapicom"
+  ],
+  "repository": "https://github.com/nyapicom/erdos61-p5",
+  "commit": "4ac6a4492329b251a66154581bd80c29665f6232",
+  "project_path": null,
+  "declarations": [
+    "Erdos61P5.p5"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C55",
+      "05C69"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T07:13:09Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4ac6a4492329b251a66154581bd80c29665f6232",
+        "fork_repository": "PalomarArchive/nyapicom--erdos61-p5--985b8693dc80",
+        "source_repository": "nyapicom/erdos61-p5"
+      }
+    ]
+  },
+  "statement_hash": "sha256:217ce12c0fa6b31239de5d97a039c25e461356dec99cfdd32ec7fe4c9ae0bcd7"
+}

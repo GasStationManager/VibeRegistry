@@ -1,0 +1,47 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000075",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000075",
+  "version": 1,
+  "title": "The Gowers–Long rectangular maximum at width three",
+  "abstract": "This formalization proves that the maximum length of a two-increasing sequence in a box of side lengths 3, n, and n is floor(8n/5).",
+  "authors": [
+    "Govind Ramanan"
+  ],
+  "repository": "https://github.com/Govindest/gowers-long-fixed-width",
+  "commit": "400682f22fd1943c54ce0c2c8c3f280ba4cde67d",
+  "project_path": null,
+  "declarations": [
+    "GowersWidthThreePalomar.width_three_exact"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.LO"
+    ],
+    "msc2020": []
+  },
+  "license": "",
+  "published_at": "2026-12-05T18:13:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "400682f22fd1943c54ce0c2c8c3f280ba4cde67d",
+        "fork_repository": "PalomarArchive/Govindest--gowers-long-fixed-width--3a4521a2358e",
+        "source_repository": "Govindest/gowers-long-fixed-width"
+      }
+    ]
+  },
+  "statement_hash": "sha256:716c4e22ab0486c4cb6e104c0096dfd9cc24d3d8477002b64338433613964bad"
+}

@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000019",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000019",
+  "version": 1,
+  "title": "Local fivefold symmetry in three-dimensional Delone sets",
+  "abstract": "In a three-dimensional Delone set whose pointed closed clusters of radius twice the exact covering radius are mutually congruent, no such cluster has a fivefold axis through its center.",
+  "authors": [
+    "Global-128"
+  ],
+  "repository": "https://github.com/Global-128/weak-fivefold-lean",
+  "commit": "5c44dbc3c523438506b2a43ffbd24c76b5185c66",
+  "project_path": null,
+  "declarations": [
+    "Fivefold.weak_fivefold"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C17"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T06:01:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5c44dbc3c523438506b2a43ffbd24c76b5185c66",
+        "fork_repository": "PalomarArchive/Global-128--weak-fivefold-lean--6928298aa973",
+        "source_repository": "Global-128/weak-fivefold-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7c5d2227b7d94e0cab3324bdb957f25ee274000b142b8def2c4b59f1bc1e10a8"
+}

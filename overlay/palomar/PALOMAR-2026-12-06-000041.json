@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000041",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000041",
+  "version": 1,
+  "title": "Restarted Krylov Methods and Discrete Dynamics in Lean: A Complete Resolution of Forsythe’s Conjecture",
+  "abstract": "The proofs classify restarted CG on Hermitian positive definite systems and GMRES and MINRES on nonsingular Hermitian systems by restart length, initial grade and dimension. Real diagonal matrices give counterexamples in every admissible dimension. Other results give logarithmic-time shadowing with prescribed phase for finite-dimensional real dynamics and the residual phase law over two restarts for normal operators.",
+  "authors": [
+    "Matthew J. Colbrook",
+    "George Stepaniants",
+    "Alex Townsend"
+  ],
+  "repository": "https://github.com/MColbrook/forsythe-restarted-cg",
+  "commit": "ad74ad8021b17c5294d368a338ca7c8b1c7015eb",
+  "project_path": null,
+  "declarations": [
+    "ForsythePalomar.classification",
+    "ForsythePalomar.restartFourAndChebyshevLifts",
+    "ForsythePalomar.restartedCGClassification",
+    "ForsythePalomar.leastDimensionClassification",
+    "ForsythePalomar.prescribedPhaseShadowing",
+    "ForsythePalomar.nonconstantObservableInterval",
+    "ForsythePalomar.normalResidualPhases",
+    "ForsythePalomar.coreWeightIntervals"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NA",
+      "math.DS"
+    ],
+    "msc2020": [
+      "65F10",
+      "42C05",
+      "37M20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T12:38:59Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ad74ad8021b17c5294d368a338ca7c8b1c7015eb",
+        "fork_repository": "PalomarArchive/MColbrook--forsythe-restarted-cg--a846dfea02b3",
+        "source_repository": "MColbrook/forsythe-restarted-cg"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b480097b0f93685c2ffe5a8ef0735bd0b395efe9ef8e604f799b7a68235fda35"
+}

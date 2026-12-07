@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000034",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000034",
+  "version": 1,
+  "title": "Identification from controlled stationary readings",
+  "abstract": "Generic identification of the original triangle from ordinary or weighted 43-reading K4 experiments and conditional recovery of the exact source-oriented pair from the literal PRIME31 readings.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c109-lean",
+  "commit": "bae50e40cbde63b547d846a51bae681cded33f03",
+  "project_path": "finite",
+  "declarations": [
+    "C109VenueK4.ordinary_generic_identification",
+    "C109VenueK4.weighted_generic_identification",
+    "C109VenuePrime31.compatible_PRIME31_unique23"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60J27",
+      "93B30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T08:40:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bae50e40cbde63b547d846a51bae681cded33f03",
+        "fork_repository": "PalomarArchive/VanGogh7777--c109-lean--d21f9161444f",
+        "source_repository": "VanGogh7777/c109-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:42eb0d3a6e6d2ec4b00146a33325ab6369836dc32b4df2c4f556ce28321bddf3"
+}

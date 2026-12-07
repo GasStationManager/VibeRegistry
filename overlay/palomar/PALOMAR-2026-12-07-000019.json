@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000019",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000019",
+  "version": 1,
+  "title": "Ben Green's Open Problem 77: no almost n^(-2) Heilbronn bound (OpenAI)",
+  "abstract": "There is no o(n) -> 0 with alpha(n) << n^(-2+o(n)), where alpha(n) is the largest minimum triangle area of n non-collinear points in the closed unit disc. OpenAI's Lean construction (an unbounded sequence of sizes n with n points in the unit square whose triangles all have area at least n^(-2+eta), eta > 0) is vendored and bridged to the Formal Conjectures statement.",
+  "authors": [
+    "Wentao Li"
+  ],
+  "repository": "https://github.com/VictorLiwentao/fc-palomar-proofs",
+  "commit": "960ebaafe7f61ebe2ba8fdc0f4f8486fe9b9cc32",
+  "project_path": null,
+  "declarations": [
+    "Green77.green_77"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C10",
+      "05D40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T05:20:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "960ebaafe7f61ebe2ba8fdc0f4f8486fe9b9cc32",
+        "fork_repository": "PalomarArchive/VictorLiwentao--fc-palomar-proofs--a9817d9f1552",
+        "source_repository": "VictorLiwentao/fc-palomar-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a302cbab81937ae6dadad258223d867b1c72fde0981cfb9ac8499a0beffdd970"
+}

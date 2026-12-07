@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000031",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000031",
+  "version": 1,
+  "title": "Four 2026 Additive Combinatorics Theorems in Zero-Mathlib Lean 4: Sabatini Class-2 Baer Transfer, Csajbók–Nagy Cyclic 3-AP Saturation, Karingula–Lovett 4-AP Slice Rank, and Elsholtz–Roth Discrete Block Induction",
+  "abstract": "Zero-Mathlib Lean 4.35.0 formalization of six theorems across four 2026 preprints on progression-free sets, structured as an isolated zero-import 164-line PalomarChallenge.lean statement file (whose six theorem declarations use six deliberate by sorry proof placeholders, with zero sorry in definitions) paired with PalomarSolution.lean. All six compared Solution proofs in PalomarSolution.lean discharge those statements with zero sorry, zero admit, zero native_decide, and zero custom axioms, auditing strictly within [propext, Classical.choice, Quot.sound] (with both Sabatini Solution proofs strictly constructive in [propext, Quot.sound], zero Classical.choice): (1) Sabatini (2026, arXiv:2611.14464v1) Lemma 2.1: for any finite group G, duplicate-free subset H of G (in particular any subgroup H <= G), and right k-progression-free subset A of G (forbidding k pairwise distinct elements a, a*d, ..., a*d^(k-1)), if every k-progression-free subset of H has size at most r_H, then |A| * |H| <= r_H * |G|. (2) Sabatini (2026, arXiv:2611.14464v1) Lemmas 3.2-3.3 (Generalized Baer trick): for any class-2 nilpotent group H (finite or infinite), constructs an abelian group (Ab, +) and an injective map phi : Ab -> H whose image is the subgroup H^2 Z(H) = {u^2 z : u in H, z in Z(H)} (explicitly proved closed under identity, multiplication, and inversion in H) such that S subseteq Ab is k-progression-free in (Ab, +) if and only if phi(S) is k-progression-free in H, for every k. (3) Csajbok and Nagy (2026, arXiv:2606.30186v1) Theorem 1.2: for every integer m >= 1, there exists a complete (inclusion-maximal) 3-AP-free subset A of Z/mZ with |A|^2 < 4m (combining the binary R-complete doubling construction for m >= 81 with verified witnesses for 1 <= m <= 80). (4) Karingula and Lovett (2026, arXiv:2609.27044v1) Theorem 3 (k = 4 case): over every field F and every finite abelian group G, every faithful 4-AP tensor S : G^4 -> F (supported on (x1, x2, 2*x2 - x1, 3*x2 - 2*x1)) has exact slice rank sr(S) = |G| (both upper bound <= |G| and lower bound >= |G| proved). (5) Elsholtz and Roth (2026, arXiv:2611.40206v1) Theorem 3.5: discrete resolution-4Q arbitrary-dimension block induction showing that for any Q >= 1, beta <= Q, block B, and non-midpoint-reducible set F, the lifted block B+(F, beta) is a block on the product. (6) Elsholtz and Roth (2026, arXiv:2611.40206v1) Proposition 4.5 (discrete 3D grid realization): non-midpoint reducibility of T_3(1/8, 2/5) = E(2/5)+(F_1, 1/8) on (Z/40Z)^3 (Q = 10, beta = 5, gamma = 16), explicit equivalence inT3Bool <-> T3Block, exact grid cardinality 10,522 / 64,000, and strict integer per-dimension density comparisons 10522^2 * 24^3 > 7^3 * 64000^2 and 10522^2 * 250^3 > 73^3 * 64000^2. Additional verified companion modules in TenFrontiers/ lie outside the PalomarChallenge surface.",
+  "authors": [
+    "Alexander Stephen Donahue"
+  ],
+  "repository": "https://github.com/0thernes/erdos-142-ten-frontiers",
+  "commit": "e7743b1411dc194a021fafdba294d45f6f43f677",
+  "project_path": null,
+  "declarations": [
+    "TenFrontiers.Palomar.sabatini_lemma_2_1_subgroup_density",
+    "TenFrontiers.Palomar.sabatini_class2_baer_abelian_transfer",
+    "TenFrontiers.Palomar.csajbok_nagy_thm_1_2_all_m",
+    "TenFrontiers.Palomar.karingula_lovett_thm_3_k4_maximal_slice_rank",
+    "TenFrontiers.Palomar.elsholtz_roth_thm_3_5_block_induction",
+    "TenFrontiers.Palomar.elsholtz_roth_T3_beats_EHPS_and_555tery"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT",
+      "math.GR",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "11B25",
+      "05D10",
+      "20F18",
+      "03B35",
+      "68V15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T11:22:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e7743b1411dc194a021fafdba294d45f6f43f677",
+        "fork_repository": "PalomarArchive/0thernes--erdos-142-ten-frontiers--69a653e0f850",
+        "source_repository": "0thernes/erdos-142-ten-frontiers"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e576c89daafd9edab3f8efa28a20abf1dba295e0efae812aef013ef2c513a86d"
+}

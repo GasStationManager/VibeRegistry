@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000055",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000055",
+  "version": 1,
+  "title": "OEIS A000350: Fibonacci numbers whose binary expansion ends with their index (Stephan's conjecture, Alekseyev 2009)",
+  "abstract": "The binary expansion of F(m) ends with that of m only for m = 0, 1, 5. Conjectured by Ralf Stephan (2006), proved by Max Alekseyev (2009).",
+  "authors": [
+    "Wentao Li"
+  ],
+  "repository": "https://github.com/VictorLiwentao/fc-palomar-proofs",
+  "commit": "21aeba3f57d006f07251584a050930cd64f3fe36",
+  "project_path": null,
+  "declarations": [
+    "OeisA350.digits_prefix_fib_iff"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B39"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T12:55:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "21aeba3f57d006f07251584a050930cd64f3fe36",
+        "fork_repository": "PalomarArchive/VictorLiwentao--fc-palomar-proofs--a9817d9f1552",
+        "source_repository": "VictorLiwentao/fc-palomar-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b8fea10fa8fb8b3568e2fc93c4e2e6b891ac448fdc3e13dae11fa3ffdbc99e1f"
+}

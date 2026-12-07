@@ -1,0 +1,74 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000027",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000027",
+  "version": 1,
+  "title": "Optimal (n,4) difference triangle sets for n = 16 to 22 and n = 24, and four perfect sets with small sum of lengths",
+  "abstract": "Lean 4 proofs about twelve explicit (n,4) difference triangle sets. An (n,4) difference triangle set is a list of n rulers, each with five integer marks 0 = x_0 < x_1 < ... < x_4, such that the 10n differences x_j - x_i (i < j, same ruler), taken over all rulers, are pairwise distinct; its scope is its largest mark. The project proves that every (n,4) difference triangle set has scope at least 10n, and at least 10n + 1 when n is odd (a parity argument). For n = 16, 17, 18, 19, 20, 21, 22 and 24 it proves that an explicit set is an (n,4) difference triangle set of scope 160, 171, 180, 191, 200, 211, 220 and 240, so that the least scope is 10n for even n and 10n + 1 for odd n at these values; the sets for even n are perfect (their differences are exactly 1, ..., 10n), and for n = 17, 19 and 21 the differences are exactly 1, ..., scope without 166, 176 and 190. It also proves four further perfect sets, for n = 16, 18, 18 and 20, with sums of lengths (the sum of the largest marks of the rulers) 2333, 2948, 2950 and 3637, and states the sum of lengths of every set. Every computed property of each set (rulers, differences, scope, sum of lengths) is checked inside Lean's kernel (decide +kernel), with no native_decide; optimality follows from the two general bounds. The proofs use only the axioms propext, Quot.sound and Classical.choice. (Background, not formalized: the least scope was previously known for n up to 15, from the Handbook of Combinatorial Designs; Shehadeh, Kschischang, Sukmadji and Kingsford; and Shehadeh, Kingsford and Kschischang.) The twelve sets were found by a randomized computer search and published in the author's Zenodo record (doi:10.5281/zenodo.24764695, versions 1 to 5), which this project formalizes; the search and the literature account are not part of the formalization. The case n = 23 and the cases n >= 25 are not treated.",
+  "authors": [
+    "Tyler Satchel Orden"
+  ],
+  "repository": "https://github.com/Tyorden/dts-k4-lean",
+  "commit": "f32e6372c816db078fa116baddff43918f08270f",
+  "project_path": null,
+  "declarations": [
+    "DTS.scope_ge",
+    "DTS.scope_ge_odd",
+    "DTS.S16_main",
+    "DTS.S17_main",
+    "DTS.S18_main",
+    "DTS.S19_main",
+    "DTS.S20_main",
+    "DTS.S21_main",
+    "DTS.S22_main",
+    "DTS.S24_main",
+    "DTS.S16_2333_main",
+    "DTS.S18_2948_main",
+    "DTS.S18_2950_main",
+    "DTS.S20_3637_main",
+    "DTS.S16_optimal",
+    "DTS.S17_optimal",
+    "DTS.S18_optimal",
+    "DTS.S19_optimal",
+    "DTS.S20_optimal",
+    "DTS.S21_optimal",
+    "DTS.S22_optimal",
+    "DTS.S24_optimal",
+    "DTS.S16_2333_optimal",
+    "DTS.S18_2948_optimal",
+    "DTS.S18_2950_optimal",
+    "DTS.S20_3637_optimal"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05B10",
+      "05B30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T08:34:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f32e6372c816db078fa116baddff43918f08270f",
+        "fork_repository": "PalomarArchive/Tyorden--dts-k4-lean--ed3bcf41344a",
+        "source_repository": "Tyorden/dts-k4-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ba6ee56724ec99acde0c129afae1316c088868f421bdb5e012d1ec7a09e1175b"
+}

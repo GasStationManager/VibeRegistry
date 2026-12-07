@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000051",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000051",
+  "version": 1,
+  "title": "A lifted congruence for sums and differences of integer powers",
+  "abstract": "We formalize Theorem 1.1 on signed differences |A^y − σB^z| = tp^x of\nmultiplicatively independent integers A,B ≥ 2 at a prime p ≥ 5 with\np ∤ AB. Write P = log p, Q = log A and R = log B. The two real parameters\nκ,λ ≥ 1 satisfy P/κ ≤ Q ≤ κP and P/κ ≤ R ≤ κP. The variables x,y,z,t are positive integers,\np ∤ t and t ≤ p^λ. Choose signs σ,u,v in {−1,1}, ν in {1,2}, and a\ncoprime positive integer direction (a,b). Compatibility means\n(σu^yv^z)^ν = 1 and is automatic for ν = 2.\n\nLet U = (uA)^ν, V = (vB)^ν, g be the order of the residue subgroup they\ngenerate modulo p, d₀ = min(v_p(U^g − 1), v_p(V^g − 1)), m = max(a,b),\nh be the order of U^a/V^b modulo p, and j = v_p(U^(ah) − V^(bh)).\nWrite Z = 10 if p^9 > 12000e ν²κ³ and Z = max(10, 2 + 2 log(120e ν²κ³))\notherwise. Set C = 60ν²κ³Z², D = 1.4·30^5·2^(9/2) and K = κλ + Dκ³P.\nThe cutoff M₀ is max(Cg, 2κλ) for σ = −1 and max(Cg, 4K(1 + log(2K)))\nfor σ = 1. Assume g p^max(0,j−d₀) > hmM₀.\n\nEach compatible solution has x < j or has (y,z) = n(a,b) for a positive\ninteger n with h ∣ n, (A^a/B^b)^n ≡ σ (mod p), and x = j + v_p(n/h).\nEvery compatible solution satisfies xP ≤ hm max(Q,R) + log 2 + log t.\nWhen t ≤ p, it also satisfies x ≤ j and xP ≤ hm max(Q,R) + log 2.\nIn that case, if x ≥ j, (y,z) = n₀(a,b), where n₀ is the least positive\nindex with (A^a/B^b)^n₀ ≡ σ (mod p). If no positive index has this sign,\nonly x < j can occur, for any permitted cofactor. For a real 0 < ρ < 1,\nset S = exp((log g)^ρ). If hm ≤ PS, then\nxP ≤ [κ³ + (1 + λ)κ²]QRS.",
+  "authors": [
+    "Ruiyi Zhang"
+  ],
+  "repository": "https://github.com/ryzfsu/integer-powers-lifted-congruence",
+  "commit": "2ffc958dd2a4824a1190ab73debbe04197b0f117",
+  "project_path": null,
+  "declarations": [
+    "LiftedCongruence.main"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D61",
+      "11J86"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T14:51:53Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2ffc958dd2a4824a1190ab73debbe04197b0f117",
+        "fork_repository": "PalomarArchive/ryzfsu--integer-powers-lifted-congruence--ca727288b1f9",
+        "source_repository": "ryzfsu/integer-powers-lifted-congruence"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2d836f548a902166b26ef62fa87ee62ec3688bcda3a5507434a1195f90f4ebd7"
+}

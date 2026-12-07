@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000041",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000041",
+  "version": 1,
+  "title": "erdos688-lean4-proof",
+  "abstract": "A machine-checked Lean 4 formalization of Erdős's lower bound for Erdős Problem #688 ([Er80], p. 106): defining ε_n as the supremum of ε for which every integer in [1, n] is covered by some congruence class a_p (mod p) over primes n^ε < p ≤ n, we prove (log log log n) / (log log n) = O(ε_n) as n → ∞, matching the statement Erdos688.erdos_688.variants.lglglg_over_lglg_is_big_o in Google DeepMind's Formal Conjectures repository.",
+  "authors": [
+    "İbrahim Açıkgöz"
+  ],
+  "repository": "https://github.com/acikgozibrahim032-hub/erdos688-lean4-proof",
+  "commit": "fd931df10117ffc629fdbb69bc970b7a485ff142",
+  "project_path": null,
+  "declarations": [
+    "Erdos688.erdos_688.variants.lglglg_over_lglg_is_big_o"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N25",
+      "11A07",
+      "11B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T09:58:34Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fd931df10117ffc629fdbb69bc970b7a485ff142",
+        "fork_repository": "PalomarArchive/acikgozibrahim032-hub--erdos688-lean4-proof--8d6e752d6368",
+        "source_repository": "acikgozibrahim032-hub/erdos688-lean4-proof"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0e8e8470fcc8ad69e947c9f9328bb83a76ed96c889d8163174ccd448f6f03019"
+}

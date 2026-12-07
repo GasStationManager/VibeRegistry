@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000018",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000018",
+  "version": 1,
+  "title": "Ben Green's Open Problem 93: the Odlyzko–Poonen conjecture (Kogler)",
+  "abstract": "The probability that 1 + a_1 x + ... + a_{n-1} x^{n-1} + x^n is irreducible, for independent uniform a_i in {0, 1}, tends to 1 (Kogler 2026, Theorem 1.1). The proof is Kogler's Lean formalization, vendored and bridged to the Formal Conjectures statement green_93.",
+  "authors": [
+    "Wentao Li"
+  ],
+  "repository": "https://github.com/VictorLiwentao/fc-palomar-proofs",
+  "commit": "6946b06f27bfe9edb22c119ca8a9b0181657842b",
+  "project_path": null,
+  "declarations": [
+    "Green93.green_93"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.PR"
+    ],
+    "msc2020": [
+      "11R09",
+      "11C08",
+      "60C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T05:01:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6946b06f27bfe9edb22c119ca8a9b0181657842b",
+        "fork_repository": "PalomarArchive/VictorLiwentao--fc-palomar-proofs--a9817d9f1552",
+        "source_repository": "VictorLiwentao/fc-palomar-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b00e42bfaaf898a2e05a74cd987002be4be3b3d951c84d1121c30df84355f145"
+}

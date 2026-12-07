@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000091",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000091",
+  "version": 1,
+  "title": "Vizing's theorem in deterministic almost-linear time",
+  "abstract": "A Lean 4 proof of Theorem 1.1 of Assadi, Behnezhad, Bhattacharya, Costa, Solomon and Zhang: there is a deterministic algorithm that, given a simple graph on n vertices and m edges with maximum degree Delta, finds a (Delta+1)-edge coloring in m * 2^(O(sqrt(log Delta))) * log n time. The algorithm is one program for the word RAM, with no random bits and no recursion, and the proof shows that on every input it halts with a correct coloring within the time bound and in space O(n+m). Every cited result that the proof uses is proved, in this library or in the formalization of the earlier paper of the same authors, which it imports.",
+  "authors": [
+    "Mahdi JafariRaviz"
+  ],
+  "repository": "https://github.com/mahdi-jfri/VizingDeterministicAlmostLinear",
+  "commit": "7cf3013884c506fb161528575f223ff4b3fabec4",
+  "project_path": null,
+  "declarations": [
+    "VizingDet.theorem_1_1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.DS"
+    ],
+    "msc2020": [
+      "68W40",
+      "05C15",
+      "05C85"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T22:03:33Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7cf3013884c506fb161528575f223ff4b3fabec4",
+        "fork_repository": "PalomarArchive/mahdi-jfri--VizingDeterministicAlmostLinear--2f086b06abd1",
+        "source_repository": "mahdi-jfri/VizingDeterministicAlmostLinear"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0592becf7b3840a0e11a4f2e3d67ee9bd8823d1a831f2b33039a721b576f79f3"
+}

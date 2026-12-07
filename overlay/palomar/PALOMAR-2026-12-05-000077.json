@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000077",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000077",
+  "version": 1,
+  "title": "The Manickam-Miklos-Singhi Conjecture for n >= 8k^2 (Chowdhury-Sarkis-Shahriari 2014)",
+  "abstract": "Lean 4 formalization of Theorem 1.4 of Chowdhury, Sarkis, and Shahriari (Journal of Combinatorial Theory, Series A 128 (2014), 84-103), verifying the 1988 Manickam-Miklos-Singhi conjecture in the quadratic regime n >= 8 * k ^ 2: for any n >= 8 * k ^ 2 (k >= 1) and any real weights x : Fin n -> R summing to zero, at least C(n - 1, k - 1) of the k-element subsets of Fin n have nonnegative sum (ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.quadratic). The library also proves the equality characterization of Theorem 1.4 showing that when k >= 2 and equality holds, the family of nonnegative k-subsets is a star centered at a single element (mms_quadratic_star_equality).",
+  "authors": [
+    "Alp Albayrak"
+  ],
+  "repository": "https://github.com/alpalbayrak91-boop/mms-quadratic-palomar",
+  "commit": "79b79eb1305142ef8dbf4d75d136da21b80b005b",
+  "project_path": null,
+  "declarations": [
+    "ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.quadratic"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D05",
+      "05A20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T18:41:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "79b79eb1305142ef8dbf4d75d136da21b80b005b",
+        "fork_repository": "PalomarArchive/alpalbayrak91-boop--mms-quadratic-palomar--5bd1ecc73479",
+        "source_repository": "alpalbayrak91-boop/mms-quadratic-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:bbe2d85f72b9d483a15f639e927b104ec3d00f36cb17945286ec6a2fe28728dd"
+}

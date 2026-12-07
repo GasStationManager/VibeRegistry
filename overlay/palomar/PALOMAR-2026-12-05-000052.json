@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000052",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000052",
+  "version": 1,
+  "title": "Improved Lower and Upper Bounds for Alpern's Symmetric Rendezvous Value on the Line",
+  "abstract": "Self-contained Lean 4.35.0 formalization proving 4199/1000 <= R_U <= R^s <= 425452/100000 (4.199 <= R_U <= R^s <= 4.25452) for Alpern's symmetric rendezvous value R^s and the directed-line symmetric rendezvous value R_U on the real line with initial distance 2. Simultaneously tightens both endpoints of the published benchmark interval (4.1520, 4.2574) of Han, Du, Vera, and Zuluaga (Operations Research 56(3), 2008; doi:10.1287/opre.1070.0439), reducing the open interval width from 0.1054 to 0.05552 (cutting 47.3% of the gap). The single Palomar Comparator-checked master theorem AlpernRendezvous.alpern_symmetric_rendezvous_bounds in Challenge.lean (together with the five individual component and enclosure theorems in the solution modules) is proved over continuous-time Borel probability measures on paths with speed at most one using only the three standard Lean axioms (propext, Classical.choice, Quot.sound) with no sorry and no native_decide.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/alpern-symmetric-rendezvous",
+  "commit": "2910f03742251102773848a771a0eacd2f283c2c",
+  "project_path": null,
+  "declarations": [
+    "AlpernRendezvous.alpern_symmetric_rendezvous_bounds"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.OC",
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020": [
+      "90B40",
+      "91A05",
+      "90C22",
+      "60K05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T12:33:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2910f03742251102773848a771a0eacd2f283c2c",
+        "fork_repository": "PalomarArchive/truth-mines--alpern-symmetric-rendezvous--4f4e55741a58",
+        "source_repository": "truth-mines/alpern-symmetric-rendezvous"
+      }
+    ]
+  },
+  "statement_hash": "sha256:27e718ba3e8bbc809466f59b30200a8ad58aecfded2071302ba458d3b995f4f1"
+}

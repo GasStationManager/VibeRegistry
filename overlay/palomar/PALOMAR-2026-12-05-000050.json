@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000050",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000050",
+  "version": 1,
+  "title": "Erdős Problem 395: Reverse Littlewood-Offord at Radius sqrt(2) and Sharpness",
+  "abstract": "Lean 4 formalization of the complete resolution of Erdős Problem 395 on the reverse Littlewood-Offord problem for unit complex numbers. He, Juškevičius, Narayanan, and Spiro (2024, arXiv:2408.11034, Theorem 1.1) proved that for any n >= 1 unit complex numbers z_1, ..., z_n and uniformly random signs e_i in {-1, +1}, the probability that |sum_i e_i z_i| <= sqrt(2) is at least c / n for an absolute constant c > 0 (Erdos395.erdos_395). Together with the main lower bound, this repository proves both sharpness statements in FormalConjectures/ErdosProblems/395.lean: Carnielli and Carolino's (2011) observation that Erdős's original radius-1 threshold fails for even n (Erdos395.erdos_395.variants.one), and the O(1/n) upper bound showing that order 1/n is best possible at radius sqrt(2) (Erdos395.erdos_395.variants.sharp).",
+  "authors": [
+    "Alp Albayrak"
+  ],
+  "repository": "https://github.com/alpalbayrak91-boop/erdos395-palomar",
+  "commit": "b98ae0d0e7367a5c1409fcf061995711bb4672a6",
+  "project_path": null,
+  "declarations": [
+    "Erdos395.erdos_395",
+    "Erdos395.erdos_395.variants.one",
+    "Erdos395.erdos_395.variants.sharp"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020": [
+      "05A20",
+      "60C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T12:08:58Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b98ae0d0e7367a5c1409fcf061995711bb4672a6",
+        "fork_repository": "PalomarArchive/alpalbayrak91-boop--erdos395-palomar--cfb4d01e85ab",
+        "source_repository": "alpalbayrak91-boop/erdos395-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:94a75dcecd6d1bf996b964ac45aff3b9c90cd826f63092a6631a1e08ef335b64"
+}

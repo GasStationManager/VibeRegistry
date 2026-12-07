@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000050",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000050",
+  "version": 1,
+  "title": "Cyclic ordering is NP-complete",
+  "abstract": "A formalization of Z. Galil and N. Megiddo, \"Cyclic ordering is NP-complete\", Theoretical Computer Science 5 (1977) 179-182. An instance of Cyclic Ordering is a set of triples of elements; it is consistent when some cyclic ordering of the elements derives every triple.\n\nProved: Cyclic Ordering is NP-complete, with polynomial time on CSLib's multi-tape Turing machines and NP and NP-hardness by polynomial-time verifiers and many-one reductions. The source's Lemma 1 (the gadget of a clause is consistent exactly when the set of true literals meets the clause: the source's table of orderings and its chains of implications), Corollary 2 and Theorem 3 (a formula is satisfiable exactly when its instance is consistent) are proved by the source's arguments; the reduction is computed on formulas in binary and proved polynomial-time; and the problem is proved to be in NP, with certificates listing the elements.",
+  "authors": [
+    "The-Anh Vu-Le"
+  ],
+  "repository": "https://github.com/vltanh/lean4-complexity",
+  "commit": "4df0fac3d9cc910dd1a3b5ac6b7b48bcd0e9e375",
+  "project_path": null,
+  "declarations": [
+    "CyclicOrderingChallenge.cyclicOrdering_npComplete",
+    "CyclicOrderingChallenge.mem_cyclicOrdering_example",
+    "CyclicOrderingChallenge.not_mem_cyclicOrdering_example",
+    "CyclicOrderingChallenge.not_mem_cyclicOrdering_chain"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CC",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68Q17",
+      "68Q25",
+      "06A05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T14:33:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4df0fac3d9cc910dd1a3b5ac6b7b48bcd0e9e375",
+        "fork_repository": "PalomarArchive/vltanh--lean4-complexity--cd07cadfb665",
+        "source_repository": "vltanh/lean4-complexity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d35d70ae307b5b31a1f1c0b2470838ee3b997dc0138a8a250084ce2dd2087d90"
+}

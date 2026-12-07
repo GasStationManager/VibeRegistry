@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000081",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000081",
+  "version": 1,
+  "title": "Gaussian and rare-mark Skellam limits for strict Ising phase odds",
+  "abstract": "The exact finite-torus strict Gibbs log odds under independent site marks have a Gaussian limit at positive critical scale and, after division by the native domino coefficient, a Skellam limit in the rare-mark regime.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c183-lean",
+  "commit": "e47149835e5889e89fb59ac812dbdcf1567619f6",
+  "project_path": "theorem-two",
+  "declarations": [
+    "C183BiasTriangularReview.native_varying_bias_strict_gibbs_gaussian",
+    "C183RareStrictReview.native_strict_rare_gibbs_skellam"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "math.MP"
+    ],
+    "msc2020": [
+      "60F05",
+      "82B20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T20:12:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e47149835e5889e89fb59ac812dbdcf1567619f6",
+        "fork_repository": "PalomarArchive/VanGogh7777--c183-lean--049e8e7fed90",
+        "source_repository": "VanGogh7777/c183-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ea4f3b10e812644602acc4caa51edc8ff15bcf5d5c2dd893bf4be69d193c05d1"
+}

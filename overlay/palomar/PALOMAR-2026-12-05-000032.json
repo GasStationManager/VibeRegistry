@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000032",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000032",
+  "version": 1,
+  "title": "OEIS A381355: divisibility by the n-th prime (Hanna's conjecture)",
+  "abstract": "Let F(x) be the generating function of OEIS A381353, with F(0) = 1, [x]F(x) = 1 and [x^n] F(x)^prime(n) = 0 for n > 1. Paul D. Hanna conjectured that the coefficients a(n) of x F'(x)/F(x), OEIS A381355, are divisible by prime(n) for every n > 1. The package proves this conjecture.",
+  "authors": [
+    "Wentao Li"
+  ],
+  "repository": "https://github.com/VictorLiwentao/fc-palomar-proofs",
+  "commit": "312b6b8191c4e3798eb08674337d8b25f069a8d0",
+  "project_path": null,
+  "declarations": [
+    "OeisA381355.conjecture"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B83",
+      "13F25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T08:06:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "312b6b8191c4e3798eb08674337d8b25f069a8d0",
+        "fork_repository": "PalomarArchive/VictorLiwentao--fc-palomar-proofs--a9817d9f1552",
+        "source_repository": "VictorLiwentao/fc-palomar-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4478148c537b0f9ce660d47192c3a06f20b1a2dff18ed9b2ade97bad5fe3a4f4"
+}

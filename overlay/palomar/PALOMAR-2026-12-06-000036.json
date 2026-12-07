@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000036",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000036",
+  "version": 1,
+  "title": "Coleman Equivalence for Practical Numbers (OEIS A017666 & A007691)",
+  "abstract": "Machine-checked Lean 4 formalization establishing Stewart's (1954) / Sierpiński's (1955) characterization of practical numbers from the literal subset-sum definition (OEIS A005153), a master structural equivalence theorem for quotients n / gcd(n, f(n)) of multiplicative arithmetic functions satisfying 1 <= f(m) <= sigma(m), the four-way equivalence of Jaycob Coleman's OEIS A017666 and A007691 conjectures with the non-existence of odd multiply-perfect numbers, and an unconditional positive resolution for the divisor-counting function tau.",
+  "authors": [
+    "LainsNL"
+  ],
+  "repository": "https://github.com/LainsNL/oeis-a017666-coleman-equivalenc",
+  "commit": "6635571bbd214f0a505be30255e250f00dde7797",
+  "project_path": null,
+  "declarations": [
+    "ColemanEquivalence.stewart_characterization",
+    "ColemanEquivalence.master_equivalence",
+    "ColemanEquivalence.coleman_a017666_iff_no_odd_multiperfect",
+    "ColemanEquivalence.coleman_four_way_equivalence",
+    "ColemanEquivalence.practical_of_tau_quotient"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11A25",
+      "11A05",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T11:11:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6635571bbd214f0a505be30255e250f00dde7797",
+        "fork_repository": "PalomarArchive/LainsNL--oeis-a017666-coleman-equivalenc--92bc46fdc940",
+        "source_repository": "LainsNL/oeis-a017666-coleman-equivalenc"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c4cc269f6fd4a7450f6bc17b4ca48f610e990338df4cd62050c2157f9aa44516"
+}

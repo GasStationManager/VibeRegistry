@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-03-000042",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-03-000042",
+  "version": 2,
+  "title": "Erdős 934: h_3(4) >= 71, and the falsity of the CCJK inequality conjecture, via the odd graph KG(7,3)",
+  "abstract": "A Lean 4 proof that h_3(4) >= 71, where h_t(d) is the least m such that every graph with at least m edges and maximum degree at most d has two edges at distance at least t. The proof verifies that the odd graph KG(7,3) has 35 vertices, 70 edges and maximum degree 4, and that any two of its edges are at distance less than 3. It also proves that the set defining h_3(4) is nonempty, so its infimum is a genuine lower bound. A corollary disproves, at d = 4, the inequality h_3(d) + d^2 <= d^3 + d + 2 conjectured by Cambie, Cames van Batenburg, de Joannis de Verclos and Kang (CCJK22): at d = 4 the inequality would force h_3(4) <= 54.",
+  "authors": [
+    "Kevin Buehler (GitHub: Kbuehler17), with AI assistance"
+  ],
+  "repository": "https://github.com/Kbuehler17/erdos934-kmp-lean",
+  "commit": "28fa26968b32a605f2e889fe8f365e07d8f74b3c",
+  "project_path": null,
+  "declarations": [
+    "Erdos934.kmp_h_three_four",
+    "Erdos934.ccjk_conjecture_false"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T23:16:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "28fa26968b32a605f2e889fe8f365e07d8f74b3c",
+        "fork_repository": "PalomarArchive/kbuehler17--erdos934-kmp-lean--fc7d661a144f",
+        "source_repository": "Kbuehler17/erdos934-kmp-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f3e9cd8e7454ca78bd64ad6a88de7dbe9192fb9af4484089de2b1278778b76f6"
+}

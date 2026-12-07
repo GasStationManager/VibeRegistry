@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000048",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000048",
+  "version": 1,
+  "title": "W(3,33) > 1083: a Lean certificate for a van der Waerden lower bound",
+  "abstract": "A Lean 4 proof that the van der Waerden number W(3,33) exceeds 1083: an explicit red/blue colouring of 1..1083 contains no red 3-term arithmetic progression and no blue 33-term arithmetic progression. The colouring is verified by kernel evaluation (decide +kernel); the existence and certificate bridge use the Hales-Jewett theorem from Mathlib. The bound improves on the published w(2;3,33) > 1070 (TaSSAT, TACAS 2024) and on the a(33) >= 1072 listed in OEIS A171081.",
+  "authors": [
+    "Kevin Buehler (GitHub: Kbuehler17), with AI assistance"
+  ],
+  "repository": "https://github.com/Kbuehler17/vdw-3-33-lean",
+  "commit": "7bc7b765643c24a3f79a40442cbe0a194c68ba68",
+  "project_path": null,
+  "declarations": [
+    "Green14.W_3_33_gt_1083"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D10",
+      "11B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T13:56:30Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7bc7b765643c24a3f79a40442cbe0a194c68ba68",
+        "fork_repository": "PalomarArchive/kbuehler17--vdw-3-33-lean--82217b693460",
+        "source_repository": "Kbuehler17/vdw-3-33-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:aa8185ca77f21d99148b22dee0ad2696e6034233618cc3850b7cd94aad5b2c10"
+}

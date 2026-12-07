@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000005",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000005",
+  "version": 1,
+  "title": "Maz'ya's refined Cauchy problem at a boundary point",
+  "abstract": "Uniqueness for second order elliptic equations near a boundary point when the Dirichlet data vanish to infinite order and only the Neumann (conormal) data are small. Theorem I(a): for div(a grad u) + b . grad u + c u = 0 with smooth symmetric uniformly elliptic a and continuous b, c, in a smooth domain of any dimension, a bound |a grad u . n| <= h(|x|) with h(r) <= exp(-M/r) for small r and every M (r log(1/h(r)) -> infinity) forces u = 0 near the point. Theorem I(b): for harmonic u in a smooth domain of any dimension, the same holds whenever the integral of log h near 0 diverges, for regular h. For h in this regularity class, which has not been compared with the unspecified regularity conditions of Maz'ya and Havin, part (b) is, in local form, the sufficiency half of the first question of Problem 5.3 in Maz'ya's list of unsolved problems (2018): smooth domains in place of the half-space, for the Laplacian. Part (a) does not settle the second question: it needs r log(1/h(r)) -> infinity and bounds the conormal derivative.",
+  "authors": [
+    "Yongxi (Aaron) Lin"
+  ],
+  "repository": "https://github.com/CoolRmal/mazya-refined-cauchy",
+  "commit": "b40f1e88f33fcca0146248d7cd04623ce1abe9aa",
+  "project_path": null,
+  "declarations": [
+    "MazyaRefinedCauchy.refined_cauchy_superexp",
+    "MazyaRefinedCauchy.refined_cauchy_laplace"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AP"
+    ],
+    "msc2020": [
+      "35B60",
+      "35J15",
+      "35R25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T02:20:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b40f1e88f33fcca0146248d7cd04623ce1abe9aa",
+        "fork_repository": "PalomarArchive/CoolRmal--mazya-refined-cauchy--5c2d89456834",
+        "source_repository": "CoolRmal/mazya-refined-cauchy"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4a2e7f0daa0beabb7ff120a51bb777a960791677a1018264e677a7a8e4651c52"
+}

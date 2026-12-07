@@ -1,0 +1,68 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-27-000005",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-27-000005",
+  "version": 2,
+  "title": "On sequential ideal measurements in the exceptional Jordan algebra",
+  "abstract": "The Albert algebra is the 27-dimensional real Jordan algebra of Hermitian three-by-three octonionic matrices. Its atoms are primitive idempotents, the Jordan counterparts of rank-one projections. Each atom defines an ideal yes–no test. A word records the ordered test choices and answers. A sequential projective representation uses fixed orthogonal projections and applies the Lüders update on each branch. A finite family of atoms admits such a representation for all words from some state exactly when it generates a proper unital Jordan subalgebra. In that case one family of complex projections serves every initial Albert state.\nA polynomial in thirteen traces of four atoms is nonnegative and is positive exactly when they generate the Albert algebra. With positive pairwise overlaps, the tetrahedron statistic times the product of the six overlaps equals that polynomial. For bounded idempotents on a real Hilbert space the statistic vanishes under the ordered pair, triangle and quadruple corner relations for four distinct indices, with symmetric overlap and triangle data, positive off-diagonal overlaps and a nonzero base. Every real-linear Jordan homomorphism from the Albert algebra into a real associative algebra is zero, including when the target has no unit.\nFor a generating quadruple from the maximally mixed state, a twelve-dimensional complex projective model matches every word through length six. On words through length seven beginning with yes on test 0 of the ordered quadruple, the largest absolute probability discrepancy is bounded below by a positive constant that depends only on the quadruple. This holds for every real, complex or quaternionic Hilbert-space projective model. From any initial Albert state, exclusion through length seven holds when all starting tests with first outcome yes are allowed. The README states all fifteen comparisons and links to their Lean sources.",
+  "authors": [
+    "Robert R. MacGregor"
+  ],
+  "repository": "https://github.com/macgregor-sudo/albert-sequential-measurements",
+  "commit": "4bdf2176b66678627869e7e2af8654bfb4d18685",
+  "project_path": null,
+  "declarations": [
+    "AlbertChallenge.no_representation_of_generates",
+    "AlbertChallenge.seven_steps_exclude",
+    "AlbertChallenge.six_step_model",
+    "AlbertChallenge.least_separating_length",
+    "AlbertChallenge.fourPoint_criterion",
+    "AlbertChallenge.quadrupleS_spec",
+    "AlbertChallenge.three_atoms",
+    "AlbertChallenge.zero_invariant_model",
+    "AlbertChallenge.albert_criterion",
+    "AlbertChallenge.isAtom_iff_primitive",
+    "AlbertChallenge.tetrahedron_identity",
+    "AlbertChallenge.tetrahedron_trace_identity",
+    "AlbertChallenge.albert_jordan_hom_eq_zero",
+    "AlbertChallenge.positive_seven_step_margin",
+    "AlbertChallenge.seven_steps_every_state"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "quant-ph"
+    ],
+    "msc2020": [
+      "17C40",
+      "81P15",
+      "81P16",
+      "17C90",
+      "46L70",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T06:41:26Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4bdf2176b66678627869e7e2af8654bfb4d18685",
+        "fork_repository": "PalomarArchive/macgregor-sudo--albert-sequential-measurements--f3879fcf9120",
+        "source_repository": "macgregor-sudo/albert-sequential-measurements"
+      }
+    ]
+  },
+  "statement_hash": "sha256:571f94d43d9656b53bd4181eaa0a01db4d107180b7c0613c09b83ec98fd2bd72"
+}

@@ -1,0 +1,76 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000046",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000046",
+  "version": 1,
+  "title": "Local Recognition and Solvable Classification for Rukolaine's (1986) Cyclic Induction Problem",
+  "abstract": "Lean 4.35.0 formalization of \"Solution of Rukolaine's (1986) Cyclic Induction Problem\" (Kourovka Notebook Problem 10.50, Focused v1.05). The standalone Mathlib-only Palomar challenge (lean/RegistryChallenge.lean) compares 25 completely unconditional, CFSG-free declarations proved from Lean's three standard axioms (propext, Classical.choice, Quot.sound) alone with zero custom Lean axioms, zero external literature hypotheses, and zero sorry anywhere in lean/Rukolaine/ or lean/RegistrySolution.lean: Theorem 1.1 (local-to-global recognition of Rukolaine's property R via the local centralizer condition F, the double-coset Gram matrix rank criterion rk_{F_p}(M_p(G)) = k_p(G), and the Sylow-fusion lattice criterion K_p(G) mod p <= F_p*1_P + I_p(P)), Theorem 1.2 (complete classification of all finite solvable Rukolaine groups, where property R is equivalent to the conjunction of global Condition F and Table 2 Sylow-normalizer membership at every prime dividing |G|, and equivalently to the five-base recursive semidirect product construction from {1, S_4, GL_2(3), 2^-.S_4, AGL_2(3)} admitting only actions that pass the specified Table 2, fixed-subgroup, and stabilizer tests), Theorem 3.6 (GL_2(p)-conjugacy classification of solvable subgroups H <= GL_2(p) of order prime to p whose odd Heisenberg semidirect product Heis_3(p) \\rtimes H has property R), Propositions 3.1 and 3.3-3.5, Lemmas 2.1-2.7, 3.2, 4.1(2) (thinness from Condition F), and 5.1(3), and Section 1 foundational claims. The same repository also contains the full 43-declaration library (Rukolaine.Paper.Statements and comparator/), which additionally proves 4 further unconditional declarations (Proposition 4.4 for PSL_2(q) <= G <= PGammaL_2(q), Remark 1.4 S_n/A_n thresholds and six classical isomorphisms, and PGL_2(27) vs PSL_2(27)) and 14 conditional nonsolvable classification declarations (including Theorem 1.3 and Theorem 5.8) given six explicit named Prop inputs in Rukolaine/Defs/ExternalHypotheses.lean (grounded in Feit-Thompson, Aschbacher, Hering, Dickson, Bloom, and ATLAS/cohomology/character-table results, with four incorporating documented paper-derived module, scalar-twist, or extension reductions); those remaining 18 declarations are excluded from RegistryChallenge.lean so the Palomar challenge remains a 100%-unconditional Mathlib-only file within the 1,000-line limit.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_rukolaine-1986-cyclic-induction",
+  "commit": "07e164d27c6bc7fe505c33fd2eee525111857f5e",
+  "project_path": "lean",
+  "declarations": [
+    "RukolaineRegistry.cyclicIndSubgroup_ideal",
+    "RukolaineRegistry.example_S3_hasPropertyR",
+    "RukolaineRegistry.example_C2sq_hasPropertyR",
+    "RukolaineRegistry.hasConditionF_tfae",
+    "RukolaineRegistry.thm_1_1_step1",
+    "RukolaineRegistry.thm_1_1_local",
+    "RukolaineRegistry.thm_1_2_solvable",
+    "RukolaineRegistry.lem_2_1_basics",
+    "RukolaineRegistry.lem_2_2_brauer",
+    "RukolaineRegistry.lem_2_3_centralizer",
+    "RukolaineRegistry.lem_2_4_inertia",
+    "RukolaineRegistry.lem_2_4_normal_pgroup_cor",
+    "RukolaineRegistry.lem_2_5_poly_nonvanishing",
+    "RukolaineRegistry.lem_2_5_small_support",
+    "RukolaineRegistry.lem_2_6_abelian",
+    "RukolaineRegistry.lem_2_7_nilp_heis",
+    "RukolaineRegistry.prop_3_1_normal_sylow",
+    "RukolaineRegistry.lem_3_2_prime_field",
+    "RukolaineRegistry.lem_3_2_coprime_reduction",
+    "RukolaineRegistry.prop_3_3_p_ge_5",
+    "RukolaineRegistry.prop_3_4_p_eq_3",
+    "RukolaineRegistry.prop_3_5_p_eq_2",
+    "RukolaineRegistry.thm_3_6_heisenberg",
+    "RukolaineRegistry.lem_4_1_thin_part2",
+    "RukolaineRegistry.lem_5_1_rad_basics_3"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.GR",
+      "math.RT"
+    ],
+    "msc2020": [
+      "20C15",
+      "20D10",
+      "20D05",
+      "20D20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T13:39:31Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "07e164d27c6bc7fe505c33fd2eee525111857f5e",
+        "fork_repository": "PalomarArchive/david44hello--paper_rukolaine-1986-cyclic-induction--e56dac2f3b41",
+        "source_repository": "david44hello/paper_rukolaine-1986-cyclic-induction"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5bbfc10f4f8a839217ddeef31197e73882cff1ed18865b454cecc361943ede40"
+}

@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000044",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000044",
+  "version": 1,
+  "title": "Algebraic Independence of Carlitz Factorial Series and the Carlitz Period",
+  "abstract": "For every finite field F_q, including q = 2, the Carlitz exponential value e_C(1) and the Carlitz period π̃ are algebraically independent over k = F_q(θ).\n\nThe values e_C(1) and H = ∏_{h≥1} (1 − θ^{1−q^h}) lie in the completion F_q((1/θ)) and are algebraically independent there. The period π̃ = θρ/H, where ρ^{q−1} = −θ, lies outside F_q((1/θ)) when q > 2, so the period result is stated in any field containing ρ.\n\nDenis proved the case q ≥ 3 in 1995 and noted in 1997 that his method does not cover q = 2. We know of no later proof of that case; the README lists the literature we checked.",
+  "authors": [
+    "Aleksandar Todorov"
+  ],
+  "repository": "https://github.com/atodorov284/carlitz-independence",
+  "commit": "41a90405789de7a3be91865bb0d8195db1c2a5be",
+  "project_path": null,
+  "declarations": [
+    "Carlitz.algebraicIndependent_expOne_H",
+    "Carlitz.algebraicIndependent_expOne_fundamentalPeriod",
+    "Carlitz.polynomialMap_injective",
+    "Carlitz.E_cauchy",
+    "Carlitz.Hpartial_cauchy"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J85",
+      "11J93",
+      "11G09",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T10:29:59Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "41a90405789de7a3be91865bb0d8195db1c2a5be",
+        "fork_repository": "PalomarArchive/atodorov284--carlitz-independence--eff0819256a9",
+        "source_repository": "atodorov284/carlitz-independence"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d2aedf9060054ab7a44844bd1d68aa2c5abc0d596d5cff2f4d1c7477152309e8"
+}

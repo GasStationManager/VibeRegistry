@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000057",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000057",
+  "version": 1,
+  "title": "Flatness of dual monoid inclusions for rational polyhedral cones",
+  "abstract": "Let two nested salient rational polyhedral cones in a finite-dimensional real vector space be rational relative to the lattice given by a common basis. Flatness of the induced monoid-algebra inclusion over some nonzero commutative ring implies flatness of the inclusion of the corresponding dual lattice monoids.",
+  "authors": [
+    "Tomás Correia"
+  ],
+  "repository": "https://github.com/Toolbloxindex/solved-problems",
+  "commit": "5d466deccea056a14ea0fda621ffdaae42eb9a8c",
+  "project_path": null,
+  "declarations": [
+    "OMA.solution"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AC"
+    ],
+    "msc2020": [
+      "13C11"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T17:14:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5d466deccea056a14ea0fda621ffdaae42eb9a8c",
+        "fork_repository": "PalomarArchive/Toolbloxindex--solved-problems--d112160c437a",
+        "source_repository": "Toolbloxindex/solved-problems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e060477e60a86350c99c098a22fc696f021beed1e5c2a2043c5db35d3263d6a2"
+}

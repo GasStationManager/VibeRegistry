@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000051",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000051",
+  "version": 1,
+  "title": "Hofstadter's set (Erdős problem 424) has natural density 2/3",
+  "abstract": "Let A be the smallest set of natural numbers that contains 2 and 3 and contains ab - 1 for all distinct a, b in A (Erdős problem 424, attributed to Hofstadter; OEIS A005244). Korsky (2026) proved that A has positive lower density. This formalization proves that A has a natural density and that the density equals 2/3: the proportion of elements of A below n tends to 2/3. Since no element of A is congruent to 1 modulo 3, this means that almost every natural number that is not congruent to 1 modulo 3 belongs to A.",
+  "authors": [
+    "Dominik Opwis"
+  ],
+  "repository": "https://github.com/Dominik-O22/erdos424-density",
+  "commit": "880d923260c4553da6747f3893b42eddc36323b5",
+  "project_path": null,
+  "declarations": [
+    "Hofstadter.density_eq_two_thirds"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B05",
+      "11B83",
+      "11N36"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T12:28:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "880d923260c4553da6747f3893b42eddc36323b5",
+        "fork_repository": "PalomarArchive/Dominik-O22--erdos424-density--234c44671c69",
+        "source_repository": "Dominik-O22/erdos424-density"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8096c568ec87e68ce9aa7c7e630e7f6b584fb35719383fbfd8a70f6e765a8d7e"
+}

@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000029",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000029",
+  "version": 1,
+  "title": "Exact Closed-Form Upper Bound for Finite Sidon Sets (Ben Green's Open Problem #31)",
+  "abstract": "Lean 4 mechanically verifies an elementary closed-form upper bound (using no computer-assisted finite certificates) establishing that for every integer N >= 10^7, the largest Sidon subset of {1, ..., N} satisfies F(N) <= N^(1/2) + (2*sqrt(2)/3) N^(1/4) + 4/9 (sidon_upper_bound), together with its eventual (Green31.green_31.variants.upper_eventually, Green31.green_31_upper_eventually_exists) and infinitely-often (Green31.green_31.upper) consequences beating the Hou-Zhao (arXiv:2607.01169) threshold 0.94349. To our knowledge, the exact finite bound sidon_upper_bound attaining 2*sqrt(2)/3 = 0.94280904... directly for all N >= 10^7 with explicit +4/9 is presented here for the first time, while the qualitative bounds c < 0.94349 independently prove results also reported in two earlier unrefereed forum notes. Separately, an informal remark in the README (not mechanized in Lean) argues that 2*sqrt(2)/3 is the continuous infimum of the vector-valued smoothing framework over L^2([0, 1]) kernel families {f_j} normalized by sum_j (int_0^1 f_j)^2 = 1 with admissible boundary weights satisfying Phi(s) >= 1 for all s >= 0.",
+  "authors": [
+    "Nakamoto Umaru"
+  ],
+  "repository": "https://github.com/hhmm-umr/finite-sidon-upper-bound",
+  "commit": "d0fed5eb17a0426516170aabfd993b93ab1614cd",
+  "project_path": null,
+  "declarations": [
+    "sidon_upper_bound",
+    "Green31.green_31.variants.upper_eventually",
+    "Green31.green_31_upper_eventually_exists",
+    "Green31.green_31.upper"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B83",
+      "11B34",
+      "05D99"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T06:54:59Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d0fed5eb17a0426516170aabfd993b93ab1614cd",
+        "fork_repository": "PalomarArchive/hhmm-umr--finite-sidon-upper-bound--4015e1f71ed5",
+        "source_repository": "hhmm-umr/finite-sidon-upper-bound"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e77c9f286bfd60a5bfb8f3ebdb1b6d91210fb43fc9bb000601bcee7efe285e89"
+}

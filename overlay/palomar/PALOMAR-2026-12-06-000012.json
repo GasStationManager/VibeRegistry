@@ -1,0 +1,93 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000012",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000012",
+  "version": 1,
+  "title": "Quantitative Sendov Critical-Gap Bounds: Complex Quartic Lower Bound 31/100, Certified Refutation of the 3/10 Conjecture, and All-Degree Structural Barriers",
+  "abstract": "For n>=2, let c_n be the largest c such that every complex polynomial of degree n with all zeros in the closed unit disk and a zero a in [0,1] has a critical point within 1-c a(1-a) of a. We prove c_3=1/3 and c_4>=31/100, so with Miller's boundary expansion c_4 in [31/100,1/3]; the lower bound combines exact Cohn's second inequality with 384 Bernstein certificates. Two-channel certificates also prove c_n>=1/n for 5<=n<=20 independently of Borcea's variance inequality. Exact polynomials with Gaussian-rational critical points give c_30<=7600/26477<3/10, refuting the universal constant 3/10 conjectured in Miller's 2004 preprint. For n>=3, the two-channel boundary threshold is below 3/(2n) and Borcea's variance bound gives at most 1/n; for n>=4 and c<1/3, Cohn's inequality excludes the single-cluster configuration near a=1; for n>=6, a critical point lies within 1-1/2 a(1-a) of a whenever a<=k/(2n) with integer k>=1 and 3^k<=n/2. Lean 4 checks 13 of 13 main, 8 of 8 abstract, and 16 of 16 supporting (46 compared). No human mathematician has yet refereed the proof. See companion page: https://mathdiscoveries.org/results/sendov-critical-gap",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/sendov-critical-gap",
+  "commit": "084773f9c21c23d94069d18cc38412789aa1c799",
+  "project_path": null,
+  "declarations": [
+    "SendovGap.gauss_lucas_unit_disk",
+    "SendovGap.satisfiesSendovGap_zero",
+    "SendovGap.satisfiesSendovGap_one",
+    "SendovGap.cubic_sendov_gap_one_third",
+    "SendovGap.cubic_sendov_gap_le_one_third",
+    "SendovGap.cubic_sendov_gap_exact",
+    "SendovGap.quartic_sendov_gap_one_sixth",
+    "SendovGap.quartic_sendov_gap_31_100",
+    "SendovGap.miller_upper_n4",
+    "SendovGap.miller_upper_n5",
+    "SendovGap.miller_upper_n6",
+    "SendovGap.miller_upper_n8",
+    "SendovGap.miller_upper_n11",
+    "SendovGap.miller_upper_n12",
+    "SendovGap.miller_upper_n15",
+    "SendovGap.miller_upper_n20",
+    "SendovGap.miller_upper_n25",
+    "SendovGap.miller_upper_n30",
+    "SendovGap.miller_nonconj_qi_n12",
+    "SendovGap.refute_universal_one_third",
+    "SendovGap.refute_miller_2004_three_tenths",
+    "SendovGap.quartic_two_sided_sandwich",
+    "SendovGap.unconditional_separation_c30_lt_3_10_lt_31_100_le_c4",
+    "SendovGap.center_window_inv_n",
+    "SendovGap.center_window_log",
+    "SendovGap.center_window_nat_log",
+    "SendovGap.twoChannelBdryThreshold_lt_three_over_two_n",
+    "SendovGap.polar_strictly_implies_gt_xtGL",
+    "SendovGap.sc2SingleClusterMargin_tendsto_slope",
+    "SendovGap.sc2_single_cluster_eliminates_below_one_third",
+    "SendovGap.borcea_two_variance_cannot_exceed_inv_n",
+    "SendovGap.polar_channel_P_R",
+    "SendovGap.origin_channel_exact",
+    "SendovGap.origin_channel_tangent_elim",
+    "SendovGap.cohn_SC2_general",
+    "SendovGap.quartic_golden_identity",
+    "SendovGap.quartic_polar_secant_majorant",
+    "SendovGap.quartic_two_channel_defeat_witness",
+    "SendovGap.schurCohn_step_open_disk",
+    "SendovGap.xiOrig_lt_xiPol_iff",
+    "SendovGap.borcea_two_variance_implies_inv_n",
+    "SendovGap.isValidSendovGapConst_iff_le_sendovGapConst",
+    "SendovGap.quartic_scalar_polar_sharp_one_sixth",
+    "SendovGap.two_channel_boundary_feasible",
+    "SendovGap.quarter_window_third_inv_n",
+    "SendovGap.companion_two_channel_bounds_4_to_20"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CV"
+    ],
+    "msc2020": [
+      "30C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T04:24:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "084773f9c21c23d94069d18cc38412789aa1c799",
+        "fork_repository": "PalomarArchive/mathdiscoveries--sendov-critical-gap--d2efa9600488",
+        "source_repository": "mathdiscoveries/sendov-critical-gap"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ce74f2fea1d4a60bda123811a92a5d5a478802a956f6181e0c2faf50917052b6"
+}

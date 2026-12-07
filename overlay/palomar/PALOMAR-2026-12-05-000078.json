@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000078",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000078",
+  "version": 1,
+  "title": "Phase cones for Gamma-weighted atoms of additive Dirichlet series",
+  "abstract": "Assuming Stirling on strips, the cone results give a minimum-height threshold fixed before the shift and the indexed family. For each shift in the prescribed window and each family satisfying the corresponding hypotheses, the weighted Gamma-product sum converges absolutely and is nonzero. The comparison includes polynomial bins, squared-logarithm bins and nonnegative integer weights. It also covers one direction of discwise invariance from §2.4. If H has no meromorphic extension from Re s > 1 at any point of a set L with codiscrete agreement, D is globally meromorphic, and F agrees codiscretely with D + H on Re s > 1, then F has the same nonextension property at every point of L.\nThe Lean code, scripts and build files are Apache-2.0 under LICENSE. The papers and repository documentation are CC BY 4.0 under LICENSE-docs.",
+  "authors": [
+    "Louis P. Slothouber"
+  ],
+  "repository": "https://github.com/lpkralv/phase-cone",
+  "commit": "0e79e754227ecb6a6d73fa4359eb75d64b3a3671",
+  "project_path": null,
+  "declarations": [
+    "PhaseConePalomar.PhaseCone.sum_bKer_ne_zero_hinf_of_sector",
+    "PhaseConePalomar.PhaseCone.sum_bKer_ne_zero_sector",
+    "PhaseConePalomar.PhaseCone.sum_bKer_ne_zero_sector_of_poly",
+    "PhaseConePalomar.PhaseCone.sum_bKer_ne_zero_sector_poly",
+    "PhaseConePalomar.Phi2Proof.isNaturalBoundary_of_eventuallyEq_add",
+    "PhaseConePalomar.Phi2HInf.sum_bKer_ne_zero_hinf"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11M06",
+      "11P32",
+      "30B40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T18:56:22Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0e79e754227ecb6a6d73fa4359eb75d64b3a3671",
+        "fork_repository": "PalomarArchive/lpkralv--phase-cone--e33696a8386a",
+        "source_repository": "lpkralv/phase-cone"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3ba11923cda54f5ac493e74ee5ec557e0900243780d6010d6d06e793948ae8a9"
+}

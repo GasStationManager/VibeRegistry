@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000054",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000054",
+  "version": 1,
+  "title": "Classification of Well-Covered Cartesian Squares (Ma-Vu-Zhang Question 1.2)",
+  "abstract": "Standalone Lean 4.35.0 formalization classifying all finite simple graphs whose Cartesian square G boxProd G is well-covered and answering Question 1.2 of Haobo Ma, Thanh Vu, and Wenlin Zhang (\"Well-Covered Powers: Cartesian Products and Cayley Graphs\", arXiv:2611.03956) in the affirmative. Directly over Mathlib's SimpleGraph, SimpleGraph.boxProd, SimpleGraph.dist, SimpleGraph.Reachable, SimpleGraph.IsIndepSet, and Maximal, we prove: (1) G boxProd G is well-covered if and only if every connected component of G is complete (isWellCovered_square_iff, Theorem 1); (2) for connected G, G boxProd G is well-covered if and only if G = top (isWellCovered_square_iff_eq_top, Corollary 2); and (3) for connected G, every distance power of G boxProd G is well-covered if and only if G = top (eq_top_of_hasWellCoveredPowers_square and hasWellCoveredPowers_square_iff_eq_top, Question 1.2 and Corollary 3). For the sufficiency (\"if\") directions, prior results establish that K_m boxProd K_n is well-covered (Topp and Volkmann 1992, adapted block by block here to disjoint unions of complete graphs for Theorem 1 and specialized to K_n boxProd K_n for Corollary 2) and that every rook graph K_m boxProd K_n has the well-covered powers property (Ma, Vu, and Zhang 2026 Proposition 5.2, which includes the complete-graph square case of Corollary 3). For the necessity (\"only if\") direction, documented prior special cases in the published and arXiv literature include connected triangle-free graphs (Hartnell, Rall, and Wash 2018 Corollary 3.6), connected chordal graphs, and connected Cayley graphs of finite abelian groups (Ma, Vu, and Zhang 2026 Theorems 3.2 and 3.7); this list is not claimed to be exhaustive. The self-contained inductive proof formalized here establishes the unrestricted necessity direction for all finite simple graphs without chordality, triangle-free, or group-symmetry hypotheses, adapting maximal independent set removal (Ma, Vu, and Zhang 2026 Lemma 3.1) and combining it with local swap certificates (pendant, twin, and adjacent degree-2 configurations). A 12-venue prior-art search on 2026-12-06 (arXiv, OpenAlex, Zenodo, Hexagon, Palomar Registry, LeftToSolve, isitsolved, GitHub issues, GitHub repositories, GitHub code, google-deepmind/formal-conjectures, and watched open-problem indexes) found no prior Lean formalization and no arXiv or journal paper proving the unrestricted converse, while locating two independent November 2026 public records addressing the unrestricted converse: a Zenodo verification-code deposit by Moreno-Mejía and Jiménez-Hernández (2026-11-15, doi:10.5281/zenodo.24246248) referencing an accompanying note not found in arXiv, OpenAlex, or Zenodo, and an informal GitHub proof note with Python witness scripts (FlareZ123/sniper, 2026-11-30). Neither record was consulted in developing this formalization. Priority for the unrestricted converse is unknown, both because these independent November 2026 public records predate this repository and because venues outside the searched indexes were not exhaustively audited. All proofs in WellCoveredCartesianSquares/ and Solution.lean type-check in Lean 4.35.0 with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound). Ma-Vu-Zhang Question 1.1 (for distinct factors G boxProd H) remains open.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/well-covered-cartesian-squares",
+  "commit": "d417344e0c00ffe4d347a78ee9d4da88989efe10",
+  "project_path": null,
+  "declarations": [
+    "WellCoveredCartesianSquares.isWellCovered_square_iff",
+    "WellCoveredCartesianSquares.isWellCovered_square_iff_eq_top",
+    "WellCoveredCartesianSquares.eq_top_of_hasWellCoveredPowers_square",
+    "WellCoveredCartesianSquares.hasWellCoveredPowers_square_iff_eq_top"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C76",
+      "05C75",
+      "05C12"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T15:50:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d417344e0c00ffe4d347a78ee9d4da88989efe10",
+        "fork_repository": "PalomarArchive/truth-mines--well-covered-cartesian-squares--0d71305b4d2d",
+        "source_repository": "truth-mines/well-covered-cartesian-squares"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a78b8ff7c00fb3992a43a3d70ad9ebcafff986dbfe83567e3f30bb76ea6ac9f9"
+}

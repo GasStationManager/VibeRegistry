@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000079",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000079",
+  "version": 1,
+  "title": "Open Quantum Problem 37: stronger submultiplicativity for the diamond norm (Cha and Lee's 1/sqrt 2 bound)",
+  "abstract": "A machine-checked proof of the theorem of H. Cha and J. Lee (arXiv:2602.17748) that answers Open Quantum Problem 37. For the transposition map Theta on d x d complex matrices and every complex-linear map Psi that preserves Hermiticity and annihilates traces, ||Theta o Psi||_diamond <= (1/sqrt 2) ||Theta||_diamond ||Psi||_diamond; in particular this holds for Psi = id - T with T any quantum channel, in every dimension, so the absolute constant alpha = 1/sqrt 2 < 1 that the problem asks for exists. Also proved: stabilization of the diamond norm (an ancilla of any dimension gives at most the diamond norm). The definitions and statements are those of Google DeepMind's Formal Conjectures file for the problem (pull request #8562 by yooeonwoo), where the diamond norm is a supremum over all matrices of trace norm at most 1 with an ancilla of dimension d. Cha and Lee's argument, for a state rho, is ||(Theta (x) id)(Y)||_1 <= d ||Y||_2 <= (d/sqrt 2) ||Y||_1 with Y = (Psi (x) id)(rho) traceless and Hermitian. Most of the proof is the reduction from all matrices to pure states: the trace norm through contractions (a singular value decomposition from the spectral theorem, the triangle inequality, rank-one reduction), a Schmidt decomposition, and a Hermitian dilation. The theorem is Cha and Lee's and no priority is claimed.",
+  "authors": [
+    "Zayn Blore"
+  ],
+  "repository": "https://github.com/zblore/oqp37-lean",
+  "commit": "4e39b1d778c7988dc4bbd14b90c2d6446c5a77bc",
+  "project_path": null,
+  "declarations": [
+    "OpenQuantumProblem37.diamondNorm_stabilization",
+    "OpenQuantumProblem37.stronger_submultiplicativity_diamond_norm.variants.inv_sqrt_two",
+    "OpenQuantumProblem37.stronger_submultiplicativity_diamond_norm.variants.hermitian_preserving",
+    "OpenQuantumProblem37.stronger_submultiplicativity_diamond_norm"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.OA"
+    ],
+    "msc2020": [
+      "81P47",
+      "47A30",
+      "46L07"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T19:07:58Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4e39b1d778c7988dc4bbd14b90c2d6446c5a77bc",
+        "fork_repository": "PalomarArchive/zblore--oqp37-lean--b931c39509de",
+        "source_repository": "zblore/oqp37-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6c86609b766cfdcbdb6e4cc3daa764ac543ec5613ad35011048f450a47051846"
+}

@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000047",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000047",
+  "version": 1,
+  "title": "A Certified Upper Bound of 31/50 = 0.62000 for Erdős Problem #513 (Maximum Term of a Power Series)",
+  "abstract": "A complete, self-contained proof and Lean 4 formalization establishing the new record upper bound B = Erdos513.maxTermConstant <= 31/50 = 0.62000 for Erdős Problem #513 (Terence Tao's Optimization Constant 51a): for every transcendental entire function f(z) = sum_{n >= 0} a_n z^n, liminf_{r -> infty} mu(r, f) / M(r, f) <= 31/50 = 0.62000. This improves upon Clunie (in Gray-Shah 1963, 2/pi = 0.63662...) by 0.01662 and upon Tejasvi Singh Tomar (Nov 2026, hexagon:2611.00470, 0.63005) by 0.01005, and formally verifies Erdos513.erdos_513.variants.upper_bound from FormalConjectures/ErdosProblems/513.lean. Using jump radii exclusively (no midpoint calculus and no convex hulls), the proof combines exact phase-coupled step-transition identities between consecutive jump radii, a quartic polynomial Q_4 bounding all infinitely many non-equal coprime step pairs with p > 4 or p + q > 8 and 10 of the 15 small pairs, a 187-cell piecewise AM-GM certificate for the remaining 5 special pairs (1/2, 1/3, 1/4, 2/1, 2/3), a single 4-term polynomial T_sym eliminating isolated minimal steps, and an 11-round exact chain elimination over a 228-box quadtree disc cover using 18 rational trigonometric test polynomials. Every check is verified purely inside Lean 4's kernel (decide, zero native_decide, zero sorry, zero option overrides, and strictly the three standard axioms).",
+  "authors": [
+    "Nakamoto Umaru"
+  ],
+  "repository": "https://github.com/hhmm-umr/erdos-513-upper-bound",
+  "commit": "8ec7a39cfc7c2e8d2c77e2533578e4da888f1bd2",
+  "project_path": null,
+  "declarations": [
+    "Erdos513.liminf_ratio_le",
+    "Erdos513.maxTermConstant_le",
+    "Erdos513.erdos_513.variants.upper_bound",
+    "Erdos513.maxTermConstant_lt_tomar"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CV"
+    ],
+    "msc2020": [
+      "30D15",
+      "30D20",
+      "42A05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T11:20:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8ec7a39cfc7c2e8d2c77e2533578e4da888f1bd2",
+        "fork_repository": "PalomarArchive/hhmm-umr--erdos-513-upper-bound--4ff30c21b4e6",
+        "source_repository": "hhmm-umr/erdos-513-upper-bound"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9542d97fd9fb26654114935e17e9eadf45b6dc77c993abcb5493732b9331b09a"
+}

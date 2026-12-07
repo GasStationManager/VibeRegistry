@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000069",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000069",
+  "version": 1,
+  "title": "Fractional triangle decompositions of tournaments",
+  "abstract": "Every tournament on n >= 3 vertices has a fractional triangle decomposition with transitive weight at least n(n-3)/6, or equivalently cyclic weight at most n/3. The proof removes a minimum-weight triple in the dual linear program. In Lean the needed direction of LP duality is proved by Hahn-Banach separation. Yuster's Theorem 1 transfers the fractional limit to integral decompositions, proving his Conjecture 1 (not formalized here). The proof was found and formalized with AI assistance.",
+  "authors": [
+    "wispiANt"
+  ],
+  "repository": "https://github.com/wispiANt/lean-proofs",
+  "commit": "13f574b5fb5596be2c737a86cb62256866e44a86",
+  "project_path": "fractional-triangle-decomposition",
+  "declarations": [
+    "FracDec.fractional_decomposition"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C20",
+      "05C70",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T20:08:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "13f574b5fb5596be2c737a86cb62256866e44a86",
+        "fork_repository": "PalomarArchive/wispiANt--lean-proofs--76327c5eaa20",
+        "source_repository": "wispiANt/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d916d4a12671cf7ff8df3498636fedc3413d471e19f32e65f450e1300e2fccee"
+}

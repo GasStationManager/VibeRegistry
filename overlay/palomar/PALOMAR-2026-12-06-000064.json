@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000064",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000064",
+  "version": 1,
+  "title": "Directional rank and phase-sensitive joint voids",
+  "abstract": "Physical directional-rank bounds and phase-uniform three-pocket void probabilities for the spherical Fermi gas.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c182-lean",
+  "commit": "3cde6176af05edb10a068bdacbc27bcc9955c6a5",
+  "project_path": null,
+  "declarations": [
+    "C182DirectionalRankRegistry.dependent_measured_matching_rate",
+    "C182DirectionalRankRegistry.visible_independent_measured_ceiling",
+    "C182DirectionalRankRegistry.actual_proper_phase_masks_at_positive_radius",
+    "C182DirectionalRankRegistry.actual_round_phase_uniform_crossover",
+    "C182DirectionalRankRegistry.actual_round_signed_endpoint_contrast",
+    "C182DirectionalRankRegistry.actual_round_no_transversal_phase_ceiling"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020": [
+      "60G55",
+      "47A10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T19:21:05Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3cde6176af05edb10a068bdacbc27bcc9955c6a5",
+        "fork_repository": "PalomarArchive/VanGogh7777--c182-lean--ab4c57b46b6f",
+        "source_repository": "VanGogh7777/c182-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:18cd2a67e5228a822a47330f65d050ffee20d7428ed91ddb2d2c12204567d557"
+}

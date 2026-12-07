@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000021",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000021",
+  "version": 1,
+  "title": "Unconditional Disproofs of Moretó's (2021) Character-Table Zero Conjecture Part II, Central-Index Bound, Skew-Power-Series Frontier, and Coprime Normal-Closure Stabilizer Theorem",
+  "abstract": "A complete Lean 4.35.0 formalization of the unconditional main theorems of \"Moretó's (2021) conjecture on character-table zeros: Part I proven, Part II disproven\" (Dave Goel). The standalone Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, statement-side Comparator scaffolding containing 7 deliberate sorry placeholders) compares all seven flagship unconditional theorems proved in lean/MoretoZeros/ and lean/RegistrySolution.lean from Lean's three standard axioms (propext, Classical.choice, Quot.sound) alone, with zero custom Lean axioms and zero sorry anywhere in lean/MoretoZeros/ or lean/RegistrySolution.lean. To keep RegistryChallenge.lean concise and readable (~200 lines, free of inline group-construction tactic proofs), the four family theorems are stated existentially over finite solvable groups with the listed order, Fitting-subgroup index, Fitting derived-length and nilpotency-class, center-order and central-index, normal-abelian-index, character-degree, and character-zero properties. The additional explicit-family structural assertions—fixed-point-free complement actions and identification of F(G) with the semidirect-product kernel in the Suzuki and odd-prime skew families, and the explicit Fitting-subgroup membership criterion {x.right.2 = 1} in the Witt-vector family—are omitted from these existential Challenge statements and proved for the explicit group families in the companion library (MoretoZeros.Paper.Statements), whose groups are formalized in lean/MoretoZeros/Defs/Families.lean and supplied as the witnesses in lean/RegistrySolution.lean: (1) Theorem 1.2(a) (thm_1_2a_disproof_part2 and thm_1_2a_part2_false): witnessed by the finite solvable Suzuki 2-group Frobenius family G_n^{(d)} = (A(d, tau) x F_{2^d}^n) rtimes C_{2^d - 1} (odd d >= 3, n >= 0), with nonabelian Fitting subgroup of index 2^d - 1 and derived length 2, order (2^d - 1) 2^{(n + 2) d}, central index 2^d (2^d - 1), normal abelian subgroup A <= F(G) of constant index 2^d (2^d - 1), and constant maximum character-row zero count m(G) = 2^d - 2, refuting Moretó (2021, Conjecture 3.2 Part II) already at m(G) = 6; (2) Theorem 1.2(b) (thm_1_2b_disproof_central_index and thm_1_2b_central_index_unbounded): witnessed by the 2-adic truncated Witt-vector family H_n = (R / 2^n R) rtimes C_{62} (R = W(F_{32}), n >= 2), of order 62 * 2^{5n} with nonabelian Fitting subgroup of index 31 and derived length 2, constant center order |Z(F(G))| = 32, unbounded central index |G : Z(F(G))| = 62 * 2^{5n - 5}, normal abelian subgroup of index 62, and constant m(G) = 62; (3) Theorem 1.3(b) (thm_1_3bi_d5_benchmark and thm_1_3bii_derived_length): witnessed by the self-contained d = 5 skew-power-series benchmark F_4(F_{32}) rtimes C_{31} (solvable, order 31 * 2^{20}, Fitting subgroup F(G) of index 31, nilpotency class 4, derived length 3, and b(F(G)) = 64, with m(G) = 30 and every nonlinear irreducible character zero-free on F(G)) and the odd-prime tower F_{d-1}(F_{2^d}) rtimes C_{2^d - 1} (solvable, order (2^d - 1) 2^{d(d - 1)}, Fitting subgroup F(G) of index 2^d - 1, dl(F(G)) = ceil(log_2 d), |Z(F(G))| = 2^d, and |G : Z(F(G))| = (2^d - 1) 2^{d(d - 2)}); and (4) Lemma 3.2 (lem_3_2_coprime_nc, COPRIME-NC): for any finite p-group P acting faithfully on a finite abelian p'-group V that is a direct product of elementary abelian r-groups (r != p), there exists a linear character lambda : V -> C* whose normal-closure stabilizer C_P(lambda)^P has derived length <= 1 (p odd) or <= 3 (p = 2), and C_P(lambda) = 1 when P is abelian. The companion 25-declaration library (MoretoZeros.Paper.Statements and comparator/) additionally proves all explicit-family statements and remaining unconditional lemmas in Sections 2-6 (19 of 25 declarations unconditional) plus the 6 conditional results (Theorems 1.1, 1.3(a), 1.3(b)(ii) m(G) = 2^d - 2, Lemma 3.4(2), Proposition 3.7, and Remark 1.4 / Conjecture 6.1 equivalences) taking the cited published theorems (P1) Moretó (2021, Thm. A), (P2) Shalev (1993) / Jaikin-Zapirain (2000), (P3) Isaacs-Passman (1964) / Isaacs (1976, Thm. 12.26), and Hanaki-Okuyama (1997) as explicit named Prop hypotheses (excluded from RegistryChallenge.lean).",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_moreto-character-zeros",
+  "commit": "d724ea8cf2e55a1a9c644c5db31145e058f47d46",
+  "project_path": "lean",
+  "declarations": [
+    "MoretoZerosRegistry.thm_1_2a_disproof_part2",
+    "MoretoZerosRegistry.thm_1_2a_part2_false",
+    "MoretoZerosRegistry.thm_1_2b_disproof_central_index",
+    "MoretoZerosRegistry.thm_1_2b_central_index_unbounded",
+    "MoretoZerosRegistry.thm_1_3bi_d5_benchmark",
+    "MoretoZerosRegistry.thm_1_3bii_derived_length",
+    "MoretoZerosRegistry.lem_3_2_coprime_nc"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.GR",
+      "math.RT"
+    ],
+    "msc2020": [
+      "20C15",
+      "20D15",
+      "20D25",
+      "20D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T06:24:43Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d724ea8cf2e55a1a9c644c5db31145e058f47d46",
+        "fork_repository": "PalomarArchive/david44hello--paper_moreto-character-zeros--7d35c6244431",
+        "source_repository": "david44hello/paper_moreto-character-zeros"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a6d7f4e5f68ba4e1177aa2641da3bdac176d6fe9caa7c7edf3cf1ad9722d1c72"
+}

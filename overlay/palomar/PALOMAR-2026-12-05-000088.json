@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000088",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000088",
+  "version": 1,
+  "title": "The p-adic completion of the integral closure of ℤₚ is a filtered colimit of smooth algebras over that closure",
+  "abstract": "The $p$-adic completion of the integral closure of the $p$-adic integers is a filtered colimit of smooth algebras over that integral closure.",
+  "authors": [
+    "Tomás Correia"
+  ],
+  "repository": "https://github.com/Toolbloxindex/solved-problems",
+  "commit": "bec10e06aaf13b5d2bf2fb2f56898ab13c97befa",
+  "project_path": null,
+  "declarations": [
+    "OMA.solution"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AC"
+    ],
+    "msc2020": [
+      "13B40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T21:42:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bec10e06aaf13b5d2bf2fb2f56898ab13c97befa",
+        "fork_repository": "PalomarArchive/Toolbloxindex--solved-problems--d112160c437a",
+        "source_repository": "Toolbloxindex/solved-problems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fef08ba296a70a54a962a1d1cd5fbc318e8a17e3b266d353a5c5ba0b1d53d439"
+}

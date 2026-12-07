@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000070",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000070",
+  "version": 1,
+  "title": "Failure of exact periodic spectral-gap convergence",
+  "abstract": "For every integer q at least three, a frustration-free nearest-neighbour q-colour clock chain has periodic gap one on all rings of length at least q. The local translation-invariant gap SDP has exact value 1/q at every admissible locality, even with arbitrary Hermitian corrections. Both statements and their unequal limits are verified over the complex numbers. This answers the unrestricted exact-convergence question in Rai et al., Section 5. The distinct question of general positive-gap detection is open.",
+  "authors": [
+    "Govind Ramanan"
+  ],
+  "repository": "https://github.com/Govindest/lti-spectral-gap",
+  "commit": "32363975cc9c5d2a1ce1e8aef80969952fcf9068",
+  "project_path": null,
+  "declarations": [
+    "MathLab.LTIGap.HermitianSDP.clock_counterexample_hermitian",
+    "MathLab.LTIGap.SourceConvergence.different_limits"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "quant-ph"
+    ],
+    "msc2020": []
+  },
+  "license": "",
+  "published_at": "2026-12-06T20:13:36Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "32363975cc9c5d2a1ce1e8aef80969952fcf9068",
+        "fork_repository": "PalomarArchive/Govindest--lti-spectral-gap--4b2f988807ca",
+        "source_repository": "Govindest/lti-spectral-gap"
+      }
+    ]
+  },
+  "statement_hash": "sha256:118cccb4f04ed40232a0c9afe6dcc225801dae8e040d98b8f375e1051e4f959e"
+}

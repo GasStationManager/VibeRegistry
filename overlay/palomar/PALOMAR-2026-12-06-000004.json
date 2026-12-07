@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000004",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000004",
+  "version": 2,
+  "title": "Fröberg’s conjecture in four variables",
+  "abstract": "Theorem 1.1 concerns the Hilbert series of a polynomial ring in four variables modulo general homogeneous forms of arbitrary prescribed positive degrees. The target series is the positive truncation of the product of the factors (1 − z^dᵢ) divided by (1 − z)^4. For each finite degree list, one nonempty principal open defined over the rationals gives the formula in every degree over every field of characteristic zero. Corollary 1.2 gives the formula for general four-dimensional linear sections of general homogeneous complete intersections. Corollary 7.3 gives the vanishing of first Koszul homology where the quotient is nonzero and its dimension at the first nonpositive coefficient for four or more forms.",
+  "authors": [
+    "Vlado Vojdanovski"
+  ],
+  "repository": "https://github.com/Vlado-V/froberg-four-variables",
+  "commit": "c5663dcb4f7f6300b3cf008fee97031957bddd8f",
+  "project_path": null,
+  "declarations": [
+    "FrobergFourChallenge.main_result"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AC"
+    ],
+    "msc2020": [
+      "13D40",
+      "13D02",
+      "13C40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T18:18:21Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c5663dcb4f7f6300b3cf008fee97031957bddd8f",
+        "fork_repository": "PalomarArchive/Vlado-V--froberg-four-variables--6d46e29a0894",
+        "source_repository": "Vlado-V/froberg-four-variables"
+      }
+    ]
+  },
+  "statement_hash": "sha256:19faf4b4944e1641993d774e4f9d4b74411c2872490120cd45654f455375fa8d"
+}

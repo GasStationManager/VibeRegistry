@@ -1,0 +1,74 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000027",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000027",
+  "version": 1,
+  "title": "Face numbers of cubical polytopes",
+  "abstract": "Convex cubical polytopes satisfy the edge and higher-face lower bounds of Theorem 1.1 and Corollary 3.1, with equality for stacked cubical polytopes. In dimensions at least four the strengthened edge bound holds for finite connected closed cubical homology manifolds over any field with bipartite graph and common-face intersections. The mod-two homology-sphere result also supplies a bipartition.",
+  "authors": [
+    "Caius Folkerts"
+  ],
+  "repository": "https://github.com/caiusfolkerts/cubical_lower_bound",
+  "commit": "99eebcc7ea45b1bc2638160db1100941a4ff77a9",
+  "project_path": null,
+  "declarations": [
+    "LeanEval.Geometry.PlatonicClassification.IsCubical.edge_bound",
+    "LeanEval.Geometry.PlatonicClassification.IsCubical.edge_bound_nat",
+    "LeanEval.Geometry.PlatonicClassification.IsCubical.strengthened_edge_bound",
+    "LeanEval.Geometry.PlatonicClassification.IsCubical.bipartite",
+    "LeanEval.Geometry.PlatonicClassification.IsCubical.face_lower_bound",
+    "LeanEval.Geometry.PlatonicClassification.IsCubical.facet_lower_bound",
+    "LeanEval.Geometry.PlatonicClassification.IsCubical.strengthened_face_lower_bound",
+    "LeanEval.Geometry.PlatonicClassification.IsCubical.strengthened_facet_lower_bound",
+    "LeanEval.Geometry.PlatonicClassification.standardCube_faceNumber",
+    "LeanEval.Geometry.PlatonicClassification.standardCube_face_equality",
+    "LeanEval.Geometry.PlatonicClassification.standardCube_facet_equality",
+    "LeanEval.Geometry.PlatonicClassification.IsStackedCubical.isCubical",
+    "LeanEval.Geometry.PlatonicClassification.IsStackedCubical.edge_equality_real",
+    "LeanEval.Geometry.PlatonicClassification.IsStackedCubical.face_equality_real",
+    "LeanEval.Geometry.PlatonicClassification.IsStackedCubical.facet_equality_real",
+    "Cubical.PL.CubeComplex.cubical_pl_lower_bound",
+    "Cubical.PL.CubeComplex.IsClosedHomologyManifold.strengthened_edge_bound",
+    "Cubical.PL.CubeComplex.IsHomologySphere.strengthened_edge_bound",
+    "LeanEval.Geometry.PlatonicClassification.finite_isFace",
+    "PalomarCubicalLower.standardCube_vertices",
+    "PalomarCubicalLower.facePolytope_vertices",
+    "PalomarCubicalLower.polytopeGraph_adj",
+    "PalomarCubicalLower.cubeComplex_graph_adj",
+    "PalomarCubicalLower.cubeComplex_orderComplex_faces",
+    "PalomarCubicalLower.standardRealization_faces"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52B05",
+      "52B11"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T09:05:46Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "99eebcc7ea45b1bc2638160db1100941a4ff77a9",
+        "fork_repository": "PalomarArchive/caiusfolkerts--cubical_lower_bound--ab4065ecc75e",
+        "source_repository": "caiusfolkerts/cubical_lower_bound"
+      }
+    ]
+  },
+  "statement_hash": "sha256:89ca5536751b5db9e49364fb962c870b6dda914350c8dd1f841b4c22f4dd3923"
+}

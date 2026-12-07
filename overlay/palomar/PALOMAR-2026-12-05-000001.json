@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000001",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000001",
+  "version": 2,
+  "title": "Second-order average of the Hardy–Littlewood pair singular series",
+  "abstract": "A complete Lean 4 / Mathlib proof of the second-order average of the Hardy–Littlewood singular series for prime pairs: with S(h) the singular series of {0, h} and C₂ the twin prime constant (defined as an unconditional product over odd primes), the Fejér-weighted sum ∑_{0<|h|<H} (1 - |h|/H)(S(h) - 1) equals -log H + 2 - γ - log 2π + o(1). This is the k = 2 case of Montgomery and Soundararajan's formula for R_k(h) (R_2(H) is exactly H times this sum) and matches Goldston's 1992 asymptotic at the main-term level; it governs the variance of primes in short intervals. The proof is elementary: an exact finite reduction to a one-variable sum, Euler products for the constants, a Riemann-sum evaluation of ∫₀¹ ψ(1/u) du via Stirling's formula, and Tannery's theorem. The entry also proves an adaptation of K. L. Merdy's two-pole model sum and a one-pole analogue. With J₀(t) = ∑_j (1 - t|j|)₊ - 1/t - 1 and E(s) = ∑ g(d) d^{-1-s}, ∑_q f(q) J₀(q/X) = -E(0)(log X + γ + log 2π - 1) - E'(0) + o(1) for f = (g/n) ⋆ (1/n), i.e. f(q) = q⁻¹ ∑_{d∣q} g(d), and = -½E(0) log² X - (E(0)(2γ + log 2π - 1) + E'(0)) log X + o(log X) for f = (g/n) ⋆ (τ(n)/n), i.e. f(q) = q⁻¹ ∑_{d∣q} g(d) τ(q/d). The two-pole sum carries the leading -½ log² H term of the GeneralK Theorem A (T*). The library also proves the finite two-pole remainder after subtracting the quadratic and linear logarithmic terms. It formalizes the unequal-gap Euler-product reduction and its weighted Chinese remainder theorem decomposition into lattice sums.",
+  "authors": [
+    "Farland, Joseph S."
+  ],
+  "repository": "https://github.com/jkfarland-bot/GeneralK",
+  "commit": "6a35235ca2bb69dc59a053dad8b31e7de53e8681",
+  "project_path": null,
+  "declarations": [
+    "GS.fejerSum_asymptotic",
+    "MS.model_sum_one_pole",
+    "MS.model_sum_two_poles"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N05",
+      "11P32",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T07:38:09Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6a35235ca2bb69dc59a053dad8b31e7de53e8681",
+        "fork_repository": "PalomarArchive/jkfarland-bot--GeneralK--a673ad4b7fb4",
+        "source_repository": "jkfarland-bot/GeneralK"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5e6d9dcf803468fa53b601f0c6d84ef3661c9f4b2cb7e254993c7ec74d8dcf06"
+}

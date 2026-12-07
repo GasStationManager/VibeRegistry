@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000003",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000003",
+  "version": 1,
+  "title": "Sharp affine-subspace statistics at every even count",
+  "abstract": "For a uniformly sampled affine d-flat in binary n-space, the formalization determines the maximum probability of meeting a point set in exactly s points for every positive even s at most 2^d and every n at least d. Writing s as j times 2^k with j odd, the theorem gives an attaining set as the inverse image of j points under a surjective linear map to binary (d-k)-space. This is a union of j distinct parallel flats of codimension d-k. The same finite rank-product ratio bounds the probability that an arbitrary integer weight on the flat sums to an odd multiple of 2^k.",
+  "authors": [
+    "Ting-Wei Chao"
+  ],
+  "repository": "https://github.com/william851119/affine-statistics-sharp-even-counts",
+  "commit": "8a16c70629b9fb161b1e96b628635778e0fe91d3",
+  "project_path": null,
+  "declarations": [
+    "AffineEvenCounts.sharp_affine_statistics"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D05",
+      "05B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T01:53:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8a16c70629b9fb161b1e96b628635778e0fe91d3",
+        "fork_repository": "PalomarArchive/william851119--affine-statistics-sharp-even-counts--86835783bb94",
+        "source_repository": "william851119/affine-statistics-sharp-even-counts"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f04401cc691e1559e98fd6d1bd6f01b05525349cfa648996b89722d7d3829236"
+}

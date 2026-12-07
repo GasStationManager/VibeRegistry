@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000056",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000056",
+  "version": 1,
+  "title": "A Robust Norin–Sun Inequality for Marked Graphs",
+  "abstract": "The quantitative cut inequality of Theorem 1 for sets of marked edges with conflicts.",
+  "authors": [
+    "Juan Pablo Traverso Gianini"
+  ],
+  "repository": "https://github.com/jtraverso/norin-sun-robust",
+  "commit": "3e5381cf3bedc4072417ee0bc709609f28b880e9",
+  "project_path": null,
+  "declarations": [
+    "RobustNorinSunSubmission.robust_cut"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T16:33:57Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3e5381cf3bedc4072417ee0bc709609f28b880e9",
+        "fork_repository": "PalomarArchive/jtraverso--norin-sun-robust--d14479c6ced0",
+        "source_repository": "jtraverso/norin-sun-robust"
+      }
+    ]
+  },
+  "statement_hash": "sha256:00d3f58b5792196a2fe04bd3f1ea2a4627072d39be42282dcac6ba1804592420"
+}

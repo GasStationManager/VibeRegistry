@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000024",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000024",
+  "version": 1,
+  "title": "Straus Upper Bound for Erdős Problem #789",
+  "abstract": "Lean 4 formalization of Straus's upper bound h(n) = O(sqrt(n)) for Erdős Problem #789 (erdos_789.variants.isBigO_sq in FormalConjectures/ErdosProblems/789.lean), proving the explicit finite-n inequality h(n)^2 <= 6n for all natural numbers n via an explicit monotone chain of distinct r-element subset sums per layer and pairwise layer disjointness.",
+  "authors": [
+    "Justin Hsieh"
+  ],
+  "repository": "https://github.com/Sun16z/erdos789",
+  "commit": "55461507890e527780db060ec9f0ab1e07bd8f03",
+  "project_path": null,
+  "declarations": [
+    "Erdos789.subsetSumThreshold_sq_le",
+    "Erdos789.erdos_789.variants.isBigO_sq"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05D10",
+      "11B75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T07:02:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "55461507890e527780db060ec9f0ab1e07bd8f03",
+        "fork_repository": "PalomarArchive/Sun16z--erdos789--c9a7027d8b11",
+        "source_repository": "Sun16z/erdos789"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e39e6700eb81a9aec8baaae96dd773b1a547f2fa630fa04a8757bf57d189d897"
+}

@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000034",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000034",
+  "version": 1,
+  "title": "Complete Dimensional Classification of Least Numerical Range Rearrangements for Weighted Cyclic Shifts",
+  "abstract": "Standalone Lean 4.35.0 formalization over Mathlib settling the dimensional classification of least numerical range rearrangements for weighted cyclic shifts posed by Mao-Ting Chien, Steve Kirkland, Chi-Kwong Li, and Hiroshi Nakazato (\"Numerical ranges of cyclic shift matrices\", Linear Algebra and its Applications 678 (2023), 268-294, Section 7; arXiv:2304.06050). Directly over Mathlib's EuclideanSpace C (Fin n) and the true numerical range W(A) = {x^* A x | ||x||_2 = 1} (with no proxy), we prove four headline theorems: (1) every nonnegative weight vector w : Fin n -> R admits a least numerical range rearrangement (some permutation sigma with W(S(w o sigma)) subseteq W(S(w o tau)) for all tau) if and only if n <= 5 (forall_nonneg_hasLeastRearrangement_iff); (2) for every n <= 5 and every real weight vector w : Fin n -> R, S(w) admits a least rearrangement (hasLeastRearrangement_of_le_five), independently recovering Theorems 4.4 and 5.3 of Chien-Kirkland-Li-Nakazato (2023) uniformly for all real weights via the degree-2 cyclic matching polynomial M_2(w); (3) for every n >= 6 and every r > 0, there is a nonempty open set B of strictly positive weight vectors within l_infinity-distance r of the constant vector 1 admitting no least rearrangement (exists_open_counterexample_set); and (4) for every n >= 6 and every r > 0, there is an injective positive rational weight vector q : Fin n -> Q within l_infinity-distance r of 1 admitting no least rearrangement (exists_distinct_positive_rational_counterexample). Existence for n = 4, 5 is attributed to Chien, Kirkland, Li, and Nakazato (2023, Theorems 4.4 and 5.3), and the numerical n = 6 failure observation is attributed to Simon Marionnet (Linear Algebra and its Applications 737 (2026), 55-79, Remark 4.1; arXiv:2512.17399). The contribution formalized here is the uniform all-order proof for every n >= 6 (via first- and second-order Fourier perturbations of the doubled Hermitian part, the exact dihedral stabilizer of the first-harmonic kernel, mode-2/mode-3 separation under an adjacent transposition, finite subspace avoidance, and Lipschitz stability) together with the unified dimensional classification. Gau's greatest numerical range theorem (Linear Algebra and its Applications 682 (2024), 295-308, Theorem 2.1) and higher-order numerical-radius minimizer classifications are separate problems and are not formalized here. All formal Lean proofs in Solution.lean and CyclicShiftRearrangement/ are checked by the Lean 4.35.0 kernel with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/cyclic-shift-rearrangement",
+  "commit": "02e4503e5f1214f41f417445e1194a3160afda2c",
+  "project_path": null,
+  "declarations": [
+    "CyclicShiftRearrangement.forall_nonneg_hasLeastRearrangement_iff",
+    "CyclicShiftRearrangement.hasLeastRearrangement_of_le_five",
+    "CyclicShiftRearrangement.exists_open_counterexample_set",
+    "CyclicShiftRearrangement.exists_distinct_positive_rational_counterexample"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.FA",
+      "math.SP"
+    ],
+    "msc2020": [
+      "15A60",
+      "47A12",
+      "47B37",
+      "15A42",
+      "47A55"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T11:57:48Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "02e4503e5f1214f41f417445e1194a3160afda2c",
+        "fork_repository": "PalomarArchive/truth-mines--cyclic-shift-rearrangement--4a7fc7f111ae",
+        "source_repository": "truth-mines/cyclic-shift-rearrangement"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c544e958c6a74d65e8bd6721dab46cda2137d5434a7814de82a520d067a42b5b"
+}

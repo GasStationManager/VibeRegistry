@@ -1,0 +1,82 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000043",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000043",
+  "version": 1,
+  "title": "Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57",
+  "abstract": "Let Gamma be a hypothetical degree-57 Moore graph, srg(3250, 57, 0, 1) (existence open; Hoffman-Singleton, 1960). This Lean 4 + Mathlib package proves 32 compared theorems (20 unconditional; 12 for any Gamma, if one exists). Unconditionally, it proves Hoffman-Singleton, depth-2 matching extraction, prime-order Brauer trace-rank, Petersen p = 3, 5 counterexamples, displacement 2-regularity, Frobenius disjointness, the 3584/9 Delsarte Farkas certificate with Delsarte eigenvalue inequalities (exact evaluations in a separate library helper), objective-400 block-PSD/Delsarte eigenvalue checks (no moment-matrix assembly), C_15 cut (24 to 17), non-perfect wreath/half-fiber obstructions across all 28 nontrivial groups dividing 56, 2((q-2)!)^2 gauge stabilizer, 189 scheme identities, 0..343 4-cell PSD scan (10,320 minors; fails 344..399), and 19-semiprime predicate census (12 of 15 cyclic cases have zero solutions to the supplied arithmetic predicates; C_15 24 to 17; C_35/C_55 unique; Frobenius 6, 1, 19, 1). Directly from IsMoore57 Gamma, graph-level automorphism exclusions prove 343 nmid |Aut(Gamma)|, no C_49, no commuting C_3 x P_25, and no C_65, plus a_1 <= 500, alpha(R_uv) <= 398, trace <= 400, 48x48 subgrid, forest/bipartite/packing, 343-intersection, n_max(56) = 3192, and 9-coloring rigidity. https://mathdiscoveries.org/results/moore-graph-57",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/moore-graph-57",
+  "commit": "1a9d4117f16ff086ba27bfd2d1a25e2ce3bc8bc2",
+  "project_path": null,
+  "declarations": [
+    "MooreGraph57.hoffman_singleton_degree",
+    "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph",
+    "MooreGraph57.denom_factorizations",
+    "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
+    "MooreGraph57.prime_order_brauer_trace_rank",
+    "MooreGraph57.dispSet_two_regular",
+    "MooreGraph57.frobenius_all_four_disjoint",
+    "MooreGraph57.edge_subconstituent_delsarte_farkas",
+    "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
+    "MooreGraph57.c15_e7_cut_24_to_17",
+    "MooreGraph57.no_wreath_matching_exists_of_not_isPerfect",
+    "MooreGraph57.not_isPerfect_of_dvd_56",
+    "MooreGraph57.moore57_no_wreath_exists_dvd_56",
+    "MooreGraph57.no_half_fiber_bipartition_exists",
+    "MooreGraph57.nonregular_S3_sign_ambiguity",
+    "MooreGraph57.gauge_action_stabilizer_exact",
+    "MooreGraph57.vertexSubconstituent_scheme_structure_identities",
+    "MooreGraph57.edgeSubconstituent_scheme_structure_identities",
+    "MooreGraph57.four_cell_rational_psd_scan_0_to_343",
+    "MooreGraph57.semiprime_19_displacement_census",
+    "MooreGraph57.moore57_spectral_and_hoffman_rigidity",
+    "MooreGraph57.moore57_automorphism_order7_49_343",
+    "MooreGraph57.moore57_odd_order_and_p5_equitability",
+    "MooreGraph57.moore57_c15_c65_automorphism_obstructions",
+    "MooreGraph57.coclique_edge_subconstituent_le_398",
+    "MooreGraph57.coclique_secondNeighborhood_le_399",
+    "MooreGraph57.terwilliger_bordered_psd_trace_le_400",
+    "MooreGraph57.moore57_edge_disjoint_400_coclique_rigidity",
+    "MooreGraph57.moore57_subgraph_and_packing_bounds",
+    "MooreGraph57.moore57_coclique_343_rigidity",
+    "MooreGraph57.moore57_regular_and_coloring_rigidity",
+    "MooreGraph57.moore57_no_per_fiber_half_bipartition_exists"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.GR"
+    ],
+    "msc2020": [
+      "05E30",
+      "05C35",
+      "05C25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T12:49:52Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1a9d4117f16ff086ba27bfd2d1a25e2ce3bc8bc2",
+        "fork_repository": "PalomarArchive/mathdiscoveries--moore-graph-57--8afce1d16155",
+        "source_repository": "mathdiscoveries/moore-graph-57"
+      }
+    ]
+  },
+  "statement_hash": "sha256:327945261994c55e06aa22d4bab745a99b84a72be1d8d418a3b6a5712e715741"
+}

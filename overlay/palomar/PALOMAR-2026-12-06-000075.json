@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000075",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000075",
+  "version": 1,
+  "title": "The Gowers–Long rectangular maximum at width four",
+  "abstract": "This formalization proves that the maximum length of a two-increasing sequence in a box of side lengths 4, n, and n is 2n minus n modulo 2, and that its length in a box of side lengths 4, m, and n is at most m+n.",
+  "authors": [
+    "Govind Ramanan"
+  ],
+  "repository": "https://github.com/Govindest/gowers-long-fixed-width",
+  "commit": "a3c23a539f2eea0a912bec30f25a9060bbb2d5ec",
+  "project_path": null,
+  "declarations": [
+    "GowersWidthFourPalomar.width_four_exact",
+    "GowersWidthFourPalomar.width_four_rectangular_upper"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.LO"
+    ],
+    "msc2020": []
+  },
+  "license": "",
+  "published_at": "2026-12-06T21:18:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a3c23a539f2eea0a912bec30f25a9060bbb2d5ec",
+        "fork_repository": "PalomarArchive/Govindest--gowers-long-fixed-width--3a4521a2358e",
+        "source_repository": "Govindest/gowers-long-fixed-width"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fc5cfffafc3114bf560ecfaa5683285e0300a21b3bf964710222db88d873bf5e"
+}

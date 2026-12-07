@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000017",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000017",
+  "version": 1,
+  "title": "Erdős Problem 1069: the number of k-rich lines (Szemerédi–Trotter)",
+  "abstract": "A Lean 4 / Mathlib proof of Erdős Problem 1069 as stated in google-deepmind/formal-conjectures (Erdos1069.erdos_1069): there is an absolute constant C > 0 such that for every finite set s of n points of the Euclidean plane and every k with 2 ≤ k ≤ √n, the number of lines containing at least k points of s is at most C n² / k³. The proof goes through the Szemerédi–Trotter incidence bound, which is proved here for points and lines of EuclideanSpace ℝ (Fin 2) by Székely's crossing-number argument, used for one drawing only: a sweep proves that a crossing-free set of straight edges has at most 3|V| edges; random vertex sampling turns an edge bound of that kind into the cubic bound |E|³ ≤ 64 |V|² (number of crossings of the drawing) for a drawing D of a graph with at least 4|V| edges (the hypothesis |E| ≥ 4|V| is needed: one straight edge on two vertices has no crossings), under two further hypotheses on D (crossings only between edges without a common endpoint, and at most 3|t| edges in every crossing-free set of edges supported on a vertex set t); and the incidence graph of m points and n lines, drawn with straight segments, satisfies both of those hypotheses and has at most n² crossings, so the cubic bound applies to it once it has at least 4m edges (with fewer edges the incidence bound is immediate). The crossing-number bound for every drawing of a graph is not proved here: it is stated as CrossingDeletion.crossingNumber_bound_of_normalization, conditional on a normalization of arbitrary drawings and on the planar edge bound for arbitrary arcs, and the proof of the Challenge does not use it. Lines are affine subspaces with one-dimensional direction (IsLine, as in formal-conjectures); the Solution shows that for k ≥ 2 the k-rich lines are the lines through two points of the set that contain at least k of its points, the form in which the bound is proved. Mathlib does not contain these results.",
+  "authors": [
+    "Vlad George Iftode"
+  ],
+  "repository": "https://github.com/viftode4/erdos1069-palomar",
+  "commit": "887c21a69b2ba35d0a2bc1ff8a2e439dcc401beb",
+  "project_path": null,
+  "declarations": [
+    "Erdos1069.erdos_1069"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C10",
+      "05C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T04:56:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "887c21a69b2ba35d0a2bc1ff8a2e439dcc401beb",
+        "fork_repository": "PalomarArchive/viftode4--erdos1069-palomar--a04a8836375d",
+        "source_repository": "viftode4/erdos1069-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:93529a9b463b906e87422aebd2f1e9a7487a9ac84d9e6e6b54c7017ab2afea71"
+}

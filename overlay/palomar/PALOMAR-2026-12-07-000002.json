@@ -1,0 +1,69 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000002",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000002",
+  "version": 1,
+  "title": "Transitive operators on classical Banach spaces: prescribed spectra, inversion, dense orbits and norm closure",
+  "abstract": "A Lean 4 and Mathlib formalization of the main theorems of an unpublished research draft on transitive operators, i.e. bounded operators whose only closed invariant subspaces are 0 and the whole space. On the complex spaces c_0, l^p and L^p[0,1] (1 <= p < infinity) it proves: (1) a subset of the complex plane is the spectrum of a transitive operator exactly when it is nonempty, compact and connected; (2) there is an invertible transitive operator T with spectrum the unit circle whose inverse is not transitive, and (T - z)^{-1} is transitive exactly when |z| > 1 (also on every separable infinite-dimensional Hilbert space; this answers the Banach- and Hilbert-space versions of Halmos's third problem negatively); (3) some transitive quasinilpotent Q makes every nonzero orbit of exp(iQ) dense. On c_0 it constructs, for every nonempty compact connected K, a transitive operator with spectrum K whose Banach adjoint on l^1 is also transitive. On every infinite-dimensional Banach space the norm limits of transitive operators have connected spectrum and essential spectrum and index zero at semi-Fredholm points, and the transitive operators are nowhere dense. On separable infinite-dimensional Hilbert spaces these spectral and index conditions characterize the norm closure of the transitive operators. On those spaces there is also a transitive quasinilpotent T with T^2 not transitive, and for every set P of primes a transitive quasinilpotent T such that p(T) is transitive exactly when p is nonconstant and not a polynomial in z^l for any l in P. The Hilbert-space results build on the counterexample to the invariant subspace problem on l^2 announced by Anthropic on 2 December 2026, which is not yet refereed.",
+  "authors": [
+    "CoolRmal"
+  ],
+  "repository": "https://github.com/CoolRmal/transitive-operators",
+  "commit": "370686330be62860af62527c9f4aa1683fb56afe",
+  "project_path": null,
+  "declarations": [
+    "TransitiveOperators.spectra_c0",
+    "TransitiveOperators.spectra_seqLp",
+    "TransitiveOperators.spectra_funLp",
+    "TransitiveOperators.nontransitiveInverse_c0",
+    "TransitiveOperators.nontransitiveInverse_seqLp",
+    "TransitiveOperators.nontransitiveInverse_funLp",
+    "TransitiveOperators.nontransitiveInverse_hilbert",
+    "TransitiveOperators.c0_and_adjoint_transitive",
+    "TransitiveOperators.hypercyclicExponential_c0",
+    "TransitiveOperators.hypercyclicExponential_seqLp",
+    "TransitiveOperators.hypercyclicExponential_funLp",
+    "TransitiveOperators.closure_transitive_subset",
+    "TransitiveOperators.closure_transitive_hilbert_tfae",
+    "TransitiveOperators.closure_transitive_hilbert_eq",
+    "TransitiveOperators.transitive_nowhereDense",
+    "TransitiveOperators.square_not_transitive",
+    "TransitiveOperators.prescribed_prime_divisors"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.FA",
+      "math.SP"
+    ],
+    "msc2020": [
+      "47A15",
+      "47A10",
+      "47A16",
+      "47A58",
+      "47A60"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T01:47:54Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "370686330be62860af62527c9f4aa1683fb56afe",
+        "fork_repository": "PalomarArchive/CoolRmal--transitive-operators--0663152803be",
+        "source_repository": "CoolRmal/transitive-operators"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9cd97a27fb5219a547195a475aa9c631d2df2f800c2352eab815edd6c59e238d"
+}

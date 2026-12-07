@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000035",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000035",
+  "version": 1,
+  "title": "Some 2-adic Integers Related to the Odd Part of 2^e!",
+  "abstract": "Lean 4 formalization of Donald M. Davis's paper \"Some 2-adic Integers Related to the Odd Part of 2^e!\" (Journal of Integer Sequences, Vol. 29, 2026, Article 26.3.1; arXiv:2510.22078), resolving both conjectures from OEIS sequence A359349 along with their 2-adic and modular congruence generalizations.",
+  "authors": [
+    "WenVil"
+  ],
+  "repository": "https://github.com/WenVil/odd-part-two-pow-fact",
+  "commit": "296153ecb4ec8b960b587d42d427cce8b2fc48be",
+  "project_path": null,
+  "declarations": [
+    "OddPartTwoPowFact.thm1_unstable_stable",
+    "OddPartTwoPowFact.prop3_oddPart_factorial_pow_two",
+    "OddPartTwoPowFact.thm4_blockOddProd_mod_pow_two",
+    "OddPartTwoPowFact.thm14_explicit_K",
+    "OddPartTwoPowFact.thm16_shifted_oddProd_mod",
+    "OddPartTwoPowFact.cor17_shifted_oddProd_pow_mod"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B50",
+      "11E95",
+      "11A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T08:57:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "296153ecb4ec8b960b587d42d427cce8b2fc48be",
+        "fork_repository": "PalomarArchive/WenVil--odd-part-two-pow-fact--6366258995ee",
+        "source_repository": "WenVil/odd-part-two-pow-fact"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6422f7bf5b2211149cf2d4b463a242580ddd360a77126a40fe5ce55efc5c2c56"
+}

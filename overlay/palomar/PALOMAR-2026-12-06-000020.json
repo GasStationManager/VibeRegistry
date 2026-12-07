@@ -1,0 +1,64 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000020",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000020",
+  "version": 1,
+  "title": "A 5-Reaction Counterexample to the Telek–Feliu Contractibility Conjecture",
+  "abstract": "This Lean formalization gives a counterexample to the Telek–Feliu conjecture on the topology of the multistationarity region of a mass-action network. The explicit network has three species, five reactions and stoichiometric rank one. The proofs exhibit a positive conservation law, exclude relevant boundary steady states at positive rates, and certify six generators of the flux cone and their extremality. The determinant expansion of the critical polynomial yields a strict separating hyperplane, and the negative locus satisfies the required closure condition in the positive orthant. The parameter region admitting two distinct positive steady states in one compatibility class is nonempty and is not contractible in its subspace topology. The note obtains path connectedness from published theorems of Telek and Feliu.",
+  "authors": [
+    "Michael Mislan"
+  ],
+  "repository": "https://github.com/lixiviant-ai/telek-feliu-counterexample",
+  "commit": "1af2908b9869150ba9c76dad5dd942b507b90a76",
+  "project_path": null,
+  "declarations": [
+    "TelekFeliu.N5_rank_one",
+    "TelekFeliu.N5_conservative",
+    "TelekFeliu.W5_conservation",
+    "TelekFeliu.N5_no_relevant_boundary_steady_states",
+    "TelekFeliu.E5_flux",
+    "TelekFeliu.E5_generates",
+    "TelekFeliu.E5_extreme",
+    "TelekFeliu.crit5_eq",
+    "TelekFeliu.N5_strict_separating_hyperplane",
+    "TelekFeliu.N5_closure_property",
+    "TelekFeliu.N5_Omega_nonempty",
+    "TelekFeliu.N5_not_contractible"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-bio.MN",
+      "math.DS"
+    ],
+    "msc2020": [
+      "92C42",
+      "37N25",
+      "14P10",
+      "55P10",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T06:06:58Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1af2908b9869150ba9c76dad5dd942b507b90a76",
+        "fork_repository": "PalomarArchive/lixiviant-ai--telek-feliu-counterexample--4b74e940b15a",
+        "source_repository": "lixiviant-ai/telek-feliu-counterexample"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6738cd23199af8e98b4405dcdb843bca9390cc2ba4a49773f5730ae16e82405d"
+}

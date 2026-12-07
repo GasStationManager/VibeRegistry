@@ -1,0 +1,65 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000020",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000020",
+  "version": 1,
+  "title": "The natural boundary of the filtered prime-pair Dirichlet series",
+  "abstract": "Assume H∞, zero symmetry, the zero-count and logarithmic-derivative estimates, and strip Stirling. The filtered prime-pair series has an explicit meromorphic continuation to Re s > 1 that agrees pointwise on Re s > 2. With Littlewood’s gap estimate as well, the line Re s = 1 is a natural boundary for every meromorphic continuation on the first half-plane with codiscrete agreement on the second. Supporting statements cover the Mellin square, the cutoff and correction, the ordered pair sum and the nonzero filtered atoms at large heights. Under strip Stirling, the independent sector theorem proves absolute convergence and non-cancellation for Gamma-product sums in a bounded ordinate window. It requires a common strip and a fixed sum of real parts, a sufficiently high attained least height with coefficient modulus bounded below by a positive constant, a common coefficient sector of half-angle less than π(1 − B), and finite unit height bins with polynomially bounded coefficient mass.\nThe Lean code, scripts and build files are Apache-2.0 under LICENSE. The papers and repository documentation are CC BY 4.0 under LICENSE-docs.",
+  "authors": [
+    "Louis P. Slothouber"
+  ],
+  "repository": "https://github.com/lpkralv/phase-cone",
+  "commit": "0e79e754227ecb6a6d73fa4359eb75d64b3a3671",
+  "project_path": null,
+  "declarations": [
+    "T0BoundaryPalomar.PhaseCone.sum_bKer_ne_zero_sector_poly",
+    "T0BoundaryPalomar.T0HInf.hasResidue_C",
+    "T0BoundaryPalomar.T0HInf.meromorphicOn_C",
+    "T0BoundaryPalomar.T0HInf.tendsto_eta_criticalC",
+    "T0BoundaryPalomar.T0HInf.exists_cutoff",
+    "T0BoundaryPalomar.T0HInf.L_explicit",
+    "T0BoundaryPalomar.T0HInf.remainder_bound",
+    "T0BoundaryPalomar.T0HInf.t0_mellin_sq",
+    "T0BoundaryPalomar.T0HInf.meromorphicOn_W",
+    "T0BoundaryPalomar.T0HInf.t0_hinf_continuation",
+    "T0BoundaryPalomar.T0HInf.t0_reg_identity",
+    "T0BoundaryPalomar.T0HInf.t0_hinf_natural_boundary_of_sector",
+    "T0BoundaryPalomar.T0HInf.collisionAtom_ne_zero_of_large_of_sector",
+    "T0BoundaryPalomar.T0HInf.criticalAtom_ne_zero_of_large_of_sector",
+    "T0BoundaryPalomar.T0HInf.pair_family_ne_zero_of_large_of_sector",
+    "T0BoundaryPalomar.T0HInf.summable_norm_zeroCoef"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11M06",
+      "11P32",
+      "30B40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T05:43:24Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0e79e754227ecb6a6d73fa4359eb75d64b3a3671",
+        "fork_repository": "PalomarArchive/lpkralv--phase-cone--e33696a8386a",
+        "source_repository": "lpkralv/phase-cone"
+      }
+    ]
+  },
+  "statement_hash": "sha256:082964b7fb32de2cf4fa1f6d34bee0064b4fabcd0d5f35f8f0d8a3cb7dbc10c2"
+}

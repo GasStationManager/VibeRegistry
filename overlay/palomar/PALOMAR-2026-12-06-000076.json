@@ -1,0 +1,47 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000076",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000076",
+  "version": 1,
+  "title": "Exact dimensions of binary asymmetric CSS codes at distance thresholds (3,4)",
+  "abstract": "For every m at least five and every length n from 2^(m-1) to 2^m-1, the maximum logical dimension of a binary CSS code with ordered distance thresholds (3,4) is n-2m at the half cube, n-2m-2 at lengths 2^m-3 and 2^m-2, and n-2m-1 at every other length in that interval. The upper bound includes degenerate codes and redundant check rows. The result includes attaining checks for every length in the interval.",
+  "authors": [
+    "Govind Ramanan"
+  ],
+  "repository": "https://github.com/Govindest/asymmetric-css-dense-optima",
+  "commit": "f85d12c9a5aa58ba3250457792cdb2f6d18a7c62",
+  "project_path": null,
+  "declarations": [
+    "MathLab.CSS.Certification.asymmetric_css_exact"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "cs.IT"
+    ],
+    "msc2020": []
+  },
+  "license": "",
+  "published_at": "2026-12-06T21:56:43Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f85d12c9a5aa58ba3250457792cdb2f6d18a7c62",
+        "fork_repository": "PalomarArchive/Govindest--asymmetric-css-dense-optima--123b2df535bc",
+        "source_repository": "Govindest/asymmetric-css-dense-optima"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9b1ceb1801dab948dbb57087c7036e34561696065b92db8153973aa956789d60"
+}

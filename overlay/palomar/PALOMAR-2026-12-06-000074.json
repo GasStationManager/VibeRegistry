@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000074",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000074",
+  "version": 1,
+  "title": "Erdős Problem 725: an asymptotic formula for the number of Latin rectangles",
+  "abstract": "Let L(k,n) be the number of k × n Latin rectangles. For every function k = k(n) ≤ n we prove L(k,n) ~ (n!)^k (n!/(n-k)!)^(2n) ((n-k)n)!/(n^2)! · exp(-k/2 + k/(3n)) for k < n, with L(n,n) = L(n-1,n). In particular the number of Latin squares of order n satisfies L(n,n) ~ exp(5/6 - n/2) (n!)^(3n)/(n^2)!. This answers Erdős Problem 725 for the statement of the Formal Conjectures library, whose definitions of Latin rectangle and of L(k,n) are used unchanged. The proof combines exact switching identities, a spectral argument for rectangles with n - k ≥ n^0.55 missing rows, a flatness theorem, and the asymptotic number of d-regular bipartite graphs on n + n vertices, proved here for 1 ≤ d ≤ ⌈n^(11/20)⌉. The flatness theorem concerns the dense complement Bᶜ of a sparse d-regular bipartite graph B, 1 ≤ d ≤ ⌈n^(11/20)⌉: the number of ordered decompositions of Bᶜ into n - d perfect matchings (these are the (n-d) × n Latin rectangles that leave exactly B unused) is the same for all such B up to a factor 1 + o(1).",
+  "authors": [
+    "Daniel Alex Mineev"
+  ],
+  "repository": "https://github.com/MrMineev/erdos725",
+  "commit": "0f1d00c1d0d34ea2a5dfd5a6c66296522272620c",
+  "project_path": null,
+  "declarations": [
+    "Erdos725Target.erdos_725",
+    "Erdos725Target.latinSquares"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05B15",
+      "05A16",
+      "05C30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T21:13:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0f1d00c1d0d34ea2a5dfd5a6c66296522272620c",
+        "fork_repository": "PalomarArchive/MrMineev--erdos725--dbd580081164",
+        "source_repository": "MrMineev/erdos725"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c6d38f438e09763684bdf0f967b83c50e2ff63b3733b10f5055c60f3b94a2b30"
+}

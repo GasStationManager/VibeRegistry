@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000077",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000077",
+  "version": 1,
+  "title": "Erdos Problem 141: Consecutive Primes in Arithmetic Progression (3 <= k <= 10)",
+  "abstract": "Erdos Problem 141 asks whether for every integer k >= 3 there exist k consecutive prime numbers in arithmetic progression. Existence has been verified computationally for 3 <= k <= 10, most notably via Manfred Toplic's 1998 discovery of a 93-digit 10-term consecutive prime arithmetic progression with common difference 210 (Dubner et al., 2002; OEIS A033290). This repository proves Erdos141.erdos_141.variants.first_cases from google-deepmind/formal-conjectures in Lean 4 with Mathlib by certifying primality of all 10 terms through a 388-node Lucas-Lehmer-Pratt order DAG rooted at Nat.prime_two and compositeness of all 1,881 intermediate integers through 1,872 explicit proper divisors (including 51 Pollard-Brent and 11 Montgomery ECM prime factors up to 62 bits) and 9 Fermat base-2 non-residue witnesses, under default compiler options.",
+  "authors": [
+    "Alp Albayrak"
+  ],
+  "repository": "https://github.com/alpalbayrak91-boop/erdos141-palomar",
+  "commit": "d10916a9be59cb41e5b66b74e89eeb2f0a411e16",
+  "project_path": null,
+  "declarations": [
+    "Erdos141.erdos_141.variants.first_cases"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11N05",
+      "11B25",
+      "11Y11"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T22:26:43Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d10916a9be59cb41e5b66b74e89eeb2f0a411e16",
+        "fork_repository": "PalomarArchive/alpalbayrak91-boop--erdos141-palomar--7787ead5f5c6",
+        "source_repository": "alpalbayrak91-boop/erdos141-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2f619bbf9775e40e7f841b864a8c317eebf818f1792fe2c5d17f56861845781d"
+}

@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000032",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000032",
+  "version": 1,
+  "title": "OEIS A080795: Stephan's identity between minimax trees and ordered partitions into odd parts",
+  "abstract": "A complete Lean 4 / Mathlib proof of Conjecture 85 of Ralf Stephan's \"Prove or disprove. 100 conjectures from the OEIS\" (2004): the number a(2n) of minimax trees on 2n nodes (OEIS A080795) is 2^n times the number b(2n) of ordered partitions of a 2n-set into odd parts (OEIS A006154). Both sequences are defined by the objects that they count. A minimax tree is a binary tree, with left and right sons distinguished, whose labels are the elements of Fin n, each used once, such that the label of every node is the minimum or the maximum of the labels in its subtree. An ordered partition into odd parts is a list of pairwise disjoint finite sets of odd size with union Fin n. The recurrences of both sequences are derived from these definitions by removing the root of the tree, or the first part of the partition. Over the rational power series, with ch_q = Σ q^k x^(2k)/(2k)! and sh_q = Σ q^k x^(2k+1)/(2k+1)!, the exponential generating function A of a satisfies A' = 2A² − 1 and hence A (3 − ch_8) = 2 (1 + sh_8), by uniqueness for a linear differential equation; the one of b is B = 1/(1 − sinh x). This gives (A(x) + A(−x)) (3 − ch_8) = 4 and (B(x) + B(−x)) (3 − ch_4) = 4, and multiplying the coefficient of x^m by 2^⌊m/2⌋ turns the second equation into the first. The version with the coefficients of 1/(1 − sinh x), as in Stephan's paper, the two recurrences, the generating function of A006154 and the first seven terms of both sequences are proved as well.",
+  "authors": [
+    "liuhua (GitHub: liuhua3251)"
+  ],
+  "repository": "https://github.com/liuhua3251/oeis-a080795-minimax-trees",
+  "commit": "fe031024854d09db15910f1254811d352d1ba96b",
+  "project_path": null,
+  "declarations": [
+    "OeisA80795.a_initial_values",
+    "OeisA80795.b_initial_values",
+    "OeisA80795.a_succ",
+    "OeisA80795.b_succ",
+    "OeisA80795.b_egf",
+    "OeisA80795.conjecture",
+    "OeisA80795.conjecture.variants.egf"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A15",
+      "05A18",
+      "05A19",
+      "05C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T11:45:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fe031024854d09db15910f1254811d352d1ba96b",
+        "fork_repository": "PalomarArchive/liuhua3251--oeis-a080795-minimax-trees--6af722539062",
+        "source_repository": "liuhua3251/oeis-a080795-minimax-trees"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4f01b11fdd4cd5776c40b399b0846fb27d2f4a70116c9f9d01f908e8c75543e8"
+}

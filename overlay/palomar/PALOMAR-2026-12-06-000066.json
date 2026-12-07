@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000066",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000066",
+  "version": 1,
+  "title": "Reachability and retained memory in finite correlated catalysis",
+  "abstract": "Residual symmetry classifies attainable targets under covariant dynamics with exact whole-catalyst return. A constructive retained-memory bound applies to admissible positive-definite targets. Exact Fourier-projector rank and row-support formulas describe the physical sectors of the construction.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c126-lean",
+  "commit": "9d9bed22a5c1632f279ea778eccb8a291abe9560",
+  "project_path": "catalysis",
+  "declarations": [
+    "C126Qualitative.approximate_reachable_iff",
+    "C126Qualitative.positiveDefinite_exact_reachable_iff",
+    "C126Qualitative.approximate_separable_small_correlation",
+    "C126Qualitative.positiveDefinite_exact_separable_small_information",
+    "C126Memory.retained_memory",
+    "C126Pilot.Dimensions.physical_content_and_row_support",
+    "C126Pilot.Dimensions.physical_mixed_rank_and_support"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.RT"
+    ],
+    "msc2020": [
+      "81P47",
+      "22C05",
+      "20C30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T19:48:33Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9d9bed22a5c1632f279ea778eccb8a291abe9560",
+        "fork_repository": "PalomarArchive/VanGogh7777--c126-lean--4629175aa505",
+        "source_repository": "VanGogh7777/c126-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1d7ad6b2accf78a7ddd6f4d2e3b764eca360caaaa7a0b446e3f1c09068346473"
+}

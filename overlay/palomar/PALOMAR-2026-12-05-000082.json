@@ -1,0 +1,78 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000082",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000082",
+  "version": 1,
+  "title": "AlternatingQuadratic: the alternating quadratic floor sum modulo 4 and its orbit sums",
+  "abstract": "For natural numbers h and N let A(h/N) = sum_{n=1}^{(N-1)/2} (-1)^floor(h n^2/N) and L(h/N) = sum floor(h n^2/N). The development proves that A(h/N) = (N-1)/2 - 2 L(h/N) (mod 4); that for an odd prime p not dividing h, 24 p L(h/p) = h p (p^2-1) - 6 p (p-1) - 12 (h/p) S(p) with S(p) = sum_a a (a/p); that p divides S(p) for p > 3 and S(p) = 0 for p = 1 (mod 4); hence, with hB(p) = -S(p)/p, for a prime p > 3 not dividing h the congruence A(h/p) = (p-1) - 2h(p^2-1)/24 - (h/p) hB(p) (mod 4), the oddness of hB(p) for p = 3 (mod 4), and the identity A(2a/p) = (a/p)(2 - (2/p)) hB(p) for p not dividing a. For every odd N it proves that A(1/N) equals (N-1)/2 - ((N^2-1)/12 - (N - s(N))/2 + sum_{d | N} G(d)) plus 4 times an integer, with s(N) and the divisor terms G(d) formalized in MeanResidue; that G(d) is a weighted class number is quoted. For an odd prime p and a residue a modulo p let F(a) = A(h/p), h the odd representative of a in [1, 2p). The development proves the sign form of F; the half-sum identities for G(eta) = sum_x (-1)^x eta(x) and H(eta) = sum_{n<p/2} (-1)^n eta(n), and the vanishing of G(eta) for even eta and of S(eta) = sum_{n<p/2} eta(n) for even eta != 1; the factorization sum_a F(a) conj(chi)(a) = H(chi^2) G(conj chi); that for chi^m = 1, m times the sum of F over the kernel of chi is sum_{j<m} H(chi^{2j}) G(conj chi^j), which for p = 1 (mod 4) is 4 times the sum over the indices j < m with chi^j(-1) = -1 of chi^j(2) Q(chi^{2j}) S(conj chi^j), with Q the quarter sum; the quartic orbit sum_{psi(a)=1} F(a) = 2 Q(psi^2) Im S(psi) for psi^4 = 1, psi(2) = i; F(a) modulo 4 for a nonzero mod p and p = 1, 5 (mod 8); the oddness of Q(psi^2) Im S(psi) for such psi and p = 5 (mod 8); and the divisibility by 4 of the sum of F over the kernel of every character for p = 1 (mod 8). The consequence 32 | (p-1) A_8(p) for the octic mean is drawn in the note. These results were first prepared as a separate release, OrbitSums, merged here before any release was archived.",
+  "authors": [
+    "Joseph S. Farland"
+  ],
+  "repository": "https://github.com/jkfarland-bot/AlternatingQuadratic",
+  "commit": "27ea22345f2102e3264962bebc662ad6b4618b95",
+  "project_path": null,
+  "declarations": [
+    "AlternatingQuadratic.A_modEq",
+    "AlternatingQuadratic.L_identity",
+    "AlternatingQuadratic.p_dvd_S",
+    "AlternatingQuadratic.S_eq_zero",
+    "AlternatingQuadratic.two_L_exact",
+    "AlternatingQuadratic.A_prime_modEq",
+    "AlternatingQuadratic.A_one_mod_four",
+    "AlternatingQuadratic.A_three_mod_four",
+    "AlternatingQuadratic.A_even",
+    "AlternatingQuadratic.L_one_eq",
+    "AlternatingQuadratic.A_odd_modEq",
+    "AlternatingQuadratic.hB_eq_meanResidue",
+    "OrbitSums.F_eq",
+    "OrbitSums.G_eq",
+    "OrbitSums.H_eq",
+    "OrbitSums.G_even",
+    "OrbitSums.S_even",
+    "OrbitSums.fhat_eq",
+    "OrbitSums.orbit_general",
+    "OrbitSums.orbit",
+    "OrbitSums.orbit_odd",
+    "OrbitSums.quartic_card",
+    "OrbitSums.quartic",
+    "OrbitSums.F_mod_four_one",
+    "OrbitSums.F_mod_four_five",
+    "OrbitSums.orbit_dvd_four",
+    "OrbitSums.quartic_odd"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11A15",
+      "11R29",
+      "11P21",
+      "11L10",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T20:37:53Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "27ea22345f2102e3264962bebc662ad6b4618b95",
+        "fork_repository": "PalomarArchive/jkfarland-bot--AlternatingQuadratic--e9efa95be23c",
+        "source_repository": "jkfarland-bot/AlternatingQuadratic"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b7b26dbe74e4c533927e81be7f2738d1f495848614bf7c2936f9ac8881b45de6"
+}

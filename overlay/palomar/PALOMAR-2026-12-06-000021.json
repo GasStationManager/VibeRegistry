@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000021",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000021",
+  "version": 1,
+  "title": "Complete-law identification of a quartic thermal network",
+  "abstract": "Exact identification of a finite quartic diffusion from the stationary law of its unweighted scalar readout on any interval of positive length.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c173-lean",
+  "commit": "bea8a3daae28c0f1068848636218dcfa651613de",
+  "project_path": null,
+  "declarations": [
+    "C173.Palomar.complete_law_identification"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60H10",
+      "62M05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T06:58:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bea8a3daae28c0f1068848636218dcfa651613de",
+        "fork_repository": "PalomarArchive/VanGogh7777--c173-lean--02b219be465b",
+        "source_repository": "VanGogh7777/c173-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4d77a0893e5e36da77ccaafd60fa3f084fad5a1b58a9cfca3a16c9a2cfe644de"
+}

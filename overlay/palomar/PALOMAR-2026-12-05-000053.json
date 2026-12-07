@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000053",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000053",
+  "version": 1,
+  "title": "Erdős 696: full density limit and normal orders",
+  "abstract": "A complete Lean proof of the density limit H(n)/h(n) → 2 and the normal orders h(n) ~ logStar(n)/2 and H(n) ~ logStar(n). The development completes the analytic inputs to David Turturean's argument, reconstructs the prime and composite successor estimates, and proves the full result with the exact Formal Conjectures chain and density definitions. The analytic library includes OAI's proved uniform Landau-Siegel-zero exclusion theorem.",
+  "authors": [
+    "Rahil Banthia"
+  ],
+  "repository": "https://github.com/anotb/erdos-696-palomar",
+  "commit": "d6618a818913ece07d8b9bc70ce648273abd839d",
+  "project_path": null,
+  "declarations": [
+    "Erdos696.turturean_erdos_696",
+    "Erdos696.erdos_696_full_limit",
+    "Erdos696.erdos_696_normal_orders",
+    "Erdos696.erdos_696"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N37",
+      "11N13"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T12:44:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d6618a818913ece07d8b9bc70ce648273abd839d",
+        "fork_repository": "PalomarArchive/anotb--erdos-696-palomar--568d8110965a",
+        "source_repository": "anotb/erdos-696-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8551ba0a3551f4a28ed1b16cfff4689fa68b1e7e21a45905584db8d28dff89a8"
+}

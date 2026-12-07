@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000079",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000079",
+  "version": 1,
+  "title": "Quantitative memory bounds for the autonomous noisy shift",
+  "abstract": "A finite explicit total-variation witness for arbitrary fixed-range Markov generators, its logarithmic least-memory consequence, and an exact uniformly accurate prepared-ring construction for the same noisy-shift target.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c153-lean",
+  "commit": "7a195afa1fa9840493b433cc5f1a84776993ab9d",
+  "project_path": "quantitative",
+  "declarations": [
+    "C153.Memory.noisy_shift_explicit_finite_floor",
+    "C153.Memory.noisy_shift_certificate_asymptotics",
+    "C153.Memory.minimum_phases_memory_lower_bound",
+    "C153.PreparedRing.prepared_autonomous_ring_endpoint"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60J27",
+      "60E05",
+      "60E10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T22:48:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7a195afa1fa9840493b433cc5f1a84776993ab9d",
+        "fork_repository": "PalomarArchive/VanGogh7777--c153-lean--0f368d8c02f9",
+        "source_repository": "VanGogh7777/c153-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e4ed4334d12781c130099f3e1818bb52f8603792992cfb5e96e90867e5edea73"
+}

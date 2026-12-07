@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000029",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000029",
+  "version": 1,
+  "title": "A common set of dilations for invariant measures",
+  "abstract": "For every 0 < ε < 1 there is a set C of positive integers with a natural density and at least (1 − ε)M elements in each interval [1,M]. If μ is a nonatomic probability measure on the circle invariant under multiplication by some integer p ≥ 2, its images under x ↦ cx converge weakly to Haar probability measure as c tends to infinity in C. The same C works for all p and all such measures. This gives a negative answer to Question 5.5 of Badea and Grivaux. No set of density one works even for a single fixed p ≥ 2.",
+  "authors": [
+    "Yongxi Lin"
+  ],
+  "repository": "https://github.com/CoolRmal/common-dilations",
+  "commit": "23c5be6421840091fa13ec3da2f0bbe6359f7733",
+  "project_path": null,
+  "declarations": [
+    "CommonDilations.common_dilations",
+    "CommonDilations.density_one_impossible"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "math.CA"
+    ],
+    "msc2020": [
+      "37A05",
+      "42A38"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T09:28:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "23c5be6421840091fa13ec3da2f0bbe6359f7733",
+        "fork_repository": "PalomarArchive/CoolRmal--common-dilations--a729cb916f8a",
+        "source_repository": "CoolRmal/common-dilations"
+      }
+    ]
+  },
+  "statement_hash": "sha256:eeda9a1a8fc0079efe4fba6a245b39a1d45113df8f265b3e91398c5feb43fe72"
+}

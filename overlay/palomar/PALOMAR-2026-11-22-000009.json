@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-22-000009",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-22-000009",
+  "version": 4,
+  "title": "Logical consequence and essential incompleteness in recursion categories",
+  "abstract": "In their 1987 paper Dominical categories: recursion theory without elements, Robert A. Di Paola and Alex Heller introduced recursion categories as the setting for an algebraization of generalized incompleteness. They reserved the algebraization for subsequent work. This monograph aims to realize their objective. Instead of representing computable functions in a given theory, we begin with a recursion category and construct, under additional hypotheses, first-order theories internal to its restriction idempotent completion. Suppose the subobjects represented by a disjoint pair of restriction idempotents generate a consistent theory. That theory is essentially incomplete, meaning that it has no complete consistent internal extension in its language, exactly when the pair is inseparable. It is also initial among consistent theories with an assignment of sentences that are provable on the first subobject and refutable on the second. These initial theories assemble into a left adjoint to the functor taking a theory to its theorem and refutation subobjects. For each of three recursion categories, we construct a consistent, essentially incomplete theory internal to its restriction idempotent completion. The examples use Montagna's syntactic category for Peano arithmetic (assuming that Peano arithmetic is consistent), uniform oracle computation from all binary representations of a fixed Miller sequence, and cosheaves on a three-point space.",
+  "authors": [
+    "Florian Lengyel"
+  ],
+  "repository": "https://github.com/flengyel/CategoricalEssentialIncompleteness",
+  "commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+  "project_path": "Lean",
+  "declarations": [
+    "CEIPalomar.essential_incomplete_iff_inseparable",
+    "CEIPalomar.boolean_assignment",
+    "CEIPalomar.exists_inseparable_example"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.LO",
+      "math.CT"
+    ],
+    "msc2020": [
+      "03F40",
+      "03D75",
+      "03G30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T01:29:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+        "fork_repository": "PalomarArchive/flengyel--CategoricalEssentialIncompleteness--ec03dec4ce63",
+        "source_repository": "flengyel/CategoricalEssentialIncompleteness"
+      }
+    ]
+  },
+  "statement_hash": "sha256:853937400c66eee59e76c7572855e9480af282a18c6fc7d95fe2317ada9db98e"
+}

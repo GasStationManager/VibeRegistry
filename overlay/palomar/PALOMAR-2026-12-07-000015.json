@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000015",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000015",
+  "version": 1,
+  "title": "The Köthe conjecture is false, in Köthe's form and in Krempa's matrix forms",
+  "abstract": "There is a ring R (a unital algebra over the algebraic closure of F_2), a nil two-sided ideal I of R and a 2 × 2 matrix with entries in I that is not nilpotent. With Krempa's implications this refutes all five forms of the Köthe conjecture stated in Formal Conjectures: sums of nil left ideals are nil; nil left ideals lie in the Köthe radical; M_n(I) is nil for nil I; M_2(I) is nil for nil I; and the Köthe radical of M_n(R) is M_n(Nil*(R)).",
+  "authors": [
+    "Wentao Li"
+  ],
+  "repository": "https://github.com/VictorLiwentao/fc-palomar-proofs",
+  "commit": "6946b06f27bfe9edb22c119ca8a9b0181657842b",
+  "project_path": null,
+  "declarations": [
+    "Koethe.KotheConjecture",
+    "Koethe.KotherConjecture.variants.le_KotherRadical",
+    "Koethe.KotherConjecture.variants.general_matrix",
+    "Koethe.KotherConjecture.variants.two_by_two_matrix",
+    "Koethe.KotherConjecture.variants.matrixOver_KotherRadical"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.RA"
+    ],
+    "msc2020": [
+      "16N40",
+      "16S50"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T04:44:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6946b06f27bfe9edb22c119ca8a9b0181657842b",
+        "fork_repository": "PalomarArchive/VictorLiwentao--fc-palomar-proofs--a9817d9f1552",
+        "source_repository": "VictorLiwentao/fc-palomar-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e0a29d65274f357d51c7cbf46ed398c1851df800e41c86b6a2ece2c904fedc97"
+}

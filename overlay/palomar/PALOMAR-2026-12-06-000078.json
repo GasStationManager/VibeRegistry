@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000078",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000078",
+  "version": 1,
+  "title": "Order-18 Tournament with Mutually Disjoint Banks, Slater, and Copeland Sets",
+  "abstract": "A self-contained, zero-Mathlib Lean 4 formalization proving the existence of a strict tournament of order 18 whose Banks set, Slater set, and Copeland set are all nonempty and mutually pairwise disjoint (CO = {1}, SL = {0} with minimum 37 upsets vs. >= 38 for all other top vertices, and 2 in BA while 0 and 1 are not in BA). This improves the 1991 Laffond-Laslier construction (order 139 per Brandt and Grundbacher, Social Choice and Welfare, 2025, Footnote 1; some earlier surveys cite 75) down to order 18, narrowing the minimum order to [13, 18].",
+  "authors": [
+    "0xAttrition"
+  ],
+  "repository": "https://github.com/0xAttrition/triple-disjoint-tournament",
+  "commit": "71cee82e78a907d54b9e16ba9de2626db5e9026c",
+  "project_path": null,
+  "declarations": [
+    "TripleDisjoint.exists_triple_disjoint_tournament_order_18"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.GT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "91B14",
+      "05C20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T22:42:43Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "71cee82e78a907d54b9e16ba9de2626db5e9026c",
+        "fork_repository": "PalomarArchive/0xAttrition--triple-disjoint-tournament--efcee5b1cf0d",
+        "source_repository": "0xAttrition/triple-disjoint-tournament"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7ed4dd49411cf62595a4f97ca8b044f3b4b8be6ceee90a6beafb6d10d9f8f2ec"
+}

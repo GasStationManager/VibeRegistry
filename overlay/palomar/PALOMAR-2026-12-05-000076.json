@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000076",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000076",
+  "version": 1,
+  "title": "A fixed-order asymptotic upper bound for greedy B_h sequences",
+  "abstract": "For each fixed integer h at least 3, the nth term of the greedy B_h sequence is eventually bounded above by the difference of the ballot and box coefficients times n raised to the degree, plus an error of one lower degree with a nonnegative coefficient.",
+  "authors": [
+    "Govind Ramanan"
+  ],
+  "repository": "https://github.com/Govindest/greedy-bh-coefficient",
+  "commit": "7b5dcf8612e214688a7d702aad852386c4b7b40e",
+  "project_path": null,
+  "declarations": [
+    "GreedyBhPalomar.fixed_order_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO",
+      "math.LO"
+    ],
+    "msc2020": []
+  },
+  "license": "",
+  "published_at": "2026-12-05T18:23:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7b5dcf8612e214688a7d702aad852386c4b7b40e",
+        "fork_repository": "PalomarArchive/Govindest--greedy-bh-coefficient--cb8a10a7de60",
+        "source_repository": "Govindest/greedy-bh-coefficient"
+      }
+    ]
+  },
+  "statement_hash": "sha256:febf48ae7f37375208a4d4098bf4e71adc7c144a007126a88dca26d62c5943fa"
+}

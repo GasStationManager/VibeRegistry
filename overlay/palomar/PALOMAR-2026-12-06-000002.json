@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000002",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000002",
+  "version": 1,
+  "title": "walsh-integral",
+  "abstract": "Constructed space-time white noise and predictable Walsh integration with real-p moment estimates and predictable modifications of stochastic convolutions.",
+  "authors": [
+    "Le Chen"
+  ],
+  "repository": "https://github.com/chenle02/walsh-integral-lean",
+  "commit": "80fc7c4668bd83a7e8cec66285b805f7df453fad",
+  "project_path": null,
+  "declarations": [
+    "WalshIntegralPalomar.exists_completed_whiteNoise",
+    "WalshIntegralPalomar.measurable_timeSection",
+    "WalshIntegralPalomar.eLpNorm_sum_sq_le",
+    "WalshIntegralPalomar.existsUnique_extendsElementary",
+    "WalshIntegralPalomar.integral_sq_eq",
+    "WalshIntegralPalomar.integral_eq_zero",
+    "WalshIntegralPalomar.exists_predL2_of_mixedNormSq_lt_top",
+    "WalshIntegralPalomar.eLpNorm_sq_le",
+    "WalshIntegralPalomar.exists_predictable_modification"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60H15",
+      "60H05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T00:20:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "80fc7c4668bd83a7e8cec66285b805f7df453fad",
+        "fork_repository": "PalomarArchive/chenle02--walsh-integral-lean--000939a5aa57",
+        "source_repository": "chenle02/walsh-integral-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5cb89e5b52c4ec6c6875adeca7181c0cc6c89d064410252b790d5d6ff8de1450"
+}

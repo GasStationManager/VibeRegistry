@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000085",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000085",
+  "version": 1,
+  "title": "The greedy queens differences and the ternary tribonacci word",
+  "abstract": "For any pair satisfying the greedy queens rules, its nth shifted difference agrees with the specified partial sum of the indicator of the ternary tribonacci word. This formalizes a result proved by Dekking, Shallit and Sloane.",
+  "authors": [
+    "Tomás Correia"
+  ],
+  "repository": "https://github.com/Toolbloxindex/solved-problems",
+  "commit": "cc332c838926123cfde8fab0d4ee6bd5a706af6b",
+  "project_path": null,
+  "declarations": [
+    "OMA.solution"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T21:16:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cc332c838926123cfde8fab0d4ee6bd5a706af6b",
+        "fork_repository": "PalomarArchive/Toolbloxindex--solved-problems--d112160c437a",
+        "source_repository": "Toolbloxindex/solved-problems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c7b4537556589e143a14884aefa4cf56672c37588dcb48a4a1a63da1860ab614"
+}

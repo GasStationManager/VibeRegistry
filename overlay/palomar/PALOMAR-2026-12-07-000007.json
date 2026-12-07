@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000007",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000007",
+  "version": 1,
+  "title": "Chromatic number pi(n/2^k) + 1 on {1, ..., n} (n >= 1, k >= 0) for the graph joining x and y when gcd(x, y) has exactly k prime factors",
+  "abstract": "Let G(n, k) join distinct x, y in {1, ..., n} when Omega(gcd(x, y)) = k, where Omega counts prime factors with multiplicity (k = 0 gives the coprime graph). We prove that chi(G(n, k)) = pi(floor(n / 2^k)) + 1 for all n >= 1 and k >= 0. A scaled prime clique gives the lower bound. The upper bound splits on R = n / 2^k into five regimes: an edgeless range, 46 plateau colourings lifted to all k by a 2-adic scaling theorem, a four-class colouring checked on 18 nested Hall intervals, 2 dyadic histogram certificates, and an analytic tail using explicit bounds derived from Chebyshev's identity. All 6 of 6 numbered results are checked by the Lean 4 + Mathlib kernel with zero sorry and standard axioms only, matching exact chromatic-number computations across all 448 pairs with n <= 64 and k <= 6. Companion paper and verification archive: https://mathdiscoveries.org/results/gcd-omega-graph-chromatic-number",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/gcd-omega-graph-chromatic-number",
+  "commit": "bcfa4294d145725a6504f474a2f0de87294e677d",
+  "project_path": null,
+  "declarations": [
+    "GcdOmegaGraphChromaticNumber.chromaticNumber_eq",
+    "GcdOmegaGraphChromaticNumber.coprimeColour_proper",
+    "GcdOmegaGraphChromaticNumber.small_ratio",
+    "GcdOmegaGraphChromaticNumber.scaled_clique",
+    "GcdOmegaGraphChromaticNumber.chromaticNumber_lower",
+    "GcdOmegaGraphChromaticNumber.plateau_scaling"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "11N05",
+      "11A05",
+      "05C69"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T02:39:09Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bcfa4294d145725a6504f474a2f0de87294e677d",
+        "fork_repository": "PalomarArchive/mathdiscoveries--gcd-omega-graph-chromatic-number--bbac19f5852a",
+        "source_repository": "mathdiscoveries/gcd-omega-graph-chromatic-number"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e31d4ca5bf38499b32ab4115a67c6e7e7b083ee478d06b62ee4067a7d466e084"
+}

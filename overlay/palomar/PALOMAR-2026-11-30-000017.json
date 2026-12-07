@@ -2,17 +2,17 @@
   "source": "palomar",
   "upstream_id": "PALOMAR-2026-11-30-000017",
   "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-30-000017",
-  "version": 1,
-  "title": "Erdős problem #757: Sidon subsets of (4,5)-sets, 9001/17000 ≤ c ≤ 5/9",
-  "abstract": "Erdős problem #757 asks for the largest c such that every finite set A of reals in which any four elements determine at least five distinct differences (a (4,5)-set) contains a Sidon subset of size at least c|A|. Before this work the best bounds were 9/17 ≤ c ≤ 4/7 (Ma and Tang, 2026). This formalization proves 9001/17000 ≤ c ≤ 5/9, stated with the definitions of the problem in google-deepmind/formal-conjectures. Lower bound: the reduction of Ma and Tang to transversals of linear, F7-free 3-uniform hypergraphs, together with the Henning–Yeo transversal theorem re-proved with perturbed weights, 17000·τ(H) ≤ 4009·n + 3990·m + 983·h (n vertices, m edges, h the number of isolated edges), for linear F7-free 3-uniform hypergraphs with no 3-regular sub-hypergraph; the hypergraphs arising from (4,5)-sets lie in this class. Upper bound: the self-similar family S_0 = O, S_{k+1} = O ∪ φ(S_k) with O = {0, 49, 75, 83, 98, 101, 117, 119, 121, 159, 269} and φ(x) = 101 + 18x/269, due to an anonymous reader submission on erdosproblemaday.com (October 2026); the formalization proves for every k that S_k has 11 + 9k points, is a (4,5)-set and has no Sidon subset with more than 7 + 5k points. Finite case analyses use decide +kernel; no native_decide is used.",
+  "version": 2,
+  "title": "Erdős problem #757: Sidon subsets of (4,5)-sets, 17/32 ≤ c ≤ 5/9",
+  "abstract": "Erdős problem #757 asks for the largest c such that every finite set A of reals in which any four elements determine at least five distinct differences (a (4,5)-set) contains a Sidon subset of size at least c|A|. Before this work the best bounds were 9/17 ≤ c ≤ 4/7 (Ma and Tang, 2026). This formalization proves 17/32 ≤ c ≤ 5/9, stated with the definitions of the problem in google-deepmind/formal-conjectures. Lower bound: the reduction of Ma and Tang to transversals of linear, F7-free 3-uniform hypergraphs, together with the Henning–Yeo transversal theorem re-proved with new weights, 32·τ(H) ≤ 8·n + 7·m + h (n vertices, m edges, h the number of isolated edges), for linear F7-free 3-uniform hypergraphs with no 3-regular sub-hypergraph; the hypergraphs arising from (4,5)-sets lie in this class. Upper bound: the self-similar family S_0 = O, S_{k+1} = O ∪ φ(S_k) with O = {0, 49, 75, 83, 98, 101, 117, 119, 121, 159, 269} and φ(x) = 101 + 18x/269, due to an anonymous reader submission on erdosproblemaday.com (October 2026); the formalization proves for every k that S_k has 11 + 9k points, is a (4,5)-set and has no Sidon subset with more than 7 + 5k points. Finite case analyses use decide +kernel; no native_decide is used.",
   "authors": [
     "Christopher Gilson"
   ],
   "repository": "https://github.com/kyleglsn22-spec/Erdos757-palomar",
-  "commit": "3497c97fb244f556808b18e3cc33e59bd25ef4c2",
+  "commit": "0e256b516bda5c2f4c2b18f5b81cbc39dfc8e7c8",
   "project_path": null,
   "declarations": [
-    "Erdos757Palomar.nine001_le_sSup",
+    "Erdos757Palomar.seventeen_thirtyseconds_le_sSup",
     "Erdos757Palomar.sSup_le_five_ninths"
   ],
   "informal": {},
@@ -29,7 +29,7 @@
     ]
   },
   "license": "",
-  "published_at": "2026-11-30T02:22:20Z",
+  "published_at": "2026-12-05T12:24:15Z",
   "status": "registered",
   "upstream_checks": {
     "comparator": true,
@@ -43,11 +43,11 @@
   "preservation": {
     "repositories": [
       {
-        "commit": "3497c97fb244f556808b18e3cc33e59bd25ef4c2",
+        "commit": "0e256b516bda5c2f4c2b18f5b81cbc39dfc8e7c8",
         "fork_repository": "PalomarArchive/kyleglsn22-spec--Erdos757-palomar--626cc588e79b",
         "source_repository": "kyleglsn22-spec/Erdos757-palomar"
       }
     ]
   },
-  "statement_hash": "sha256:79f8fba8c494fce2ad1240529986a9c8087bfb2c512751ed4f6625a6ee61855f"
+  "statement_hash": "sha256:8e2a6d864e98470eb5d555d1ec29795d0882c36b36d114462d04aefed97e9cd2"
 }

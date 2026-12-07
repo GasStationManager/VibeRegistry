@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000063",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000063",
+  "version": 1,
+  "title": "Every Tannakian category embeds in a hereditary Tannakian category",
+  "abstract": "Every Tannakian category, including a non-neutral one, embeds as a Tannakian subcategory of a hereditary Tannakian category over the same base field.",
+  "authors": [
+    "Tomás Correia"
+  ],
+  "repository": "https://github.com/Toolbloxindex/solved-problems",
+  "commit": "547509c633ee4eb205e7adea9c2d297d756e58a2",
+  "project_path": null,
+  "declarations": [
+    "OMA.solution"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CT"
+    ],
+    "msc2020": [
+      "18M25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T19:13:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "547509c633ee4eb205e7adea9c2d297d756e58a2",
+        "fork_repository": "PalomarArchive/Toolbloxindex--solved-problems--d112160c437a",
+        "source_repository": "Toolbloxindex/solved-problems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6b8c3a8664194d7fe8533c096437ce8c7e128f379fbd255bfa1bb82058d7fe3e"
+}

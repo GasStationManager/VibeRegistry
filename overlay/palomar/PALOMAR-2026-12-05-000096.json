@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000096",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000096",
+  "version": 1,
+  "title": "Higher-Dimensional Erdos-Szekeres and Convex Hole Lower Bounds: g^(5)(9) >= 13 and g^(4)(8) >= 13",
+  "abstract": "Standalone Lean 4.35.0 formalization establishing unconditional kernel-verified lower bounds for higher-dimensional Erdos-Szekeres convex-position numbers g^(d)(k) and convex hole (empty convex polytope) numbers h^(d)(k): g^(5)(9) >= 13, h^(5)(9) >= 13, g^(4)(8) >= 13, and h^(4)(8) >= 13. The six Palomar Comparator-checked headline theorems in Challenge.lean prove the existence of two explicit 12-point integer configurations in strict general position -- one in R^5 with no 9-element subset in convex position (exists_twelve_points_five_dim_no_nine_gon), and one in R^4 with no 8-element subset in convex position (exists_twelve_points_four_dim_no_eight_gon) -- together with the resulting ENat threshold lower bounds erdosSzekeresThreshold_five_nine_ge, convexHoleThreshold_five_nine_ge, erdosSzekeresThreshold_four_eight_ge, and convexHoleThreshold_four_eight_ge. Strict general position is certified inside the Lean kernel by evaluating exact Laplace/cofactor determinants for all C(12, 6) = 924 six-subsets in R^5 and all C(12, 5) = 792 five-subsets in R^4, and absence of convex polytopes (hence absence of convex holes) is certified by exact positive-integer barycentric containment covers (41 certificates covering all C(12, 9) = 220 nine-subsets in R^5; 64 certificates covering all C(12, 8) = 495 eight-subsets in R^4) proved sound via Finset.centerMass_mem_convexHull. IMPORTANT SCOPE DISTINCTION: Lean proves ONLY these lower bounds (>= 13) unconditionally; the matching upper bounds g^(5)(9) <= h^(5)(9) <= 13 and g^(4)(8) <= h^(4)(8) <= 13 are external SAT/DRAT-certified acyclic-chirotope results of Manfred Scheucher (arXiv:2105.08406) and are NOT formalized in Lean here. Combining the unconditional Lean lower bounds proved here with Scheucher's external upper bounds settles the four exact values g^(5)(9) = h^(5)(9) = 13 and g^(4)(8) = h^(4)(8) = 13 (strictly improving the prior lower bound g^(4)(8) >= 12 of Bhattacharjee and Bhattacharya, 2026), while h^(3)(7) in {13, 14} and g^(4)(9) >= 15 remain open. Every proof uses only the three standard Lean axioms (propext, Classical.choice, Quot.sound), with zero sorry outside Challenge.lean and zero native_decide.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/higher-dim-erdos-szekeres",
+  "commit": "ef3aac814b31186fcdb3d02872b51ce5069ec101",
+  "project_path": null,
+  "declarations": [
+    "HigherDimErdosSzekeres.exists_twelve_points_five_dim_no_nine_gon",
+    "HigherDimErdosSzekeres.exists_twelve_points_four_dim_no_eight_gon",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_five_nine_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_five_nine_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_four_eight_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_four_eight_ge"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG",
+      "cs.CG"
+    ],
+    "msc2020": [
+      "52C10",
+      "52B11",
+      "52C35",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T23:43:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ef3aac814b31186fcdb3d02872b51ce5069ec101",
+        "fork_repository": "PalomarArchive/truth-mines--higher-dim-erdos-szekeres--0592e49b8ce3",
+        "source_repository": "truth-mines/higher-dim-erdos-szekeres"
+      }
+    ]
+  },
+  "statement_hash": "sha256:49fddcc861e9def29cbb7b0961d8bbbeffd091b06fa50b414f29e178231e6daf"
+}

@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000069",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000069",
+  "version": 1,
+  "title": "Erdős Problem 1218: negative partition relations in ZFC",
+  "abstract": "Lean 4 formalization of the classical lexicographic colouring argument giving 2^μ ↛ (μ⁺, 4)³, with countably many colours, and its consequences for Erdős Problem 1218 at β = ω_{ω+1}. In ZFC it proves the same-first-target formulation ℵ_{β+1} ↛ (ℵ_{β+1}, 4, 4, …)³ outright, and the corrected relation ℵ_{β+1} ↛ (ℵ_β, 4, 4, …)³ whenever ℵ_β is not a strong limit. The open case of Problem 1218, under GCH, is not resolved.",
+  "authors": [
+    "Sven Hardy Benson"
+  ],
+  "repository": "https://github.com/Svyable/erdos-1218-palomar",
+  "commit": "251e04670db1149ddab4e1ea00a636d0a2c72d20",
+  "project_path": null,
+  "declarations": [
+    "Erdos1218.not_cardinalPartitionRel_of_le_two_pow",
+    "Erdos1218.not_cardinalPartitionRel_succ_of_cof_le",
+    "Erdos1218.erdos_1218_komjath_variant",
+    "Erdos1218.erdos_1218_of_not_isStrongLimit"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.LO",
+      "math.CO"
+    ],
+    "msc2020": [
+      "03E02",
+      "03E05",
+      "03E10",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T16:45:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "251e04670db1149ddab4e1ea00a636d0a2c72d20",
+        "fork_repository": "PalomarArchive/Svyable--erdos-1218-palomar--0a82ec3b165d",
+        "source_repository": "Svyable/erdos-1218-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:996d6adf367c4b32065a87d9872b800ae47758365ea6b8186eb3d3ef725788b5"
+}

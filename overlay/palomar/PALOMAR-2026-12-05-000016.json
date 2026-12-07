@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000016",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000016",
+  "version": 3,
+  "title": "Fractional packings of transitive triples in tournaments",
+  "abstract": "Every tournament on n vertices has a fractional packing of transitive triples (TT3) of total weight at least ceil(n(n-3)/6) = ceil(n(n-1)/6 - n/3). Together with the cyclic three-part construction of Yuster (2004), applied to fractional packings by Kabiya and Yuster (Annals of Combinatorics, 2008, Section 2.4), this determines the minimum fractional TT3-packing number over all n-vertex tournaments. By the Nutov-Yuster theorem (not formalized), every tournament then has n^2/6 - o(n^2) arc-disjoint transitive triples: Yuster's 2004 conjecture on transitive triples in asymptotic form (the exact integral conjecture remains open). The proof is a weighted triangle-removal proof of Turan's theorem applied to the dual covering program; in Lean the needed direction of LP duality is proved by Hahn-Banach separation. The proof was found and formalized with AI assistance.",
+  "authors": [
+    "wispiANt"
+  ],
+  "repository": "https://github.com/wispiANt/lean-proofs",
+  "commit": "1856b13a568ef0c999d3f905b6d2c9f7a1877769",
+  "project_path": "fractional-tt3-packing",
+  "declarations": [
+    "FracTT3.fractional_tt3_packing"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C20",
+      "05C70",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T19:50:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1856b13a568ef0c999d3f905b6d2c9f7a1877769",
+        "fork_repository": "PalomarArchive/wispiANt--lean-proofs--76327c5eaa20",
+        "source_repository": "wispiANt/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ae2899532c5ce4ae0e133a9d6bb30f1748bd90d7eb81b2bd2476c059eb0dac4f"
+}

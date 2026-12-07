@@ -1,0 +1,61 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000055",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000055",
+  "version": 1,
+  "title": "ASTRAL: genome-scale coalescent-based species tree estimation",
+  "abstract": "A formalization of S. Mirarab, R. Reaz, Md. S. Bayzid, T. Zimmermann, M. S. Swenson and T. Warnow, \"ASTRAL: genome-scale coalescent-based species tree estimation\", Bioinformatics 30(17) (2014) i541-i548, with its Supplementary Material. ASTRAL estimates a species tree from gene trees by finding the binary tree, with bipartitions from a given set X, that shares the most quartet trees with the gene trees (Maximum Quartet Support Species Tree, MQSST), with a dynamic program over clusters.\n\nProved: the dynamic program solves MQSST (Theorem 1), with explicit bounds on the number of operations of its three steps, O(n^2 x^2 k) and O(n^4 k^3) in default mode; ASTRAL is statistically consistent under the multispecies coalescent, run exactly and in default mode (Theorem 2); and the supplement's Lemma 1 (each quartet tree of a tree maps to exactly two of its nodes), the count of the quartet trees at a node, what the recursion computes, the final score, the formula for the weights of tripartitions from the gene trees, and the remarks on the median tree. MQSST is read over binary trees, as the paper's algorithm does: over all trees Theorem 1 fails, and a counterexample is proved. The cited results that the proofs use are proved, from the formalization of Allman, Degnan and Rhodes 2011. The NP-hardness of MQSST, which the paper cites, is proved for its decision version with all bipartitions, with polynomial time on multi-tape Turing machines: by the polynomial-time reduction of Lafond and Scornavacca 2019 from Cyclic Ordering, which Galil and Megiddo 1977 proved NP-complete (formalized in the package lean4-complexity, on the CSLib frontier library).",
+  "authors": [
+    "The-Anh Vu-Le"
+  ],
+  "repository": "https://github.com/formal-phylogenetics/lean4-astral",
+  "commit": "c11115348625d6d5ef6ddac4ccaf24526cc93424",
+  "project_path": null,
+  "declarations": [
+    "AstralChallenge.theorem1",
+    "AstralChallenge.theorem1_time",
+    "AstralChallenge.theorem1_default",
+    "AstralChallenge.theorem2_exact",
+    "AstralChallenge.theorem2_default",
+    "AstralChallenge.exists_isMSCSample",
+    "AstralChallenge.rootedDist_three",
+    "AstralChallenge.returns_of_forall_eq"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-bio.PE",
+      "cs.DS",
+      "math.PR"
+    ],
+    "msc2020": [
+      "92D15",
+      "68W40",
+      "05C05",
+      "60J90",
+      "62F12"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T15:55:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c11115348625d6d5ef6ddac4ccaf24526cc93424",
+        "fork_repository": "PalomarArchive/formal-phylogenetics--lean4-astral--795812d6ceb5",
+        "source_repository": "formal-phylogenetics/lean4-astral"
+      }
+    ]
+  },
+  "statement_hash": "sha256:28ae786fc1bd779864a4ec275fbfb257ce8be319e16dadcb3390e8273a4c87f6"
+}

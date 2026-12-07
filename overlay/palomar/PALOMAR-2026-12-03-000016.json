@@ -1,0 +1,66 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-03-000016",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-03-000016",
+  "version": 2,
+  "title": "Certified lower bounds for spherical coverings",
+  "abstract": "Nineteen unconditional lower bounds for covering the unit sphere in R^3 (N = 9, 11, 13, and 15 to 30), proved in Lean 4. The project ports the geometric infrastructure and initial seven bounds (N = 9, 11, 13, 15 to 18) from LeanGeodesy, extends the same integer-degree and envelope-certificate method to twelve additional cases (N = 19 to 30), and presents all nineteen conclusions with definitions unfolded to Mathlib's Euclidean space and angle APIs.",
+  "authors": [
+    "yuiseki"
+  ],
+  "repository": "https://github.com/yuiseki/LeanSphericalCovering",
+  "commit": "ce99266794d7be9454754ca4d14bd526ae342995",
+  "project_path": null,
+  "declarations": [
+    "LeanSphericalCovering.covering9_lower",
+    "LeanSphericalCovering.covering11_lower",
+    "LeanSphericalCovering.covering13_lower",
+    "LeanSphericalCovering.covering15_lower",
+    "LeanSphericalCovering.covering16_lower",
+    "LeanSphericalCovering.covering17_lower",
+    "LeanSphericalCovering.covering18_lower",
+    "LeanSphericalCovering.covering19_lower",
+    "LeanSphericalCovering.covering20_lower",
+    "LeanSphericalCovering.covering21_lower",
+    "LeanSphericalCovering.covering22_lower",
+    "LeanSphericalCovering.covering23_lower",
+    "LeanSphericalCovering.covering24_lower",
+    "LeanSphericalCovering.covering25_lower",
+    "LeanSphericalCovering.covering26_lower",
+    "LeanSphericalCovering.covering27_lower",
+    "LeanSphericalCovering.covering28_lower",
+    "LeanSphericalCovering.covering29_lower",
+    "LeanSphericalCovering.covering30_lower"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C17"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T03:46:24Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ce99266794d7be9454754ca4d14bd526ae342995",
+        "fork_repository": "PalomarArchive/yuiseki--LeanSphericalCovering--6f244e41f943",
+        "source_repository": "yuiseki/LeanSphericalCovering"
+      }
+    ]
+  },
+  "statement_hash": "sha256:24c044f725bce63afccb582cc7ca3d5ad331042e40a2e31ab7fbd2a308ebf9fb"
+}

@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000070",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000070",
+  "version": 1,
+  "title": "Uniform Sub-Two-Thirds Path Decomposition Bounds for Regular and Bounded-Ratio Graphs",
+  "abstract": "Standalone Lean 4.35.0 formalization toward Gallai's Path Decomposition Conjecture (1966; Erdos Problem #583) that improves the linear coefficient 2/3 of the universal floor(2n/3) benchmark of Yan (1998) and Dean-Kouider (2000), giving a uniform improvement in the linear coefficient for regular graphs and an asymptotic improvement for each fixed degree ratio K >= 1 in the connected bounded-ratio class with the additive +1 retained (so the integer path-count upper bounds strictly beat floor(2n/3) asymptotically rather than at every small finite graph order). The three Palomar Comparator-checked headline theorems in Challenge.lean establish: (1) every d-regular finite simple graph on n vertices with d >= 4 (even or odd, connected or disconnected) decomposes into at most (2303 / 3456) * n = (2/3 - 1/3456) * n edge-disjoint nonempty simple paths, uniformly in d (gallai_regular_path_bound); (2) every connected d-regular finite simple graph on n >= 4 vertices satisfies the same (2303 / 3456) * n bound for all degrees d (gallai_connected_regular_path_bound); and (3) for every rational ratio >= 1, every connected finite simple graph on n >= 4 vertices with Delta(G) <= ratio * avgDeg(G) (equivalently Delta(G) * n <= 2 * ratio * |E(G)|) decomposes into at most (2/3 - 1 / (120000 * ratio^2)) * n + 1 edge-disjoint nonempty simple paths (gallai_connected_bounded_ratio_path_bound). Supporting library modules reprove classical foundations (Lovasz 1968, Pyber 1996, a 4-cycle star bound, and Dean-Kouider 2000 Theorem 1) as internal building blocks, not claimed as novel, and also export the bounded maximum-degree corollary and explicit d = 6 (24/37) and d = 8 (127/195) bounds. Every proof uses only the three standard Lean axioms (propext, Classical.choice, Quot.sound) with zero sorry outside Challenge.lean and zero native_decide. Gallai's full ceil(n/2) conjecture and a universal connected sub-2/3 linear slope without degree-ratio hypotheses remain open.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/gallai-path-decomposition",
+  "commit": "1b36fbf0ad31a5e9db1d01496f8999b07c3fd400",
+  "project_path": null,
+  "declarations": [
+    "GallaiPathDecomposition.gallai_regular_path_bound",
+    "GallaiPathDecomposition.gallai_connected_regular_path_bound",
+    "GallaiPathDecomposition.gallai_connected_bounded_ratio_path_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C70",
+      "05C38",
+      "05C35",
+      "05C07"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T17:00:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1b36fbf0ad31a5e9db1d01496f8999b07c3fd400",
+        "fork_repository": "PalomarArchive/truth-mines--gallai-path-decomposition--1d88cfdea0dd",
+        "source_repository": "truth-mines/gallai-path-decomposition"
+      }
+    ]
+  },
+  "statement_hash": "sha256:890c30b09731941ab4248549b9d47c299fe01e7739f78134112622dcfa2e1c65"
+}

@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000035",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000035",
+  "version": 1,
+  "title": "The Zeckendorf game: termination, the terminal state, game lengths, and the second player's win",
+  "abstract": "The two-player Zeckendorf game of Baird-Smith, Epstein, Flint and Miller starts from n copies of F_1 = 1 in a list of Fibonacci numbers (F_1 = 1, F_2 = 2, F_{i+1} = F_i + F_{i-1}); a move combines F_{i-1}, F_i into F_{i+1} or two copies of F_1 into F_2, or splits two equal terms (2 F_2 into F_1, F_3; 2 F_i into F_{i-2}, F_{i+1}); the player who moves last wins. The formalization proves that there is no infinite sequence of moves; that a state reached from the start has no move if and only if it is the Zeckendorf decomposition of n; that every complete game on n has exactly n - Z(n) combining moves and at least n - Z(n) moves, where Z(n) is the number of terms of the Zeckendorf decomposition, and that some game has exactly n - Z(n) moves; and that the second player has a winning strategy for every n > 2, while the first player wins for n = 2.",
+  "authors": [
+    "James Campbell Ross Stuart Kerr"
+  ],
+  "repository": "https://github.com/QuantQJ/palomar-zeckendorf-game",
+  "commit": "5fcf4459b7ada6ebf5d9aedff63f5f189507b97c",
+  "project_path": null,
+  "declarations": [
+    "ZeckGame.no_infinite_play",
+    "ZeckGame.terminal_iff_eq_zeckState",
+    "ZeckGame.play_combine_count",
+    "ZeckGame.play_length_ge",
+    "ZeckGame.exists_shortest_play",
+    "ZeckGame.player_two_wins",
+    "ZeckGame.player_one_wins_two"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "91A46",
+      "11B39"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T10:39:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5fcf4459b7ada6ebf5d9aedff63f5f189507b97c",
+        "fork_repository": "PalomarArchive/QuantQJ--palomar-zeckendorf-game--f9103d8ae1be",
+        "source_repository": "QuantQJ/palomar-zeckendorf-game"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f2851743a2eaf6e402b59f2dd834e40590fc3a065a0efb3948594b7fa64b9573"
+}

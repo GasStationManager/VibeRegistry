@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000004",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000004",
+  "version": 1,
+  "title": "On the Inexpressibility of Maximum Latency in TPTL and LHA",
+  "abstract": "Maximum latency with bound δ > 0 is the property that every packet entering a queue departs within δ time units of its arrival, or equivalently that the cumulative arrival and departure counts satisfy a(t) ≤ d(t + δ) at every time t. This Lean development proves that the property cannot be expressed in multiple standard formalisms: Timed Propositional Temporal Logic (TPTL), Metric Temporal Logic (MTL), Linear Hybrid Automata (LHA), Timed Automata (TA), Stopwatch Automata (SWA) and Signal Temporal Logic (STL).",
+  "authors": [
+    "Ankit Pradhan",
+    "Kenneth L. McMillan"
+  ],
+  "repository": "https://github.com/ankpradh/maxlat-inexpressibility",
+  "commit": "8fa15ee193a52b8d6c70e4392877936142d3b303",
+  "project_path": null,
+  "declarations": [
+    "MaxLatInexpressibility.tptl_not_expresses_maxLatency",
+    "MaxLatInexpressibility.tptl_nonStrict_not_expresses_maxLatency",
+    "MaxLatInexpressibility.mtl_not_expresses_maxLatency",
+    "MaxLatInexpressibility.mtl_nonStrict_not_expresses_maxLatency",
+    "MaxLatInexpressibility.stl_not_expresses_maxLatency",
+    "MaxLatInexpressibility.stl_real_endpoints_not_expresses_maxLatency",
+    "MaxLatInexpressibility.lha_not_expresses_maxLatency",
+    "MaxLatInexpressibility.lha_not_expresses_maxLatency_from_initial_valuation",
+    "MaxLatInexpressibility.cassezLarsen_not_expresses_maxLatency",
+    "MaxLatInexpressibility.stopwatch_not_expresses_maxLatency"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.LO",
+      "cs.FL"
+    ],
+    "msc2020": [
+      "03B44",
+      "68Q45",
+      "68Q60",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T02:05:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8fa15ee193a52b8d6c70e4392877936142d3b303",
+        "fork_repository": "PalomarArchive/ankpradh--maxlat-inexpressibility--6641bbcc0fcd",
+        "source_repository": "ankpradh/maxlat-inexpressibility"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b07e27db57da75810c1a55d618139a7fd08fe13e286ee49e92008b5ed4d88344"
+}

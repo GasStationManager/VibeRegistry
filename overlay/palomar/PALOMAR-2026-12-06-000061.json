@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000061",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000061",
+  "version": 1,
+  "title": "OEIS A377587 (Erdős Problem 11) in Lean: definition, first four terms, monotonicity, and the first upper bound for a(13)",
+  "abstract": "OEIS A377587 gives, for each n, the least odd integer m such that m - 2^k is not squarefree for all 1 <= k <= n; it arises from the conjecture of Erdős that every odd integer greater than 1 is the sum of a squarefree number and a power of two. Twelve terms are listed. For the thirteenth term the published information is a lower bound only: Hercher's search shows there is no further term below 2^50, and no admissible integer for n = 13, hence no upper bound for a(13), appears in the OEIS entry or in Hercher's paper. The formalization defines the sequence in Lean, proves a(1), ..., a(4) = 11, 29, 533, 849 (admissibility and minimality), proves that a(n) <= a(n+1) whenever a(n+1) exists, and proves that N = 9579717479644589 is admissible for n = 13. This shows that a(13) exists and, with Hercher's bound, that 2^50 < a(13) <= N < 2^53.1; N is an odd integer for which the first 13 powers of two all fail, one more than for any listed term. It is also proved that N - 2^14 is squarefree, so the run has length exactly 13 and N is not a counterexample to the conjecture. That N is the least admissible integer, hence a(13) = N, is the result of an exhaustive computer search described in the accompanying note; it is not proved in Lean.",
+  "authors": [
+    "James Campbell Ross Stuart Kerr"
+  ],
+  "repository": "https://github.com/QuantQJ/palomar-oeis-a377587",
+  "commit": "2b0075a886029071d6626f6389fee95cba52922f",
+  "project_path": null,
+  "declarations": [
+    "OeisA377587.first_four",
+    "OeisA377587.a_le_succ",
+    "OeisA377587.thirteen"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N25",
+      "11Y55",
+      "11B83"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T18:32:57Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2b0075a886029071d6626f6389fee95cba52922f",
+        "fork_repository": "PalomarArchive/QuantQJ--palomar-oeis-a377587--310a48b7dca6",
+        "source_repository": "QuantQJ/palomar-oeis-a377587"
+      }
+    ]
+  },
+  "statement_hash": "sha256:545c1beb32e4f276167c7686c5853f1d0270d61e4b15378a74e896e6dd3032e1"
+}

@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000028",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000028",
+  "version": 1,
+  "title": "Positive linear variance of periodic Möbius rounding errors",
+  "abstract": "A Lean 4 proof that the variance of the signed fractional-part sum E_B(m) = sum_{1 <= d <= B} mu(d) * (m mod d)/d grows linearly: V_B = C B + O(sqrt(B)), with C >= 1/384 > 0. More precisely, universal constants C and K satisfy |V_B - C B| <= K sqrt(B) for every positive integer B and every positive averaging period divisible by all integers from 1 to B. The proof turns the exact GCD covariance identity into a uniform squarefree counting problem, controls the sum of errors by a convergent divisor series, and uses Jordan's totient to prove positivity. It is unconditional and goes beyond the finite covariance identity by determining the leading order of the fluctuations. The same GCD quadratic form is studied in Azimifard's arXiv:2611.00525, which states a 2/3+epsilon remainder; this development proves a square-root remainder. No priority, optimality or publication-level novelty claim is made. This is an AI-assisted research experiment initiated and directed by Alessandro Odasso, a non-professional mathematician and repository maintainer. GPT-6 performed substantial mathematical exploration and Lean proof construction under his direction. Independent expert mathematical review remains pending.",
+  "authors": [
+    "Alessandro Odasso"
+  ],
+  "repository": "https://github.com/alexodas/TruncatedSieveFlux",
+  "commit": "a83465bf056496334a1af008d3295a52a99917fb",
+  "project_path": null,
+  "declarations": [
+    "TruncatedSieveFluxComparator.variance_asymptotic"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.LO"
+    ],
+    "msc2020": [
+      "11A25",
+      "11N37",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T09:22:05Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a83465bf056496334a1af008d3295a52a99917fb",
+        "fork_repository": "PalomarArchive/alexodas--TruncatedSieveFlux--9954b7c05720",
+        "source_repository": "alexodas/TruncatedSieveFlux"
+      }
+    ]
+  },
+  "statement_hash": "sha256:55e032cedf4262876f954791a0694c5eaffad7d817730d02434d1df85b9ef929"
+}

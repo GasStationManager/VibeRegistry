@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000049",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000049",
+  "version": 1,
+  "title": "The robust component structure of dense regular graphs in Lean",
+  "abstract": "A formalization of Theorem 3.1 of Kühn, Lo, Osthus, and Staden. For each fixed positive density and all sufficiently large orders, a simple regular graph whose degree is at least that density times its order admits a partition into ordinary and bipartite robust expander components. The partition satisfies conditions D1–D7, including a bound on the number of components and control of how many neighbors vertices have inside their own component. Lean proves the refinement, both partition adjustments, and a common order threshold.",
+  "authors": [
+    "Juan Pablo Traverso Gianini"
+  ],
+  "repository": "https://github.com/jtraverso/overfull-criteria",
+  "commit": "ab7572196888c84d1c37a15c0b33438d29f645af",
+  "project_path": null,
+  "declarations": [
+    "OverfullWork.KLOS.exists_robustPartition_regular"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C40",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T12:04:30Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ab7572196888c84d1c37a15c0b33438d29f645af",
+        "fork_repository": "PalomarArchive/jtraverso--overfull-criteria--2e39e1179caf",
+        "source_repository": "jtraverso/overfull-criteria"
+      }
+    ]
+  },
+  "statement_hash": "sha256:93b656f4e8f772e4195058e1943aa7389405897d163757170a61936b6ab428e6"
+}

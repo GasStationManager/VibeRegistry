@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000063",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000063",
+  "version": 1,
+  "title": "A countable graph with no unfriendly partition",
+  "abstract": "A countable simple undirected graph has no two-colouring in which every vertex has at least as many opposite-colour neighbours as same-colour neighbours.",
+  "authors": [
+    "Jun Le Goh"
+  ],
+  "repository": "https://github.com/junlegoh/unfriendly-partition-lean",
+  "commit": "5e8e3d10ed8a02af653a5f49c4bdf6aa0a5b2f19",
+  "project_path": null,
+  "declarations": [
+    "UnfriendlyPartition.counterexample"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C63",
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T15:28:36Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5e8e3d10ed8a02af653a5f49c4bdf6aa0a5b2f19",
+        "fork_repository": "PalomarArchive/junlegoh--unfriendly-partition-lean--b540d7225bb3",
+        "source_repository": "junlegoh/unfriendly-partition-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d66c5f36e9fada13ceaa3c95ce0331c9b7221f1e3c2e0f08047d50d81d41ab24"
+}

@@ -1,0 +1,72 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000013",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000013",
+  "version": 1,
+  "title": "MixedMeanSquare: a mixed mean square of L(1, chi) and its limit",
+  "abstract": "The companion note proves that the mean of |L(1, chi) L(1, conj(chi)^k chi_{-4})|^2 over the odd characters chi modulo a prime p tends to C_k = (pi^4/48) R_k, R_k = L(k+1, chi_{-4})^2 / ((1 - 2^{-2k-2}) zeta(2k+2)). The development formalizes this limit (tendsto_mixedMean), with L(1, chi) and L(1, conj(chi)^k chi_{-4}) taken as Mathlib's analytic continuations at s = 1, over the primes p tending to infinity. Its proof uses partial summation (the value at s = 1 as a limit of partial sums, with an explicit error), second moments over the characters with a counting bound, the exact finite model for short Dirichlet polynomials, and the convergence of the finite model to C_k through the parametrization of n1 n4^k = n2 n3^k by coprime pairs; it proves an explicit error bound at every prime p >= 5 for every k >= 1. It also formalizes the local factor at an odd prime as a sum over the solutions of a + k d = b + k c; the Euler products of L(s, chi_{-4}) for integers s >= 2 and of the local factors; C_k = (pi^4/48) R_k for k >= 1; 0 < R_k < 1 and R_k -> 1; the values L(3, chi_{-4}) = pi^3/32, R_2 = 15/16, C_2 = 5 pi^4/256; and orthogonality over the odd Dirichlet characters modulo p.",
+  "authors": [
+    "Joseph S. Farland"
+  ],
+  "repository": "https://github.com/jkfarland-bot/MixedMeanSquare",
+  "commit": "3885e0539cc5f041db50f8574d2948e3838a60d7",
+  "project_path": null,
+  "declarations": [
+    "MixedMeanSquare.local_hasSum",
+    "MixedMeanSquare.hasProd_Lchi4",
+    "MixedMeanSquare.hasProd_localFactor",
+    "MixedMeanSquare.mixedFactor_pos",
+    "MixedMeanSquare.mixedFactor_lt_one",
+    "MixedMeanSquare.tendsto_mixedFactor",
+    "MixedMeanSquare.Lchi4_three",
+    "MixedMeanSquare.zetaOdd_two",
+    "MixedMeanSquare.Ck_eq",
+    "MixedMeanSquare.mixedFactor_two",
+    "MixedMeanSquare.Ck_two",
+    "MixedMeanSquare.sum_odd_char",
+    "MixedMeanSquare.sum_odd_char_small",
+    "MixedMeanSquare.tendsto_mixedMean",
+    "MixedMeanSquare.hasSum_coprime",
+    "MixedMeanSquare.finite_model",
+    "MixedMeanSquare.hasSum_dTerm",
+    "MixedMeanSquare.tendsto_Dk",
+    "MixedMeanSquare.norm_LFunction_one_sub_le",
+    "MixedMeanSquare.sum_norm_sq_le",
+    "MixedMeanSquare.powCount_le",
+    "MixedMeanSquare.mean_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11M06",
+      "11M20",
+      "11L40",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T04:42:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3885e0539cc5f041db50f8574d2948e3838a60d7",
+        "fork_repository": "PalomarArchive/jkfarland-bot--MixedMeanSquare--6c7c2080a62d",
+        "source_repository": "jkfarland-bot/MixedMeanSquare"
+      }
+    ]
+  },
+  "statement_hash": "sha256:531c73e0ba7e07c5b176dad749c14634878a51e413f53055912d5b386ab5cd2a"
+}

@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000059",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000059",
+  "version": 1,
+  "title": "The residual case of x^11 + y^11 = z^5",
+  "abstract": "A Lean 4 / Mathlib proof that every primitive integer solution of a^11 + b^11 = c^5 with abc ≠ 0 and 10 | ab has 11 | a + b. This is the class of solutions left open by Chen–Koutsianas and Billerey–Chen–Dieulefait–Freitas. The proof descends over the real cyclotomic field Q(zeta_11)^+ to a genus-two curve and a degree-25 field L, and needs only that the class number of L is odd. Oddness is proved without GRH. Explicit principal generators cover every prime ideal of norm up to 150,000, and a Weil explicit-formula bound for the quadratic class characters of L is proved in Lean.",
+  "authors": [
+    "Thor Matthiasson"
+  ],
+  "repository": "https://github.com/Thormatt/eleven-eleven-five",
+  "commit": "2efeed9f8d7977b1ac5f89bc97210e9ea4721f64",
+  "project_path": null,
+  "declarations": [
+    "ElevenElevenFive.residual_case"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D41",
+      "11R29",
+      "11Y40",
+      "11G30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T14:24:05Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2efeed9f8d7977b1ac5f89bc97210e9ea4721f64",
+        "fork_repository": "PalomarArchive/Thormatt--eleven-eleven-five--75e8a670849b",
+        "source_repository": "Thormatt/eleven-eleven-five"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9a0bfe3225f2feb8cdfd7183ede4882fe66c10b2d0bab5217c5c3a329b0828cf"
+}

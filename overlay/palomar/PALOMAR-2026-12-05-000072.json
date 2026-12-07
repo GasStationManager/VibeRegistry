@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000072",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000072",
+  "version": 1,
+  "title": "Dirichlet Divisor Problem and Gauss Circle Problem: Upper Bounds, Exact Formula, and Hardy's Ω-Theorems",
+  "abstract": "Complete Lean 4 / Mathlib formalization of five classical lattice-point and divisor asymptotics matching google-deepmind/formal-conjectures verbatim: (1) Dirichlet's hyperbola-method upper bound Δ(x) = O(x^(1/2)); (2) Hardy's 1916 Ω-bound Δ(x) ≠ o(x^(1/4)) for the Dirichlet divisor error term; (3) Gauss's upper bound |E(r)| ≤ 2√2 π r for the circle lattice-point error term; (4) Hardy's 1915/1916 Ω-bound E(r) ≠ o(r^(1/2) (log r)^(1/4)) for the Gauss circle problem; and (5) Jacobi's exact floor-sum identity N(r) = 1 + 4 ∑_{i=0}^∞ (⌊r²/(4i+1)⌋ - ⌊r²/(4i+3)⌋). The Hardy Ω-bounds are proved via Mellin transforms, Plancherel / fourth-moment bounds for ζ(s), Voronoi-type smoothed identities, and Poisson summation.",
+  "authors": [
+    "Skyler Niedzielski"
+  ],
+  "repository": "https://github.com/ChironTheCentaur/rh-lab-divisor-problem",
+  "commit": "cf36ab8ad40666e2798c197d383d11327b2c9295",
+  "project_path": null,
+  "declarations": [
+    "DirichletDivisorProblem.divisor_error_dirichlet",
+    "DirichletDivisorProblem.divisor_error_hardy",
+    "GaussCircleProblem.error_le",
+    "GaussCircleProblem.error_not_isLittleO",
+    "GaussCircleProblem.exact_form_floor"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N37",
+      "11P21",
+      "11M06"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T17:19:46Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cf36ab8ad40666e2798c197d383d11327b2c9295",
+        "fork_repository": "PalomarArchive/ChironTheCentaur--rh-lab-divisor-problem--ff0d6ec55a83",
+        "source_repository": "ChironTheCentaur/rh-lab-divisor-problem"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ba887573fc17454f564b7372d346555245584e67cad60e2683a95b84aabf9d67"
+}

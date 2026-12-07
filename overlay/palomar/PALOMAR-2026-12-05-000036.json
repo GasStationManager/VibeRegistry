@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000036",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000036",
+  "version": 1,
+  "title": "The sharp block envelope for the Erdős–Surányi interval product problem",
+  "abstract": "Exact worst-case covers for signed intervals and coprime blocks with private factors, including repeated pair cores and scalable sharpness.",
+  "authors": [
+    "John Tripodo"
+  ],
+  "repository": "https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks",
+  "commit": "9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58",
+  "project_path": null,
+  "declarations": [
+    "SharpIntervalProduct.signed_upper",
+    "SharpIntervalProduct.exact_scalable",
+    "SharpIntervalProduct.closed_form"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11A05",
+      "11B83",
+      "05C35",
+      "05D15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T09:02:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58",
+        "fork_repository": "PalomarArchive/jjtripodo-lgtm--erdos-708-sharp-blocks--1005d5c05abc",
+        "source_repository": "jjtripodo-lgtm/erdos-708-sharp-blocks"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8d5a2355daec8d5baec5e1444f4728d7bcadee3c75e1cdff5ec708012a514686"
+}

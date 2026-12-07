@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000038",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000038",
+  "version": 1,
+  "title": "Reference count and injectivity from supplied projected Bloch data",
+  "abstract": "For finite Fourier support without zero or opposite labels in dimension at least three, there exist references, anchors and a phase map with the stated reference count, distinct anchors for each target and proper observed spans. With these choices fixed, equal supplied Haar line powers and centered third jets on the observed planes and lines force equal complex payloads and positive reference gains.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c180-lean",
+  "commit": "bc419e2f4ab56ac21fe40be59642ff757dd0bf08",
+  "project_path": null,
+  "declarations": [
+    "C180ProjectedJetReview.actual_projected_jet_bank_inverse"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph"
+    ],
+    "msc2020": [
+      "35R30",
+      "42B05",
+      "81Q10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T11:35:48Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bc419e2f4ab56ac21fe40be59642ff757dd0bf08",
+        "fork_repository": "PalomarArchive/VanGogh7777--c180-lean--45d59bd912e7",
+        "source_repository": "VanGogh7777/c180-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:eb8281b3abb1e8442d7531a1a7286918caf73817b30333d9afa2eb5044d04098"
+}

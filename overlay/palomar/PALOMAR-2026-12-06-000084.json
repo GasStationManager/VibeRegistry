@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000084",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000084",
+  "version": 1,
+  "title": "Single-Pole Pluricomplex Green Functions Need Not Be Interior C^2 on Strictly Pseudoconvex Domains",
+  "abstract": "This formalization proves in Lean 4 from Lean's three standard axioms alone (propext, Classical.choice, Quot.sound), with zero custom axioms and zero sorry in lean/BlockiGreen/ and lean/RegistrySolution.lean, both main theorems of the paper (6 flagship declarations compared directly in lean/RegistryChallenge.lean and lean/RegistrySolution.lean, backed by the full 22-declaration library BlockiGreen.Paper.Statements): (1) Theorem 1.1 in every complex dimension n = m + 2 >= 2, proving unconditionally (zero regularity hypotheses) that the bounded, smoothly bounded, globally strictly plurisubharmonic, contractible (real-analytically diffeomorphic to B^{m+2}) degree-4 real-algebraic Hartogs domain Omega_eta (0 < eta <= exp(-100)) has single-pole pluricomplex Green function g_{Omega_eta}(., 0) outside C^2(Omega_eta \\ {0}), together with the quantitative pointwise failure along the interior hypersurface under an explicit ContDiffOn R 1 (C^1) hypothesis on g_{Omega_eta}(., 0) (left difference-quotient liminf along tProfileEta at s_0 + delta, and either a right flat plateau or a right zero limit along tProfileEta at s_0 - delta); and (2) Theorem 1.2 in C^2, proving unconditionally (zero regularity hypotheses) the existence of an even smooth cutoff chi, the explicit Lambert-W formula and exact right second-derivative limit 8*pi^2 / (pi^2 + 2)^3 above Sigma_c on the smoothly bounded strictly pseudoconvex annular Hartogs domain Omega_exp, and failure of g_{Omega_exp}(., (1, 0)) to belong to C^2(Omega_exp \\ {(1, 0)}), together with the quantitative pointwise failure along Sigma_c under an explicit ContDiffOn R 1 (C^1) hypothesis on g_{Omega_exp}(., (1, 0)) (either a left flat plateau or a strict left difference-quotient limsup ceiling along tProfileExp at lambda_c + delta). All supporting numbered results of the paper (Proposition 2.1, Lemmas 2.2-2.3, and Lemmas 3.1-3.3, including self-contained Lean proofs of Kiselman's minimum principle and Fenchel-Moreau duality) are likewise proved from Lean's three standard axioms alone in BlockiGreen.Paper.Statements (with Lemmas 2.3(2)-(3), 3.1(3)-(4), 3.2, and 3.3 carrying the paper's explicit ContinuousOn hypothesis on g_{Omega_eta}(., 0), supplied either by the C^2 contradiction hypothesis or by Blocki's 2000 C^{1,1} theorem).",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_blocki_pluricomplex_green_c2",
+  "commit": "b6a04921398f311884ba01bb989a61224d73a47a",
+  "project_path": "lean",
+  "declarations": [
+    "BlockiGreenRegistry.theorem_1_1_pointwise_failure_given_C1",
+    "BlockiGreenRegistry.theorem_1_1_contractible_not_C2",
+    "BlockiGreenRegistry.theorem_1_2_chi_exists",
+    "BlockiGreenRegistry.theorem_1_2_part1_explicit_formula_and_curvature",
+    "BlockiGreenRegistry.theorem_1_2_part2_pointwise_failure_given_C1",
+    "BlockiGreenRegistry.theorem_1_2_part2_annular_not_C2"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CV",
+      "math.AP"
+    ],
+    "msc2020": [
+      "32U35",
+      "32U05",
+      "32T15",
+      "35J96"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T23:39:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b6a04921398f311884ba01bb989a61224d73a47a",
+        "fork_repository": "PalomarArchive/david44hello--paper_blocki_pluricomplex_green_c2--87e36fedfa9c",
+        "source_repository": "david44hello/paper_blocki_pluricomplex_green_c2"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e1227d36f8ac0ea81ea499ca210740021feec53aac7342c0c21a35b6dcd55811"
+}

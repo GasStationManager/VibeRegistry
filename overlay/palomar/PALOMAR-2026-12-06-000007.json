@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000007",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000007",
+  "version": 1,
+  "title": "Noncommutative Matrix Multinomial Bounds, Zhang's Majorization Conjectures, and Exact Jordan-Split NC-SOS Inequalities",
+  "abstract": "End-to-end Lean 4 / Mathlib formalization of five research-level finite-dimensional complex matrix inequalities, sharpness witnesses, and refutations stated directly in raw Mathlib primitives with zero custom definitions in Challenge.lean: (1) the sharp 8/9 ordered quartic noncommutative trinomial lower bound for arbitrary positive semidefinite (PSD) matrices A, B, C with exact 2 × 2 Mercedes-Benz qubit POVM attainment; (2) the sharp 13/16 ordered quartic 4-matrix multinomial lower bound for arbitrary PSD matrices A, B, C, D with exact 2 × 2 planar 4-gon POVM attainment (proved via an exact 11-orbit, 33-norm integer noncommutative sum-of-squares identity); (3) the exact sharp sextic Jordan-split NC-SOS constant c₃* = (73 − 13√13)/54 for ‖(A + iB)³‖_F² ≥ c₃* Re tr(A⁶) over all PSD A and Hermitian B, with exact 2 × 2 attainment; (4) all-dimension octic (831/10000) and decic (69/10000) NC-SOS lower bounds together with an unconstrained strict n = 3 < n = 2 octic dimension drop (> 877/10000 for all nonzero 2 × 2 PSD A and Hermitian B, versus an explicit 3 × 3 witness achieving < 832/10000); and (5) complete 2 × 2 resolution of Zhang's Conjecture 5.5 (all even degrees unconditionally; for noncommuting 2 × 2 Hermitian pairs A B ≠ B A and all odd degrees 2n + 1 ≥ 5, (A + B)^{2n+1} ≺_w R_{2n+1}(A, B) holds if and only if Re tr(A + B) ≥ 0, while commuting pairs satisfy R_k(A, B) = (A + B)^k and hence equality in weak majorization at every degree regardless of trace sign) together with an explicit 3 × 3 strictly positive definite pair with simple-spectrum A + B = diag(6, 299/50, 2) ruling out the higher-degree (k = 5, 6) extension of Zhang's double-commutator-plus-sum-of-squares decomposition template (from Proposition 5.1 / Theorem 5.3, eq. 5.1). This repository packages the Lean v4.36.0 module-system formalization of these five zero-custom-definition headline theorems from the companion Zenodo preprint (doi:10.5281/zenodo.24864984; full 50-theorem v1.0.0 repository linked in related_formalizations).",
+  "authors": [
+    "Yizhe Sun"
+  ],
+  "repository": "https://github.com/syz51/matrix-multinomial-majorization-ncsos-palomar",
+  "commit": "159aa0dcef06838c9360b92851cc0cb5446f2e9e",
+  "project_path": null,
+  "declarations": [
+    "MatrixInequalities.Headline.trinomial_eight_ninths",
+    "MatrixInequalities.Headline.multinomial4_thirteen_sixteenths",
+    "MatrixInequalities.Headline.sextic_jordan_exact_c3star",
+    "MatrixInequalities.Headline.octic_decic_and_dimension_drop",
+    "MatrixInequalities.Headline.zhang_conj55_d2_and_refutation"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.FA",
+      "math.RA"
+    ],
+    "msc2020": [
+      "15A45",
+      "15A42",
+      "15B48",
+      "47A63",
+      "90C22"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T01:24:48Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "159aa0dcef06838c9360b92851cc0cb5446f2e9e",
+        "fork_repository": "PalomarArchive/syz51--matrix-multinomial-majorization-ncsos-palomar--e581888c7c4c",
+        "source_repository": "syz51/matrix-multinomial-majorization-ncsos-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1f2dc9a1b673de1f517a37c928d7fd119be928a35212ab7d0460075ffb9947e2"
+}

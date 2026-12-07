@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000030",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000030",
+  "version": 1,
+  "title": "A Gaussian explicit formula and Gaussian criteria for the Riemann hypothesis of a Dirichlet L-function",
+  "abstract": "Let chi be a primitive Dirichlet character modulo q > 1 and kappa = 0 or 1 according as chi is even or odd. For b > 0 and real alpha let g(u) = exp(-b u^2 - i alpha u) and G(z) = integral of g(u) exp(i z u) du = sqrt(pi/b) exp(-(z - alpha)^2 / (4b)). The formalization proves the explicit formula for this test function: the sum of m_rho G((rho - 1/2)/i) over the zeros rho of L(s, chi) with 0 < Re rho < 1, m_rho the multiplicity, converges absolutely and equals A = W + log(q/pi) - S, where W = (1/(2 pi)) integral of G(r) Re psi(1/4 + kappa/2 + i r/2) dr (psi the digamma function) and S = sum over n of Lambda(n) n^(-1/2) (chi(n) g(log n) + conj(chi(n)) g(-log n)). It then proves that the Riemann hypothesis for L(s, chi) (every zero with 0 < Re s < 1 has Re s = 1/2) is equivalent to each of: Re A >= 0 for all 0 < b <= 1 and all alpha; for every alpha, |A| <= C sqrt(pi/b) on 0 < b <= 1 for some C; the same bound for S; the same bound for the sum T over primes only. It also proves a two-point inequality (Re A(alpha + h))^2 <= exp(h^2/(2b)) Re A(alpha) Re A(alpha + 2h) under that hypothesis, and the converse under the additional hypothesis that for every 0 < b <= 1 there is alpha_0 with Re A(alpha_0) > 0. The explicit formula for compactly supported test functions is taken from the Lean library zeta23 of anthropics/formal-math, the relevant part of which is included here, ported to Lean 4.35.0.",
+  "authors": [
+    "James Campbell Ross Stuart Kerr"
+  ],
+  "repository": "https://github.com/QuantQJ/palomar-lfunction-gaussian",
+  "commit": "73b9ecfb367dcd9c69871c92d18b116e121663e8",
+  "project_path": null,
+  "declarations": [
+    "LFunctionGaussian.gaussHat_eq",
+    "LFunctionGaussian.integrable_archTerm",
+    "LFunctionGaussian.summable_primePowerSum",
+    "LFunctionGaussian.summable_zero_sum",
+    "LFunctionGaussian.gaussian_explicit_formula",
+    "LFunctionGaussian.GRH_iff_arithSide_nonneg",
+    "LFunctionGaussian.twoPoint_of_GRH",
+    "LFunctionGaussian.GRH_iff_twoPoint",
+    "LFunctionGaussian.GRH_iff_arithSide_bound",
+    "LFunctionGaussian.GRH_iff_primePowerSum_bound",
+    "LFunctionGaussian.GRH_iff_primeSum_bound",
+    "LFunctionGaussian.norm_archTerm_le"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11M26",
+      "11M20",
+      "11M06",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T09:25:33Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "73b9ecfb367dcd9c69871c92d18b116e121663e8",
+        "fork_repository": "PalomarArchive/QuantQJ--palomar-lfunction-gaussian--52adf8405c5a",
+        "source_repository": "QuantQJ/palomar-lfunction-gaussian"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ba5ddf1e8730c7954bd2b842a544b9001b2d0d6c72c899d013e0d56cbedf20a7"
+}

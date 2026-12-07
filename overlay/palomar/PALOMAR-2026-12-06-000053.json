@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000053",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000053",
+  "version": 1,
+  "title": "Counterexample to Schauz's On-line List Edge Coloring Conjecture",
+  "abstract": "Standalone Lean 4.35.0 formalization disproving Uwe Schauz's On-line List Edge Coloring Conjecture (European J. Oper. Res. 254 (2016) 746–754; arXiv:1509.00488), which asserts that the edge-paintability index (on-line list chromatic index) chi'_P(G) equals the chromatic index chi'(G) for every finite loopless multigraph G. The two Palomar Comparator-checked headline theorems in Challenge.lean establish directly over Mathlib's SimpleGraph, SimpleGraph.lineGraph, SimpleGraph.chromaticNumber, and Combinatorial Nullstellensatz that: (1) OnlineListEdgeColouringConjecture is false already on finite simple graphs (not_onlineListEdgeColouringConjecture), and (2) the 8-vertex cubic simple graph G8 obtained from K_{3,3} by truncating one vertex to a triangle satisfies G8.IsRegularOfDegree 3, chromaticIndex G8 = 3, listChromaticIndex G8 = 3, and paintChromaticIndex G8 = 4 (G8_separation). In particular, L(G8) is a line graph strictly separating on-line choosability (paintability) from ordinary list choosability and chromatic index: chi'(G8) = chi'_l(G8) = 3 < 4 = chi'_P(G8). The proof combines a kernel-checked 271-state winning strategy for Lister with three tokens per edge (Lister.lean, ListerCertificate.lean), a 64-witness Combinatorial Nullstellensatz colour-class reduction leaving 10 admissible colour classes and 6 explicit pattern colourings (Nullstellensatz.lean, Choosability.lean; independently confirming the offline 3-edge-choosability of G8 verified via Zdeněk Dvořák's arXiv:2301.06571 strengthening in Eliška Vítková's 2026 Charles University bachelor's thesis, hdl:20.500.11956/213325), and an explicit orientation of L(G8) with out-degrees at most 3 and verified kernels on all 4,096 vertex subsets via the on-line kernel method (KernelOrientation.lean, Game.lean). Supporting results in Game.lean (such as paintability implying choosability and the on-line Bondy-Boppana-Siegel kernel lemma) are classical background (Schauz 2009; Zhu 2009) and are not claimed as novel. Every proof is checked by the Lean 4.35.0 kernel with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound). The offline List Edge Coloring Conjecture (chi'_l(G) = chi'(G)) remains open in general.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/online-list-edge-colouring-counterexample",
+  "commit": "4e1f19395224249d74e876b935672eb8b06d6edd",
+  "project_path": null,
+  "declarations": [
+    "OnlineListEdgeColouring.not_onlineListEdgeColouringConjecture",
+    "OnlineListEdgeColouring.G8_separation"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C57",
+      "05C76"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T15:40:59Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4e1f19395224249d74e876b935672eb8b06d6edd",
+        "fork_repository": "PalomarArchive/truth-mines--online-list-edge-colouring-counterexample--0bb9da53f753",
+        "source_repository": "truth-mines/online-list-edge-colouring-counterexample"
+      }
+    ]
+  },
+  "statement_hash": "sha256:50639ddf6fb08cdc9824dacad1581278b2824fcad70ed70a72c8a847a134ebba"
+}

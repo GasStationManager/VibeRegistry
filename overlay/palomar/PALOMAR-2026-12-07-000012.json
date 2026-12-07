@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000012",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000012",
+  "version": 1,
+  "title": "The irrationality exponent of π² is less than 4.589897",
+  "abstract": "We use the rational approximants, growth and error estimates, and six-interval prime normalization of Leibtag et al. Extending their divisibility argument to positive integer translates of those intervals gives additional common prime factors after normalization. The certified rate gives the exact rational upper bound 821200073639400000000/178914706731744129841 for the irrationality exponent of π², and hence the strict bound 4.589897. The proof also establishes finiteness of the exceptional reduced rational approximations and bounds the equivalent Liouville supremum.",
+  "authors": [
+    "Ryan Matthew Casper"
+  ],
+  "repository": "https://github.com/Mattie/math",
+  "commit": "a3a0ff2ea04f1a3ac47c26f69f7868e949b58ec9",
+  "project_path": null,
+  "declarations": [
+    "PrimeNumerator.WindowFinal.irrationality_measure_pi_sq",
+    "PrimeNumerator.WindowFinal.rational_upper_bound",
+    "PrimeNumerator.WindowFinal.finite_good_ratios",
+    "PrimeNumerator.WindowCatalogue.pi_sq_catalogue_bound",
+    "PrimeNumerator.WindowCatalogue.pi_sq_catalogue_lt"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J82"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T03:49:58Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a3a0ff2ea04f1a3ac47c26f69f7868e949b58ec9",
+        "fork_repository": "PalomarArchive/Mattie--math--60debc023def",
+        "source_repository": "Mattie/math"
+      }
+    ]
+  },
+  "statement_hash": "sha256:90fde05cf5086fc713d40ddda8d8d5fcb271696baa04b2dc7165b539d0140920"
+}

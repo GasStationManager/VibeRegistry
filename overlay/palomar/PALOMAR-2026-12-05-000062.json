@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000062",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000062",
+  "version": 1,
+  "title": "Erdős Problem 210: Kelly-Moser 3n/7 Ordinary-Line Bound, Divergence, Linear Growth, and f(7) = 3",
+  "abstract": "Lean 4 formalization of the Kelly-Moser (1958) ordinary-line theorem, sharp seven-point witness, divergence, and linear asymptotics for Erdős Problem 210 on the minimum number f(n) of ordinary lines (lines passing through exactly two points) determined by n noncollinear points in the Euclidean plane. Using a generic affine-chart and simplicial-cone double-counting proof in R^3 without Euler's polyhedral formula, topology, or trigonometry, this repository proves all four Kelly-Moser and linear-growth statements in FormalConjectures/ErdosProblems/210.lean: Motzkin's divergence theorem Tendsto f atTop atTop (Erdos210.erdos_210.parts.i), the Kelly-Moser theorem 3 * n <= 7 * f n for all n >= 3 (Erdos210.erdos_210.lower_bound), the sharp seven-point equality f 7 = 3 obtained directly from the 3n/7 lower bound at n = 7 and Kelly-Moser's seven-point configuration (Erdos210.erdos_210.variants.seven), and the linear growth estimate f(n) = Theta(n) combining Kelly-Moser with the near-pencil upper bound (Erdos210.erdos_210.parts.ii).",
+  "authors": [
+    "Alp Albayrak"
+  ],
+  "repository": "https://github.com/alpalbayrak91-boop/erdos210-palomar",
+  "commit": "c591a7113965077d4f4a8e30416be1d2bf8d2ff9",
+  "project_path": null,
+  "declarations": [
+    "Erdos210.erdos_210.parts.i",
+    "Erdos210.erdos_210.lower_bound",
+    "Erdos210.erdos_210.variants.seven",
+    "Erdos210.erdos_210.parts.ii"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C10",
+      "52C30",
+      "05B30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T15:16:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c591a7113965077d4f4a8e30416be1d2bf8d2ff9",
+        "fork_repository": "PalomarArchive/alpalbayrak91-boop--erdos210-palomar--dead8ff9f994",
+        "source_repository": "alpalbayrak91-boop/erdos210-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:995d8d0f12b89bbdb27b105eccfeed72f66065c0c2fc112f807160736e829fb7"
+}

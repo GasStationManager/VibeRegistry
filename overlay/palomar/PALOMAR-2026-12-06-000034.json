@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000034",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000034",
+  "version": 1,
+  "title": "Erdős Problem 132, second question: the number of rare distances tends to infinity",
+  "abstract": "A Lean 4 / Mathlib proof that the second question of Erdős Problem 132 has a positive answer. For a set A of n points in the Euclidean plane, call a distance rare if it occurs at least once but between at most n unordered pairs of points of A. Erdős and Pach asked whether there are always two rare distances, and whether the number of rare distances tends to infinity with n. This project proves the second statement: for every K there is n₀ such that every set of at least n₀ points of the plane has more than K rare distances. Consequently the first question has a positive answer for all sufficiently large n. It remains open for small n: the proof is by contradiction and gives no bound on n₀, and no rate of growth is proved. The proof was produced mostly by AI systems steered by the author, and the Lean development was written by an AI agent.",
+  "authors": [
+    "Dwij Mehta"
+  ],
+  "repository": "https://github.com/dwijm12/erdos-132",
+  "commit": "83ad87b6d1ca47cb606b9518ca75f7042833d17f",
+  "project_path": "part-2/lean",
+  "declarations": [
+    "Erdos132.erdos_132.parts.ii",
+    "Erdos132.rare_distances_unbounded",
+    "Erdos132.two_rare_distances_eventually"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T10:30:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "83ad87b6d1ca47cb606b9518ca75f7042833d17f",
+        "fork_repository": "PalomarArchive/dwijm12--erdos-132--2aa480133f87",
+        "source_repository": "dwijm12/erdos-132"
+      }
+    ]
+  },
+  "statement_hash": "sha256:cb276e6da7698664dd6767e5f4fcff6467b736fd3027d6303c41c7d8e2e3165e"
+}

@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000039",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000039",
+  "version": 1,
+  "title": "Improved Lower Bounds and Universal Blichfeldt Non-Sharpness for Rado's Covering Problem on Unit Balls",
+  "abstract": "Standalone Lean 4.35.0 formalization establishing universal strict non-sharpness of Blichfeldt's 1949 lattice bound for Rado's covering problem in every dimension d >= 2, together with explicit shrunken-lattice lower bounds in R^2, R^3, R^4 (D_4), and R^8 (E_8) and the classical upper bound f(B^d) <= 1 / 2^d for all d >= 1, unified in the single Palomar Comparator-checked master theorem RadoBallCovering.rado_ball_covering_bounds in Challenge.lean (with all thirty-one individual theorems, including scaling and open-ball corollaries for all d >= 1, proved across the RadoDiskCovering, RadoBallCovering, and RadoLatticeCovering solution modules). In R^2, improves Richard Rado's 1949 Theorem 10 lower bound f(B^2) >= pi / (8 * sqrt(3)) (~0.226725) to f(B^2) >= 571 / 2500 = 0.2284, resolving Open Problem 2 of Gian Maria Dall'Ara and Adrian Dumitrescu (arXiv:2604.17509v3, Section 7.2). In R^3, improves the classical Blichfeldt-FCC lower bound f(B^3) >= pi / (24 * sqrt(2)) (~0.092560) to f(B^3) >= 65267 * pi / (1500625 * sqrt(2)) (~0.0966176) >= 9661 / 100000 = 0.09661 with zero rotational or radial discretization error using exact unit-quaternion B^4 averaging on SO(3) and shrunken FCC D_3(35/9). For all d >= 2 and every full-rank lattice L in R^d, proves vol(B^d) / (|det L| * (4 / l_1)^d) < f(B^d) via compact O(d) Haar averaging, Householder transitivity on S^(d-1), a zero-trigonometry B^(d+1) cone-volume bound, and closed-form Voronoi-shell integration. Instantiating this engine on lower-triangular D_4 (s = 39/10, 24 kissing vectors) and E_8 (s = 27/7, 240 kissing vectors) proves pi^2 / 256 < 413 / 10000 <= f(B^4) <= 1 / 16 (+7.12%) and pi^4 / 98304 < 126 / 100000 <= f(B^8) <= 1 / 256 (+27.16%).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/rado-unit-ball-covering",
+  "commit": "ea28bfdc63831dfc0dd4dbc499704a5c0a0aa18a",
+  "project_path": null,
+  "declarations": [
+    "RadoBallCovering.rado_ball_covering_bounds"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.CO"
+    ],
+    "msc2020": [
+      "52C15",
+      "52C17",
+      "52A10",
+      "52C05",
+      "28A75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T09:46:21Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ea28bfdc63831dfc0dd4dbc499704a5c0a0aa18a",
+        "fork_repository": "PalomarArchive/truth-mines--rado-unit-ball-covering--c600f2bc2753",
+        "source_repository": "truth-mines/rado-unit-ball-covering"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c661122c0580bcf9a7f364f5111cd44a8b0f30afc779c46c2e584f6962fcbc35"
+}

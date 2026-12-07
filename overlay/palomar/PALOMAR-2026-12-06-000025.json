@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000025",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000025",
+  "version": 1,
+  "title": "Fixed-pair whole-square experiment for complete turn surveys",
+  "abstract": "For two fixed atomless bounded height laws with exact linear lower tails and matched oriented coefficients through cost three, a single complete indexed ternary survey converges in both experimental directions to a finite-alphabet product-Poisson experiment. One common reverse kernel sequence recovers both entire field laws from the Poisson observation or the actual collar counts. Full-field binary total variation converges to that of the two Poisson laws. Zero exposure or zero rates are allowed.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c185-lean",
+  "commit": "30ab4427f9ea7f0d2e9d6b26392889158d3de9e2",
+  "project_path": null,
+  "declarations": [
+    "C185HeadlineReview.fixed_pair_whole_square"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.ST",
+      "math.PR"
+    ],
+    "msc2020": [
+      "62B15",
+      "60G55",
+      "60C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T07:58:46Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "30ab4427f9ea7f0d2e9d6b26392889158d3de9e2",
+        "fork_repository": "PalomarArchive/VanGogh7777--c185-lean--ab11aa3ff609",
+        "source_repository": "VanGogh7777/c185-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4f7427be211b9c6d6bf38f1bcb74b1d57d55cbbc2d3e4668e2c2e1c502978aa7"
+}

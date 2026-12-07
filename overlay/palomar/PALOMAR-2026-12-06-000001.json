@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000001",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000001",
+  "version": 1,
+  "title": "Quotient classes in the prime-square interval construction",
+  "abstract": "Lemma 6 of the revised paper Division of Explicit Finite Dynamical Systems Is NP-Complete constructs a target permutation from weighted interval constraints. This project proves that feasible integral arrays correspond bijectively to all quotient isomorphism classes for the construction. It proves both the realization and recovery formulas and checks coverage of quotients presented as arbitrary state maps.",
+  "authors": [
+    "Nuutti Kuosa"
+  ],
+  "repository": "https://github.com/nuuttikuosa/finite-dynamics-division-lean",
+  "commit": "fd36600292ab9e2b6ee67f750f3e7ada1d984ece",
+  "project_path": null,
+  "declarations": [
+    "PalomarLemmaSix.quotient_bijection",
+    "PalomarLemmaSix.all_quotient_maps"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "37C25",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T00:13:00Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fd36600292ab9e2b6ee67f750f3e7ada1d984ece",
+        "fork_repository": "PalomarArchive/nuuttikuosa--finite-dynamics-division-lean--f2bf5b626769",
+        "source_repository": "nuuttikuosa/finite-dynamics-division-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b5bd361ec4287e765e732fad2230c13f74b96b53bd50ab6a714c57d5f61a0c81"
+}

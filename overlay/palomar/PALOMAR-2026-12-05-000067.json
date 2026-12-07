@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000067",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000067",
+  "version": 1,
+  "title": "Counterexamples to the Brualdi–Cao–Goldwasser full indecomposability conjecture",
+  "abstract": "For every k >= 5 and n >= k+2, constructs an n by n fully indecomposable Boolean matrix with nonzero permanent such that every supported permutation contains an increasing subsequence of length k. Its number of zeros is (k-2)n - floor((k-1)^2/4) - k + 4, exactly floor((k-3)/2) fewer than the bound proposed in Conjecture 3.1 of Brualdi, Cao and Goldwasser (2026).",
+  "authors": [
+    "Andreas Haberl",
+    "Tamás Nemes"
+  ],
+  "repository": "https://github.com/TNemes-3141/forcing-bcg-palomar",
+  "commit": "c111e4fa802c2e139812c04c227af261aee9d947",
+  "project_path": null,
+  "declarations": [
+    "BCGSubmission.counterexamples"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A05",
+      "05B20",
+      "15B34"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T16:16:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c111e4fa802c2e139812c04c227af261aee9d947",
+        "fork_repository": "PalomarArchive/TNemes-3141--forcing-bcg-palomar--1ee6bab052b7",
+        "source_repository": "TNemes-3141/forcing-bcg-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c911d68f3f582ba7eef917b7add361dc4015ad6558f95ae1c0cc91832eb265db"
+}

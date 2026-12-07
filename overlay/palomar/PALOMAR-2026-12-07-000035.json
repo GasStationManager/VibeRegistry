@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000035",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000035",
+  "version": 1,
+  "title": "Sharp Positive-Parameter Classification for Reciprocal Gamma Turánians and Log-Concavity Half-Line",
+  "abstract": "Standalone Lean 4.35.0 formalization establishing the sharp positive-parameter (a > 0) classification of reciprocal-gamma Turánians and the sharp parameter log-concavity half-line for reciprocal-gamma power series F_u(x) = sum_{k >= 0} h_k x^k / Gamma(k + u), directly over Mathlib's Real.Gamma, tsum, ConcaveOn, StrictConcaveOn, and deriv. Kalmykov and Karp (Integral Transforms and Special Functions 24(11) (2013), 859-872; arXiv:1206.4814) proved the integer-shift inequality (Theorem 2) and conjectured arbitrary positive shifts and parameter log-concavity on (0, infinity) in Conjecture 1; Zongmin Liu (2025, doi:10.5281/zenodo.22729164) refuted the unrestricted conjecture in the positive-parameter regime, proving eventual negativity for unit weights throughout d = a + alpha + beta < 1 via explicit asymptotics (and giving a nine-term counterexample at u = 1/10). Working over all admissible weight sequences h (nonzero, nonnegative, log-concave, interval positive support), we prove: (1) absolute convergence of F_u(x) for all u > 0 and x in R and the exact Cauchy-product Taylor expansion of the Turánian D_h(x) = F_{a+alpha}(x) F_{a+beta}(x) - F_a(x) F_{a+alpha+beta}(x) (summable_norm_reciprocalGammaTerm, hasSum_turanCoeff); (2) the three-way classification equivalence at the sharp boundary d >= 1 (turanian_three_way_equiv): d >= 1 iff every admissible h has [x^m] D_h >= 0 for all m iff every admissible h has D_h(x) >= 0 for all x >= 0; (3) for d >= 1 (including the mixed sign-changing regime 0 < a < 1 <= d), the exact strict-positivity support criterion [x^m] D_h > 0 iff h_k h_{m-k} > 0 for some k <= m (turanCoeff_pos_iff_of_one_le_d) and strict function positivity D_h(x) > 0 for all x > 0 (turanian_pos_of_one_le_d); (4) for d < 1 and unit weights h_k = 1, a single positive-to-negative coefficient sign change (at most one zero, at the pivot m_0 > 0) and a unique simple positive real zero x_0 > 0 with D'(x_0) < 0 (turanCoeff_unit_singleSignChange_of_d_lt_one, turanian_unit_unique_simple_pos_zero); and (5) the sharp log-concavity half-line u_0 >= 1 for u |-> log F_u(x) on [u_0, infinity) (logConcavity_halfline_iff), together with multiplicative log-concavity on all x >= 0 (reciprocalGammaSeries_mulLogConcave_of_one_le). Scope boundaries: this formalization treats strictly positive base parameters a > 0 (not the negative-base range mu in [-1, 0] of Kalmykov-Karp's printed coefficient clause) and proves the d < 1 sign consequences directly from a purely real triangle-integral representation without separately formalizing Liu's exact leading-constant asymptotics or nine-term u = 1/10 example. All proofs in Solution.lean and ReciprocalGammaLogConcavity/ are checked by the Lean 4.35.0 kernel with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/reciprocal-gamma-log-concavity",
+  "commit": "2cd9f2e7cfe9cb509f2634b1904f1cfd4fb5ccd7",
+  "project_path": null,
+  "declarations": [
+    "ReciprocalGammaLogConcavity.summable_norm_reciprocalGammaTerm",
+    "ReciprocalGammaLogConcavity.hasSum_turanCoeff",
+    "ReciprocalGammaLogConcavity.turanian_three_way_equiv",
+    "ReciprocalGammaLogConcavity.turanCoeff_pos_iff_of_one_le_d",
+    "ReciprocalGammaLogConcavity.turanian_pos_of_one_le_d",
+    "ReciprocalGammaLogConcavity.turanCoeff_unit_singleSignChange_of_d_lt_one",
+    "ReciprocalGammaLogConcavity.turanian_unit_unique_simple_pos_zero",
+    "ReciprocalGammaLogConcavity.logConcavity_halfline_iff",
+    "ReciprocalGammaLogConcavity.reciprocalGammaSeries_mulLogConcave_of_one_le"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA"
+    ],
+    "msc2020": [
+      "33B15",
+      "26A51",
+      "26D07",
+      "33E12",
+      "30D15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T12:03:03Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2cd9f2e7cfe9cb509f2634b1904f1cfd4fb5ccd7",
+        "fork_repository": "PalomarArchive/truth-mines--reciprocal-gamma-log-concavity--9d4511b5ba58",
+        "source_repository": "truth-mines/reciprocal-gamma-log-concavity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:bc9fcc8406e7392995d08794eef24126abb0d0a2cbb9d4c07487a6a62d60bea2"
+}

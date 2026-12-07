@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-28-000049",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-28-000049",
+  "version": 2,
+  "title": "A positional proof for a 19-letter subsequence cover",
+  "abstract": "The only subsequence that can cover every marked position of abacadbabdcabcbadac by possibly different order-preserving occurrences is the original word. In particular no shorter word covers it.",
+  "authors": [
+    "Tomás Correia"
+  ],
+  "repository": "https://github.com/Toolbloxindex/solved-problems",
+  "commit": "635be1a026b0fc7f67c1c5d9776550bcd5c91521",
+  "project_path": null,
+  "declarations": [
+    "WordSPrimitivityReplay.exact_claim",
+    "WordSPrimitivityReplay.no_shorter_cover"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "68R15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T18:27:41Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "635be1a026b0fc7f67c1c5d9776550bcd5c91521",
+        "fork_repository": "PalomarArchive/Toolbloxindex--solved-problems--d112160c437a",
+        "source_repository": "Toolbloxindex/solved-problems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:02dd2e85cc334ee1cfe164e690fefbd0bc8b4839f57629f06f3a6b68faf4ab95"
+}

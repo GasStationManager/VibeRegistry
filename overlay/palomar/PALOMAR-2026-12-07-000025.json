@@ -1,0 +1,97 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000025",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000025",
+  "version": 1,
+  "title": "Exact simultaneous preparation of arbitrarily many independent identical entangled pairs without leakage on an Infinite Ammann–Beenker Graph",
+  "abstract": "**One pulse, arbitrarily many identical entangled pairs, and no leakage.** On the same infinite Ammann–Beenker graph, the seventeenth theorem proves that any positive finite number N of mutually independent two-qubit pairs can be prepared simultaneously by a single distance-dependent interaction.\n\nEach qubit is stored in two compact wave patterns, A and B, in a small cell. Start with one particle in each of 2N cells, in the equal positive superposition of its two modes. Choose one certified pair of cells and repeat its entire geometry by translation. The copies are far enough apart that the interaction between different pairs is exactly zero. The interaction acts on every particle pair, not just on the intended partners.\n\nA single continuous, bounded radial interaction from theorem 16 is used everywhere. Its positive strength J and its finite range are fixed independently of N. In units where the reduced Planck constant ℏ = 1, each pair has the same concurrence (a measure of pure two-qubit entanglement) at elapsed time t:\n\nC(t) = |sin(2 J t)|.\n\nFor any desired concurrence c between zero and one, use the common pulse duration\n\nT(c) = arcsin(c) / (2 J).\n\nThis duration is independent of N. At every time, the full logical state is the tensor product of N identical pure pair states. Each pair has the same complex amplitudes and relative phases as an isolated pair; equality of concurrence alone is not the result. Each of its four logical probabilities remains 1/4. The state stays normalized, with exactly one particle in every cell and zero leakage. The result holds for distinguishable particles, identical bosons and identical fermions in the cell-labelled encoding.\n\n**Why it matters.** The geometry provides an exact mechanism for preparing redundant copies of a known entangled quantum resource without individual pair control, unwanted coupling between copies or an assumed collective spectral gap. This is not cloning an unknown state, quantum error correction or a guarantee of experimental robustness. The occupied physical region and particle count must grow; the theorem does not prove hardware feasibility or superiority over periodic architectures.",
+  "authors": [
+    "Alessandro Odasso"
+  ],
+  "repository": "https://github.com/alexodas/spectral_geometry",
+  "commit": "f2681bc36462a5c1603f845583caece2026cab1b",
+  "project_path": null,
+  "declarations": [
+    "SpectralGeometry.AmmannBeenker.admitted_zero",
+    "SpectralGeometry.AmmannBeenker.mate_involutive",
+    "SpectralGeometry.AmmannBeenker.canonicalPlateauHeight_ge_five",
+    "SpectralGeometry.AmmannBeenker.plateauPotential_normalized_norm_le",
+    "SpectralGeometry.AmmannBeenker.centralLift_admitted",
+    "SpectralGeometry.AmmannBeenker.registerL2_summable_sq",
+    "SpectralGeometry.AmmannBeenker.registerL2_mem_of_sq",
+    "SpectralGeometry.AmmannBeenker.registerSlice_add",
+    "SpectralGeometry.AmmannBeenker.registerSlice_smul",
+    "SpectralGeometry.AmmannBeenker.registerAssemble_mem",
+    "SpectralGeometry.AmmannBeenker.registerProduct_summable",
+    "SpectralGeometry.AmmannBeenker.registerRight_summable",
+    "SpectralGeometry.AmmannBeenker.registerRightLinear_bound",
+    "SpectralGeometry.AmmannBeenker.registerSwap_mem",
+    "SpectralGeometry.AmmannBeenker.registerSwap_norm",
+    "SpectralGeometry.AmmannBeenker.registerRe_mem",
+    "SpectralGeometry.AmmannBeenker.registerIm_mem",
+    "SpectralGeometry.AmmannBeenker.registerJoin_mem",
+    "SpectralGeometry.AmmannBeenker.registerRe_add",
+    "SpectralGeometry.AmmannBeenker.registerIm_add",
+    "SpectralGeometry.AmmannBeenker.registerRe_smul",
+    "SpectralGeometry.AmmannBeenker.registerIm_smul",
+    "SpectralGeometry.AmmannBeenker.registerComplexLinear_bound",
+    "SpectralGeometry.AmmannBeenker.radialDecoder_exact",
+    "SpectralGeometry.AmmannBeenker.registerDiagonal_mem",
+    "SpectralGeometry.AmmannBeenker.registerDiagonalLinear_bound",
+    "SpectralGeometry.AmmannBeenker.radialInteractionProfile_continuous",
+    "SpectralGeometry.AmmannBeenker.radialInteractionProfile_zero",
+    "SpectralGeometry.AmmannBeenker.radialPairWeight_bound",
+    "SpectralGeometry.AmmannBeenker.registerCoordinates_leftInverse",
+    "SpectralGeometry.AmmannBeenker.registerCoordinates_rightInverse",
+    "SpectralGeometry.AmmannBeenker.registerRelabel_mem",
+    "SpectralGeometry.AmmannBeenker.registerRelabel_add",
+    "SpectralGeometry.AmmannBeenker.registerRelabel_smul",
+    "SpectralGeometry.AmmannBeenker.registerRelabelLinear_bound",
+    "SpectralGeometry.AmmannBeenker.registerFiniteExchange_eigen",
+    "SpectralGeometry.AmmannBeenker.parallelFinitePattern_separated",
+    "SpectralGeometry.AmmannBeenker.parallelPairFamily_crossWeight_zero",
+    "SpectralGeometry.AmmannBeenker.naturalParallelPairFamily_exists",
+    "SpectralGeometry.AmmannBeenker.parallelRadialWeight_relabel",
+    "SpectralGeometry.AmmannBeenker.parallelRegisterWeight_bound",
+    "SpectralGeometry.AmmannBeenker.parallelPairFamily_weight_on_support",
+    "SpectralGeometry.AmmannBeenker.naturalParallelRadialHamiltonian_basis",
+    "SpectralGeometry.AmmannBeenker.naturalParallelRadialPropagator_factorizedPhase",
+    "SpectralGeometry.AmmannBeenker.naturalParallelPairs_exact_preparation"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.SP"
+    ],
+    "msc2020": [
+      "81P68",
+      "81Q10",
+      "47B36",
+      "05C50",
+      "52C23"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T07:40:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f2681bc36462a5c1603f845583caece2026cab1b",
+        "fork_repository": "PalomarArchive/alexodas--spectral_geometry--d3c275959859",
+        "source_repository": "alexodas/spectral_geometry"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ddd9c6045b8dda4b75ad31805717d26b5d9b1b1ae56083893d48b78a8ddc833d"
+}

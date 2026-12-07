@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000018",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000018",
+  "version": 1,
+  "title": "Open Ising jump-width threshold",
+  "abstract": "Exact physical interval-width thresholds for nonzero and primitive strict-KMS thermalizers of the positive open Ising chain, with normalized one-jump attainment at either boundary.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c113-lean",
+  "commit": "cde9dc18e7e75488195db907f95e9fde6ce7be2a",
+  "project_path": "headline",
+  "declarations": [
+    "C113.Palomar.sharp_jump_width",
+    "C113.Palomar.physical_interval_tail_injective",
+    "C113.Palomar.left_boundary_attainment",
+    "C113.Palomar.right_boundary_attainment"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "quant-ph"
+    ],
+    "msc2020": [
+      "81S22",
+      "82B20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T05:52:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cde9dc18e7e75488195db907f95e9fde6ce7be2a",
+        "fork_repository": "PalomarArchive/VanGogh7777--c113-lean--b87328050974",
+        "source_repository": "VanGogh7777/c113-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f64006736020c822da2b2f7cfe09ef6133cf3e5655843467ce0392677baad831"
+}

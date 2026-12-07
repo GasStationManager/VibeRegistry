@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000057",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000057",
+  "version": 1,
+  "title": "Microtransitive Banach spaces are Hilbert spaces",
+  "abstract": "Every real or complex microtransitive Banach space is isometric to a Hilbert space, solving Problem 1.5 of Cabello Sánchez, Ferenczi, and Randrianantoanina (arXiv:2012.08344v2) and Question 4 of Cabello Sánchez (arXiv:2109.01906) over both ℝ and ℂ. The proof first establishes infinitesimal density rigidity (Theorem 1) and deduces Lipschitz transitivity, Hilbert-space isomorphism, off-zero real-analyticity of the norm, bi-Lipschitz duality, and dual Lipschitz transitivity (Theorem 2), then proves isometric rigidity for every infinite-dimensional Λ-Lipschitz-transitive space (Theorem 3), yielding isometric Hilbert rigidity in all dimensions (Main Theorem and Problem_1_5). All 13 compared theorems and all 17 supporting classical theorems are proved in Lean 4 + Mathlib (zero sorry, zero native_decide, standard axioms only); 10 of 13 compared theorems carry zero external hypotheses, while 3 legacy baseline signatures retain arXiv:1906.09279v1 Cor. 2.13 strictly for backwards compatibility (itself proved internally). AI systems generated and checked the work; no human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/microtransitive-banach-spaces-are-hilbert",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/microtransitive-banach-spaces-are-hilbert",
+  "commit": "e5d1d0082aef2e8150e42018fe8e2e9711684d79",
+  "project_path": null,
+  "declarations": [
+    "MicrotransitiveBanachSpacesAreHilbert.spec_x1",
+    "MicrotransitiveBanachSpacesAreHilbert.spec_lemmaD",
+    "MicrotransitiveBanachSpacesAreHilbert.spec_theoremA",
+    "MicrotransitiveBanachSpacesAreHilbert.spec_corollaryB",
+    "MicrotransitiveBanachSpacesAreHilbert.spec_corollaryC",
+    "MicrotransitiveBanachSpacesAreHilbert.spec_theoremA_unconditional",
+    "MicrotransitiveBanachSpacesAreHilbert.spec_corollaryB_unconditional",
+    "MicrotransitiveBanachSpacesAreHilbert.spec_corollaryC_unconditional",
+    "MicrotransitiveBanachSpacesAreHilbert.Problem15.p15_theorem1",
+    "MicrotransitiveBanachSpacesAreHilbert.Problem15.p15_theorem2",
+    "MicrotransitiveBanachSpacesAreHilbert.Problem15.p15_theorem3",
+    "MicrotransitiveBanachSpacesAreHilbert.Problem15.p15_main_theorem",
+    "MicrotransitiveBanachSpacesAreHilbert.Problem15.p15_solves_problem_1_5"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.FA"
+    ],
+    "msc2020": [
+      "46B04",
+      "46B20",
+      "46C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T13:08:33Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e5d1d0082aef2e8150e42018fe8e2e9711684d79",
+        "fork_repository": "PalomarArchive/mathdiscoveries--microtransitive-banach-spaces-are-hilbert--d49135b53658",
+        "source_repository": "mathdiscoveries/microtransitive-banach-spaces-are-hilbert"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6a507ae64f6280c18480db8515f4aa9eeb6d5d19c570ef13369a1730687e390f"
+}

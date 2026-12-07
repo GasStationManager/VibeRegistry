@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000089",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000089",
+  "version": 1,
+  "title": "GoubaultLarrecq21 — FS-domains under continuous valuations (Problem 2.1)",
+  "abstract": "A Lean 4 / Mathlib formalization of answers to Jean Goubault-Larrecq's Problem 2.1: whether the continuous-valuation functors V, V_≤1 and V_1 preserve FS-domains. Pointed V_≤1 and V_1 were proved informally by Xi–Shen–Zhao (arXiv:2610.25051); this development recovers those cases as the K₀=1 / Scott-retraction specializations of a single extended approximating operator Q on V(D), and treats extended valuations and unpointed FS-domains. Chen–Kou–Lyu (arXiv:2608.03073) solve a related Jung–Tix form (ωFVA) and are cited as background, not as the compared Main theorems. Challenge.lean imports Mathlib only. There is no sorry outside Challenge.lean, no project-defined axiom, and Mathlib is the only Lake dependency (no vendor/). Jean Goubault-Larrecq, Xi–Shen–Zhao and Chen–Kou–Lyu did not participate in or endorse this formalization.",
+  "authors": [
+    "Lars Warren Ericson"
+  ],
+  "repository": "https://github.com/catskillsresearch/goubault-larrecq-2-1",
+  "commit": "aae2b8322819dbdda1c66b9dda26764b741090a3",
+  "project_path": null,
+  "declarations": [
+    "GoubaultLarrecq21.V_isFS",
+    "GoubaultLarrecq21.V_le_one_isFS",
+    "GoubaultLarrecq21.V_one_isFS_of_pointed",
+    "GoubaultLarrecq21.V_one_twoPoint_not_FS"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.LO",
+      "math.LO"
+    ],
+    "msc2020": [
+      "06B35",
+      "68Q55",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T21:53:26Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "aae2b8322819dbdda1c66b9dda26764b741090a3",
+        "fork_repository": "PalomarArchive/catskillsresearch--goubault-larrecq-2-1--515085786779",
+        "source_repository": "catskillsresearch/goubault-larrecq-2-1"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ddd60d66948ce8b8e91c4edc83a648873c0a9941f4c79bce2dd9ca0507f5017f"
+}

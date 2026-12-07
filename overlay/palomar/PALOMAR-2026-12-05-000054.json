@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000054",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000054",
+  "version": 1,
+  "title": "A Certified Lower Bound of 229/125 = 1.832 for Erdős Problem #1038",
+  "abstract": "A complete, self-contained elementary proof and Lean 4 formalization establishing the new record lower bound 229/125 = 1.832 for Erdős Problem #1038 (Erdős-Herzog-Piranian, 1958): for every nonconstant monic real polynomial f whose roots are all real and lie in [-1, 1], the Lebesgue measure of the sublevel set {x in R : |f(x)| < 1} is at least 229/125 = 1.832. This improves upon Terence Tao's bound 2^(4/3) - 1 = 1.5198421... (Dec. 2025), Hua Xu's bound 1.806304 (May 2026), the Erdős Problems forum bound 1.814605 (2026), and Carlos Toledo's bound 1.828 (2026), closing 99.23% of the gap [2^(4/3) - 1, c_*] and 62.20% of [1.828, c_*] (where c_* = 1.8344305... is the balayage upper bound), and formally verifies the verbatim upstream theorem Erdos1038.erdos_1038.variants.inf_lowerBound from FormalConjectures/ErdosProblems/1038.lean. Using zero complex analysis and zero abstract potential theory, the proof combines no two-sided interior escape, canonical reflection into (a, b, R, s_in), a disjoint-hole endpoint-sweep dual contradiction lemma with explicit constant C_1 = 2, a self-certified 36-bit integer fixed-point logarithm, and a two-stage binary split tree of 754 leaves (122 Stage-1 point-only leaves + 632 Stage-2 swept-density leaves across 24 parallel shards; 34,889 adaptive cells total). Every check is verified purely inside Lean 4's kernel (decide, zero native_decide, zero sorry, zero option overrides, and strictly the three standard axioms).",
+  "authors": [
+    "Nakamoto Umaru"
+  ],
+  "repository": "https://github.com/hhmm-umr/erdos-1038-lower-bound",
+  "commit": "fb1f119ce74c07bad1dde60e0c8e6b2dcbcfa985",
+  "project_path": null,
+  "declarations": [
+    "Erdos1038.sublevel_measure_lower_bound",
+    "Erdos1038.inf_lower_bound",
+    "Erdos1038.erdos_1038.variants.inf_lowerBound",
+    "Erdos1038.inf_gt_toledo"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.CV"
+    ],
+    "msc2020": [
+      "26C10",
+      "28A75",
+      "30C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T12:50:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fb1f119ce74c07bad1dde60e0c8e6b2dcbcfa985",
+        "fork_repository": "PalomarArchive/hhmm-umr--erdos-1038-lower-bound--98512986e306",
+        "source_repository": "hhmm-umr/erdos-1038-lower-bound"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1342c0156f5444a8b0ea6892a3a4e7dd74d0c883c3bdd416ddb0a86547178448"
+}

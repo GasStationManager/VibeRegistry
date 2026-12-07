@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000071",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000071",
+  "version": 1,
+  "title": "Split-Potential Dual Sonin–Pólya Theory: Prolate Spheroidal, Confluent Heun-Type, and Commutativity-Free Matrix Systems",
+  "abstract": "End-to-end Lean 4 / Mathlib formalization of four flagship non-asymptotic theorems in Split-Potential Dual Sonin–Pólya (Split-DSP) theory for non-monotone scalar ODEs and noncommutative matrix differential systems, stated directly in raw Mathlib primitives with zero custom definitions in Challenge.lean: (1) Uniform 1D Prolate Spheroidal Wave Function (PSWF) exterior decay: for every c ≥ 2, 0 ≤ χ ≤ c², t ≥ 2, and every C²([1, ∞)) solution ψ of (x² − 1) ψ'' + 2 x ψ' + (c² x² − χ) ψ = 0 on [1, ∞), both the Split-DSP bound |ψ(t)| ≤ (2116 / 1000 / t) |ψ(1)| and the independent Airy-free elementary Liouville–Green bound |ψ(t)| ≤ 2 (1 + 2 / (3 c)) exp(25 / (243 c)) / t · |ψ(1)| hold; (2) Four-parameter confluent Heun-type universal turning-point ceilings: for every c ≥ 2, γ ≤ 0, κ ≥ 0 with dimensionless margin σ = 1 − (−γ)/(2 c²) − κ/c² ≥ 0, critical turning-point eigenvalue χ = c² + γ + κ (Δ = Q(1) = 0), t > 1, and every C²([1, ∞)) solution ψ of the four-parameter confluent Heun-type ODE ((x² − 1) ψ')' + (c² x² + γ x − (c² + γ + κ) + κ/x²) ψ = 0 on [1, ∞) — which is the standard confluent Heun equation (two finite regular singular points at x = ±1 plus ∞) when κ = 0 (covering PSWFs at γ = κ = 0 and the two-center Coulomb H₂⁺ equation at γ < 0, κ = 0), reduces by even symmetry u = x² to a standard confluent Heun equation in u (finite regular singular points at u = 0, 1 plus ∞) when γ = 0, and forms a confluent Heun-type extension with three finite regular singular points (x = −1, 0, 1, indicial difference √(1 + 4κ) at x = 0) plus ∞ when both γ < 0 and κ > 0 — |ψ(t)| ≤ 3 c⁻¹/³ / √(t² − 1) · |ψ(1)| (coalescing double turning-point ceiling), and whenever σ > 0, |ψ(t)| ≤ (2 / √(σ c)) / √(t² − 1) · |ψ(1)| (simple turning-point ceiling); (3) Commutativity-free Matrix Canonical Determinant Split-DSP: for any finite-dimensional m × m canonical Hamiltonian system J y' = −(H₋ + H₊) y with skew-Hermitian J (Jᴴ = −J) on [t₀, t] (t₀ ≤ t), entrywise differentiable Hermitian curves H₋, H₊ satisfying H₋' ⪯ 0 ⪯ H₊', and constant floor Λ₋ with H₋ ⪰ Λ₋ and H₊ + Λ₋ ≻ 0 on [t₀, t] (with zero commutativity assumptions among J, H₋, H₊, H₋', H₊', Λ₋), the determinant-weighted energy satisfies (det(H₊(t₀) + Λ₋).re / det(H₊(t) + Λ₋).re) · Re(y(t)ᴴ (H₋(t) + H₊(t)) y(t)) ≤ Re(y(t₀)ᴴ (H₋(t₀) + H₊(t₀)) y(t₀)); and (4) Commutativity-free Matrix Schrödinger Jost scattering determinant bound: for any n-channel matrix Schrödinger equation −w'' + (V_att + V_rep) w = k² w (k > 0) on [x₀, ∞) with entrywise differentiable potentials satisfying V_att ⪯ 0, V_att' ⪰ 0, V_rep' ⪯ 0, k² I − V_rep ≻ 0 (zero commutativity between V_att and V_rep), decaying potentials V_att(s) → 0 and V_rep(s) → 0, and textbook Jost vector asymptotics w(s) − exp(i k s) v → 0 and w'(s) − i k exp(i k s) v → 0 as s → +∞, every x ≥ x₀ obeys ‖w(x)‖₂² ≤ (2 k^{2n} / det(k² I − V_rep(x)).re) · ‖v‖₂². This repository packages the minimal 10-module Lean v4.36.0 module-system proof closure of these four zero-custom-definition flagship theorems from the companion Zenodo preprint (doi:10.5281/zenodo.24867612; full 40+5-theorem v1.0.0 repository linked in related_formalizations).",
+  "authors": [
+    "Yizhe Sun"
+  ],
+  "repository": "https://github.com/syz51/split-dual-sonin-polya-heun-palomar",
+  "commit": "e6cb959795c7ecd35a40f45c5a7cda91eff2f585",
+  "project_path": null,
+  "declarations": [
+    "SplitDualSoninPolya.Headline.elementary_pswf_exterior_decay",
+    "SplitDualSoninPolya.Headline.elementary_confluent_heun_tp_ceilings",
+    "SplitDualSoninPolya.Headline.elementary_matrix_canonical_det_sdsp",
+    "SplitDualSoninPolya.Headline.elementary_matrix_schrodinger_jost_det_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.SP"
+    ],
+    "msc2020": [
+      "34C10",
+      "33E30",
+      "34E20",
+      "34L40",
+      "34L25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T20:23:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e6cb959795c7ecd35a40f45c5a7cda91eff2f585",
+        "fork_repository": "PalomarArchive/syz51--split-dual-sonin-polya-heun-palomar--cc12728e1dc5",
+        "source_repository": "syz51/split-dual-sonin-polya-heun-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:30f4c9f5504ff61455e6374243d2bfebbe2194e39056d1a67ff73abe43b9ca14"
+}

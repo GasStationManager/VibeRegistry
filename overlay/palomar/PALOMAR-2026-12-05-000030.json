@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000030",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000030",
+  "version": 1,
+  "title": "Sharp Common-Displacement Stability of Newtonian Differential Acceleration",
+  "abstract": "**The question.** Two nearby bodies may experience almost the same gravitational acceleration from a distant source, such as the Sun. If both positions have a common error relative to that source, how much can their differential acceleration change? Relative motion depends on the difference of the two accelerations. Bounding the errors independently can lose an important cancellation.\n\n**The physical field.** Work in three-dimensional real Euclidean space. Let z be a fixed point source, G the gravitational constant, M its mass and μₛ = GM ≥ 0 its gravitational parameter, with units of length cubed divided by time squared. For x ≠ z, define\n\n    g(x) = −μₛ (x − z) / ‖x − z‖₂³.\n\nHere ‖·‖₂ is Euclidean length. Gravity points towards z. The first spatial derivative Dg(x), the tidal tensor, is a linear map describing infinitesimal acceleration changes. Its derivative D²g(x) is a bilinear map. Write ‖·‖ₒₚ for the induced Euclidean operator norm: the supremum of output lengths over inputs of length at most one, independently for each input of a multilinear map.\n\n**A — Exact local sensitivity.** At every x ≠ z, writing r = ‖x − z‖₂, the actual second Fréchet derivative has exactly the norm\n\n    ‖D²g(x)‖ₒₚ = 6μₛ/r⁴.\n\nTwo unit radial inputs attain this norm. The proof differentiates the actual field, uses symmetry and the Euclidean polarization identity to control arbitrary input directions, and obtains equality on radial inputs. The fourth power shows how rapidly this sensitivity decreases with distance.\n\n**B — Global tidal stability with only endpoint clearance.** Let d > 0 be a guaranteed minimum distance from the source. For any x and y with ‖x − z‖₂ ≥ d and ‖y − z‖₂ ≥ d,\n\n    ‖Dg(x) − Dg(y)‖ₒₚ ≤ (6μₛ/d⁴) ‖x − y‖₂.\n\nThe joining segment may cross the excluded ball or even pass through z. A local derivative bound alone is insufficient on this nonconvex domain. Instead, the proof compares radial and angular parts of the two exact tidal tensors, using Euclidean geometry and inverse-power inequalities. For every fixed z, μₛ > 0 and d > 0, any coefficient below 6 fails for some admissible distinct points. Radially aligned points approaching the boundary give the counterexamples.\n\n**C — The selected common-displacement theorem.** Let x₁ and x₂ be the body positions and q = x₂ − x₁ their separation vector. Let δ be a common displacement relative to the source. Their separation does not change. Before and after the displacement the exact differential accelerations are\n\n    A = g(x₂) − g(x₁),\n    Aδ = g(x₂ + δ) − g(x₁ + δ).\n\nAssume that every point of the original straight pair segment from x₁ to x₂ and every point of the displaced straight pair segment from x₁ + δ to x₂ + δ is at distance at least d > 0 from z. No clearance is required on the segments joining corresponding points of the two configurations or on the region swept between them. The theorem proves\n\n    ‖Aδ − A‖₂ ≤ (6μₛ/d⁴) ‖q‖₂ ‖δ‖₂.\n\nCompare the force curves along the two safe segments at the same parameter t from 0 to 1. Corresponding points differ by δ. The derivative of the difference of the curves is the difference of their tidal tensors applied to q. Result B bounds its norm by (6μₛ/d⁴)‖q‖₂‖δ‖₂. The scalar-parameter mean-value inequality proves the result without evaluating the force on unsafe displacement paths.\n\n**Optimality of C.** For every fixed z, μₛ > 0, d > 0 and real C < 6, there are admissible positions with q ≠ 0 and δ ≠ 0 for which\n\n    ‖Aδ − A‖₂ > (Cμₛ/d⁴) ‖q‖₂ ‖δ‖₂.\n\nTake a radial pair at distances d and d+h and shift both bodies outward by h > 0. Both segments are safe and both lengths equal h. The norm of the differential change is the positive inverse-square second difference, bounded below by 6μₛh²/(d+2h)⁴. Choosing h sufficiently small makes this greater than Cμₛh²/d⁴. Thus 6 is the least universal coefficient, not necessarily attained by a nonzero finite displacement. When μₛ = 0 only the upper bound is asserted.\n\n**Why this is useful.** Both the pair separation and the common displacement appear as factors. A close pair far from a source can therefore have a much smaller guaranteed differential-acceleration error than separate acceleration estimates suggest. A common shift of the source is equivalent to an opposite shift of both bodies. If Q bounds the separation and ε bounds the common displacement, the certified acceleration-error budget is 6μₛQε/d⁴.\n\nFor comparison, if each individual displacement segment also maintains clearance d, the classical first-derivative bound 2μₛ/d³ gives an independent-error budget of 4μₛε/d³. Where both sets of assumptions hold and μₛε > 0, the ratio of the two budgets is 3Q/(2d). For Q/d = 0.0001, the differential budget is about 6,667 times smaller. This compares upper bounds, not measured errors or computing times. Preserving cancellation may improve rigorous residual estimates for asteroid pairs, asteroid–planet systems and other problems involving correlated gravitational uncertainty.\n\n**Scope and limits.** A has an exact norm; B and C have universally optimal coefficients. The selected theorem combines both conclusions of C; A and B are supporting results, not individually selected for independent comparison. All are spatial results for an exact point-source field in the Euclidean norm. They do not construct trajectories, certify whole-interval existence, bound propagated orbital errors, exclude observed encounters or establish novelty or speed advantage. Lean/Mathlib has compiled the substantive proofs. Independent comparison of the complete selected statement is a separate step; external registration and specialist scientific assessment are not established.",
+  "authors": [
+    "Alessandro Odasso"
+  ],
+  "repository": "https://github.com/alexodas/LeanAsteroidPairs",
+  "commit": "31fdc451bd588f0c229bc550ae02afd50c5cfe99",
+  "project_path": null,
+  "declarations": [
+    "AsteroidPairs.physicalNewtonianAcceleration_translated_commonDisplacement_optimal"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "astro-ph.EP"
+    ],
+    "msc2020": [
+      "26B25",
+      "70F15",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T07:28:00Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "31fdc451bd588f0c229bc550ae02afd50c5cfe99",
+        "fork_repository": "PalomarArchive/alexodas--LeanAsteroidPairs--b930b0af60e4",
+        "source_repository": "alexodas/LeanAsteroidPairs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7445ec84e7980f2ae4376f0237d19cb0183de81b30123d1fc03395d4c4d151a0"
+}

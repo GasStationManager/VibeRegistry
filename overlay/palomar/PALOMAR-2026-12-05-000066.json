@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000066",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000066",
+  "version": 1,
+  "title": "Bondy's 1980 Longest-Cycle Conjecture (Minimum-Degree Version) for k = 4 and All Orders",
+  "abstract": "Self-contained Lean 4.35.0 formalization of the minimum-degree version of Bondy's 1980 longest-cycle conjecture for k = 4 across all finite graph orders n: if G is a 4-connected finite simple graph on n vertices with minimum degree delta(G) >= (n + 12) / 5, then for every longest cycle C of G, every simple path in G - V(C) has at most 3 vertices. While Ma, Ning, and Zhao (IMRN 2026; arXiv:2606.03696) proved the minimum-degree conjecture for all k >= 1 when n >= 5k^2 + 7k (n >= 108 at k = 4), combining Fan's (1990) local circumference bound |C| >= 4(delta_G(H) - 2) with Ma-Ning-Zhao's DFS-tree short-path bound (Theorem 6.1) settles k = 4 for every finite order n. The formalization proves undirected Menger's theorem, Fan's average-degree path theorem, Ma-Ning-Zhao Theorems 4.1 and 6.1, the local 4-triple-system circumference bound, and the global Mathlib SimpleGraph.Walk statement (matching FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean) from scratch using only standard Lean axioms (propext, Classical.choice, Quot.sound) with zero sorry outside Challenge.lean.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/bondy-longest-cycle",
+  "commit": "678f0ecf324c0eb12c31ea89095e78c455d7752e",
+  "project_path": null,
+  "declarations": [
+    "BondyLongestCycle.global_bondy_longest_cycle_four"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C38",
+      "05C40",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T16:05:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "678f0ecf324c0eb12c31ea89095e78c455d7752e",
+        "fork_repository": "PalomarArchive/truth-mines--bondy-longest-cycle--2b8aad4c8c6c",
+        "source_repository": "truth-mines/bondy-longest-cycle"
+      }
+    ]
+  },
+  "statement_hash": "sha256:662aa851700b7591cd6ae607b9a296ee30322f1155377303e244a9b302cd3a25"
+}

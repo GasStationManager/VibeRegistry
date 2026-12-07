@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000048",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000048",
+  "version": 1,
+  "title": "A Sharpened Degree–Size Relation for Resolution over Parities",
+  "abstract": "Let F be a set of linear clauses over 𝔽₂ in n variables, each a disjunction of at most w affine equations, and let D ≥ max(21, 4w). If Pang's polynomial encoding Q(F) has no degree-D polynomial calculus refutation over 𝔽₂ (equivalently, under these conditions, if some degree-D pseudo-ideal of functions on 𝔽₂ⁿ that does not contain 1 contains the falsity function of every clause), then every resolution-over-parities (Res(⊕)) refutation of F has at least exp(D²/(64n)) lines, and every refutation DAG has at least exp(D²/(64n))/3 nodes. Pang's Corollary 1.3 (arXiv:2610.00837v2) at p = 2, r = 1, which gives exp(D²/(2048n)) refutation DAG nodes under D ≥ 32w, is also proved here, in Pang's DAG-node measure (pangCor13_dag) and for sequence lines (pangCor13_v2), together with the clause-length version of his Theorem 1.1 at p = 2, r = 1 (pangThm11_dag: D ≥ max(32, 8w) with w the maximum number of equations in a clause, in place of Pang's width W(F)). Equivalently, a Res(⊕) refutation with fewer than exp(D²/(64n)) lines yields a degree-D polynomial calculus refutation of Q(F). The proof follows Pang's approximation and common annihilator strategy; the rank-retention step (a multiplicity Schwartz–Zippel bound with Frobenius descent) is replaced by an elementary lemma in characteristic 2 on maps that commute and are idempotent modulo a two-level flag of subspaces.",
+  "authors": [
+    "Attia Ahmed"
+  ],
+  "repository": "https://github.com/Attia-Ahmed/resxor-degree-size",
+  "commit": "582aa336ce8a2c0e6c3dd96e07ad15438876e9cd",
+  "project_path": null,
+  "declarations": [
+    "ResXor.pangCor13_sharp_dag",
+    "ResXor.pang_lower_bound_sharp_dag",
+    "ResXor.pangCor13_sharp",
+    "ResXor.pang_lower_bound_sharp",
+    "ResXor.pangCor13_v2",
+    "ResXor.resxor_pc_of_size",
+    "ResXor.pangThm11_dag",
+    "ResXor.pangCor13_dag"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CC",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "03F20",
+      "68Q17"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T11:56:55Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "582aa336ce8a2c0e6c3dd96e07ad15438876e9cd",
+        "fork_repository": "PalomarArchive/Attia-Ahmed--resxor-degree-size--0e06136ad959",
+        "source_repository": "Attia-Ahmed/resxor-degree-size"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6c71559271efb26206f2784ea48cac508bfe86aeef0d58c2dbbe58175ed9613f"
+}

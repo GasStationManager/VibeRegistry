@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000073",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000073",
+  "version": 1,
+  "title": "TxGraffiti Conjecture 1: independence number, annihilation number and residue",
+  "abstract": "TxGraffiti Conjecture 1 (Davila, Brimkov and Pepper, arXiv:2507.17780) asserts that every nontrivial connected finite simple graph G with maximum degree Δ ≥ 2 satisfies α(G) ≥ (a(G) + R(G)) / Δ(G), where α is the independence number, a the annihilation number and R the Havel–Hakimi residue. Chakshu Gupta proved it (arXiv:2606.29553, Theorem 3.1). This package formalizes Gupta's argument in Lean 4: the Caro–Wei bound, Gupta's annihilation-number Caro–Wei bound, the connected Δ = 2 case, and a self-contained proof of R(G) ≤ α(G) via Triesch's dominance theorem for Havel–Hakimi elimination sequences.",
+  "authors": [
+    "Ximing Wang"
+  ],
+  "repository": "https://github.com/vexpaer/justsomepaper",
+  "commit": "8d76f567867f291afbb3db85f8fecc5cabf675a0",
+  "project_path": null,
+  "declarations": [
+    "TxGraffitiConjecture1.tx_graffiti_conjecture_1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C07"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T17:39:05Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8d76f567867f291afbb3db85f8fecc5cabf675a0",
+        "fork_repository": "PalomarArchive/vexpaer--justsomepaper--3edfc341c2bf",
+        "source_repository": "vexpaer/justsomepaper"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6f8406c5ec2a4c1732696f3e0fc69abd8c26e48de6046401a2ebcfaa20859b1b"
+}

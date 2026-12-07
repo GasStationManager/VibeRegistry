@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000084",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000084",
+  "version": 1,
+  "title": "Self-extensions can appear on restriction to finite index",
+  "abstract": "A finitely generated module over a left-Noetherian group ring can have all positive-degree self-extensions vanish while a positive-degree self-extension survives after restriction to a finite-index subgroup.",
+  "authors": [
+    "Tomás Correia"
+  ],
+  "repository": "https://github.com/Toolbloxindex/solved-problems",
+  "commit": "61e9c635e769f7e6aabff8e3e4da9750beb0f72e",
+  "project_path": null,
+  "declarations": [
+    "OMA.disproof"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.RT"
+    ],
+    "msc2020": [
+      "16E30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T21:10:41Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "61e9c635e769f7e6aabff8e3e4da9750beb0f72e",
+        "fork_repository": "PalomarArchive/Toolbloxindex--solved-problems--d112160c437a",
+        "source_repository": "Toolbloxindex/solved-problems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:06be8eb29e7a9b43e6e86fdb80f69dee4f911f018dbc5868254a171236ce304f"
+}

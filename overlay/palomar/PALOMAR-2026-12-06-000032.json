@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000032",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000032",
+  "version": 1,
+  "title": "Powerful numbers: an error term below x^(1/6) in the Bateman-Grosswald formula",
+  "abstract": "A Lean 4 / Mathlib proof of the statement PowerfulNumbersDensity.error_term_improvement of google-deepmind/formal-conjectures (FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean): there is delta > 0 such that Q(x) = (zeta(3/2)/zeta(3)) x^(1/2) + (zeta(2/3)/zeta(2)) x^(1/3) + O(x^(1/6 - delta)), where Q(x) is the number of powerful integers n with 1 <= n <= x (every prime dividing n divides it at least twice). The proof rests on OpenAI's Lean proof that the Riemann zeta function has no zero with real part greater than 7/8 (openai/math, theorem OAI.riemannZeta_ne_zero_of_seven_eighths_lt_re), which is included in this repository together with the libraries it vendors; 2943 of the 3010 proof modules are that third-party code. The part by the author of this repository derives from the zero-free half-plane the bound M(x) = O(x^(7/8 + epsilon)) for the Mertens function, proves the bound O(y^(3/20)) for the remainder in the count of pairs (a, c) with a^2 c^3 <= y, and combines the two. The argument gives delta = 1/3840, which is also proved as an explicit statement in Verify.lean. The theorem has no hypothesis.",
+  "authors": [
+    "James Campbell Ross Stuart Kerr"
+  ],
+  "repository": "https://github.com/QuantQJ/palomar-powerful-numbers",
+  "commit": "a4cb90cdee47f787ed8a196a8ae25e00b7853d01",
+  "project_path": null,
+  "declarations": [
+    "PowerfulNumbersDensity.error_term_improvement"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N25",
+      "11M26"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T10:02:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a4cb90cdee47f787ed8a196a8ae25e00b7853d01",
+        "fork_repository": "PalomarArchive/QuantQJ--palomar-powerful-numbers--f1fae4321337",
+        "source_repository": "QuantQJ/palomar-powerful-numbers"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d279eeacb5ad68bb7fe03e5a9e81e65ba3b8d59bd2669e3b52750cffb78363fa"
+}

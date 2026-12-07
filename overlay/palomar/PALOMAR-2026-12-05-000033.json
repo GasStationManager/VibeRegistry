@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000033",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000033",
+  "version": 1,
+  "title": "OEIS A113052 and A113047: Fuss–Catalan numbers modulo p (Barry's conjecture, Israel 2018)",
+  "abstract": "For every prime p, C(pn, n)/((p−1)n+1) modulo p is 1 when n = (p^k−1)/(p−1) and 0 otherwise. Conjectured by Paul Barry (2005); proved by Robert Israel (2018), with Kevin Ryde's proof of the p = 3 case (A113047).",
+  "authors": [
+    "Wentao Li"
+  ],
+  "repository": "https://github.com/VictorLiwentao/fc-palomar-proofs",
+  "commit": "21aeba3f57d006f07251584a050930cd64f3fe36",
+  "project_path": null,
+  "declarations": [
+    "OeisA113052.conjecture",
+    "OeisA113052.a113047"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B65",
+      "05A10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T08:22:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "21aeba3f57d006f07251584a050930cd64f3fe36",
+        "fork_repository": "PalomarArchive/VictorLiwentao--fc-palomar-proofs--a9817d9f1552",
+        "source_repository": "VictorLiwentao/fc-palomar-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8b331b4c6c1a24ecfeef48a324f8b1373957c578438e0502279a89528235547d"
+}

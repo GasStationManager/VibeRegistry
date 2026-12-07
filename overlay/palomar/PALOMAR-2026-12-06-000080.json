@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000080",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000080",
+  "version": 1,
+  "title": "Baumgartner's relation for Erdős Problem 597 is independent of ZFC",
+  "abstract": "Erdős (1987) reported that Baumgartner showed ω₁² ↛ (ω₁ω, K_{ℵ₀,ℵ₀})²: some red/blue colouring of the pairs of ω₁² has no red set of order type ω₁ω and no blue copy of the complete bipartite graph K_{ℵ₀,ℵ₀}. No hypothesis is stated there, and the statement appears without one in google-deepmind/formal-conjectures as Erdos597.erdos_597.variants.baumgartner. This formalization proves that the relation holds under the continuum hypothesis and fails under (a consequence of) Martin's axiom MA_ℵ₁, so it is independent of ZFC. The CH direction builds the colouring by a transfinite construction of almost disjoint neighbourhoods meeting every countable pattern. The MA direction shows that, for a K_{ℵ₀,ℵ₀}-free blue graph, the finite red sets form a ccc poset with enough dense sets, and derives the needed finite-colour partition step from MA_ℵ₁ as well.",
+  "authors": [
+    "Stone Mele"
+  ],
+  "repository": "https://github.com/ssmele/erdos597-baumgartner-independence",
+  "commit": "cda740b89bf6d84d10194b5771e4fe60496f805f",
+  "project_path": null,
+  "declarations": [
+    "E597.baumgartner_of_CH",
+    "E597.positive_of_MA"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.LO",
+      "math.CO"
+    ],
+    "msc2020": [
+      "03E02",
+      "03E35",
+      "03E50",
+      "05C55"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T22:53:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cda740b89bf6d84d10194b5771e4fe60496f805f",
+        "fork_repository": "PalomarArchive/ssmele--erdos597-baumgartner-independence--6d7838ad9acb",
+        "source_repository": "ssmele/erdos597-baumgartner-independence"
+      }
+    ]
+  },
+  "statement_hash": "sha256:494db2be8a65d5b043fc5e87c9f9dc61dffc0b77f3ba6c19c5551390a68d54e6"
+}

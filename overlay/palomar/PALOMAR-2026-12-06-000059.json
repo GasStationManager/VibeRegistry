@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000059",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000059",
+  "version": 1,
+  "title": "Explicit Lower Bounds for the Discrete Heilbronn Triangle Problem (OEIS A248866)",
+  "abstract": "This entry establishes four explicit lower bounds for OEIS A248866, the discrete Heilbronn triangle problem on the n x n integer lattice {0, ..., n - 1}^2, where a(n) denotes twice the maximum, over all n-element subsets, of the minimum Euclidean area of a triangle formed by three distinct points: a(14) >= 6 (minimum area 3), a(16) >= 8 (minimum area 4), a(20) >= 7 (minimum area 7/2), and a(32) >= 7 (minimum area 7/2). Previously recorded terms in OEIS A248866 end at n = 13 with a(3..13) = 4, 9, 6, 6, 5, 6, 5, 6, 6, 6, 6 (unchanged since March 2015), accompanied by the conjecture that the sequence repeats only two integers infinitely. The witnesses exhibit rich finite symmetry: a(16) >= 8 is realized by the 4-fold rotationally symmetric projected 4-cube (0, 1) + {0, 1}(5, -1) + {0, 1}(1, 5) + {0, 1}(9, 0) + {0, 1}(0, 9), a(20) >= 7 by a dihedrally symmetric (D_4) configuration, and a(32) >= 7 by an 8-orbit C_4-symmetric configuration. Together these results extend the verified lower-bound frontier beyond n = 13 and explicitly refute the narrow reading a(n) in {5, 6} for all n >= 5; matching unrestricted upper bounds and the stronger eventual two-value tail question remain open.",
+  "authors": [
+    "Yassir Essai"
+  ],
+  "repository": "https://github.com/axiom-archivist/heilbronn-a248866",
+  "commit": "eaa393dc97a658d22fb8de4216242ff934373289",
+  "project_path": null,
+  "declarations": [
+    "HeilbronnA248866.lower_bound_14",
+    "HeilbronnA248866.lower_bound_16",
+    "HeilbronnA248866.lower_bound_20",
+    "HeilbronnA248866.lower_bound_32",
+    "HeilbronnA248866.exceeds_six_above_13"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C10",
+      "11H06"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T17:41:28Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "eaa393dc97a658d22fb8de4216242ff934373289",
+        "fork_repository": "PalomarArchive/axiom-archivist--heilbronn-a248866--5f1cf46a5531",
+        "source_repository": "axiom-archivist/heilbronn-a248866"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f411b9367db1731bd28062f6014a80d5ff7d0aee6a54328a20ae403f3cfe9f99"
+}

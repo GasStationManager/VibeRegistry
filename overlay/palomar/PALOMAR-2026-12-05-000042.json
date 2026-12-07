@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000042",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000042",
+  "version": 1,
+  "title": "Erdős Problem 210 at seven points: f(7) = 3",
+  "abstract": "Let f(n) be the least number of ordinary lines (lines through exactly two of the points) determined by n points in the plane, not all on a line. Erdős Problem 210 asks whether f(n) tends to infinity (Motzkin: yes). This project proves f(7) = 3: the Kelly-Moser seven-point configuration has at most three ordinary lines, and every noncollinear seven-point set has at least three.",
+  "authors": [
+    "Alp Albayrak"
+  ],
+  "repository": "https://github.com/alpalbayrak91-boop/erdos210-seven-palomar",
+  "commit": "dec995a5fa69b0d588d982e4ba577cfa541d3c52",
+  "project_path": null,
+  "declarations": [
+    "Erdos210.erdos_210.variants.seven"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C10",
+      "05B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T10:03:35Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "dec995a5fa69b0d588d982e4ba577cfa541d3c52",
+        "fork_repository": "PalomarArchive/alpalbayrak91-boop--erdos210-seven-palomar--bfe6e4a6c70b",
+        "source_repository": "alpalbayrak91-boop/erdos210-seven-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d09dbe130903a0a170cb019f5c45e0cf1ca907051903135aa076935d09b0bbd0"
+}

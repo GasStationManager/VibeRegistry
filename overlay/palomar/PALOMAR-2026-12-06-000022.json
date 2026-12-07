@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000022",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000022",
+  "version": 1,
+  "title": "Sharp spectral log-cost for a fixed calibrated hopping material",
+  "abstract": "For the fixed stationary calibrated material Q*, a fixed integer start and a fixed hopping contrast, the actual noisy N-site open-block singular count has an eventually positive annealed tail and a sharp logarithmic probability cost. The theorem assumes the exact eventual fair-root clock, the strict positive-drift inequality and the printed exposure and rank limits, including both closed exposure endpoints.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c186-lean",
+  "commit": "d564db14532b13aababfca0d117764e4595ede06",
+  "project_path": "d09",
+  "declarations": [
+    "D09Standalone.C186Converse.native_qstar_sharp_spectral_log_cost"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "math.MP"
+    ],
+    "msc2020": [
+      "60F10",
+      "47B80"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T07:03:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d564db14532b13aababfca0d117764e4595ede06",
+        "fork_repository": "PalomarArchive/VanGogh7777--c186-lean--bf3071844565",
+        "source_repository": "VanGogh7777/c186-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ab92cd3ed7fec4ab7dc3deb8b27ea69b07c3a91d6a323d474d313c96a2f57cba"
+}

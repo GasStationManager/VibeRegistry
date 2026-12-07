@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000095",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000095",
+  "version": 1,
+  "title": "Polytopality of Firsching's Neighborly 3-Sphere F374225 (Lean 4)",
+  "abstract": "Standalone Lean 4.35.0 formalization proving unconditionally that Firsching's 12-vertex 2-neighborly simplicial 3-sphere F374225 (M. Firsching, Math. Program. 166 (2017), Theorem 21(iv) and Question 4; arXiv:1508.02531) is polytopal, i.e., realized as the exact boundary complex of a full-dimensional simplicial convex 4-polytope in R^4. Directly over Mathlib's convexHull, Set.extremePoints, AffineIndependent, affineSpan, and supporting hyperplanes, the two Palomar Comparator-checked theorems in Challenge.lean establish: (1) there exist 12 integer points in [-70794, 70794]^4 in strict general position (all 792 five-tuples and all 495 four-tuples affinely independent, at most 4 vertices on any nontrivial hyperplane, affineSpan = top) whose convex hull has extreme points equal to those 12 vertices, realizes all 54 tetrahedra of F374225 as strict 3-simplex facets, satisfies exact one-sidedness of a 4-subset iff it lies in F374225, and identifies every supporting hyperplane containing at least 4 vertices with a unique facet of F374225 (firsching_f374225_polytopal); and (2) the transcribed 54-facet complex F374225 is a 2-neighborly closed 3-pseudomanifold on 12 vertices with 54 facets, all 66 edges, 108 ridges each contained in exactly 2 facets, and a connected dual facet-ridge graph (f374225_combinatorial_pseudomanifold). Every proof uses only the three standard Lean axioms (propext, Classical.choice, Quot.sound) with zero sorry outside Challenge.lean and zero native_decide. Combining this theorem externally with the Miyata-Padrol (2015) enumeration of all 556,144 neighborly rank-5 oriented matroids on 12 elements and Firsching's (2017) classification of the remaining 556,143 cases (556,061 realized, 82 non-realizable; neither external census is formalized here) settles the number of combinatorial types of 12-vertex neighborly 4-polytopes as 556,062. Inscribability of F374225 (second half of Firsching Question 4) remains open and is not addressed here.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/firsching-f374225-polytopality",
+  "commit": "4c982ebbdc8948d92eb527d6792f40af6025f6c4",
+  "project_path": null,
+  "declarations": [
+    "FirschingPolytopality.firsching_f374225_polytopal",
+    "FirschingPolytopality.f374225_combinatorial_pseudomanifold"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.CO"
+    ],
+    "msc2020": [
+      "52B11",
+      "52B05",
+      "52B40",
+      "52B70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T23:37:12Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4c982ebbdc8948d92eb527d6792f40af6025f6c4",
+        "fork_repository": "PalomarArchive/truth-mines--firsching-f374225-polytopality--59ad79df9c77",
+        "source_repository": "truth-mines/firsching-f374225-polytopality"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6e3bc4f7275675638e0da83d9adc1084e95ab32c9fed82e050918269bec34826"
+}

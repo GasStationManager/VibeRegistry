@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000047",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000047",
+  "version": 1,
+  "title": "W(3,6) = 32: a Lean proof of a van der Waerden number",
+  "abstract": "A Lean 4 proof that the van der Waerden number W(3,6) equals 32: every red/blue colouring of 1..32 contains a red 3-term arithmetic progression or a blue 6-term arithmetic progression, and an explicit colouring of 1..31 avoids both. The upper bound is an exhaustive search tree (17,103 nodes) whose correctness is proved in Lean and whose 40 leaves are closed by kernel evaluation (decide +kernel).",
+  "authors": [
+    "Kevin Buehler (GitHub: Kbuehler17), with AI assistance"
+  ],
+  "repository": "https://github.com/Kbuehler17/vdw-3-6-lean",
+  "commit": "f3f806feec9e974bf216bab150d11fa6ae046f3e",
+  "project_path": null,
+  "declarations": [
+    "Green14.W_3_6"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D10",
+      "11B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T13:51:03Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f3f806feec9e974bf216bab150d11fa6ae046f3e",
+        "fork_repository": "PalomarArchive/kbuehler17--vdw-3-6-lean--584a809480da",
+        "source_repository": "Kbuehler17/vdw-3-6-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1c45cc49681a6aae6555fbf1e9dbbe4d50ff6e1ec4c2fe3f30ec2d7dd6424993"
+}

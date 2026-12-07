@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000001",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000001",
+  "version": 1,
+  "title": "Factorial coverage and additive energy of short elliptic-curve intervals across primes of reduction",
+  "abstract": "Unconditional Lean 4.35.0 formalization of short-interval sumset size, additive-energy, inverse-polylogarithmic coverage, sharp critical exponent, one-extra-summand, and exact factorial-obstruction asymptotics on a natural density-one set of good-reduction primes for any fixed nonsingular integral short Weierstrass elliptic curve E : y^2 = x^3 + Ax + B.",
+  "authors": [
+    "Diana Sulmone"
+  ],
+  "repository": "https://github.com/sulmone/ai-research",
+  "commit": "f0470836cc2e37c813ed5829f23cbca2f2d62566",
+  "project_path": null,
+  "declarations": [
+    "EllipticCoverage.Challenge.theorem_main_unconditional",
+    "EllipticCoverage.Challenge.corollary_sharp_critical_exponent_unconditional",
+    "EllipticCoverage.Challenge.theorem_factorial_unconditional",
+    "EllipticCoverage.Challenge.corollary_factorial_critical_c_gt_one_unconditional",
+    "EllipticCoverage.Challenge.theorem_extra_unconditional"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11G05",
+      "11G20",
+      "11B13",
+      "11L40",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T01:37:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f0470836cc2e37c813ed5829f23cbca2f2d62566",
+        "fork_repository": "PalomarArchive/sulmone--ai-research--6e9492f11fea",
+        "source_repository": "sulmone/ai-research"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c515ceaeae799ea95041fdc1a7edb3a864c3d1403a91cc14bdf9ed100a7ef83d"
+}

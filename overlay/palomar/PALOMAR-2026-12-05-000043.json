@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000043",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000043",
+  "version": 1,
+  "title": "A Certified Lower Bound of 0.380580 for Erdős's Minimum Overlap Problem (Erdős Problem #36)",
+  "abstract": "A complete, self-contained proof and Lean 4 formalization establishing the record lower bound M(N)/N >= 38058/100000 = 0.380580 for every positive integer N >= 1 in Erdős's Minimum Overlap Problem (Erdős Problem #36), and consequently liminf_{N -> infty} M(N)/N >= 0.380580. This strictly improves upon White (2022, 0.379005), Kim and Pilanci (2026, 0.37912), and Price (2026, 0.38055470), and resolves the upstream lower-bound target Erdos36.erdos_36.variants.lower from FormalConjectures/ErdosProblems/36.lean. Using an exact finite-N discrete-to-continuous tent cross-correlation embedding and reflection symmetry to reduce to nonnegative first moment mu_f >= 0, the proof partitions mu_f into three contiguous rational regimes: Regime I (0 <= mu_f <= 81/25000) via a pure-rational zero-tail rank-40 Chebyshev operator certificate (Fejér-Riesz sum-of-squares positivity, exact bivariate Clenshaw factorization, L^2-square B-completion, and 121-bit strictly diagonally dominant Cholesky remainders), Regime II (81/25000 <= mu_f <= 11/50) via three trigonometric dual-weight certificates certified with 36-bit Taylor enclosures and a second-order linear envelope, and Regime III (mu_f >= 11/50) via Moser's variance inequality. Every arithmetic and analytical step is verified inside Lean 4's kernel (pure decide, zero native_decide, zero sorry, zero option overrides, and strictly the three standard Lean axioms).",
+  "authors": [
+    "Nakamoto Umaru"
+  ],
+  "repository": "https://github.com/hhmm-umr/erdos-36-lower-bound",
+  "commit": "69059387c6a3982367ebbdc4bb168829b79be0b4",
+  "project_path": null,
+  "declarations": [
+    "minOverlap_lower_bound",
+    "Erdos36.erdos_36_lower_liminf",
+    "Erdos36.erdos_36.variants.lower",
+    "Erdos36.erdos_36_lower_exists"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B75",
+      "11B30",
+      "05D99",
+      "42A05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T10:17:28Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "69059387c6a3982367ebbdc4bb168829b79be0b4",
+        "fork_repository": "PalomarArchive/hhmm-umr--erdos-36-lower-bound--a9e59438ef81",
+        "source_repository": "hhmm-umr/erdos-36-lower-bound"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5527579fe252cd7ea492807bb2c3945d54102aa74655585e93ff698373aa74e9"
+}

@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000014",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000014",
+  "version": 1,
+  "title": "Formalized Disproof of Erdős Problem 740 in Lean 4",
+  "abstract": "Machine-checked Lean 4 (v4.36.0) + Mathlib formalization disproving Erdős Problem 740 uniformly across all universes u. The compared theorem Erdos740Challenge.erdos_740 asserts the exact negation of FormalConjectures.Erdos740.erdos_740 (FormalConjectures/ErdosProblems/740.lean). In Erdos740/Disproof.lean, this negation is proved by formalizing Johan Land's (6 September 2026) sequence-tree comparability graph construction: the prefix-comparability graph hostGraph on injective sequences t : α → ℕ of countable ordinal length α < ω₁ has chromaticCardinal hostGraph = ℵ₁, while every triangle-free subgraph H of hostGraph admits a proper Option ℕ coloring (hence chromaticCardinal H.coe ≤ ℵ₀), refuting the conjecture at r = 3. This repository is an independent, streamlined source-based Lean 4 (v4.36.0) formalization of Land's proof (Land's own repository beetree/math_erdos_740 already includes a Lean 4.34.0-rc2 formalization in Type 0) and makes no claim of mathematical originality.",
+  "authors": [
+    "Ying Chen"
+  ],
+  "repository": "https://github.com/yingchen066/erdos-740-lean",
+  "commit": "843503a0d9eb86bb1b83af284923c784a47f56bf",
+  "project_path": null,
+  "declarations": [
+    "Erdos740Challenge.erdos_740"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.LO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C63",
+      "03E05",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T04:26:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "843503a0d9eb86bb1b83af284923c784a47f56bf",
+        "fork_repository": "PalomarArchive/yingchen066--erdos-740-lean--648437007468",
+        "source_repository": "yingchen066/erdos-740-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:084df9d18ae179e57ddb6ca3971e61dd76522961832cd892c118cc9651a8469b"
+}

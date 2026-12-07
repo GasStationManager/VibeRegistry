@@ -1,0 +1,73 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000026",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000026",
+  "version": 1,
+  "title": "Breaking and Mapping the Clifford Ceiling: Conditional HGP Schur Saturation, Prime-Power Frobenius Obstructions, Two-Local Escape, and a Finite 21-Representative AGL(4,2) Cocycle Reduction",
+  "abstract": "Zero-Mathlib Lean 4.35.0 formalization (15 module-header files, zero warnings under lake build --wfail) proving 20 Palomar Comparator headline theorems (T1a-T5d), 7 non-vacuity witnesses, and 6 adversarial hypothesis-sharpness refutations (33 named audited targets plus an exhaustive VerifyAllDecls.lean sweep across all 717 SchurClifford.* declarations strictly within [propext, Classical.choice, Quot.sound], zero native_decide). All compared degree bounds (IsDegLe2 / not IsDegLe2 / not IsDegLe3) are stated in Lean directly in terms of ring- or field-valued additive polynomial degree; physical Clifford-level interpretations require an explicit additive character (psi(y) = omega_p^y over F_p, bidirectional; psi_beta(y) = omega_p^{Tr(beta*y)} over F_{p^r}, where IsDegLe2 unconditionally implies physical level <= 2 for every beta, whereas exceeding physical level 2 additionally requires Tr(beta * Delta^3 F) != 0, since e.g. a*x^7 over F_8 has additive degree 3 yet Tr(a*x^7) = 0 when Tr(a) = 0). Addressing Guzmán-Vega, Jiménez-Cervantes, and Sarmiento-Rosales (arXiv:2611.31953v1): (I) partial progress on OP1(a) via conditional HGP first-block saturation under H1 no-zero-column and ker(H2) full support (T1a), full both-block saturation adding full row rank of H2 (T1b), HGP[[13,1,3]]_5 (T1c), and 3 sharpness counterexamples including duplicate rows (T1d), plus 3 computed LP/BB instances in exact engines outside Lean (family-level LP/BB remains open); (II) universal Schur-defect CSS preservation and additive-degree->2 criterion (T2a-T2b) plus two concrete separation examples [[4,1,2]]_5 vs RS[[10,1,3]]_11 (T2c), accompanied in the paper by the coordinatewise-cube quotient criterion (coinciding with the threefold Schur product when char F not in {2,3}); (III) F_8 Frobenius additive-degree-2 ceiling requiring full C_X coordinate support and D*D^(2)=F_8^n (T3a), Refutation #1 on [[12,4,2]]_8 with sum x_i^7 (T3b), cyclic-7 reverse separation (T3c), and F_9 disjunction ceiling requiring full C_X coordinate support and (D*D=F_9^n or D*D^(3)=F_9^n) with two-way witnesses (T3d); (IV) conditional general 2-local cubic/quartic CSS preservation and additive-degree escape under uniform-quadratic preservation, chi in C_X^perp, and explicit nonvanishing third/fourth difference witnesses (T4a-T4b), concrete verified escape on Q_3* = [[64,56,2]]_5 (corrected from [[64,56,3]]_5 due to weight-2 logical e_0 + e_{(2,2,2)}) with 56/56 mode selection in the linear factor (T4a-Q3*), vanishing of weights (alpha = 0) for coordinatewise trilinear forms vanishing on C_X x D x D under full C_X support + Schur-square saturation and uniformity of strictly preserving weighted-square phases on Q_3* (T4c), and HGP13 2-local cubic rigidity (T4d). For Wang & Zhang (arXiv:2610.06402v1): T5a certifies bijectivity of all five affine generators aglGen on Fin 16, direct AglEquiv reachability from all 32,768 encoded (p, q) pairs to 21 listed representatives with distinct agl42Inv values, and table-size checks summing to 32,768 (without formalizing <aglGen> = AGL(4,2), agl42Inv invariance, or equivalence-class cardinality transport); T5b checks derivative rank 14 on 7 explicit quartic representative inputs (without orbit-wide rank transport; Conjecture 2 remains OPEN); T5c formalizes an auxiliary arbitrary-n binary linear-algebra hyperplane lemma. T5d independently certifies E_6 <= Sp(6,F_2) irreducibility of de Silva & Lautsch (arXiv:2609.11903v1) via irreducibility of z^6+z^3+1 over F_2.",
+  "authors": [
+    "Alexander Stephen Donahue"
+  ],
+  "repository": "https://github.com/0thernes/schur-clifford-frontier",
+  "commit": "6f8e36014836e59b9215745f6368eeb8dea819f2",
+  "project_path": "lean",
+  "declarations": [
+    "SchurClifford.Palomar.t1a_hgp_block1_saturation",
+    "SchurClifford.Palomar.t1b_hgp_full_saturation",
+    "SchurClifford.Palomar.t1c_hgp_rep3_saturated",
+    "SchurClifford.Palomar.t1d_hgp_sharpness",
+    "SchurClifford.Palomar.t2a_schur_defect_auto_css",
+    "SchurClifford.Palomar.t2b_cubic_defect_nonclifford",
+    "SchurClifford.Palomar.t2c_defect_separation",
+    "SchurClifford.Palomar.t3a_gf8_frobenius_ceiling",
+    "SchurClifford.Palomar.t3b_gf8_refutation1",
+    "SchurClifford.Palomar.t3c_gf8_reverse_sep",
+    "SchurClifford.Palomar.t3d_gf9_disjunction_ceiling",
+    "SchurClifford.Palomar.t4a_universal_2local_escape",
+    "SchurClifford.Palomar.t4b_universal_level4_escape",
+    "SchurClifford.Palomar.t4a_q3_star_56_modes_escape",
+    "SchurClifford.Palomar.t4c_1local_and_3copy_nogo",
+    "SchurClifford.Palomar.t4d_hgp13_rigidity",
+    "SchurClifford.Palomar.t5a_agl42_collapse_21",
+    "SchurClifford.Palomar.t5b_quartic_full_rank_14",
+    "SchurClifford.Palomar.t5c_rank2_hyperplane",
+    "SchurClifford.Palomar.t5d_e6_irreducibility"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "cs.IT",
+      "math.CO",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "81P70",
+      "94B05",
+      "11T06",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T08:00:59Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6f8e36014836e59b9215745f6368eeb8dea819f2",
+        "fork_repository": "PalomarArchive/0thernes--schur-clifford-frontier--506f33d0e138",
+        "source_repository": "0thernes/schur-clifford-frontier"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c3d86bb83303011c2f7fda4e78b7deb1d4221a2f2f9bab5839c5024c5975b56d"
+}

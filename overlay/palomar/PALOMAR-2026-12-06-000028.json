@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000028",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000028",
+  "version": 1,
+  "title": "Weil's positivity criterion for the Riemann hypothesis",
+  "abstract": "A Lean 4 / Mathlib proof of Weil's positivity criterion for the Riemann hypothesis, in the form stated in google-deepmind/formal-conjectures as RiemannHypothesis.weil_positivity_criterion (FormalConjectures/Paper/RiemannHypothesisEquivalents.lean). The theorem: the Riemann hypothesis (Mathlib's RiemannHypothesis) holds if and only if, for every smooth compactly supported real function g on the real line whose integrals against exp(x/2) and exp(-x/2) vanish, the function f = g * g(-.) (convolution) satisfies W_arch(f) + sum over primes p of W_p(f) <= 0, where W_arch and W_p are the additive archimedean and non-archimedean Weil factors defined in that file. Both directions are proved. The proof establishes an explicit formula relating the sum of ft g(t) ft g(-t) over the nontrivial zeros 1/2 + it of the Riemann zeta function, with multiplicity, to minus the left-hand side above; under the Riemann hypothesis each term is a squared modulus, and conversely a zero off the critical line is excluded by testing the inequality on translates of one function and integrating against Gaussians. The one-sided statement weil_positivity_criterion_rhs of the same file, which is equivalent to the Riemann hypothesis, is not proved.",
+  "authors": [
+    "James Campbell Ross Stuart Kerr"
+  ],
+  "repository": "https://github.com/QuantQJ/palomar-weil-criterion",
+  "commit": "460b9df1026777d186ee1d246fd5fb2abc685af9",
+  "project_path": null,
+  "declarations": [
+    "RiemannHypothesis.weil_positivity_criterion"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11M26",
+      "11M06"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T09:15:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "460b9df1026777d186ee1d246fd5fb2abc685af9",
+        "fork_repository": "PalomarArchive/QuantQJ--palomar-weil-criterion--31e9fae985f8",
+        "source_repository": "QuantQJ/palomar-weil-criterion"
+      }
+    ]
+  },
+  "statement_hash": "sha256:93f677255ab1936eb70351e54b5556945fa2c85f7babeb8a2ea9f74f1f6cc000"
+}

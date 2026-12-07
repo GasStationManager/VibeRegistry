@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000058",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000058",
+  "version": 1,
+  "title": "The diameter of the rotation graph of binary trees",
+  "abstract": "For every n >= 11, the rotation graph of binary trees with n internal nodes has diameter 2n - 6 (OEIS A005152). Sleator, Tarjan and Thurston (1988) proved the upper bound for every n >= 11 and that it is reached for all sufficiently large n; Pournin (2014) gave a combinatorial proof that it is reached for every n >= 11. This project formalizes both bounds in Lean 4 / Mathlib on an inductive type of binary trees with single rotations: the upper bound by the fan argument, the lower bound by Pournin's deletion recurrence carried out directly on binary trees. It is a formalization of published results. The Lean was written by AI agents.",
+  "authors": [
+    "wispiANt"
+  ],
+  "repository": "https://github.com/wispiANt/lean-proofs",
+  "commit": "3f3ab82bbc52db41733b9362167aa94f05cb22f8",
+  "project_path": "rotation-distance",
+  "declarations": [
+    "RotDist.rotation_graph_diameter"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cs.DS"
+    ],
+    "msc2020": [
+      "05C12",
+      "05C05",
+      "68P05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T14:03:30Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3f3ab82bbc52db41733b9362167aa94f05cb22f8",
+        "fork_repository": "PalomarArchive/wispiANt--lean-proofs--76327c5eaa20",
+        "source_repository": "wispiANt/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a3975a29be52704eee6cc0c6642ca3ea1ab2e6e8d3d6a78bec1b5c2c3992d2e4"
+}

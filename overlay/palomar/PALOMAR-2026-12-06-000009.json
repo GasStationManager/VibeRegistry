@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000009",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000009",
+  "version": 1,
+  "title": "Minimum-Degree Bound and Regular-Graph Dichotomy for Minimally 1-Tough Graphs",
+  "abstract": "Standalone Lean 4.35.0 formalization establishing two unconditional results toward Kriesell's Conjecture (2003) that every minimally 1-tough finite simple graph has minimum degree 2. First, directly over Mathlib's SimpleGraph, we prove the universal minimum-degree upper bound 100 * G.minDegree < 33 * |V(G)| + 600 (equivalently delta(G) < (33/100)|V(G)| + 6) for every nonempty minimally unit-tough finite simple graph G (minimally_unit_tough_minDegree_lt and minimally_unit_tough_minDegree_lt_rat), strictly lowering the universal asymptotic slope of Katona, Soltesz, and Varga (Discrete Mathematics 341 (2018), arXiv:1604.02746v2, Theorem 1.7: delta(G) <= |V(G)|/3 + 1) from 1/3 to 33/100 and strictly improving their bound for all |V(G)| > 1500 without girth, claw-free, or forbidden-subgraph restrictions. Second, through a structural atom theorem for regular 1-tough graphs (RegularGraphs.lean), we settle Kriesell's Conjecture for all regular graphs of degree at most 4: no cubic graph and no 4-regular graph is minimally unit-tough (not_isMinimallyUnitTough_of_isRegularOfDegree_three, not_isMinimallyUnitTough_of_isRegularOfDegree_four), every minimally unit-tough regular graph of degree at most 4 on at least 3 vertices has minimum degree 2 (minDegree_eq_two_of_regular_of_isMinimallyUnitTough), and every minimally unit-tough regular graph on at least 3 vertices either has degree 2 or has degree r >= 5 together with a vertex subset X having 2 < boundaryCard G X < r (regular_isMinimallyUnitTough_dichotomy). Every proof is checked by the Lean 4.35.0 kernel with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound). Kriesell's Conjecture remains open in general, including for regular graphs of degree r >= 5.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/kriesell-minimally-tough",
+  "commit": "056d3b8ba98bcdedf4167db976d45b01b6475f60",
+  "project_path": null,
+  "declarations": [
+    "KriesellMinimallyTough.minimally_unit_tough_minDegree_lt",
+    "KriesellMinimallyTough.minimally_unit_tough_minDegree_lt_rat",
+    "KriesellMinimallyTough.not_isMinimallyUnitTough_of_isRegularOfDegree_three",
+    "KriesellMinimallyTough.not_isMinimallyUnitTough_of_isRegularOfDegree_four",
+    "KriesellMinimallyTough.minDegree_eq_two_of_regular_of_isMinimallyUnitTough",
+    "KriesellMinimallyTough.regular_isMinimallyUnitTough_dichotomy"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C40",
+      "05C07",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T02:58:52Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "056d3b8ba98bcdedf4167db976d45b01b6475f60",
+        "fork_repository": "PalomarArchive/truth-mines--kriesell-minimally-tough--b8968cf3229c",
+        "source_repository": "truth-mines/kriesell-minimally-tough"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ed55e59ef0da3962441a497b4037579460a82282ff8c392f106e3af76d70d156"
+}

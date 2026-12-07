@@ -1,0 +1,68 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000011",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000011",
+  "version": 1,
+  "title": "QuadraticFloorIII: quadratic floor sums at every odd prime",
+  "abstract": "For an odd prime p let S_{A,B,C}(p) = sum_{n<p} (-1)^floor((A n^2 + B n + C)/p). For an odd prime ell, an odd prime p != ell, square classes s of units modulo ell with admissible representatives (B_s, C_s) satisfying B_s^2 = s (mod ell), and a character psi modulo ell, the development proves sum_{s in Q_ell} psi(s) (S_{ell,B_s,C_s}(p) - (-1)^{C_s}) = -F_psi(p)/2, where F_psi is the sum of the first Bernoulli numbers of the twisted characters of the two extensions psi and psi (./ell) of psi|_{Q_ell}; the conjugation rule and the inversion formula; that F_psi is real when psi^4 = 1; F_1 in Bernoulli form with its Euler factor; the identification of the two characters for ell = 3 mod 4; and for ell = 7, the even cubic character omega and an odd prime p != 7, F_omega(p) = (S_3 + S_5 - 2 S_1) + (S_5 - S_3) sqrt(-3) with S_B = S_{7,B,0}(p), both coordinates even, and the quadratic part S_1 + S_3 + S_5 - 3 in Bernoulli form.",
+  "authors": [
+    "Joseph S. Farland"
+  ],
+  "repository": "https://github.com/jkfarland-bot/QuadraticFloorIII",
+  "commit": "3038f97c9f43adecab4c26fb33e125635bed3298",
+  "project_path": null,
+  "declarations": [
+    "QuadraticFloorIII.char_sq_eq_one_iff",
+    "QuadraticFloorIII.fibre_prime",
+    "QuadraticFloorIII.fibre_coordinates",
+    "QuadraticFloorIII.F_inv",
+    "QuadraticFloorIII.fibre_inversion",
+    "QuadraticFloorIII.F_real",
+    "QuadraticFloorIII.F_three_mod_four",
+    "QuadraticFloorIII.F_one",
+    "QuadraticFloorIII.omega7_neg_one",
+    "QuadraticFloorIII.omega7_two",
+    "QuadraticFloorIII.omega7_cube",
+    "QuadraticFloorIII.omega7_ne_one",
+    "QuadraticFloorIII.floorSum_odd",
+    "QuadraticFloorIII.seven_sextic",
+    "QuadraticFloorIII.seven_quadratic",
+    "QuadraticFloorIII.seven_characters",
+    "QuadraticFloorIII.seven_even",
+    "QuadraticFloorIII.ne_mul_legChar"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11A15",
+      "11R29",
+      "11B68",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T03:26:05Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3038f97c9f43adecab4c26fb33e125635bed3298",
+        "fork_repository": "PalomarArchive/jkfarland-bot--QuadraticFloorIII--9611c01a0319",
+        "source_repository": "jkfarland-bot/QuadraticFloorIII"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e8f6388ae998269b9189e859a5adadccfbcaf58eab6fe14539fce18aa038e8f4"
+}

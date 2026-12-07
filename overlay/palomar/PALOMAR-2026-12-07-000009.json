@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000009",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000009",
+  "version": 1,
+  "title": "Open Quantum Problem 40: the upper bound of the refined BMV conjecture fails (Cha and Lee)",
+  "abstract": "There are 3x3 positive semidefinite complex matrices A, B with tr(A^5 B^5) < p_55(A, B), where p_nm(A, B) is the average trace of the words with n letters A and m letters B. This disproves the upper bound of Hägele's refinement of the Bessis-Moussa-Villani conjecture (Open Quantum Problem 40), using the one-parameter family of Cha and Lee.",
+  "authors": [
+    "Wentao Li"
+  ],
+  "repository": "https://github.com/VictorLiwentao/fc-palomar-proofs",
+  "commit": "3a20c7be38bb1b2dc2d7b170394ea7dbbd994415",
+  "project_path": null,
+  "declarations": [
+    "OpenQuantumProblem40.refined_bmv.parts.upper"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.FA",
+      "quant-ph"
+    ],
+    "msc2020": [
+      "15A45",
+      "47A63",
+      "81P45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T02:59:43Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3a20c7be38bb1b2dc2d7b170394ea7dbbd994415",
+        "fork_repository": "PalomarArchive/VictorLiwentao--fc-palomar-proofs--a9817d9f1552",
+        "source_repository": "VictorLiwentao/fc-palomar-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:06f34528c5a011a9ce3cee9034cf350223e15e318f1cc177b2ce434dedb40820"
+}

@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000042",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000042",
+  "version": 1,
+  "title": "Certified Tight Bounds on the Backward-Shift Operator Norm on H⁶(𝔻)",
+  "abstract": "End-to-end Lean 4 / Mathlib formalization of three flagship theorems on the backward shift operator (B f)(z) = (f(z) − f(0))/z acting on the classical Hardy spaces H⁶(𝔻) and H⁴(𝔻), stated directly in raw Mathlib primitives with zero custom definitions in Challenge.lean: (1) Certified H⁶(𝔻) upper bound: every f ∈ H⁶(𝔻) satisfies ‖B f‖_{H⁶}⁶ ≤ (4088731 / 1000000) ‖f‖_{H⁶}⁶ (taking sixth roots gives ‖B‖_{H⁶(𝔻)} ≤ 1.264536656320), proved by integrating an explicit 10-square exact rational degree-6 harmonic sum-of-squares identity over concentric circles via Cauchy's mean-value theorem; (2) Certified H⁶(𝔻) lower bound and refutation of inner-minus-constant extremizers: an explicit degree-8 rational polynomial in the disk automorphism w_{9/10}(z) = (z + 9/10)/(1 + 9z/10) satisfies ‖B f‖_{H⁶}⁶ > (4087914116330 / 10¹²) ‖f‖_{H⁶}⁶ (pinning ‖B‖_{H⁶(𝔻)} to (1.264494546052, 1.264536656320], relative width < 0.00334%), whereas every inner function I on 𝔻 (characterized equivalently by holomorphicity, ‖I(z)‖ ≤ 1 on 𝔻, and radial H² norm ‖I‖_{H²}² = 1) and every constant c ∈ ℂ with ‖I − c‖_{H⁶}⁶ > 0 satisfy ‖B(I − c)‖_{H⁶}⁶ < (407 / 100) ‖I − c‖_{H⁶}⁶ (when I ≡ c, both sides vanish and the non-strict bound holds trivially), proved by algebraic phase alignment and a global 4-block facial-reduced degree-6 Putinar sum-of-squares certificate of 25 rational squares; because 407/100 < 4.087914116330, no inner-minus-constant function attains ‖B‖_{H⁶(𝔻)}; and (3) Independent single-square harmonic-SOS proof of the sharp golden-ratio norm ‖B‖_{H⁴(𝔻)}⁴ = φ = (1 + √5)/2 (originally due to Bampouras and Llinares, 2026), combining the universal H⁴(𝔻) upper bound with exact attainment by the explicit Möbius function w_{√(φ/2)}(z) − 1/√(2φ) (without formalizing their uniqueness classification of all H⁴ extremizers). This repository packages the Lean v4.36.0 module-system formalization of these three zero-custom-definition flagship theorems from the companion Zenodo preprint (doi:10.5281/zenodo.24857838; full 23-theorem v1.0.0 repository linked in related_formalizations).",
+  "authors": [
+    "Yizhe Sun"
+  ],
+  "repository": "https://github.com/syz51/hardy-h6-backward-shift-norm-palomar",
+  "commit": "dc75552f089d929cd0437021c6c715b20b2bbc1f",
+  "project_path": null,
+  "declarations": [
+    "HardyH6Shift.Headline.elementary_h6_upper_bound",
+    "HardyH6Shift.Headline.elementary_h6_lower_bound_and_inner_refutation",
+    "HardyH6Shift.Headline.elementary_h4_exact_golden_ratio"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CV",
+      "math.FA"
+    ],
+    "msc2020": [
+      "30H10",
+      "30J05",
+      "47A30",
+      "47B38",
+      "90C22"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T12:44:52Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "dc75552f089d929cd0437021c6c715b20b2bbc1f",
+        "fork_repository": "PalomarArchive/syz51--hardy-h6-backward-shift-norm-palomar--0e01ab5567ef",
+        "source_repository": "syz51/hardy-h6-backward-shift-norm-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6bb81cb16af7fc5534ff58e629d42b662bb82f964c2a0ed6cac807f130236965"
+}

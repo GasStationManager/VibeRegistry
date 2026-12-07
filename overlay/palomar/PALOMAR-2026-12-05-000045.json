@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000045",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000045",
+  "version": 1,
+  "title": "Explicit 141/100 Upper Bound for Kuperberg's Planar Quadrilateral Conjecture",
+  "abstract": "Standalone Lean 4.35.0 formalization proving that every planar convex body K in R^2 (compact, convex, with nonempty interior) is contained in a quadrilateral (convex hull of at most four points) of area at most (141 / 100) * Area(K) = 1.41 * Area(K). This improves the prior explicit global upper bound (1 - 2.6e-7) * sqrt(2) of Fodor and Grundbacher (Discrete Mathematics 349(7), 115087, 2026; arXiv:2506.05185) by a factor exceeding 11,400 in distance below sqrt(2). Stated directly over Mathlib with zero custom definitions, the single Palomar Comparator-checked master theorem KuperbergQuadrilateral.kuperberg_quadrilateral_bound in Challenge.lean establishes the 141 / 100 global bound on EuclideanSpace R (Fin 2); additional supporting theorems (the coordinate-space R x R bound, strict numerical separation 141 / 100 < (1 - 26 / 10^8) * sqrt(2) from Fodor-Grundbacher, and existential/wrapper corollaries) remain proved in KuperbergQuadrilateral/MainBound.lean. The proof develops exact 2D Lebesgue area formulas for polygons, establishes the existence of a minimum-area circumscribed quadrilateral and the midpoint-parallelogram normalization with the Cross Lemma, derives oriented bounding-box, coupled excess-triangle, and four-trapezoid touchpoint inequalities, constructs an explicit corner quadrilateral with exact algebraic yE-monotonicity, and closes the feasible 5D parameter domain via a pure-kernel fixed-point integer affine arithmetic branch-and-bound certificate (1,188 leaves across 26 decide +kernel subtrees, scale B = 2^16). Every proof uses only the three standard Lean axioms (propext, Classical.choice, Quot.sound) with zero sorry outside Challenge.lean and zero native_decide. Kuperberg's conjectured sharp constant 3 / sqrt(5) remains open.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/kuperberg-quadrilateral-bound",
+  "commit": "efedbaef187eac5f86743b8cc293614285b26679",
+  "project_path": null,
+  "declarations": [
+    "KuperbergQuadrilateral.kuperberg_quadrilateral_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.CO"
+    ],
+    "msc2020": [
+      "52A10",
+      "52A38",
+      "52A40",
+      "52B60"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T10:39:58Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "efedbaef187eac5f86743b8cc293614285b26679",
+        "fork_repository": "PalomarArchive/truth-mines--kuperberg-quadrilateral-bound--31b1d7f2bf7a",
+        "source_repository": "truth-mines/kuperberg-quadrilateral-bound"
+      }
+    ]
+  },
+  "statement_hash": "sha256:740903fa65630141804ccfc8c699f1f4f1bc9b67206e433844bfd9e6d4f6994a"
+}

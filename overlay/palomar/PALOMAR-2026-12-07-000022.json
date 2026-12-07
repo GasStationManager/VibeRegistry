@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-07-000022",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-07-000022",
+  "version": 1,
+  "title": "A (slightly) improved approximation algorithm for metric TSP",
+  "abstract": "A Lean 4 proof of Theorem 1.1 of Karlin, Klein and Oveis Gharan: for some absolute constant epsilon > 10^(-36), there is a randomized algorithm that outputs a tour with expected cost at most 3/2 - epsilon times the cost of the optimum solution. The algorithm is one Turing machine of Mathlib that reads the instance and a string of random bits and runs in polynomial time on every input. The proof shows that every run outputs a tour, and that the average cost over the random strings is at most (3/2 - epsilon) times the optimum. Every result of the paper that the proof uses is proved, and so is every result of another work that it cites, in this library or in a library that it imports.",
+  "authors": [
+    "Mahdi JafariRaviz"
+  ],
+  "repository": "https://github.com/mahdi-jfri/MetricTSPBelow3Over2",
+  "commit": "b1b8f0c0514a4adc48fa80ebbc639d149930a465",
+  "project_path": null,
+  "declarations": [
+    "MetricTSP.theorem_1_1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.DS"
+    ],
+    "msc2020": [
+      "68W25",
+      "90C27",
+      "68W20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-07T06:46:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b1b8f0c0514a4adc48fa80ebbc639d149930a465",
+        "fork_repository": "PalomarArchive/mahdi-jfri--MetricTSPBelow3Over2--94d0a3831ddf",
+        "source_repository": "mahdi-jfri/MetricTSPBelow3Over2"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c642f41d0b8bda3710ba55a4ef6d557a99a1b15af5ff9f529e9aa53e910f9ba3"
+}

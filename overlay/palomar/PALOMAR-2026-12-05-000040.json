@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000040",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000040",
+  "version": 1,
+  "title": "erdos727-lean4-proof",
+  "abstract": "Machine-checked Lean 4 formalization of two solved variants of Erdős Problem #727: Balakram (1929) on (n+1)!^2 | (2n)! (Erdos727.erdos_727.variants.k_1) and Erdős-Graham-Ruzsa-Straus (1975) on (n+k)!(n+1)! | (2n)! for k >= 2 (Erdos727.erdos_727.variants.k_1_2), matching Google DeepMind's Formal Conjectures.",
+  "authors": [
+    "İbrahim Açıkgöz"
+  ],
+  "repository": "https://github.com/acikgozibrahim032-hub/erdos727-lean4-proof",
+  "commit": "cab127f34a6179afac24c8008e0e0dbc6c28abbe",
+  "project_path": null,
+  "declarations": [
+    "Erdos727.erdos_727.variants.k_1",
+    "Erdos727.erdos_727.variants.k_1_2"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B65",
+      "11A51",
+      "11N05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T09:53:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cab127f34a6179afac24c8008e0e0dbc6c28abbe",
+        "fork_repository": "PalomarArchive/acikgozibrahim032-hub--erdos727-lean4-proof--32402c3e8d34",
+        "source_repository": "acikgozibrahim032-hub/erdos727-lean4-proof"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f8266c88dd0ef2d22547db1f56d3f137b3dda71498f0f5e79d9c65b990576cb8"
+}

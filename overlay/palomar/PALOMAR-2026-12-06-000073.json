@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000073",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000073",
+  "version": 1,
+  "title": "Divided-Difference Rigidity and Curvature-Formula Blowup for Indefinite Projective Levi-Civita Metrics",
+  "abstract": "This formalization proves unconditionally in Lean 4.35.0 from Lean's three standard axioms alone (propext, Classical.choice, Quot.sound), with zero custom Lean axioms, zero external mathematical hypotheses, and zero proof holes in lean/ProjectiveLO/ or lean/RegistrySolution.lean, the six-clause Section 5.1 theorem of Dave Goel's paper (section_5_1_divided_difference_and_rmax2_blowup) compared in lean/RegistryChallenge.lean against lean/RegistrySolution.lean: (1) Levi-Civita ODE integration: for every r, C, and nonvanishing F satisfying the ODE on (0, 1), there exists a != 0 with F(t) = a (1 - t)^{-C} t^{1 + r + C} on (0, 1); (2) constant equality a_i = a_j for all i, j in Fin r whenever |divDiffSum (fun i => lcProfile (a i) C r) rho| is uniformly bounded on the open simplex U_r = {0 < rho_1 < ... < rho_r < 1}; (3) for every r >= 2 and a != 0, as consequences of the theorem's two endpoint-vanishing hypotheses—that the common-profile divided difference uniformDivDiff (lcProfile a C r) tends to zero along every ordered scaling ray epsilon -> epsilon * c into 0 and every ordered scaling ray epsilon -> 1 - epsilon * c (Fin.rev .) into 1—the strict exponent bounds -2 < C < 1 - r forcing r = 2 and -2 < C < -1; (4) for every F : R -> R and rho_1 != rho_2 with F(rho_1) != 0 and F(rho_2) != 0, the algebraic identity equating the explicit real-valued curvature formulas diagMetricNegGaussCurv and rmax2CurvEig after explicit substitutions (whose geometric interpretation as Gaussian curvature uses the standard coordinate formula for a smooth nondegenerate orthogonal diagonal metric); (5) for every rho_1 < rho_2 and F that is C^3 at every t in [rho_1, rho_2], the two-step Rolle trapezoid-rule remainder rmax2CurvEig F rho_1 rho_2 = F'''(xi) / 24 for some xi in (rho_1, rho_2); and (6) for every a != 0 and -2 < C < -1, unboundedness of the explicit real-valued curvature formula |rmax2CurvEig (lcProfile a C 2) rho_1 rho_2| on 0 < rho_1 < rho_2 < 1. Outside the 1-target RegistryChallenge.lean, the companion 14-target library (lean/ProjectiveLO/Paper/Theorems.lean and comparator/) also proves unconditionally the sharpness and all-orders VSI constructions (Theorem 1.2, Proposition 1.5, Proposition 6.1) and the other analytic/algebraic cores (Lemma 2.1, Lemma 3.1, Theorems 4.2 and 4.3, Section 5.2, Proposition 1.4), and assembles global Theorem 1.1 and Corollary 1.3 under explicit named hypothesis structures isolating cited refereed theorems and the smooth pseudo-Riemannian manifold calculus bridge.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_projective-lichnerowicz-obata",
+  "commit": "c0dad66f44775256de5a01880380b594139acc79",
+  "project_path": "lean",
+  "declarations": [
+    "ProjectiveLORegistry.section_5_1_divided_difference_and_rmax2_blowup"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DG"
+    ],
+    "msc2020": [
+      "53C50",
+      "53A20",
+      "53B30",
+      "53C22"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T21:00:58Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c0dad66f44775256de5a01880380b594139acc79",
+        "fork_repository": "PalomarArchive/david44hello--paper_projective-lichnerowicz-obata--81e3d633dd59",
+        "source_repository": "david44hello/paper_projective-lichnerowicz-obata"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a5504a84b101d2f9d38cb0ff9a95b52f77b6c6f63630d33f0f6bf282d4b614a1"
+}

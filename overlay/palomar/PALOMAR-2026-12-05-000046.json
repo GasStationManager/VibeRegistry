@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000046",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000046",
+  "version": 1,
+  "title": "Erdős Problem 1163: the law of uniform subgroup orders",
+  "abstract": "A Lean proof of the complete asymptotic order law for a uniformly chosen subgroup of the labelled symmetric group S_n, answering Erdős Problem 1163 under uniform subgroup sampling. With probability tending to one, the odd part of its order is 1 in even degree and 3 in odd degree, and the prime-factor sets are {2} and {2, 3}, respectively. The exponent of two is asymptotically normal with explicit scale and center asymptotic to 3n/8. The entire order distribution approaches an explicit finite configuration law in total variation. For the related reading that asks about the set of distinct attainable orders, the project bounds the size of that set: the logarithm of the number of distinct subgroup orders has eventual lower and upper bounds ((log 2)²/4) √(n/log n) and 125 √(n/log n). The order laws do not use these bounds, and the sharp constant of this count is not determined here. The lower bound formalizes a construction of Beals, Chang, Gasarch and Torán, and a known estimate of Erdős and Turán gives a stronger lower bound for the same count.",
+  "authors": [
+    "Ryan Pettry"
+  ],
+  "repository": "https://github.com/plasma-ai/erdos-1163",
+  "commit": "2ab8c143282e1bd8b0487968a7ecc90e951d66dd",
+  "project_path": null,
+  "declarations": [
+    "Erdos1163.uniform_subgroup_order",
+    "Erdos1163.uniform_subgroup_prime_factors",
+    "Erdos1163.uniform_subgroup_exponent_gaussian",
+    "Erdos1163.uniform_subgroup_order_total_variation_model",
+    "Erdos1163.distinct_order_count_lower",
+    "Erdos1163.distinct_order_count_upper",
+    "Erdos1163.distinct_order_count_upper_explicit"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.GR",
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020": [
+      "20B30",
+      "20D60",
+      "60F05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T11:00:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2ab8c143282e1bd8b0487968a7ecc90e951d66dd",
+        "fork_repository": "PalomarArchive/plasma-ai--erdos-1163--973db918fd42",
+        "source_repository": "plasma-ai/erdos-1163"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b620dc0dd972658613fe338dd7648cbb61b9a19c79fa30050aaaacd6f0904abe"
+}

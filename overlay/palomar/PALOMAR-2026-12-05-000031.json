@@ -1,0 +1,67 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000031",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000031",
+  "version": 1,
+  "title": "Oler's inequality for finite planar point sets and complexes, with lower bounds for packing unit circles in a circle",
+  "abstract": "A Lean 4 and Mathlib formalization of Oler's inequality (1961) in the general form of Folkman and Graham (1969): for a finite planar simplicial complex K whose vertices are pairwise at least one apart, V(K) <= (2/sqrt 3) A(K) + P(K)/2 + chi(K), where A is the total area of the triangles, P counts each edge (2 - k) times its length with k the number of triangles containing it, and chi is the Euler characteristic. Holes, isolated vertices and edges, and several components are allowed. From it, with a general-position triangulation of the convex hull, Cauchy's perimeter formula and a perturbation-and-limit argument, any n points pairwise at least one apart in a disk of radius rho, in any position, satisfy n <= (2 pi/sqrt 3) rho^2 + pi rho + 1. Specialized to packings of n >= 1 unit disks in a disk of radius R, this gives n <= pi (R-1)^2/(2 sqrt 3) + pi (R-1)/2 + 1 and the corresponding lower bound on R. As applications, fifteen explicit bounds R(n) >= 4.9, 5, 5.2, ..., 6.3 for n = 22 to 36 are stated with the Leaps in Bounds definitions unfolded to Mathlib's. These are formalizations of known theorems; the numerical bounds are not optimal. All statements use Mathlib definitions only. The proofs are ported from LeanComputationalGeometry.",
+  "authors": [
+    "yuiseki"
+  ],
+  "repository": "https://github.com/yuiseki/LeanCirclePacking",
+  "commit": "c248772fad11ccbcf2fcbd3831b79c707833018a",
+  "project_path": null,
+  "declarations": [
+    "LeanCirclePacking.folkman_graham_oler_inequality",
+    "LeanCirclePacking.oler_inequality_in_disk",
+    "LeanCirclePacking.unit_disk_packing_count_bound",
+    "LeanCirclePacking.unit_disk_packing_radius_lower_bound",
+    "LeanCirclePacking.packing22_lower",
+    "LeanCirclePacking.packing23_lower",
+    "LeanCirclePacking.packing24_lower",
+    "LeanCirclePacking.packing25_lower",
+    "LeanCirclePacking.packing26_lower",
+    "LeanCirclePacking.packing27_lower",
+    "LeanCirclePacking.packing28_lower",
+    "LeanCirclePacking.packing29_lower",
+    "LeanCirclePacking.packing30_lower",
+    "LeanCirclePacking.packing31_lower",
+    "LeanCirclePacking.packing32_lower",
+    "LeanCirclePacking.packing33_lower",
+    "LeanCirclePacking.packing34_lower",
+    "LeanCirclePacking.packing35_lower",
+    "LeanCirclePacking.packing36_lower"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C15",
+      "52C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T07:37:41Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c248772fad11ccbcf2fcbd3831b79c707833018a",
+        "fork_repository": "PalomarArchive/yuiseki--LeanCirclePacking--1395840ee906",
+        "source_repository": "yuiseki/LeanCirclePacking"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c7e8e6167878776793e0cebd435da6205a9287495a5ba4b10c413ba2f9a40717"
+}

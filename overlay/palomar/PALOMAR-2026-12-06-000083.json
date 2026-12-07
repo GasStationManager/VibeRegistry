@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000083",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000083",
+  "version": 1,
+  "title": "Characterization of Well-Covered Prisms of Triangle-Free Graphs (Hartnell-Rall-Wash Conjecture 4.1)",
+  "abstract": "Standalone Lean 4.35.0 formalization proving Conjecture 4.1 of Bert L. Hartnell, Douglas F. Rall, and Kirsti Wash (\"On Well-Covered Cartesian Products\", Graphs and Combinatorics 34(6) (2018), 1259-1268; arXiv:1703.08716) and giving a complete characterization of well-covered prisms of finite triangle-free graphs. Directly over Mathlib's SimpleGraph, SimpleGraph.boxProd, SimpleGraph.CliqueFree, SimpleGraph.IsIndepSet, and Maximal, we prove that for every finite triangle-free simple graph G: (1) if the prism G boxProd K_2 is well-covered, then every isolatable vertex of G is isolated (not_adj_of_isIsolatable_of_isWellCovered_prism, Theorem A); (2) in particular, if G is connected with at least two vertices and G boxProd K_2 is well-covered, then G has no isolatable vertex (not_isIsolatable_of_isWellCovered_prism, Corollary B), proving Hartnell-Rall-Wash Conjecture 4.1 without requiring a 4-cycle; and (3) the prism G boxProd K_2 is well-covered if and only if every isolatable vertex of G has no neighbour (isWellCovered_prism_iff and isWellCovered_prism_iff_of_connected, Theorem C). The \"if\" direction (Proposition 12 in WellCoveredPrisms/Classification.lean) generalizes Theorems 2.3 and 3.9 of Hartnell, Rall, and Wash (2018) to allow isolated vertices. The main addition beyond the 2018 paper is the unconditional \"only if\" direction covering all finite triangle-free graphs (including girth-4 graphs containing 4-cycles and having minimum degree at least 2), proved via five prism certificates and a maximal far-part reduction. An uncached literature and registry search on 2026-12-06 across 12 public venues plus OpenAlex citation tracking of doi:10.1007/s00373-018-1943-3 (detailed in review.notes) found no prior proof or formalization of Conjecture 4.1; mathematical priority and novelty outside the searched venues and unindexed literature are unknown. All formal Lean proofs in Solution.lean and WellCoveredPrisms/ are checked by the Lean 4.35.0 kernel with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/well-covered-prisms-triangle-free",
+  "commit": "5220ec62b3fc03bacec6ff060b469711253857ba",
+  "project_path": null,
+  "declarations": [
+    "WellCoveredPrisms.not_adj_of_isIsolatable_of_isWellCovered_prism",
+    "WellCoveredPrisms.not_isIsolatable_of_isWellCovered_prism",
+    "WellCoveredPrisms.isWellCovered_prism_iff",
+    "WellCoveredPrisms.isWellCovered_prism_iff_of_connected"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C76",
+      "05C75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T23:34:54Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5220ec62b3fc03bacec6ff060b469711253857ba",
+        "fork_repository": "PalomarArchive/truth-mines--well-covered-prisms-triangle-free--7fed62ef0a2f",
+        "source_repository": "truth-mines/well-covered-prisms-triangle-free"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2046984f56ef08588699fa9733d869ef92c15009f33983c6b56fe9510a98ba1b"
+}

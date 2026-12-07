@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-05-000061",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-05-000061",
+  "version": 1,
+  "title": "Covering the circle with random arcs: Shepp's theorem (Erdős problem 526)",
+  "abstract": "Arcs of lengths a_0, a_1, a_2, ... are placed on a circle of length 1 with independent, uniformly random centres. Dvoretzky asked for which lengths the arcs cover the whole circle with probability 1 (Erdős problem 526), and L. A. Shepp answered the question in 1972. This formalization proves Shepp's theorem for real lengths below 1. The circle is covered with probability 1 if and only if the integral over t in (0, 1/4) of exp(sum over n of max(a_n - t, 0)) is infinite. If b_0 >= b_1 >= ... lists the positive lengths in nonincreasing order, this holds if and only if the series of exp(b_0 + ... + b_n) / (n+1)^2 diverges. Under the hypotheses of the problem (a_n >= 0, a_n -> 0, the a_n not summable) such a list exists. The theorem and the strategy of the proof are classical. plby/lean-proofs has an earlier Lean proof of Shepp's theorem, stated for covering every point infinitely often, and this formalization is not independent of it (see related_formalizations).",
+  "authors": [
+    "Dominik Opwis"
+  ],
+  "repository": "https://github.com/Dominik-O22/erdos526-covering",
+  "commit": "9cdb11ac6e6aa9f6a108b1e92deece763c10be13",
+  "project_path": null,
+  "declarations": [
+    "Shepp.isOpen_cover",
+    "Shepp.cover_iff_integral_eq_top",
+    "Shepp.exists_antitone_rearrangement",
+    "Shepp.cover_iff_not_summable"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60D05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-05T15:06:37Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9cdb11ac6e6aa9f6a108b1e92deece763c10be13",
+        "fork_repository": "PalomarArchive/Dominik-O22--erdos526-covering--5fe583e741ff",
+        "source_repository": "Dominik-O22/erdos526-covering"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fad611e2d22f53fdd8d996c65c210e9f4aa4b5f55cca67f83a864afe2c9f1c2d"
+}

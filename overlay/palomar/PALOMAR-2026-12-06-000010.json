@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000010",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000010",
+  "version": 1,
+  "title": "Shortest Shadow Paths and Simultaneous Endpoint Catalogs on Combinatorial Cubes",
+  "abstract": "Standalone Lean 4.35.0 formalization over Mathlib answering Open Problem 3.5 of Alexander E. Black (Mathematical Programming, 2026; doi:10.1007/s10107-026-02325-5; arXiv:2403.04886v2) in the negative for every geometric realization of every combinatorial d-cube. Black asked whether for each dimension d there exists a d-dimensional combinatorial cube C_d for which every shadow path between a fixed pair of vertices has length exponential in d. Directly over Mathlib's convexHull, affineSpan, IsExposed, extremePoints, segment, and SimpleGraph.dist, we prove five Palomar Comparator-checked headline theorems in Challenge.lean: (1) Fixed-objective shortest shadow path (shortestShadowPaths): for every dimension d, every geometric realization P of a combinatorial d-cube, every starting vertex u, and every target linear objective c (including degenerate targets whose maximizing face F has positive dimension), there exists an auxiliary linear objective w uniquely maximized on P.body at P.point u whose shadow pencil w + t * c (t >= 0) traces a non-degenerate edge path to the unique vertex v in F nearest to u in the exposed-edge graph P.graph, making exactly P.graph.dist u v <= d pivots; (2) Simultaneous endpoint catalogs (endpointCatalog): for every prescribed coordinate ordering order : Fin d ≃ Fin d, there exist two vertex-indexed catalogs w, c : Vertex d -> Objective d such that each w u uniquely exposes u, each c v uniquely exposes v, and for every ordered pair (u, v) simultaneously, the pencil w u + t * c v traces the exact geodesic flipping the differing coordinates of u and v in the prescribed order; and (3)-(5) three geometric bridge theorems proving that the nonempty Mathlib exposed faces of P.body are precisely the convex hulls of the combinatorial coordinate faces box s u (exposed_iff_box_hull), the Mathlib extreme points of P.body are precisely Set.range P.point (extremePoints_body), and every edge of P.graph is exposed as the full geometric line segment segment ℝ (P.point u) (P.point v) (exposed_edge_segment). Whereas Blanchard, De Loera, and Louveaux (2021) established monotone diameter d on combinatorial cubes for ordinary monotone paths and Black (2026) and Black and Xue (2026) constructed general simple polytopes with exponentially long shortest shadow or coherent monotone paths, these theorems show that single-pencil shadow geodesics of length at most d exist on every realization of every combinatorial cube without lattice or parallelism assumptions. Every proof is checked by the Lean 4.35.0 kernel with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/shortest-shadow-paths-on-cubes",
+  "commit": "1199175582155bf4e9c738dc3480a2a7393ef4bb",
+  "project_path": null,
+  "declarations": [
+    "ShortestShadowPathsOnCubes.shortestShadowPaths",
+    "ShortestShadowPathsOnCubes.endpointCatalog",
+    "ShortestShadowPathsOnCubes.exposed_iff_box_hull",
+    "ShortestShadowPathsOnCubes.extremePoints_body",
+    "ShortestShadowPathsOnCubes.exposed_edge_segment"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.OC"
+    ],
+    "msc2020": [
+      "52B05",
+      "52B12",
+      "90C05",
+      "90C49"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T03:07:30Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1199175582155bf4e9c738dc3480a2a7393ef4bb",
+        "fork_repository": "PalomarArchive/truth-mines--shortest-shadow-paths-on-cubes--5903f03c5d70",
+        "source_repository": "truth-mines/shortest-shadow-paths-on-cubes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:73a5fc71488883828a68ea9b0244e201464208d3d1f432a7583793b74e072b2b"
+}

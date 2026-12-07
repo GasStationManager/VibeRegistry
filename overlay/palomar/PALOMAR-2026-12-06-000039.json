@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-06-000039",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-06-000039",
+  "version": 1,
+  "title": "Counterexamples to three OEIS congruence conjectures of Peter Bala (A333564, A034171, A298799)",
+  "abstract": "Three congruence conjectures from Peter Bala's OEIS comments are stated and refuted, each by an explicit witness that Lean's kernel evaluates. (1) Bala (December 2019) conjectured that c(pn) ≡ c(n) (mod p²) for c(n) = A034171(n − 1) = 3^(n−1) Π_{k<n} (3k + 1)/n! and primes p ≡ 1 (mod 3), and for the coefficients a(n) of (1 − 27x)^(−1/9) (A298799) and primes p ≡ 1 (mod 9), for all n ≥ 1 outside an explicit set of n = mp + k with 0 ≤ m ≤ (p − 1)/d and 1 ≤ k ≤ (p − 1)/d (d = 3 or 9). Every exception lies below p². The package shows that both congruences fail at n = p² + 1: for A034171 at p = 7, n = 50, and for A298799 at p = 19, n = 362, where a(6878) has 9841 digits. So the exception sets are incomplete. (Outside the Lean, a search over n < 400 finds n = p² + 1 as the first failure for A034171 at p = 7, 13 and 19.) The package also proves that (1 − 27x)^(−1/9) is the unique power series over ℚ with constant term 1 and A^9(1 − 27x) = 1. (2) Bala's general clause on A333564 (April 2020) says that a(r,s;n) = 2^(rn) Σ_{j<sn} (−1)^(sn−1+j) C(n+j,j)^r satisfies a(np^k) ≡ a(np^(k−1)) (mod p^(3k)), with the prime range p ≥ 3 read from the entry's revision history. It fails at (r,s,p,n,k) = (2,1,3,1,1). The entry's own case r = s = 1 is not refuted; it was later proved in Lean in lefttosolve2/open-math-agents. The audience is number theorists who study Dwork- and Lucas-type congruences for hypergeometric terms and Bala's congruence conjectures, several of which have been proved in recent notes (for example Kallat, arXiv:2607.18313 and arXiv:2609.07238). Searches in November 2026 found no earlier refutation of (1) or (2). Later independent Lean disproofs of (1) at the same witnesses, merged on November 28, 2026, are listed under related_formalizations.",
+  "authors": [
+    "Wentao Li"
+  ],
+  "repository": "https://github.com/VictorLiwentao/fc-palomar-proofs",
+  "commit": "28f678c14827cd6f1e5d27f5c39365ff19f3971f",
+  "project_path": null,
+  "declarations": [
+    "OeisDisproofs.not_conj333564",
+    "OeisDisproofs.not_conj034171",
+    "OeisDisproofs.existsUnique_isGF298799",
+    "OeisDisproofs.not_conj298799"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11A07",
+      "11B65",
+      "05A17"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-06T11:41:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "28f678c14827cd6f1e5d27f5c39365ff19f3971f",
+        "fork_repository": "PalomarArchive/VictorLiwentao--fc-palomar-proofs--a9817d9f1552",
+        "source_repository": "VictorLiwentao/fc-palomar-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a19a420b710f18c4a8fd15ffd9fbb3c85c094af3dab18669e8fbcca4e30b9234"
+}
