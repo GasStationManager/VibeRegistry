@@ -1,0 +1,1 @@
+import Registry.C19GreenSlice
