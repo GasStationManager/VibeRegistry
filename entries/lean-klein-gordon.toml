@@ -1,0 +1,42 @@
+[project]
+id = "lean-klein-gordon"
+name = "Lean Klein-Gordon Derivation"
+description = "C19 isotropy, quartic symbol error, and sitewise position and velocity convergence from a vanishing uniform phase error"
+url = "https://github.com/gpartin/LeanKleinGordonDerivation"
+commit = "78a9d00384fa2c3a601a15416bdefb82ebc98084"
+branch = "main"
+
+[lean]
+toolchain = "leanprover/lean4:v4.36.0"
+mathlib_tag = "v4.36.0"
+
+[[theorems]]
+spec_module = "Registry.KleinGordon.C19Continuum"
+impl_module = "KleinGordonFormal.Core.KleinGordon004Continuum"
+names = [
+  "KleinGordonFormal.c19_isotropic_moment",
+  "KleinGordonFormal.c19_speed_squared",
+  "KleinGordonFormal.c19_spatial_error",
+]
+permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
+
+[[theorems]]
+spec_module = "Registry.KleinGordon.Convergence"
+impl_module = "KleinGordonFormal.Core.KleinGordon014EvolutionConvergence"
+names = ["KleinGordonFormal.phaseErrorBound_tendsto_zero"]
+permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
+
+[checks]
+comparator = true
+nanoda = false
+definitions = false
+safe_verify = false
+lean4checker = false
+
+[build]
+strategy = "copy"
+targets = "KleinGordonFormal"
+
+[tools]
+safe_verify_rev = "main"
+lean4checker_rev = "v4.36.0"
