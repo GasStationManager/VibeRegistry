@@ -2,11 +2,11 @@ import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 
 /-!
 Independent specification for the C19 spatial-symbol results in
-`LeanKleinGordonDerivation` v0.7.0-research.
+`LeanKleinGordonDerivation` v0.14.0-research.
 
 The scope is deliberately narrow: this specifies the exact isotropic quadratic
 moment, its coefficient, and the explicit quartic finite-spacing error. It does
-not specify the full seven-stage derivation or a physical continuum-limit claim.
+not specify the full fourteen-stage derivation or a physical continuum-limit claim.
 -/
 
 namespace KleinGordonFormal

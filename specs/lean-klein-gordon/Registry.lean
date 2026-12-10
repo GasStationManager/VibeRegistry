@@ -1,1 +1,1 @@
-import Registry.KleinGordon.C19Continuum
+import Registry.KleinGordon.Convergence
