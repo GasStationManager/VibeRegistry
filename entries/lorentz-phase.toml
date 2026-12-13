@@ -1,0 +1,28 @@
+[project]
+id = "lorentz-phase"
+name = "A signed remainder for centered wave phases"
+description = "For a real phase of magnitude at most one, the centered cosine symbol lies between its quartic Taylor polynomial and that polynomial plus the sixth-order term. This is a standalone ingredient in the C19 directional error estimate."
+url = "https://github.com/gpartin/LeanLorentzInvariance"
+commit = "42c525ca70cd0b86e2459a1645851ba2e6a87897"
+branch = "codex/massive-wave-certificate"
+
+[lean]
+toolchain = "leanprover/lean4:v4.35.0-rc2"
+mathlib_tag = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[theorems]]
+spec_module = "Registry.LorentzPhase"
+impl_module = "LeanLorentz.FreeWaveDispersion"
+names = ["LeanLorentz.centered_bond_quartic_bounds"]
+permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
+
+[checks]
+comparator = true
+nanoda = true
+definitions = false
+safe_verify = false
+lean4checker = false
+
+[build]
+strategy = "copy"
+targets = "LeanLorentz.FreeWaveDispersion Registry"
