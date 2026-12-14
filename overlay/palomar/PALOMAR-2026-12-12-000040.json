@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000040",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000040",
+  "version": 2,
+  "title": "Universal Killing Exponents for Finite Locally Free Group Schemes (SGA 3, including opt(3) = 3 and opt(4) = 8)",
+  "abstract": "Lean 4 (v4.36.0) formalization of SGA 3 Exp. VIIA Prop. 8.5 (finite group schemes over fields), SGA 3 Exp. VIIA Cor. 8.5.2 (finite locally free group schemes over reduced bases), Deligne's theorem (finite locally free commutative group schemes over arbitrary commutative rings)—all three universe-polymorphic in Type u, Type v—and seven unconditional theorems on the Type 0 universal killing exponent (IsUniversalKillingExponent.{0, 0}, matching google-deepmind/formal-conjectures): existence of a universal killing exponent n^k, non-vanishing of opt(n), exact prime-support characterization p | opt(n) <-> p | n, and the exact closed forms opt(1) = 1, opt(2) = 2, opt(3) = 3, and opt(4) = 8. In rank 4, the universal upper bound [8] = 1 is proved unconditionally via translation-trace cyclicity, Cayley-Hamilton, Newton's identity without dividing by 2, multiplicativity, and a square-zero counit ideal, while the lower bound 8 | opt(4) is proved by a self-contained order-8 witness over Z[a,b]/(a^3,b^3,2-a^2b). In the literature, Murty and Zong (2016) proved opt(n) = n for every square-free rank n; the exact general formula for opt(n) across higher non-square-free ranks (such as n = 8, 9, 12, ...) remains open.",
+  "authors": [
+    "Romain Kocupyr"
+  ],
+  "repository": "https://github.com/RoaminS/sga3-group-scheme-exponent-lean4",
+  "commit": "48b1151e734939ce24e25d28e9447bef769cf3a0",
+  "project_path": null,
+  "declarations": [
+    "FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field",
+    "FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.reduced_base",
+    "FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.commutative",
+    "FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.exists_power",
+    "FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.ne_zero",
+    "FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.prime_dvd_iff",
+    "FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.one",
+    "FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.two",
+    "FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.three",
+    "FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.four"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AG",
+      "math.QA"
+    ],
+    "msc2020": [
+      "14L15",
+      "16T05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T11:25:36Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "48b1151e734939ce24e25d28e9447bef769cf3a0",
+        "fork_repository": "PalomarArchive/RoaminS--sga3-group-scheme-exponent-lean4--c7362a77c2fb",
+        "source_repository": "RoaminS/sga3-group-scheme-exponent-lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:943abf6c30b69a9d6e6331e5274c0fdc277c4e5e44400501689ce19b81e66f45"
+}

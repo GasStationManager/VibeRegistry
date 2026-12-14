@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000043",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000043",
+  "version": 1,
+  "title": "A sharp spectral sharing law for a qubit reference",
+  "abstract": "Let a maximally mixed qubit belong to one joint state with finitely many receivers of arbitrary finite dimensions. Write q_i for the largest eigenvalue of its marginal with receiver i. We prove that the sum of max(2 q_i - 1, 0) is at most one and that twice the sum of the q_i is at most n + 1. For four qubit receivers the maximum sum is exactly 5/2. For qubit receivers we also prove unweighted and weighted rank-two erasure bounds with a finite spectator, the upper bound at arbitrary reference bias, and the exact flat-reference maximum 1/2 for the sum of ordinary pair negativities. The manuscript gives further analytic results.",
+  "authors": [
+    "John Tripodo"
+  ],
+  "repository": "https://github.com/jjtripodo-lgtm/qubit-spectral-sharing",
+  "commit": "02b47d1e05a57ed8a794aec206e66ad9e402f814",
+  "project_path": null,
+  "declarations": [
+    "QFive.spectral_sharing_finite",
+    "QFive.quantum_five_exact",
+    "QFive.erasure_operator_norm_bounds",
+    "QFive.weighted_erasure",
+    "QFive.biased_spectral_sharing",
+    "QFive.negativity_exact"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.FA"
+    ],
+    "msc2020": [
+      "81P40",
+      "15A42",
+      "81P45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T10:50:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "02b47d1e05a57ed8a794aec206e66ad9e402f814",
+        "fork_repository": "PalomarArchive/jjtripodo-lgtm--qubit-spectral-sharing--211fdbd6e42a",
+        "source_repository": "jjtripodo-lgtm/qubit-spectral-sharing"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8248328bd946957fef1416faff02de7b750a4b8c8b4cb74c826b5e73ed64d76b"
+}

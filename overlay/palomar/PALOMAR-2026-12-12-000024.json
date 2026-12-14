@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000024",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000024",
+  "version": 1,
+  "title": "Every integer n >= 5 is the sum of two primes and a square",
+  "abstract": "Lean 4 formalization that every integer n >= 5, and no smaller one, is p + q + m^2 with p and q prime and m >= 1. It is conditional on three explicit hypotheses: the Goldbach verification to 4*10^18 (Oliveira e Silva, Herzog and Pardi), Helfgott's major-arc theorem with Gaussian smoothing, and Helfgott's large sieve for primes. Integers below 10^36 follow from the Goldbach verification by square absorption. Integers from 10^36 on follow from an explicit form of Estermann's circle-method argument.",
+  "authors": [
+    "Simon N. Thomas"
+  ],
+  "repository": "https://github.com/SimonNThomasMaths/two-primes-square",
+  "commit": "97815c6bce215c7cf37ed218ea443cee294c1e86",
+  "project_path": null,
+  "declarations": [
+    "TwoPrimesSquareChallenge.isTwoPrimesSq_iff",
+    "TwoPrimesSquareChallenge.isTwoPrimesSq_of_large",
+    "TwoPrimesSquareChallenge.isTwoPrimesSq_of_small"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11P32",
+      "11P55"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T06:47:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "97815c6bce215c7cf37ed218ea443cee294c1e86",
+        "fork_repository": "PalomarArchive/SimonNThomasMaths--two-primes-square--f1b147d18a04",
+        "source_repository": "SimonNThomasMaths/two-primes-square"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b83b574e5598646fc0bcc62f2798a900fa434ff8ac2656b08db952bd9aa6245b"
+}

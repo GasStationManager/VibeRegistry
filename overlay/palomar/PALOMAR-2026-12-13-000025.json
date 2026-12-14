@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000025",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000025",
+  "version": 1,
+  "title": "Uniqueness at the First Mills Number on Fourteen Vertices",
+  "abstract": "This formalization classifies every positively weighted intersecting family of subsets of fourteen vertices with vertex loads at most one and total weight 23/7. A single permutation carries its full support and weights to Colin Barker’s fourteen incidence patterns. The same classification holds for probability weights with load at most 7/23. An optimal positive integer multiplicity family is a positive integral replication of Barker’s family, up to permutation, and every such replication attains equality.",
+  "authors": [
+    "Troy Valiyaparampil"
+  ],
+  "repository": "https://github.com/troytsv/project-lemma",
+  "commit": "76e88368abe6e519e1044f3762cbbb2dcbf3ecaf",
+  "project_path": "problems/017-mills-14-extremizers/palomar",
+  "declarations": [
+    "Mills017Comparator.barker_unique",
+    "Mills017Comparator.barker_probability_unique",
+    "Mills017Comparator.barker_multiplicity_unique",
+    "Mills017Comparator.barker_replication"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05B40",
+      "05C65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T07:12:59Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "76e88368abe6e519e1044f3762cbbb2dcbf3ecaf",
+        "fork_repository": "PalomarArchive/troytsv--project-lemma--858f65046a7a",
+        "source_repository": "troytsv/project-lemma"
+      }
+    ]
+  },
+  "statement_hash": "sha256:000800f48c3ea4c67c78b15fe2f72ed2fd649bb49360ff99f8fda65aa5406850"
+}

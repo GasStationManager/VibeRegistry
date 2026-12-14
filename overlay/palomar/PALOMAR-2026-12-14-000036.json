@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000036",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000036",
+  "version": 1,
+  "title": "An absolutely integrally closed local ring that is not fppf-local",
+  "abstract": "A Lean 4 proof that a local ring in which every monic polynomial of positive degree has a root (an absolutely integrally closed, or AIC, local ring) need not be fppf-local, that is, need not admit an algebra retraction of every faithfully flat, finitely presented algebra. For every countable field F, the formalisation constructs an AIC local F-algebra A together with an A-algebra that is free of rank three as an A-module and has no A-algebra map back to A. This answers negatively a question of Schröer (Points in the fppf topology, 2017), and it refutes Wraith's 1979 conjecture that the fppf topos classifies algebraically closed local rings, when algebraic closedness is read as the existence of roots of monic polynomials. The rank-three algebra is the cubic algebra of the generic binary cubic form; a retraction would make a 3 x 2 matrix of rank at most one whose rows span a line bundle on the punctured spectrum, and Grothendieck's parafactoriality theorem (Stacks Tag 0F2I, taken from Axiom Math's Lean formalisation of the Stacks Project) trivialises that line bundle, giving a linear factor of the cubic, which Krull's height theorem forbids. The ring A is a countable colimit of four-dimensional local complete intersections obtained by adjoining roots of monic polynomials one at a time.",
+  "authors": [
+    "Zhen Lin Low"
+  ],
+  "repository": "https://github.com/zhenlin/fppf-local-rings",
+  "commit": "12d7f6b56dea50003defd96fd50447d42a5663c0",
+  "project_path": null,
+  "declarations": [
+    "FppfLocal.exists_aic_free_rank_three_no_section",
+    "FppfLocal.exists_aic_not_fppfLocal"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AC",
+      "math.AG",
+      "math.CT"
+    ],
+    "msc2020": [
+      "13B22",
+      "14F20",
+      "13B40",
+      "18F10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T09:02:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "12d7f6b56dea50003defd96fd50447d42a5663c0",
+        "fork_repository": "PalomarArchive/zhenlin--fppf-local-rings--8f727d24083d",
+        "source_repository": "zhenlin/fppf-local-rings"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1f46a966101c323b06e9576304b8d59cc56446abed771d3bf598a1f1fc2ce570"
+}

@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000029",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000029",
+  "version": 1,
+  "title": "Erdos Problem 1111: El-Zahar-Erdos Variant on Chi-Boundedness",
+  "abstract": "Lean 4 formalization of the El-Zahar-Erdos variant for Erdos Problem 1111. For every positive integer t, there is a positive threshold d such that every finite graph with no clique of size t and chromatic number at least d contains two anticomplete induced subgraphs, each of chromatic number at least 3.",
+  "authors": [
+    "znhjsnb"
+  ],
+  "repository": "https://github.com/XLHsy/palomar-lane-5",
+  "commit": "f0bbde5be0a16f98347545edf3d6e1bec0511bd6",
+  "project_path": "erdos_1111_el_zahar",
+  "declarations": [
+    "Erdos1111.erdos_1111.variants.el_zahar_erdos"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T06:38:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f0bbde5be0a16f98347545edf3d6e1bec0511bd6",
+        "fork_repository": "PalomarArchive/XLHsy--palomar-lane-5--9dfb2fe3259a",
+        "source_repository": "XLHsy/palomar-lane-5"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2daf787b50773535d02f98151a127c220a7e375fa1a71f2af14b8ebb899bbf29"
+}

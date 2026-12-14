@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-29-000112",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-29-000112",
+  "version": 2,
+  "title": "Cube dismantling conjectures of Barát and Wanless are false",
+  "abstract": "In the cube dismantling process of Barát and Wanless (arXiv:2603.23913), a move removes a unit cube with exactly three face-neighbours, and a solution is a reachable set of pairwise non-adjacent cubes of the extremal size (ab+bc+ca)/3 in the cuboid C(a,b,c). The paper states two conjectures: s₃(n) ≥ n² + 6n − 4 for all n, where s₃(n) is the least total size of the three orthogonal projections of a solution in [n]³ (posed by Barát, Korondi and Varga in 2011), and that C(2,3,k) has a solution if and only if k = 6 and C(3,3,k) one if and only if k is odd or k = 4. All three are false. We give explicit solutions in [3]³ of projection area 20 < 23, in [4]³ of area 34 < 36 and in [5]³ of area 46 < 51, and explicit solutions of C(3,3,6), C(3,3,8), C(3,3,10) and of C(2,3,k) for k = 9, 12, 15, 18, 21. Each solution is certified in Lean by replaying an explicit dismantling from the full cuboid.",
+  "authors": [
+    "Alexander Wilms"
+  ],
+  "repository": "https://github.com/8xp4jtb47i5h/cube-dismantling-lean",
+  "commit": "d18f3142c88f7cfb3c9521b2227ccc7d79af108b",
+  "project_path": null,
+  "declarations": [
+    "CubeDismantling.s3_conjecture_false",
+    "CubeDismantling.s3_three_le_twenty",
+    "CubeDismantling.s3_four_counterexample",
+    "CubeDismantling.s3_five_counterexample",
+    "CubeDismantling.cuboid_conjecture_false",
+    "CubeDismantling.cuboid_even_solutions",
+    "CubeDismantling.cuboid_two_three_conjecture_false",
+    "CubeDismantling.cuboid_two_three_nine",
+    "CubeDismantling.cuboid_two_three_family"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05B30",
+      "05C69",
+      "60K35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T12:38:39Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d18f3142c88f7cfb3c9521b2227ccc7d79af108b",
+        "fork_repository": "PalomarArchive/8xp4jtb47i5h--cube-dismantling-lean--fe64fa5e3ac0",
+        "source_repository": "8xp4jtb47i5h/cube-dismantling-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:bef008bb1f8e42678fe599d27144c0b3fd6be66b525be8898d8aea5195f76178"
+}

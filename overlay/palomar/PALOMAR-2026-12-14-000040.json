@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000040",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000040",
+  "version": 1,
+  "title": "Erdos Problem 267: Irrationality of the Reciprocal Fibonacci Constant",
+  "abstract": "Lean 4 formalization of the irrationality of the reciprocal Fibonacci constant, the sum of the reciprocals of the positive-index Fibonacci numbers.",
+  "authors": [
+    "znhjsnb"
+  ],
+  "repository": "https://github.com/znhjsnb/palomar-proofs-7",
+  "commit": "1defd23f0be7ea0a57d0d0f17e07365e295e6f7b",
+  "project_path": "erdos_267",
+  "declarations": [
+    "Erdos267.erdos_267.variants.fibonacci_inverse_sum"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B75",
+      "11N99"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T10:11:52Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1defd23f0be7ea0a57d0d0f17e07365e295e6f7b",
+        "fork_repository": "PalomarArchive/znhjsnb--palomar-proofs-7--ca339cd24040",
+        "source_repository": "znhjsnb/palomar-proofs-7"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c573ea9b1de241f9dc023a91f97b38d0a6b809336246b3b6116019087088d4f8"
+}

@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000042",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000042",
+  "version": 1,
+  "title": "Fixed-variable Diophantine roots and hyperplane hitting by commuting unipotent matrices",
+  "abstract": "For each fixed k ≥ 1, deciding whether an integer polynomial in k variables has a root in the natural numbers is computably many-one equivalent to deciding whether k commuting unipotent integer matrices can send an integer vector into the kernel of a nonzero integer row by some product of nonnegative powers. The dimension d is a positive part of the input. Both reductions are total and preserve k.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_dynamical-mordell-lang-decidability",
+  "commit": "d4820a07421e3c24188a4d59e623a494cbac4770",
+  "project_path": "lean",
+  "declarations": [
+    "EffectiveDMLRegistry.fixed_variable_unipotent_equivalence"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.AG",
+      "math.DS"
+    ],
+    "msc2020": [
+      "37P55",
+      "11G10",
+      "14K12",
+      "11J87",
+      "11B37",
+      "11U05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T11:03:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d4820a07421e3c24188a4d59e623a494cbac4770",
+        "fork_repository": "PalomarArchive/david44hello--paper_dynamical-mordell-lang-decidability--df584ede7a27",
+        "source_repository": "david44hello/paper_dynamical-mordell-lang-decidability"
+      }
+    ]
+  },
+  "statement_hash": "sha256:20d64c1fc776978f742c765059f5dc93cd2ebf91c19bd695b53ee489652c0493"
+}

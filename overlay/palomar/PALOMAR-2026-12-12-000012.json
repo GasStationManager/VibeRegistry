@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000012",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000012",
+  "version": 1,
+  "title": "Proof of Erdős Problem 1201 (Greatest Prime Factor of Consecutive Products)",
+  "abstract": "Unconditional Lean 4 proof of Erdos1201.erdos_1201 and Erdos1201.erdos_1201.variants.epsilon_half from google-deepmind/formal-conjectures, establishing that for every epsilon, eta > 0 there exists k such that the lower asymptotic density of n with P(n(n+1)...(n+k)) > n^(1-epsilon) is at least 1 - eta, via Matomäki–Radziwiłł / Ramaré short-interval variance, van der Corput exponential sums, and Halász–Montgomery large values.",
+  "authors": [
+    "Mira Leung"
+  ],
+  "repository": "https://github.com/miraleung/formal-conjectures-proofs",
+  "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+  "project_path": "erdos-1201",
+  "declarations": [
+    "Erdos1201.erdos_1201",
+    "Erdos1201.erdos_1201.variants.epsilon_half"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N25",
+      "11N37"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T03:07:52Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "fork_repository": "PalomarArchive/miraleung--formal-conjectures-proofs--afa4385c0b4e",
+        "source_repository": "miraleung/formal-conjectures-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a18bd7dea41acbb829c1727db2b3dfe0ea1d79a41e48fa728cabf17c66576625"
+}

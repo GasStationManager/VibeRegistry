@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000026",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000026",
+  "version": 1,
+  "title": "A 1.270894 n log₂ n Lower Bound for Sorting Networks",
+  "abstract": "We prove that every comparator sorting network on n wires requires at least (635447 / 500000) n ⌊log₂ n⌋ - (8364500 / 500000) n comparators, giving S(n) ≥ 1.270894 n log₂ n - 18 n for all n ≥ 1 and S(2^m) ≥ 1.270894 N log₂ N - 16.729 N for powers of two N = 2^m. This improves the (1.12 - o(1)) n log₂ n lower bound of Kahalé, Leighton, Ma, Plaxton, Suel, and Szemerédi (STOC 1995) and surpasses the ≈ 1.266435 n log₂ n butterfly barrier of the independent single-wire potential method. The proof replaces independent binary inputs with a network-dependent, positively correlated block-product FKG distribution paired with a 68-piece concave rational cubic spline potential, two-copy coupling with an AM-GM output bound, and multi-level red-blue splitting. Formally, comparator networks are finite lists of directed compare-exchange gates (lo, hi) in Fin n × Fin n acting on Boolean wire vectors Fin n → Bool (arbitrary wire pairs are allowed, including lo > hi and no-op gates lo = hi, so standard sorting networks with lo < hi are a special case). The two verified theorems are the pure-Nat inequalities 635447 * m * n ≤ 500000 * net.length + 8364500 * n whenever 2^m ≤ n (sort_lower_bound_all_n) and its power-of-two specialization (sort_lower_bound_pow2); the real-valued bound S(n) ≥ 1.270894 n log₂ n - 18 n follows externally by taking m = ⌊log₂ n⌋ > log₂ n - 1 for n ≥ 1, since 1.270894 + 16.729 = 17.999894 < 18. As an external mathematical consequence via order embedding from Bool (cf. Knuth's zero-one principle), any comparator network that sorts every input over a totally ordered domain with at least two distinct elements also satisfies Sorts n net and therefore inherits the same size lower bound.",
+  "authors": [
+    "Anton Totomanov"
+  ],
+  "repository": "https://github.com/sortforge/sortforge",
+  "commit": "fa082822df769281ba11bdfea7d8e15e7de46b9e",
+  "project_path": null,
+  "declarations": [
+    "ButterflyBarrierLB.sort_lower_bound_all_n",
+    "ButterflyBarrierLB.sort_lower_bound_pow2"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CC",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68Q17",
+      "68P10",
+      "05C99"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T06:01:16Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fa082822df769281ba11bdfea7d8e15e7de46b9e",
+        "fork_repository": "PalomarArchive/sortforge--sortforge--e2ff51070325",
+        "source_repository": "sortforge/sortforge"
+      }
+    ]
+  },
+  "statement_hash": "sha256:cfeddf965b79dd48576bf80cf56d8fb5350e3a743ec775df5bba2bbbdd96fc19"
+}

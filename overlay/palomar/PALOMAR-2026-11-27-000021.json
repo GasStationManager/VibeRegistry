@@ -1,0 +1,68 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-27-000021",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-27-000021",
+  "version": 3,
+  "title": "Counterexamples to Dürer's conjecture and its flat variants",
+  "abstract": "A computer-assisted proof that Dürer's conjecture and the strong and weak flat Dürer conjectures (every convex polyhedron has a net after sufficiently strong squeezing along every, respectively some, axis) are false, by convex polyhedra with triangular faces and no non-overlapping edge unfolding: an explicit polyhedron with 276 vertices at rational coordinates, whose every vertical squeeze by a factor 0 < s ≤ 2⁻³²⁷⁶⁸ is a convex polyhedron with 548 triangular faces and no net (with rational coordinates when s is rational); its bottom cap, with 71 vertices and 137 triangular faces, as an arbitrarily flat convex cap with no net, and as a cap whose squeezes along its axis by those factors have no net; and one explicit polyhedron with 274·2¹⁸⁴ + 2⁹³ + 6 vertices that has no net after a squeeze by any factor 0 < s ≤ 1 along any axis. The 276-vertex polyhedron itself has a strict net (an edge unfolding to a simple polygon), so squeezing a convex polyhedron can destroy all of its nets.",
+  "authors": [
+    "Robert D. Barish"
+  ],
+  "repository": "https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4",
+  "commit": "572f7de38f4e84d5874183ef2829c308c882487b",
+  "project_path": null,
+  "declarations": [
+    "FlatDurer.fixedAxisClosed",
+    "FlatDurer.oneSolidAllAxes",
+    "FlatDurer.arbitrarilyFlatOpenCap",
+    "FlatDurer.not_strongFlatDurer",
+    "FlatDurer.not_weakFlatDurer",
+    "FlatDurer.not_durerConjecture",
+    "FlatDurer.not_strongFlatDurerArbitrarilyFlat",
+    "FlatDurer.not_weakFlatDurerArbitrarilyFlat",
+    "FlatDurer.not_flatCapUniform",
+    "FlatDurer.not_flatCapSqueeze",
+    "FlatDurer.not_flatCapSqueezeArbitrarilyFlat",
+    "FlatDurer.not_flatCapShape",
+    "FlatDurer.exists_polytope_with_net",
+    "FlatDurer.squeezingDestroysNets",
+    "FlatDurer.squeezedOpenCap"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "cs.CG"
+    ],
+    "msc2020": [
+      "52B10",
+      "52B05",
+      "53C45",
+      "05C10",
+      "68U05",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T04:48:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "572f7de38f4e84d5874183ef2829c308c882487b",
+        "fork_repository": "PalomarArchive/RBarish-UTokyo--Durer-Counterexample-Lean4--eec266c76edd",
+        "source_repository": "RBarish-UTokyo/Durer-Counterexample-Lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:86ee0c8cca5d595d3538433d1417066340d4544043e3f3d87a47a5c92ae917fa"
+}

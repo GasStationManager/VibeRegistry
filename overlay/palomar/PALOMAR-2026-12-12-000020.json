@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000020",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000020",
+  "version": 1,
+  "title": "The minimum defect of three non-congruent convex polyiamonds partitioning a hexagon",
+  "abstract": "The regular hexagon of side n in the triangular lattice is partitioned into exactly three pairwise non-congruent convex polyiamonds (convex unions of unit lattice triangles; congruence includes reflections). The defect of a partition is the largest minus the smallest piece area, in unit triangles, and D_3(n) is the minimum defect. The statement proved here: for every n >= 2, with x_- = floor(n sqrt 3) and x_+ = x_- + 1, D_3(n) = min{II_n(x_-), II_n(x_+), I_n(x_-, x_+)} for n >= 4 and D_3(n) = II_n(x_-) for n = 2, 3, where I_n and II_n are the explicit integer expressions of the paper. This is the 'exact formula' conjecture of Roldán's paper on the Sophie Taeuber-Arp problem.",
+  "authors": [
+    "Ho Kim"
+  ],
+  "repository": "https://github.com/skyho0526/hexagon-three-polyiamonds",
+  "commit": "b707b9018de8fa741989dfa5c7aceaca7561ca92",
+  "project_path": null,
+  "declarations": [
+    "HexD3.hex_three_piece_min_defect"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C20",
+      "05B45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T05:21:28Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b707b9018de8fa741989dfa5c7aceaca7561ca92",
+        "fork_repository": "PalomarArchive/skyho0526--hexagon-three-polyiamonds--aac93ed61f4d",
+        "source_repository": "skyho0526/hexagon-three-polyiamonds"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5cd7d3159a971d00d4e5080509bdf9f91c8e37f9f0f766467e1de1721cf7400e"
+}

@@ -1,0 +1,63 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000002",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000002",
+  "version": 1,
+  "title": "Fault-Tolerant Scalable Oversight: Minimax Duality and Judge-Aware Sycophancy Phase Transitions",
+  "abstract": "Standalone original theory and Lean 4.36.0 + Mathlib4 formalization of Fault-Tolerant Scalable Oversight (FT-OVERSIGHT), extending Doubly-Efficient Debate (Brown-Cohen et al., ICML 2024, arXiv:2311.14125v1), Debate Query Complexity (Brown-Cohen et al., arXiv:2602.08630v1), and Sensitive Debate (Li et al., arXiv:2610.02557v1) with persistent blind-spot subsets |S| <= k and per-query gold-oracle escalation gamma in [0, 1]. The 11 purely original declarations selected in comparator.json (isolated in Mathlib-only Challenge.lean, 245 lines) establish two focused result families: (1) generalized 1-query PVG fbs_k weak and strong Farkas duality and exact O(|B_fam| n) lifted LP linearization over arbitrary nonempty block families B_fam; and (2) judge-aware Expert-Override Majority (EOM, q_eff = min(q, |D|)) sycophancy analysis via unconditional dominance and two-sided Sym(S) orbit reductions across three EOM regimes (Regime I: gamma = 0 zero-loss full sycophancy; Regime II: 1 <= q <= 2k, gamma in (0, 1) universal Braess paradox; Regime III: q >= 2k + 1, gamma in (0, 1) discontinuous snap-back where pure honesty j = 0 has 0 loss against every t and every bluff j >= 1 has explicit positive loss against column t = 0, lower-bounding worst-case loss; full escalation gamma = 1 is not formalized as a separate EOM theorem), together with the universal q = 1 extremal floor L_ext(d, k, gamma) (strictly exceeded by every interior bluff 1 <= j < k against the (1 - qCov, qCov) mixture of columns 0 and k, and maximized over gamma by gamma_W in (1/2, 1), which coincides with the exact q = 1 equilibrium maximizer at k = 1), exact k = 1 Bang-Bang saddle, universal k >= 2 Anti-Bang-Bang reversal for the {0, k} mixture with honesty probability pH = gamma d / (gamma d + (1 - gamma)(d + k)), and complete exact k = 2 (d >= 5) 3-subregime rational Nash equilibrium with mandatory honesty extinction and interior extinction. Outside comparator.json, the accompanying 11-module repository (FaultTolerantOversight/Statement.lean and Master.lean) additionally contains the k = 0 finite-game calibration baseline fbs_k0_recovery (matching 1 / fbs_z(f) on nonempty families of nonempty sensitive blocks), adaptive OracleTree/DebateProtocol minimax and Hub separations, Hypergeometric Condorcet laws and adaptive breadth optimality, 2-round deterministic FT-DQC circuit bounds, monotone 2-CNF vertex-cover / König equivalences, and concrete non-vacuity witnesses.",
+  "authors": [
+    "Yoon-Jong Lee"
+  ],
+  "repository": "https://github.com/kpcpark/fault-tolerant-oversight",
+  "commit": "4b3ddb3efb3a99e9f4b4b45a660c3950db96c5e1",
+  "project_path": null,
+  "declarations": [
+    "FaultTolerantOversight.fbs_weak_duality",
+    "FaultTolerantOversight.fbs_strong_duality",
+    "FaultTolerantOversight.lifted_fbs_lp_equiv",
+    "FaultTolerantOversight.eom_dominance_reductions",
+    "FaultTolerantOversight.eom_sym_reduction_both",
+    "FaultTolerantOversight.eom_region1_zero",
+    "FaultTolerantOversight.eom_region2_braess",
+    "FaultTolerantOversight.eom_region3_snapback",
+    "FaultTolerantOversight.eom_q1_braess_floor_and_gammaW",
+    "FaultTolerantOversight.eom_k1_exact_saddle",
+    "FaultTolerantOversight.main_thm_2c_sycophancy_k2"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CC",
+      "cs.GT",
+      "cs.AI"
+    ],
+    "msc2020": [
+      "68Q15",
+      "91A05",
+      "91A27",
+      "90C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T00:08:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4b3ddb3efb3a99e9f4b4b45a660c3950db96c5e1",
+        "fork_repository": "PalomarArchive/kpcpark--fault-tolerant-oversight--0da900de2d74",
+        "source_repository": "kpcpark/fault-tolerant-oversight"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8d317bacf00289570318c7b2200f0c11cd7dec2e1907d20ea2898cf8ddfac5b8"
+}

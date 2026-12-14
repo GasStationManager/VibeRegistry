@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000022",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000022",
+  "version": 1,
+  "title": "Zero Natural Density and Nonexistence of Consecutive Triples of Refactorable Numbers",
+  "abstract": "Complete Lean 4 / Mathlib formalization of two classical theorems on refactorable (τ-) numbers matching google-deepmind/formal-conjectures verbatim (FormalConjectures/Wikipedia/RefactorableNumber.lean, commit ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8): (1) Kennedy and Cooper's (1990) theorem that refactorable numbers have natural density 0, proved via the Hardy–Ramanujan / Turán normal-order variance bound for ω(n) and the 2^ω(squarefree part) divisibility obstruction; and (2) Zelinsky's (2002) theorem that no three consecutive integers are all refactorable, proved unconditionally by also formalizing Ljunggren's theorem on x² + 1 = 2y⁴ following the elementary proof of Luo and Lin (2026).",
+  "authors": [
+    "Skyler Niedzielski"
+  ],
+  "repository": "https://github.com/ChironTheCentaur/rh-lab-refactorable-numbers",
+  "commit": "3c86f8e776b127728e70198b13dd540b4c82dd71",
+  "project_path": null,
+  "declarations": [
+    "RefactorableNumber.refactorable_hasDensity_zero",
+    "RefactorableNumber.no_three_consecutive_refactorable"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11A25",
+      "11N37"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T05:54:31Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3c86f8e776b127728e70198b13dd540b4c82dd71",
+        "fork_repository": "PalomarArchive/ChironTheCentaur--rh-lab-refactorable-numbers--bb55be033463",
+        "source_repository": "ChironTheCentaur/rh-lab-refactorable-numbers"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5d6f2acd1590f492f520063854fbf8cb162690f197059aa9b6738972bcb483e2"
+}

@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000049",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000049",
+  "version": 1,
+  "title": "A finite weighted Feige bound for the cover-time equations",
+  "abstract": "On n ≥ 16 vertices, let w be a symmetric matrix of nonnegative real conductances with zero diagonal and a positive edge across every nontrivial cut. Give each vertex i an arbitrary nonnegative holding mass s_i. Put d_i = sum_j w_ij + s_i, T = sum_i d_i, p = (sum_i s_i)/T and L = ln n. The finite first-step equations for cover time have a solution. Every solution F satisfies the strict bound sum_x (d_x/T) F(V,x) > (n/(1-p)) ((L-1)/(L+1)) (L-ln(L(L+1))-0.423). Here V is the full vertex set. The boundary equation counts the starting vertex as visited at time zero. This is the finite-system form of Theorem 1.1(1), equation (1.2). Cover.weighted_feige is the sole comparison target. The path-space derivation is outside Lean. The asymptotic bound and sharpness examples are library results.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_aldous-fill-cover-time-conjecture",
+  "commit": "f5ff9c40428930471f0d65af3b45040fcd8b8460",
+  "project_path": "lean",
+  "declarations": [
+    "Cover.weighted_feige"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "math.CO"
+    ],
+    "msc2020": [
+      "60J10",
+      "05C81",
+      "60J27",
+      "60C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T13:09:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f5ff9c40428930471f0d65af3b45040fcd8b8460",
+        "fork_repository": "PalomarArchive/david44hello--paper_aldous-fill-cover-time-conjecture--a1acc8c83f0e",
+        "source_repository": "david44hello/paper_aldous-fill-cover-time-conjecture"
+      }
+    ]
+  },
+  "statement_hash": "sha256:455b2fa132ef8468359d9d9a4ff4af82aaa4f2dbff3ae7c6731a555569c098b5"
+}

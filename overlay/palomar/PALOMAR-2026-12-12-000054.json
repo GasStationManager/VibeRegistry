@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000054",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000054",
+  "version": 1,
+  "title": "A Complete Integer Polynomial Parametrization of the Four-Cube Equation",
+  "abstract": "The explicit integer-coefficient polynomial map G in the cited preprint has eleven unrestricted integer inputs. Every value satisfies x^3 + y^3 + z^3 + w^3 = 0, and every ordered integer solution belongs to the union of the ranges of G and its two cyclic rotations of the last three outputs. This gives a finite polynomial cover in the sense of Vaserstein's Example 11 (2010), without a gcd normalization or a divisibility test during evaluation. The formalization proves soundness and exact coverage of this particular map, including zero and nonprimitive solutions, not lower bounds on maps or parameters.",
+  "authors": [
+    "Wang Mite"
+  ],
+  "repository": "https://github.com/mandolin/mandolin-maths-four-cubes-lean",
+  "commit": "341f340a791bfa392be22a1a60f963fc8c5039e7",
+  "project_path": null,
+  "declarations": [
+    "FourCubes.Palomar.formula_sound",
+    "FourCubes.Palomar.complete_ordered_solution"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.LO"
+    ],
+    "msc2020": [
+      "11D25",
+      "11D57",
+      "11D85",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T15:11:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "341f340a791bfa392be22a1a60f963fc8c5039e7",
+        "fork_repository": "PalomarArchive/mandolin--mandolin-maths-four-cubes-lean--6aeef8314f80",
+        "source_repository": "mandolin/mandolin-maths-four-cubes-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e336701830efecfbcbc961db909cb5087adf0b9b00b26f2a73d4812f139921d2"
+}

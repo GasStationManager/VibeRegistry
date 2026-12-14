@@ -1,0 +1,69 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000051",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000051",
+  "version": 1,
+  "title": "Asymptotic behavior of permutation records",
+  "abstract": "Lean 4 formalization of every numbered result of arXiv:0804.0446v3, \"Asymptotic behavior of permutation records\" by Igor Kortchemski, except Theorem 5.1 (Temme's uniform asymptotic expansion), a cited result that is not formalized. The paper studies the number c(n, k) of permutations of length n with k records and the number of permutations whose record positions sum to k. All 19 theorems are compared with a Mathlib-only statement file: Renyi's independence of the record indicators (Proposition 2.3), the generating functions (Proposition 2.6), the uniform convergence on [0, 1] of ln f_n(x) / (n ln n) towards 1 - x with an error O(1 / ln n), where f_n(x) = c(n, floor(nx)) for x >= 1/n and c(n, 1) otherwise (Theorem 3.1), the same scaling for the boundary-adjusted count phi_n of the sum of record positions with limit sqrt(1 - x) (Theorem 4.1), the bounds of Section 4 (Propositions 4.5, 4.6, 4.9, 4.11 and Lemmas 4.7, 4.8, 4.10, 4.12), and the asymptotics of the paper's Temme expression, which as written concerns c(n+1, m+1) rather than c(n, m) (Proposition 5.2 and Lemma 5.3).",
+  "authors": [
+    "Igor Kortchemski"
+  ],
+  "repository": "https://github.com/igor-kortchemski/permutation-records-lean",
+  "commit": "cdc5e48bc335ab4f7876cfc291f096d5c229d9f0",
+  "project_path": null,
+  "declarations": [
+    "PermutationRecords.example_2_2",
+    "PermutationRecords.proposition_2_3",
+    "PermutationRecords.example_2_4",
+    "PermutationRecords.proposition_2_6",
+    "PermutationRecords.theorem_3_1",
+    "PermutationRecords.lemma_3_2",
+    "PermutationRecords.lemma_3_3",
+    "PermutationRecords.theorem_4_1",
+    "PermutationRecords.lemma_4_2",
+    "PermutationRecords.proposition_4_5",
+    "PermutationRecords.proposition_4_6",
+    "PermutationRecords.lemma_4_7",
+    "PermutationRecords.lemma_4_8",
+    "PermutationRecords.proposition_4_9",
+    "PermutationRecords.lemma_4_10",
+    "PermutationRecords.proposition_4_11",
+    "PermutationRecords.lemma_4_12",
+    "PermutationRecords.proposition_5_2",
+    "PermutationRecords.lemma_5_3"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A05",
+      "05A16",
+      "60C05",
+      "11B73"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T14:12:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cdc5e48bc335ab4f7876cfc291f096d5c229d9f0",
+        "fork_repository": "PalomarArchive/igor-kortchemski--permutation-records-lean--880583d7055c",
+        "source_repository": "igor-kortchemski/permutation-records-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:76c46afd1d32d7dc1d0fd61ff9c3825c0281cf426c9dbddef9565ec1c4680005"
+}

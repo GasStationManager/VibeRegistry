@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000020",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000020",
+  "version": 1,
+  "title": "A geometric Eyring–Kramers formula for kinetic Langevin operators with Lipschitz potentials",
+  "abstract": "This Lean 4 development formalizes two geometric Eyring–Kramers asymptotic formulas for the analytically defined mean hitting time of kinetic Langevin dynamics with a locally Lipschitz, confining double-well potential. The cusp theorem treats a subquadratic cusp saddle and uses a configuration-space geometric capacity; the diffusive theorem treats a saddle with a nonzero longitudinal diffusion direction and uses the associated phase-space capacity. The development also proves a separable cusp formula, existence for the penalized Cauchy problems defining the hitting time, closed-form well corollaries, and estimates for saddle examples.",
+  "authors": [
+    "Benny Avelin",
+    "Marçal Font"
+  ],
+  "repository": "https://github.com/BennyAvelin/kinetic-geometric-EK-lean",
+  "commit": "836c1b50a25c861a1f34283b929fd132c8078edf",
+  "project_path": null,
+  "declarations": [
+    "GKEK.ek_cusp",
+    "GKEK.ek_diffusive"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AP",
+      "math.PR"
+    ],
+    "msc2020": [
+      "35Q84",
+      "60J60",
+      "82C31",
+      "35K65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T04:20:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "836c1b50a25c861a1f34283b929fd132c8078edf",
+        "fork_repository": "PalomarArchive/BennyAvelin--kinetic-geometric-EK-lean--21104523de67",
+        "source_repository": "BennyAvelin/kinetic-geometric-EK-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ef91d705e1bffffe61328539baf1ef57252cb5b963cbc4da9cc3655e8e1bebab"
+}

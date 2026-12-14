@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000003",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000003",
+  "version": 1,
+  "title": "Written on the Wall II - Conjecture 392f (Minimum Degree at Least 2)",
+  "abstract": "A complete, self-contained Lean 4 proof of Written on the Wall II Conjecture 392f for all finite simple graphs G with minimum degree at least 2: gamma_2(G) <= mu(G) + mu(G[N(A_2)]) + |{v : |N(v) cap N(A_delta)| = 1}|. The proof includes a self-contained formalization of the Tutte-Berge formula (Lovasz 1975), a maximum-matching reduction on G[N(A_2) cap C] for each component C of G - S, and a Phi-maximizing constrained partition of the remaining vertices yielding two valid 2-dominating sets Q and P union W_bad with W_bad subseteq X cap C. This strictly strengthens the delta(G) >= 3 case to all delta(G) >= 2 and does not require connectedness or n > 2.",
+  "authors": [
+    "n1ghtr1der365"
+  ],
+  "repository": "https://github.com/n1ghtr1der365/wowii-392f",
+  "commit": "11e634d042aa03171188bda9cddbcff3fe73e3db",
+  "project_path": null,
+  "declarations": [
+    "WrittenOnTheWallII.GraphConjecture392f.conjecture392f.variants.minDegree_ge_two"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T00:45:24Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "11e634d042aa03171188bda9cddbcff3fe73e3db",
+        "fork_repository": "PalomarArchive/n1ghtr1der365--wowii-392f--260a74ab42fb",
+        "source_repository": "n1ghtr1der365/wowii-392f"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f92ce6192c3b36ed0afd3b6510871c766a92c624c9f22311fcee88184a7a9729"
+}

@@ -1,0 +1,71 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000025",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000025",
+  "version": 1,
+  "title": "A dimension-independent gap for harmonic measure",
+  "abstract": "Let D_d denote the supremum of the upper Hausdorff dimension of harmonic measure over domains in Euclidean d-space. We formalise in Lean the bound D_d ≤ d − 2/3 for every d ≥ 3. This strictly improves Bishop’s conjectured upper bound d − 1/(d − 1) and rules out the proposed sharp value D_d = d − 1/(d − 1) in every such dimension. We obtain the sharper bounds D₃ < 102/49 and D_d < d − 1 + exp(−2) for d ≥ 4. We also prove that each compact nonpolar set in these dimensions admits separated self-similar approximations whose capacities and equilibrium probabilities converge. The approximating probabilities are exact dimensional, and their dimensions have lower limit at least the upper Hausdorff dimension of the limiting measure.",
+  "authors": [
+    "Matthew J. Colbrook",
+    "Siavash Sadeghi"
+  ],
+  "repository": "https://github.com/MColbrook/harmonic-measure-gap-lean",
+  "commit": "a574e99710fdee3d25b9ec05a94e9939e3cd1d4b",
+  "project_path": null,
+  "declarations": [
+    "PalomarHarmonic.theorem_1_1",
+    "PalomarHarmonic.theorem_1_2",
+    "PalomarHarmonic.theorem_1_3",
+    "PalomarHarmonic.theorem_1_3_sup_two",
+    "PalomarHarmonic.theorem_1_3_sup_any",
+    "PalomarHarmonic.lemma_2_1",
+    "PalomarHarmonic.lemma_2_2",
+    "PalomarHarmonic.lemma_3_1",
+    "PalomarHarmonic.proposition_3_2",
+    "PalomarHarmonic.lemma_4_1",
+    "PalomarHarmonic.lemma_4_2",
+    "PalomarHarmonic.lemma_4_3",
+    "PalomarHarmonic.proposition_5_1",
+    "PalomarHarmonic.lemma_6_1",
+    "PalomarHarmonic.corollary_6_2",
+    "PalomarHarmonic.theorem_6_3",
+    "PalomarHarmonic.lemma_7_1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.PR"
+    ],
+    "msc2020": [
+      "28A78",
+      "28A80",
+      "31B15",
+      "31B25",
+      "47D07",
+      "60J65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T05:43:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a574e99710fdee3d25b9ec05a94e9939e3cd1d4b",
+        "fork_repository": "PalomarArchive/MColbrook--harmonic-measure-gap-lean--f523a243edd4",
+        "source_repository": "MColbrook/harmonic-measure-gap-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e71863298ef0979a242ae9fb443dc8d622f4e3c1f123c45f66429631731be221"
+}

@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000049",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000049",
+  "version": 1,
+  "title": "Exceptional heights in a divisor identity",
+  "abstract": "We resolve MathOverflow 516332 and count the heights where its divisor equality fails. An exact discrepancy formula holds at every height under the no-common-inert-prime hypothesis. Under the original hypotheses on m, the number of distinct failures above a cutoff is estimated by finite quadratic families with an explicit bound on repeated heights. The mathematical note derives an asymptotic in the quadratic range using a separate modular overlap argument.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/mo-516332",
+  "commit": "e54e2b3fd69b2e589341c1750a662424e536644a",
+  "project_path": null,
+  "declarations": [
+    "Mo516332.original_integer_pairs",
+    "Mo516332.integer_pairs_of_no_common_inert",
+    "Mo516332.integer_pairs_with_omissions",
+    "Mo516332.exceptional_height_count"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11A25",
+      "11E25",
+      "11H06"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T13:38:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e54e2b3fd69b2e589341c1750a662424e536644a",
+        "fork_repository": "PalomarArchive/Ranbaixin--mo-516332--6ffcdc476106",
+        "source_repository": "Ranbaixin/mo-516332"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7423f1718a6dec107dd49e48eacb06f8e84a75d0dadb3344c330a96ab1728450"
+}

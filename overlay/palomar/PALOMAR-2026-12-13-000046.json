@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000046",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000046",
+  "version": 1,
+  "title": "Fuglede’s Conjecture on Cyclic Groups of Orders pⁿm and pⁿqᵃm",
+  "abstract": "A nonempty subset of the cyclic group of order pⁿm admits an orthogonal basis of characters exactly when it tiles by translation, for p prime, n ≥ 1 and m square-free and coprime to p. Every spectral size divides the order. For fixed factorization the spectrum determines a common tiling complement. At size pᵛs in order pⁿst, with 0 ≤ v ≤ n, positive s and t, gcd(s,t) = gcd(p,st) = 1 and the largest power of two dividing t less than p, the equivalence holds and both members of a spectral pair project injectively to a spectral pair modulo pⁿs. For distinct primes p and q, positive n and a, and square-free m coprime to pq, every tile of the cyclic group of order pⁿqᵃm is spectral. The converse and a common complement hold for odd p with p > gcd(2,m) q^(a−1) for odd q or p > 2^a for q = 2.",
+  "authors": [
+    "Ali Uyar"
+  ],
+  "repository": "https://github.com/aliuyar1234/fuglede-cyclic-pnm-lean4",
+  "commit": "f37d1a414b28823c9a151c5403edd9ced82377ba",
+  "project_path": null,
+  "declarations": [
+    "FugledeCyclic.Results.theoremA",
+    "FugledeCyclic.Results.theoremA_size_dvd",
+    "FugledeCyclic.Results.theoremA_common_complement",
+    "FugledeCyclic.Results.theoremB",
+    "FugledeCyclic.Results.theoremB_common_complement",
+    "FugledeCyclic.Results.theoremB_projection",
+    "FugledeCyclic.Results.theoremC",
+    "FugledeCyclic.Results.theoremC_common_complement",
+    "FugledeCyclic.Results.theoremC_tile_to_spectral"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.FA"
+    ],
+    "msc2020": [
+      "05B45",
+      "43A40",
+      "20K01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T11:56:31Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f37d1a414b28823c9a151c5403edd9ced82377ba",
+        "fork_repository": "PalomarArchive/aliuyar1234--fuglede-cyclic-pnm-lean4--ae8ff4918450",
+        "source_repository": "aliuyar1234/fuglede-cyclic-pnm-lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b2cf0701d3dbadaf96c29a80d7bbffd4b05ca47c57e98cb894db29ef2d804b9e"
+}

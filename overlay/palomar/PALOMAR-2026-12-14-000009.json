@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000009",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000009",
+  "version": 1,
+  "title": "Minimum edges of minor-minimal failures of weighted 3-ideality",
+  "abstract": "Let E be a finite clutter, a family of edges in which none properly contains another. Suppose E fails weighted 3-ideality, but deleting or contracting any one vertex gives a weighted 3-ideal family. Then the smallest edge has size two or three. If the minimum is three, E is weighted 2-ideal, every vertex belongs to a triple, and for each pair of distinct vertices some triple contains exactly one of them. The comparison covers this structural theorem at every finite order. The other five results remain in the library. No exhaustive classification through eleven vertices is claimed.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_ding-clutter-3ideal-order11",
+  "commit": "7942bb22dded3040ffb061166dd9e5c237c47d7e",
+  "project_path": "lean",
+  "declarations": [
+    "Ding.minimum_edge_structure"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.OC"
+    ],
+    "msc2020": [
+      "05C65",
+      "90C27",
+      "05B35",
+      "90C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T01:46:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7942bb22dded3040ffb061166dd9e5c237c47d7e",
+        "fork_repository": "PalomarArchive/david44hello--paper_ding-clutter-3ideal-order11--638f9a3abb42",
+        "source_repository": "david44hello/paper_ding-clutter-3ideal-order11"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1ba411ebd524e6b251be695d679bd9ca7d31e9d1c57f98417a48a1b134969417"
+}

@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000022",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000022",
+  "version": 1,
+  "title": "Nonembedding of Bochner spaces of Talagrand duals for non-purely-atomic measures",
+  "abstract": "Over the real or complex scalars, let 1 <= p < infinity and let mu be a sigma-finite positive measure that is not purely atomic. There is no continuous linear map bounded below by a positive constant from L^1(mu, E_p*) into a Banach space that is strongly weakly compactly generated (SWCG) or strongly conditionally weakly compactly generated (SCWCG). Here E_p* is the continuous dual of the p-Talagrand space. The comparison proves the two implications (2) and (3) each imply (4) in Theorem 1.2 by contraposition. The purely atomic converse and the infinite endpoint lie outside this result.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_swcg_lebesgue_bochner_obstructions",
+  "commit": "d2136e0034cf2f260c25ab8a985eef49ec463110",
+  "project_path": "lean",
+  "declarations": [
+    "Talagrand.sigma_finite_nonembedding"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.FA",
+      "math.PR"
+    ],
+    "msc2020": [
+      "46E40",
+      "46B26",
+      "46B50",
+      "46B28",
+      "28A60"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T04:53:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d2136e0034cf2f260c25ab8a985eef49ec463110",
+        "fork_repository": "PalomarArchive/david44hello--paper_swcg_lebesgue_bochner_obstructions--1732fc1711a4",
+        "source_repository": "david44hello/paper_swcg_lebesgue_bochner_obstructions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:912cc50ad1107ad10b76206842a4b063c4c9240f514739e2dcc24526748e88b3"
+}

@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000012",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000012",
+  "version": 1,
+  "title": "Conditional Reductions for Erdős–Ulam and Mills Irrationality",
+  "abstract": "Sorry-free Lean 4.35.0 / Mathlib formalization of two **explicitly conditional reduction theorems**, each proving the verbatim conclusion of a `google-deepmind/formal-conjectures` target at commit `5df6107b116f0228108cccd7ef0a8158c8aa7234` from explicitly named, unproved classical hypotheses (neither unconditional parent theorem is claimed here). Plain-language account of both compared conditional reductions and their exact named unproved hypotheses: (1) `ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw_of_faltingsThreeSquares` (in `FormalConjecturesProofs.ErdosUlamSdZFC`): proves the finite-exception theorem of Solymosi–de Zeeuw (2010) — if a planar set `S ⊆ ℝ²` with pairwise rational distances (`PairwiseRationalDistances S`) has infinitely many points on a line or on a circle of positive radius, then all but finitely many points of `S` lie on a line or on a circle of positive radius — **conditional on** the single named unproved genus-5 Faltings hypothesis `FaltingsThreeSquares` (for rationals `a₁, a₂, a₃` and `c₁, c₂, c₃ > 0` with pairwise distinct pairs `(aᵢ, cᵢ)`, only finitely many `x ∈ ℚ` make all three `(x - aᵢ)² + cᵢ` squares of rationals; mathematically justified by Faltings' 1983 theorem applied to the geometrically irreducible genus-5 `(ℤ/2)³`-cover of `ℙ¹`, which is not proved here). All geometric reduction steps — rational coordinates along a unit line, rationality of the orthogonal projection and squared distance `(α, κ)` for off-line points, the two-point-per-pair fiber bound yielding three distinct off-line `(α, κ)` pairs, and the circle-to-line reduction via radius-1 Euclidean inversion preserving rational distances — are proved unconditionally. (2) `Mills.irrational_of_shortIntervalPrimes_mahler` (in `FormalConjecturesProofs.MillsIrrationalFC`): proves Saito's (2025) theorem that the least Mills constant `A` (`IsMinMills A`, i.e., the least real `A > 1` such that `⌊A^(3^n)⌋₊` is prime for every `n : ℕ+`) is irrational (`Irrational A`), **conditional on** two named unproved hypotheses: `ShortIntervalPrimes θ` for some real `θ < 2/3` (for all sufficiently large `x`, `[x - x^θ, x]` contains a prime; Baker–Harman–Pintz 2001 establishes `θ = 0.525 < 2/3`) and `MahlerRationalPowers` (Mahler 1957: for every non-integer rational `r > 1` and every `ε > 0`, `|r^n - round(r^n)| > e^{-εn}` for all sufficiently large `n`). All reduction steps — the cube-step inequalities `p_k^3 ≤ p_{k+1}` and `p_{k+1} + 1 < (p_k + 1)^3` along a Mills prime sequence, nested-interval reconstruction of a Mills number from any valid prime chain (`exists_of_chain`), the minimality step bound `p_{k+1} ≤ p_k^3 + (3 p_k^3)^θ` via greedy-chain comparison (`minMills_small_step`), the resulting exponential decay bound on `|A^(3^(k+1)) - round(A^(3^(k+1)))|`, and the final contradiction with `MahlerRationalPowers` — are proved unconditionally.",
+  "authors": [
+    "Skyler Niedzielski"
+  ],
+  "repository": "https://github.com/ChironTheCentaur/formal-conjectures-proofs",
+  "commit": "ddf759ffa559819bb746d98ebe834cd612c6d90a",
+  "project_path": null,
+  "declarations": [
+    "ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw_of_faltingsThreeSquares",
+    "Mills.irrational_of_shortIntervalPrimes_mahler"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.MG"
+    ],
+    "msc2020": [
+      "11J72",
+      "52C10",
+      "11A41"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T03:12:39Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ddf759ffa559819bb746d98ebe834cd612c6d90a",
+        "fork_repository": "PalomarArchive/ChironTheCentaur--formal-conjectures-proofs--63f2d980366f",
+        "source_repository": "ChironTheCentaur/formal-conjectures-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b45f98d20ac6a66d0d434d06374b5584958adf93decf81ec1992a8720e792b2b"
+}

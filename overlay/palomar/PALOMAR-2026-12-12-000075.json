@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000075",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000075",
+  "version": 1,
+  "title": "Analytic Relative Class Number Formula, Forward Kummer's Criterion, and Infinitude of Irregular Primes",
+  "abstract": "Complete, unconditional, sorry-free Lean 4.35.0 / Mathlib formalization of three classical theorems in algebraic number theory and cyclotomic fields, with zero custom hypotheses and standard axioms only:\n(1) `KummerHMinusFC.hMinusFormula` (`KummerPadicFC.HMinusFormula`, Kummer 1850; Washington Theorem 4.17): for every odd prime `p`, the relative class number of the cyclotomic field `K = ℚ(ζ_p)` over its maximal real subfield `K⁺ = NumberField.maximalRealSubfield K` satisfies `h(K) / h(K⁺) = 2p ∏_{χ odd} ‖B_{1,χ} / 2‖`, where `χ` ranges over odd `DirichletCharacter ℂ p` and `B_{1,χ} = (1/p) ∑_{a=1}^{p-1} a χ(a)`. Proved unconditionally from scratch by proving: the unit index `Q = 1` (`R_K = 2^((p-3)/2) R_{K⁺}`, `UnitIndexFC`), the discriminant `d_{K⁺} = p^((p-3)/2)` (`RealCyclotomicDiscrFC`), odd Dirichlet `L`-values `‖L(1, χ)‖ = π ‖B_{1,χ}‖ / √p` (`OddLValuesFC`), the Dedekind zeta factorizations for `Re(s) > 1`, `ζ_K(s) = ζ(s) ∏_{χ ≠ 1} L(s, χ)` (`CyclotomicZetaFC`) and `ζ_{K⁺}(s) = ζ(s) ∏_{χ even, χ ≠ 1} L(s, χ)` (`RealCyclotomicZetaFC`), and comparing residues at `s → 1⁺` via the analytic class number formula (`HMinusFC`).\n(2) `KummerHMinusFC.kummerCriterionMp` (`RegularPrimes.KummerCriterionMp`, forward half of Kummer's criterion): every regular prime `p` (`p.Coprime (Fintype.card (ClassGroup (𝓞 (CyclotomicField p ℚ))))`) divides no numerator of `bernoulli' k` for even `k ∈ [2, p - 3]`. Proved directly from the relative class number formula without class field theory (`KummerPadicFC`), by expressing `∏_{χ odd} p B_{1,χ}` as the determinant `N` of an `m × m` negacyclic integer matrix (`p = 2m + 1`) diagonalised by a Vandermonde matrix over `ℂ` and `ZMod (p^m)`, and applying Faulhaber's formula together with Kummer's congruence (via Voronoi's congruence in `IrregularPrimesFC`) to show `p ∣ num(B_k) ⇒ p^m ∣ N ⇒ p ∣ h(ℚ(ζ_p))`.\n(3) `RegularPrimes.infinitude_of_irregularprimes` (Jensen 1915, matching `FormalConjectures/Wikipedia/RegularPrimes.lean` verbatim): the set `RegularPrimes.irregularPrimes` of irregular primes is infinite (proved without restricting the primes to a residue class modulo 4). Proved unconditionally by combining Carlitz's (1954) Bernoulli-number proof of Jensen's theorem (`IrregularPrimesFC.bernoulliIrregularPrimes_infinite`, establishing that infinitely many primes divide numerators of even Bernoulli numbers) with `KummerHMinusFC.kummerCriterionMp`.\nScope note: only the forward implication (`→`) of Kummer's criterion is proved here; neither the converse (`←`) of `RegularPrimes.isRegularPrime_iff_Bernoulli` nor the open conjecture `RegularPrimes.regularprime_conjecture` is claimed.",
+  "authors": [
+    "Skyler Niedzielski"
+  ],
+  "repository": "https://github.com/ChironTheCentaur/formal-conjectures-proofs",
+  "commit": "0c98af21ad46bed07d8c01233e73dba13aa46e13",
+  "project_path": null,
+  "declarations": [
+    "RegularPrimes.infinitude_of_irregularprimes",
+    "KummerHMinusFC.kummerCriterionMp",
+    "KummerHMinusFC.hMinusFormula"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11R18",
+      "11R29",
+      "11B68"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T22:06:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0c98af21ad46bed07d8c01233e73dba13aa46e13",
+        "fork_repository": "PalomarArchive/ChironTheCentaur--formal-conjectures-proofs--63f2d980366f",
+        "source_repository": "ChironTheCentaur/formal-conjectures-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:039d2eb83f9560ece42d58ba538652752c61734a58cbe4536ba45a4d4c6ee662"
+}

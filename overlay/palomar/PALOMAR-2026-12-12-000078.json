@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000078",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000078",
+  "version": 1,
+  "title": "Unconditional Measurable Unit-Distance Density and Chromatic Number Bounds in R^7 and R^11",
+  "abstract": "Standalone Lean 4.35.0 formalization over Mathlib proving unconditional upper bounds on the supreme centered-cube upper density m_1(R^d) of Lebesgue-measurable unit-distance-avoiding sets and consequent lower bounds on the measurable chromatic number chi_m(R^d) in dimensions d = 7 and d = 11. In dimension 7, we prove m_1(R^7) <= 1833 / 200000 = 0.009165 < 1 / 109 and chi_m(R^7) >= 110, strictly improving Davies's cited bound (arXiv:2610.12301, Oct 2026: m_1(R^7) <= 0.010261216, chi_m(R^7) >= 98) by 0.001096216 in density (+12 colors) and Crocker's cited Arb certificate (Zenodo, Oct 2026: m_1(R^7) <= 0.0093374777402, chi_m(R^7) >= 108) by 0.0001724777402 in density (+2 colors). In dimension 11, we prove m_1(R^11) <= 3333 / 5000000 = 0.0006666 < 1 / 1500 and chi_m(R^11) >= 1501, strictly improving Davies's cited bound (arXiv:2610.12301, Oct 2026: m_1(R^11) <= 0.00072303784, chi_m(R^11) >= 1384) by 0.00005643784 in density (+117 colors) and Crocker's cited Arb certificate (Zenodo, Oct 2026: m_1(R^11) <= 0.000670498338, chi_m(R^11) >= 1492) by 0.000003898338 in density (+9 colors). These comparisons are limited to the cited benchmarks; no exhaustive literature search has been performed, and broader literature-wide priority beyond the cited bounds is unknown. Both proofs share a dimension-generic measure-theoretic, torus Parseval autocorrelation, scale-derivative transfer, and planar integer hypermetric spectral-dual framework, combined with exact ultraspherical radial kernels Omega_7 and Omega_11 and original pure-kernel rational dual certificates checked entirely inside Lean's kernel via decide +kernel (zero native_decide): 4 planar/collinear cuts across 19 radii and 2,687 subintervals on [1, 336] in R^7, and 6 planar/collinear cuts across 22 radii and 6,271 subintervals on [1, 1008] in R^11. TRUST BOUNDARY DISCLOSURE: Every theorem in this repository is proved unconditionally in Lean 4 for Lebesgue-measurable sets and Lebesgue-measurable colorings (m_1(R^d) and chi_m(R^d)). Transferring chi_m(R^7) >= 110 and chi_m(R^11) >= 1501 to the ordinary (possibly non-measurable) chromatic number chi(R^d) relies externally on Davies's theorem chi(R^d) = chi_m(R^d) for d >= 5 (arXiv:2610.12301), which is NOT formalized here.",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/unit-distance-density-7d-11d",
+  "commit": "b39fdf6adcd03b2c96525b4c21dcafe558f2bea7",
+  "project_path": null,
+  "declarations": [
+    "UnitDistanceDensity7D11D.exists_measurableUnitDistanceColoring",
+    "UnitDistanceDensity7D11D.upperCubeDensity_dim7_le_1833_div_200000",
+    "UnitDistanceDensity7D11D.unitDistanceSupremeDensity_dim7_le_1833_div_200000",
+    "UnitDistanceDensity7D11D.not_exists_measurableUnitDistanceColoring_dim7_of_lt_110",
+    "UnitDistanceDensity7D11D.measurableChromaticNumber_dim7_ge_110",
+    "UnitDistanceDensity7D11D.upperCubeDensity_dim11_le_3333_div_5000000",
+    "UnitDistanceDensity7D11D.unitDistanceSupremeDensity_dim11_le_3333_div_5000000",
+    "UnitDistanceDensity7D11D.not_exists_measurableUnitDistanceColoring_dim11_of_lt_1501",
+    "UnitDistanceDensity7D11D.measurableChromaticNumber_dim11_ge_1501"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG",
+      "math.CA"
+    ],
+    "msc2020": [
+      "52C10",
+      "05C15",
+      "42B05",
+      "90C22",
+      "28A75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T22:59:48Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b39fdf6adcd03b2c96525b4c21dcafe558f2bea7",
+        "fork_repository": "PalomarArchive/truth-mines--unit-distance-density-7d-11d--15944f7384fe",
+        "source_repository": "truth-mines/unit-distance-density-7d-11d"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3984bcb99baae43db842fdd230c59a632a1eb196d1ed67e0cb70e8a9e6ae6faf"
+}

@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000032",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000032",
+  "version": 1,
+  "title": "Two-Sided 50-Digit Bounds on the Brezis-Gallouet-Wainger Constant C_16a",
+  "abstract": "Self-contained Lean 4.36.0 + Mathlib v4.36.0 formalization establishing unconditional two-sided 50-decimal-digit bounds on the sharp Brezis-Gallouet-Wainger remainder constant C_16a on the 2D flat torus: 2.15622552815421295612277864548108101727619762889530 <= C_16a <= 2.15622552815421295612277864548108101727619762889531, improving on the prior 18-digit candidate bounds of Patankar (2026, [Pat2026d]*) by 32 decimal digits on both sides. Combines an exact 1D Fourier row-sum reduction of the 2D lattice sum G(mu), term-by-term differentiation, scaled Hurwitz-zeta shifted-polynomial enclosures, local completing-the-square concavity at the peak, a 111-interval coarse cover on [1, 2^22], and an analytic tail bound for delta >= 2^22. All steps are proved in Lean 4.36.0 using only standard axioms [propext, Classical.choice, Quot.sound] without native_decide.",
+  "authors": [
+    "G. Du"
+  ],
+  "repository": "https://github.com/math-optimization-problems/c16a-brezis-gallouet-wainger-constant",
+  "commit": "cde21f63aeb2e968a5485776b7534fbef2de0d7b",
+  "project_path": "enclosure-lean",
+  "declarations": [
+    "BrezisGallouetC16a.c16a_bgw_two_sided_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AP",
+      "math.FA"
+    ],
+    "msc2020": [
+      "35A23",
+      "46E35",
+      "65G20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T09:04:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cde21f63aeb2e968a5485776b7534fbef2de0d7b",
+        "fork_repository": "PalomarArchive/math-optimization-problems--c16a-brezis-gallouet-wainger-constant--30604d38db8e",
+        "source_repository": "math-optimization-problems/c16a-brezis-gallouet-wainger-constant"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f8e5164591c0d2db1e35aa66b57a916d3e13cfca9780e5315c5be0330988351f"
+}

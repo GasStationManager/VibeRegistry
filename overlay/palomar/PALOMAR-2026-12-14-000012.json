@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000012",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000012",
+  "version": 1,
+  "title": "Unconditional Negative Answer to Bergweiler and Rempe's (2025) Borel Complexity Problem and Complete Five-Set Classification for Transcendental Dynamics",
+  "abstract": "For every transcendental meromorphic function, escaping is Π⁰₃ and outside Σ⁰₃, and bungee is Σ⁰₃ and outside Π⁰₃. The eight compared statements also cover local reductions, forward-orbit evasion, a simultaneous embedding, the meromorphic dip lemma, a punctured-plane metric and a distance bound. For a transcendental entire f, take any sufficiently large R and define A(f) using successive iterates of the maximum modulus starting at R. In every open U meeting the Julia set J(f), intersect each set with U ∩ J(f). Fast escaping A(f) and bounded K(f) are Σ⁰₂-complete and neither is Gδ. Escaping I(f) and slow escaping I(f) ∖ A(f) are Π⁰₃-complete and neither is Σ⁰₃. Bungee BU(f) is Σ⁰₃-complete and is outside Π⁰₃. Completeness uses continuous reductions from second-countable zero-dimensional spaces. The two Σ⁰₂ sets also have closed Cantor embeddings. The more general embedding uses A_rate(f) for its given rate. The alignment below specifies that set and the uniform orbit bounds in the dip lemma.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_bergweiler-rempe-2025-escaping-set-borel",
+  "commit": "f5eb2bfff1a4f8f8998aac73b1a5af575297aee5",
+  "project_path": "lean",
+  "declarations": [
+    "Escaping.Orbit.meromorphic_classification",
+    "Escaping.meromorphic_local_wadge_complete",
+    "Escaping.Orbit.meromorphic_forward_orbit_evasion",
+    "Escaping.entire_five_set_classification",
+    "Escaping.entire_wadge_embedding",
+    "Escaping.Dip.meromorphic_three_target_dip",
+    "Escaping.explicit_punctured_metric",
+    "Escaping.schottky_distance"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "math.CV",
+      "math.LO"
+    ],
+    "msc2020": [
+      "37F10",
+      "30D05",
+      "03E15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T02:34:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f5eb2bfff1a4f8f8998aac73b1a5af575297aee5",
+        "fork_repository": "PalomarArchive/david44hello--paper_bergweiler-rempe-2025-escaping-set-borel--c01435b0559c",
+        "source_repository": "david44hello/paper_bergweiler-rempe-2025-escaping-set-borel"
+      }
+    ]
+  },
+  "statement_hash": "sha256:cef8e56559a30f9eb7d2fb6cc1d3ab0379105280821cc65a89932c3ba78bece3"
+}

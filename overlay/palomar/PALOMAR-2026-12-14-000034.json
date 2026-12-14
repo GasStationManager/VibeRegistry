@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000034",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000034",
+  "version": 1,
+  "title": "Growth criteria for reciprocal series with nonincreasing weights",
+  "abstract": "For nonincreasing positive weights the base c is determined by (c−1)² Σ wⱼ cʲ = w₀. Both irrationality criteria and both comparisons of growth bases are formalized.",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/diophantine-approximation",
+  "commit": "27e7211d6666328bf2be5e00ea3e0638eacf15a7",
+  "project_path": "weighted-reciprocal-growth/family/lean",
+  "declarations": [
+    "FamilyGrowth.general",
+    "FamilyGrowth.strict",
+    "FamilyGrowth.roots",
+    "FamilyGrowth.products"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T08:10:12Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "27e7211d6666328bf2be5e00ea3e0638eacf15a7",
+        "fork_repository": "PalomarArchive/twinheterodox--diophantine-approximation--303744d4485b",
+        "source_repository": "twinheterodox/diophantine-approximation"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ae88d59ea9213652cf08053244164884bfd6395386e27c38970f641a5e6dd435"
+}

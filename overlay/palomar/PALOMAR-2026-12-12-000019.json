@@ -1,0 +1,94 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000019",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000019",
+  "version": 1,
+  "title": "QuarticGauss: pinned quartic Gauss sums as class sums",
+  "abstract": "For c = a + bi with a^2 + b^2 = p prime, the development defines the quartic residue symbol (d/c)_4 (the power of i congruent to d^((N(c)-1)/4) modulo c, 0 if c | d) and the quartic Gauss sum g4(nu, c) = sum over the residue ring Z[i]/(c) of (d/c)_4 e~(nu d/c), e~(z) = exp(2 pi i (z + conj z)), in the normalization of David, Dunn, Hamieh and Lin. It proves: the integers 0, ..., p - 1 represent Z[i]/(c); g4(nu, c) is the corresponding sum over ZMod p. For p odd (c not an associate of 1 + i), it proves: the symbol is multiplicative, restricts to a character chi of ZMod p, takes the values i^Q at i and (-1)^Q at -1 (Q = (p - 1)/4), and (conj d/conj c)_4 = conj((d/c)_4); for nu prime to c, g4(nu, c) = conj((2a nu/c)_4) tau(chi) with tau(chi) Mathlib's Gauss sum for the standard additive character; the twist rule and the conjugation rule. These need p odd: at c = 1 + i and nu = 1, g4(1, c) = 1 while the right side of the dictionary is 0, since c divides 2a nu = 2. For p = 5 mod 8 and c pinned by (2/c)_4 = i, with the value (a/c)_4 = i^{Q+1} taken as a hypothesis, it proves both class-sum identities: tau(chi)/sqrt(p) (c/sqrt p)^n (m/c)_4 and eta(p) Re(tau(chi)/sqrt(p) (c/sqrt p)^n), eta(p) = (-1)^{(p-5)/8}, are sums of g4(nu, c')/sqrt(p) (c'/sqrt p)^n over c' in {c, conj c} with the numerators -i m^3, -8i m^3 and 1. The earlier statements remain: the trace identity, the dictionary for Gauss sums over ZMod p, the normalization arithmetic, and the algebraic reductions. Version 1.2 includes, in QuarticGauss/Reciprocity, the files of the Reciprocity development, which prove quartic reciprocity over Z[i]: it proves (a/c)_4 = i^{Q+1} for c primary (b even, a = 3 mod 4), and both class-sum identities for primary c without that hypothesis. For p = 5 mod 8 and chi quartic with chi(2) = i it proves that the Jacobi sum J(chi, chi) = a + bi has a^2 + b^2 = p, induces chi, and has a = 3 mod 4 and b = 6 mod 8, and both class-sum identities at c = J(chi, chi) with hypotheses only on p and chi. Finally it proves g4(1, c)^2/p = -c/|c| for every primary c of odd prime norm, using Gauss's theorem on the sign of the quadratic Gauss sum from those files. The twelve statements of those files (quartic reciprocity with its supplements, the rational laws, and Gauss's theorem on the sign of the quadratic Gauss sum, all for primes of odd prime norm) are also stated in QuarticGauss/Challenge.lean, in the namespace Reciprocity, so that comparator checks them with the rest.",
+  "authors": [
+    "Joseph S. Farland"
+  ],
+  "repository": "https://github.com/jkfarland-bot/quarticgauss",
+  "commit": "cf50223e12666ebe43f061cf14930f0dd0834d43",
+  "project_path": null,
+  "declarations": [
+    "QuarticGauss.trace_div",
+    "QuarticGauss.etilde_eq",
+    "QuarticGauss.dictionary",
+    "QuarticGauss.dictionary_pinned",
+    "QuarticGauss.Q_odd",
+    "QuarticGauss.chi_a_eq",
+    "QuarticGauss.chi_a_value",
+    "QuarticGauss.I_pow_Q",
+    "QuarticGauss.reduce_first",
+    "QuarticGauss.reduce_second",
+    "QuarticGauss.residue_bijective",
+    "QuarticGauss.g4_eq_sum",
+    "QuarticGauss.qsym_mul",
+    "QuarticGauss.exists_mulChar",
+    "QuarticGauss.qsym_I",
+    "QuarticGauss.qsym_neg_one",
+    "QuarticGauss.qsym_star",
+    "QuarticGauss.g4_eq_gaussSum",
+    "QuarticGauss.g4_twist",
+    "QuarticGauss.g4_star",
+    "QuarticGauss.class_sum_first",
+    "QuarticGauss.class_sum_second",
+    "QuarticGauss.qsym_a_primary",
+    "QuarticGauss.class_sum_first_primary",
+    "QuarticGauss.class_sum_second_primary",
+    "QuarticGauss.jacobiSum_pinned",
+    "QuarticGauss.jacobiSum_induces",
+    "QuarticGauss.jacobiSum_re_mod_four",
+    "QuarticGauss.jacobiSum_im_mod_eight",
+    "QuarticGauss.class_sum_first_jacobi",
+    "QuarticGauss.class_sum_second_jacobi",
+    "QuarticGauss.g4_sq",
+    "Reciprocity.qres_euler",
+    "Reciprocity.qres_mul",
+    "Reciprocity.qres_neg_one",
+    "Reciprocity.jacobiSum_qchar",
+    "Reciprocity.qres_inert",
+    "Reciprocity.qres_split",
+    "Reciprocity.qres_a",
+    "Reciprocity.qres_a_pinned",
+    "Reciprocity.qres_one_add_gi",
+    "Reciprocity.qres_two",
+    "Reciprocity.qres_reciprocity",
+    "Reciprocity.gaussSum_quadraticChar"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11L05",
+      "11A15",
+      "11T24",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T05:16:37Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cf50223e12666ebe43f061cf14930f0dd0834d43",
+        "fork_repository": "PalomarArchive/jkfarland-bot--QuarticGauss--77402326b642",
+        "source_repository": "jkfarland-bot/quarticgauss"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c067f33e4f00b7ba4752b3fe003084e0bce9647e92344f75107fd4ea60bd5173"
+}

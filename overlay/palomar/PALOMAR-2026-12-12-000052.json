@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000052",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000052",
+  "version": 1,
+  "title": "The Skorokhod J1 space of càdlàg paths on the half-line: Polishness, convergence, compactness, and tightness",
+  "abstract": "This entry formalizes core results on the Skorokhod space D([0, ∞), E) of càdlàg paths with the J1 topology, following Chapter 3 of Ethier and Kurtz. For a complete separable metric space E the space is Polish. A sequence of paths converges if and only if there are increasing bijections of [0, ∞) that converge to the identity uniformly on compact time intervals and along which the paths converge uniformly on compact time intervals. For complete E, a set of paths has compact closure, and a set of measures on the path space is tight, if and only if a compact-containment condition and an oscillation condition on partitions with gaps at least δ hold on every bounded horizon; the oscillation condition is stated on a path-dependent horizon in (R, R + 1).",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "70929f6570b87bfa989a64a2038a80e4b825a83c",
+  "project_path": null,
+  "declarations": [
+    "Rhone.MarkovChain.polishSpace_averagedHalfLineTopology",
+    "Rhone.MarkovChain.averagedHalfLine_tendsto_iff_globalClockAlignment",
+    "Rhone.Palomar.HalfLineSkorokhodJ1.isCompact_closure_averagedHalfLine_iff_compactContainment_flexibleMeshOscillation",
+    "Rhone.Palomar.HalfLineSkorokhodJ1.isTight_averagedHalfLine_iff_compactContainment_flexibleMeshOscillation"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60B10",
+      "60F17",
+      "60G17",
+      "60J10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T14:33:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "70929f6570b87bfa989a64a2038a80e4b825a83c",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4f9555f2a5c3dc3ffb78dbdc04e872f75c6c7d465c991b0373543b2dce70c2a8"
+}

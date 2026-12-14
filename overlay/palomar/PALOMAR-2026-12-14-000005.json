@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000005",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000005",
+  "version": 1,
+  "title": "A Lean 4 Formalization of the Geometric Quasiplanar Graph Theorem",
+  "abstract": "Formal verification of Theorem 1.2 of Milojević et al., arXiv:2611.21416v4: a finite nondegenerate straight-line geometric graph on n vertices with no k pairwise crossing edges has at most 8kn edges, for arbitrary k. The principal statement uses Mathlib's EuclideanSpace, SimpleGraph, segment, and openSegment. The proof imposes no general-position assumption.",
+  "authors": [
+    "dumbjack"
+  ],
+  "repository": "https://github.com/dumbjack/geometric-quasiplanar-lean",
+  "commit": "dd4ccc4335981b7329d7dbd2d78fdccbe546c3f3",
+  "project_path": null,
+  "declarations": [
+    "GeometricQuasiplanarRegistry.theorem_1_2"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cs.CG"
+    ],
+    "msc2020": [
+      "05C10",
+      "05C35",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T00:43:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "dd4ccc4335981b7329d7dbd2d78fdccbe546c3f3",
+        "fork_repository": "PalomarArchive/dumbjack--geometric-quasiplanar-lean--995f3b427e19",
+        "source_repository": "dumbjack/geometric-quasiplanar-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:74d21ab6c0c8a97445e13be80b5262c386d03a74d8b75afbfcc6e1c02a2239e3"
+}

@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000062",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000062",
+  "version": 1,
+  "title": "Erdős Problem 21: exact value f(4) = 9",
+  "abstract": "Proves f(4) = 9 (Tripathi, 2014), where for n ≥ 1, f(n) is the minimum cardinality of an n-uniform intersecting family F of finite sets of natural numbers with covering (transversal) number n (every finite set S with |S| ≤ n - 1 is disjoint from some member of F). For n = 4, the upper bound f(4) ≤ 9 is witnessed by Tripathi's 9-edge 4-uniform family on 11 vertices, and the lower bound 9 ≤ f(4) excludes |F| ≤ 8 by a self-contained double-counting argument on vertex degrees, intersecting edge pairs, and co-occurring pairs of degree-3 vertices.",
+  "authors": [
+    "Inaccessible-Aleph"
+  ],
+  "repository": "https://github.com/Inaccessible-Aleph/erdos-21-proofs",
+  "commit": "5d5c06355e5840e4482ec7381d1639ef6516037d",
+  "project_path": null,
+  "declarations": [
+    "Erdos21.erdos_21.variants.f_four"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D05",
+      "05C65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T17:40:37Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5d5c06355e5840e4482ec7381d1639ef6516037d",
+        "fork_repository": "PalomarArchive/Inaccessible-Aleph--erdos-21-proofs--f6f26ff260eb",
+        "source_repository": "Inaccessible-Aleph/erdos-21-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9a4f6781f952fa3f0fc7c9ea52edda469a32e5757c295206571e8db467526cc8"
+}

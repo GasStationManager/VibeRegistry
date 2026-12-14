@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000031",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000031",
+  "version": 1,
+  "title": "The spherical zone–inradius inequality for up to four zones or at most two antipodal pairs of complementary components",
+  "abstract": "On the unit sphere in Euclidean space of dimension d ≥ 2, take n ≥ 1 closed equatorial zones with unit poles uᵢ and angular half-widths 0 < βᵢ ≤ π/2. Zone i consists of points x with |uᵢ · x| ≤ sin βᵢ. The complement of the union has finitely many connected components. The sum of the full widths 2βᵢ and the inradii of all complementary components is at least π in either of two cases. The first allows up to four zones with any number of components. The second allows any number of zones with at most four components, including zero. These are the two ranges of Theorem 1.1. The general conjecture remains open.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_spherical-zone-inradius",
+  "commit": "1719fb797371e13cd451789fb009c63b5db35dd6",
+  "project_path": "lean",
+  "declarations": [
+    "SphericalZones.up_to_four",
+    "SphericalZones.at_most_two_pairs"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C17",
+      "52C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T07:15:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1719fb797371e13cd451789fb009c63b5db35dd6",
+        "fork_repository": "PalomarArchive/david44hello--paper_spherical-zone-inradius--39f77289b904",
+        "source_repository": "david44hello/paper_spherical-zone-inradius"
+      }
+    ]
+  },
+  "statement_hash": "sha256:326cc0f51eb35e5d6429dff15d1fe03e3d077e0b4229b918561a755959fd2d03"
+}

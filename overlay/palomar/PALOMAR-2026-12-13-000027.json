@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000027",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000027",
+  "version": 1,
+  "title": "Almost-Bounded Orbits in Natural Density for the Decimal Last-Digit Ouroboros Map (with a Lean 4 Formalization for Classical Collatz)",
+  "abstract": "Lean 4 (v4.35.0) + Mathlib formalization whose headline result proves that almost all positive integers (in natural density) have almost-bounded orbits under the decimal last-digit Ouroboros map (T10 and F10: for every f -> infinity, natural density one of n reach an iterate <= f(n)), strengthening our earlier density-one descent below the starting value (The Ouroboros Conjecture, doi:10.5281/zenodo.24673248, whose five-state fractional-moment certificate is reused in Stage1Moment.lean) to every divergent threshold (whereas Parzy, Petojević-Tamura, and Gonçalves-Greenfeld-Madrid exclude the decimal map; not found in the companion archive's 2026-12-10 search log). The decimal proof adapts the four-stage analytic framework used for Collatz (reversed Markov moments, tagged Fourier decay, geometric modulus-cut elimination for k >= 600, and strong-Markov harmonic-window ladder) to 5-state base-10 transitions. A companion Collatz (3x + 1) formalization is included with no priority claim: fourteen 2026 works already claim or imply the Collatz statement (proofs not verified here). Universal convergence remains open. 654 direct axiom queries pass with zero sorry in proofs. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/ouroboros-natural-density",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/ouroboros-natural-density",
+  "commit": "9cef7524c009b0e6616a17e63283f5bac7f7f3ff",
+  "project_path": null,
+  "declarations": [
+    "NaturalDensityOne.collatz_shortcut_natural_density_one",
+    "NaturalDensityOne.collatz_raw_natural_density_one",
+    "NaturalDensityOne.ouroboros_shortcut_natural_density_one",
+    "NaturalDensityOne.ouroboros_raw_natural_density_one"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.DS"
+    ],
+    "msc2020": [
+      "11B37",
+      "11B05",
+      "37P99",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T07:48:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9cef7524c009b0e6616a17e63283f5bac7f7f3ff",
+        "fork_repository": "PalomarArchive/mathdiscoveries--ouroboros-natural-density--18b39cdc890e",
+        "source_repository": "mathdiscoveries/ouroboros-natural-density"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2b9bab197069181d6c2cb49291711d6b8683972f8ea798bcce1988f7648bd576"
+}

@@ -1,0 +1,83 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000011",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000011",
+  "version": 1,
+  "title": "Induced Subgraphs, Perfect Difference Sets, Non-Dividing Sets, and Analysis",
+  "abstract": "Sorry-free Lean 4.35.0 / Mathlib formalization consolidating 25 checked statements from `google-deepmind/formal-conjectures` across 4 thematic sub-bundles (InducedSubgraphsPerfectDifferenceSetsAndSimultaneousEntropies, NonDividingSetsErdos131, CombinatoricsAndGeometryIV, RobustInterpolationAndLocallyRamseyGraphs). The umbrella module `Palomar.InducedSubgraphsGeometryAndAnalysisI.Challenge` imports Mathlib and states all 25 compared theorems directly, while `Palomar.InducedSubgraphsGeometryAndAnalysisI.Solution` re-exports the 4 sub-bundle Solution modules. All compared theorems are proved using only Mathlib and standard axioms (`propext`, `Classical.choice`, `Quot.sound`), with their exact hypotheses fixed in `Challenge.lean` and summarized in the README and alignment entries. Per-sub-bundle plain-language summaries: [InducedSubgraphsPerfectDifferenceSetsAndSimultaneousEntropies — Non-Isomorphic Induced Subgraphs, Forbidden Sidon Subsets of Perfect Difference Sets, and Simultaneously Small Entropies (11 theorems)] Standalone Lean 4 / Mathlib clean-room formalizations of eleven solved theorems across Ramsey graph theory, combinatorial number theory, and Diophantine approximation / symbolic dynamics, matching `google-deepmind/formal-conjectures` at commit `3c015386985e74819d9e30929dda3ed181f2d08e` verbatim: (1) Erdős #1036 (`Erdos1036.erdos_1036.variants.erdos_hajnal`, `alon_hajnal`): the Erdős–Hajnal (1989) `2^(δ n)` lower bound on non-isomorphic induced subgraphs for every `n`-vertex graph `G` such that neither `G` nor its complement `Gᶜ` contains a balanced complete bipartite subgraph `K_{k,k}` on more than `c log n` vertices (`NoLargeBiclique G (c log n)`), together with the Alon–Hajnal (1991) `exp(n (log n)^(-C log log n))` lower bound for `c`-Ramsey graphs; (2) Erdős #707 (`Erdos707.erdos_707.variants.counterexample_prime`, `counterexample_mian_chowla`, `counterexample_hall`, `prime_power`, `prime`): refutations of Sidon-set embedding into perfect difference sets via odd-order polarity/oval bounds and Hall's even-order multiplier-2 theorem — Hall's (1947) 5-element obstruction (translated by `+9` into `{1, 3, 9, 10, 13} ⊆ ℕ` as explained by Alexeev–Mixon 2025) proved in `counterexample_hall` for every modulus `n > 0` and used directly in Lean to refute `prime_power` (and logically implying `prime` as well), together with Alexeev–Mixon's (2025) 5-element Mian–Chowla witness `{1, 2, 4, 8, 13}` (`counterexample_mian_chowla`, ruling out all `n > 0`) and 4-element witness `{1, 2, 4, 8}` (`counterexample_prime`, ruling out `p^2 + p + 1` for prime `p`, used directly in Lean to refute `prime`); and (3) Bugeaud Problem 10.53 (`Bugeaud53.problem_10_53`, `all_bases`, `uncountable`, `temur`): Temur's (2026) explicit single-witness theorem (`temur`) constructing an irrational `ξ ∈ (0, 1)` with partial quotients in `{1, 2}`, `cfEntropy ξ ≤ (log 2)/4`, `‖b^k ξ‖ > 154^(-2^b)` for all `b ≥ 2, k ≥ 0`, and `baseEntropy b ξ < log b` for all `b ≥ 2` (yielding `all_bases` and `problem_10_53`), together with `uncountable`, proving that uncountably many irrationals satisfy both entropy bounds `cfEntropy ξ < log 2` and `baseEntropy b ξ < log b` for every base `b ≥ 2` (while Broderick–Bugeaud–Fishman–Kleinbock–Weiss 2010 implies this uncountability via Schmidt's game on a Gauss–Cantor set as noted by Temur 2026, Lean proves `uncountable` directly via Cantor tree-splitting with the smaller all-base avoidance bound `154^(-2^(b+3))`). [NonDividingSetsErdos131 — Non-Dividing Sets: ELRSS Bound and Disproof of N^(1/2-o(1)) (Erdős #131) (2 theorems)] Standalone Lean 4 / Mathlib clean-room formalizations of two `category research solved` theorems in `google-deepmind/formal-conjectures` (`FormalConjectures/ErdosProblems/131.lean`) at commit `3c015386985e74819d9e30929dda3ed181f2d08e` concerning `F(N)`, the maximum cardinality of a non-dividing subset `A ⊆ {1, …, N}` (a subset in which no element divides the sum of a nonempty subset of the other elements): (1) `Erdos131.erdos_131.variants.elrss` (Erdős–Lev–Rauzy–Sándor–Sárközy 1999): `F(N) < 3 √N + 1` for all `N ∈ ℕ`, proved via reduction to zero-sum-free subsets of `ZMod (max A)`, Hamidoune's symmetric atom growth bound, Kemperman-type double-counting / Abel-summation increment bounds, and deterministic two-sided sequence recursion; and (2) `Erdos131.erdos_131` (Pham–Zakharov 2024 disproof of Erdős Problem 131): `¬ ∃ f → 0, ∀ᶠ N, N^(1/2 - f(N)) < F(N)`, proved via `F(N) ≤ 10^10000 · N^(45/100)` using a clean-room mutual 1D/2D induction on non-averaging sets in intervals and integer ellipses combining finite Fourier lifting, 2D Gauss and 3D Hermite lattice reduction, and 2D convex geometry (Radon, Helly, and floating-body parallelogram cap). [CombinatoricsAndGeometryIV — Ramsey Theory, Graph Criticality, and Discrete Geometry IV (Erdős Problems #1032, #1084, #1087, #1182, #1195, #1198) (8 theorems)] Standalone Lean 4 / Mathlib formalizations of eight solved theorems across Ramsey theory, chromatic-critical graphs, geometric measure theory, and discrete geometry from the Erdős problem collection, matching `google-deepmind/formal-conjectures` at commit `5df6107b116f0228108cccd7ef0a8158c8aa7234` verbatim: (1) Erdős #1198: Hindman's (1974) finite sums theorem showing that every 2-colouring of `ℕ` admits a strictly increasing positive sequence all of whose nonempty finite sums are monochromatic (`Erdos1198.erdos_1198.variants.hindman`), proved directly from Mathlib's `Hindman.FS_partition_regular` by specializing to 2-colourings on positive streams and taking block sums; (2) Erdős #1032: Simonovits's (1972) and Toft's (1972) construction of infinitely many 4-chromatic critical graphs on `n` vertices with minimum degree at least `c · n^(1/3)` (`Erdos1032.erdos_1032.variants.simonovits_toft`, proved explicitly with `c = 1/6`); (3) Erdős #1182: Chvátal's (1977) theorem that every tree `T` on `n` vertices is triangle-good, i.e. `R(K_3, T) = 2n - 1` (`Erdos1182.erdos_1182.variants.chvatal`), and the resulting lower bound `F(n) ≥ n - 1` for all `n ≥ 2` (`Erdos1182.erdos_1182.variants.F_ge_pred`), where `F(n)` is the largest edge threshold (capped at `C(n, 2)`, the number of edges in `K_n`) for which every connected `n`-vertex graph with at most `q` edges is triangle-good — thus `F(n) ≥ n - 1` guarantees that every connected `n`-vertex graph with at most `n - 1` edges satisfies `R(K_3, G) = 2n - 1`; (4) Erdős #1084: Erdős's 2D unit-disk contact bound showing there exists `c > 0` such that every 1-separated set of `n > 0` points in `ℝ²` determines strictly fewer than `3n - c √n` unit-distance pairs (`Erdos1084.erdos_1084.variants.upper_d2`, proved explicitly with `c = 1/13`); (5) Erdős #1195: Haight's (1970) and Szemerédi's (1971) existence of a Lebesgue-measurable subset `S ⊆ (0, ∞)` of infinite measure containing no two distinct points with integer ratio (`Erdos1195.erdos_1195.variants.exists_set`); and (6) Erdős #1087: Erdős and Purdy's (1971) lower and upper bounds `n³ log n ≪ f(n) ≪ n^(7/2)` (`Erdos1087.erdos_1087.variants.lower` and `upper`) on the maximum number `f(n)` of degenerate 4-element subsets (having a repeated pairwise distance) among `n` points in `ℝ²`. [RobustInterpolationAndLocallyRamseyGraphs — Robust Polynomial Interpolation (Erdős #1133) and Locally Ramsey Graphs (Erdős #805) (4 theorems)] Standalone Lean 4 / Mathlib clean-room formalizations of four solved theorems in approximation theory and Ramsey graph theory, matching `google-deepmind/formal-conjectures` at commit `3c015386985e74819d9e30929dda3ed181f2d08e` verbatim: (1) Erdős #1133 (`Erdos1133.erdos_1133` and `Erdos1133.erdos_1133.variants.weaker`): Yang's (2026) conditional robust interpolation blow-up theorem (`erdos_1133`) showing that for every `C > 0`, there exists `ε > 0` such that for all sufficiently large `n` and every node list `x : Fin n → [-1, 1]` (allowing repeated nodes), there exist target values `y : Fin n → [-1, 1]` such that every real polynomial `P` of degree `< (1 + ε) n` matching at least `(1 - ε) n` of the target values `P(x_i) = y_i` satisfies `|P(z)| > C` for some `z ∈ [-1, 1]` (noting that when nodes repeat with distinct targets, no qualifying polynomial need exist, in which case the implication holds vacuously; proved via Hermitian spectral decomposition, Rademacher sign averaging, cube-vertex convex lifting, and truncated pseudoinverse testing), paired with Erdős's (1967) separate existence theorem (`weaker`) showing that for every `C > 0`, there exists `ε > 0` such that for all sufficiently large `n` and every list of `m = ⌊(1 + ε) n⌋` nodes in `[-1, 1]`, there exists an actual real polynomial `P` of exact degree `n` satisfying `|P(x_i)| ≤ 1` at all `m` oversampled nodes and `|P(z)| > C` for some `z ∈ [-1, 1]` (proved via Hahn–Banach reproducing weights, orthonormal Chebyshev bases, and Fejér/Gibbs frequency averaging); and (2) Erdős #805 (`Erdos805.erdos_805.variants.alon_sudakov` and `Erdos805.erdos_805.variants.alon_bucic_sudakov`): Alon–Sudakov's (2007) nonexistence theorem (`alon_sudakov`) showing there exists `c > 0` such that for all sufficiently large `n`, no `n`-vertex graph has the property that every subset of `⌊c (log n)^3 / log(log n)⌋` vertices contains both a clique and an independent set of size at least `⌈log n⌉` (natural logarithm; proved via iterated double-counting independent set extraction), and Alon–Bucić–Sudakov's (2021) constructive existence theorem (`alon_bucic_sudakov`) showing that for every `0 < ε < 1/2` and all sufficiently large `n`, there exists an `n`-vertex graph in which every vertex subset of rounded-up size `⌈2^(2^((log₂ log₂ n)^(1/2 + ε)))⌉` contains both a clique and an independent set of size at least `⌈log₂ n⌉` (base-2 logarithm; proved via finite-counting edge scrambling, dyadic-bucket lexicographic powers, and multi-level induction).",
+  "authors": [
+    "Skyler Niedzielski"
+  ],
+  "repository": "https://github.com/ChironTheCentaur/formal-conjectures-proofs",
+  "commit": "ad457f7f3d77c13376a0b28090c851d00f10d9bd",
+  "project_path": null,
+  "declarations": [
+    "Erdos1036.erdos_1036.variants.erdos_hajnal",
+    "Erdos1036.erdos_1036.variants.alon_hajnal",
+    "Erdos707.erdos_707.variants.counterexample_prime",
+    "Erdos707.erdos_707.variants.counterexample_mian_chowla",
+    "Erdos707.erdos_707.variants.counterexample_hall",
+    "Erdos707.erdos_707.variants.prime_power",
+    "Erdos707.erdos_707.variants.prime",
+    "Bugeaud53.problem_10_53",
+    "Bugeaud53.problem_10_53.variants.all_bases",
+    "Bugeaud53.problem_10_53.variants.uncountable",
+    "Bugeaud53.problem_10_53.variants.temur",
+    "Erdos131.erdos_131.variants.elrss",
+    "Erdos131.erdos_131",
+    "Erdos1198.erdos_1198.variants.hindman",
+    "Erdos1032.erdos_1032.variants.simonovits_toft",
+    "Erdos1182.erdos_1182.variants.chvatal",
+    "Erdos1182.erdos_1182.variants.F_ge_pred",
+    "Erdos1084.erdos_1084.variants.upper_d2",
+    "Erdos1195.erdos_1195.variants.exists_set",
+    "Erdos1087.erdos_1087.variants.lower",
+    "Erdos1087.erdos_1087.variants.upper",
+    "Erdos1133.erdos_1133",
+    "Erdos1133.erdos_1133.variants.weaker",
+    "Erdos805.erdos_805.variants.alon_sudakov",
+    "Erdos805.erdos_805.variants.alon_bucic_sudakov"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT",
+      "math.DS",
+      "math.MG",
+      "math.CA"
+    ],
+    "msc2020": [
+      "05D10",
+      "11B13",
+      "11K16",
+      "37B40",
+      "11B75",
+      "11B30",
+      "05C55",
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T02:54:35Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ad457f7f3d77c13376a0b28090c851d00f10d9bd",
+        "fork_repository": "PalomarArchive/ChironTheCentaur--formal-conjectures-proofs--63f2d980366f",
+        "source_repository": "ChironTheCentaur/formal-conjectures-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:70ef58ca95e928ab2f20f4f1e216abb8bf4ffe32c5526742bca0942171637dd3"
+}

@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000038",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000038",
+  "version": 1,
+  "title": "Upper Bound C_89b <= 62996970773869175491 / 38208246329257435856896 (< 0.001648779435) for the Ramsey Multiplicity of K_5",
+  "abstract": "Self-contained standalone Pure Lean 4 Init formalization (zero Mathlib or external dependencies) proving an upper bound for the Erdős (1962) Ramsey multiplicity constant C_89b of K_5 via its equivalent uniform finite-N formulation: for every N >= 5, there exists a symmetric 2-edge-coloring c of K_N whose monochromatic K_5 count satisfies monoK5Count N c / choose5 N <= 62996970773869175491 / 38208246329257435856896 = 0.00164877943444449888... < 0.001648779435, strictly improving the cited [Pin2026r4] benchmark (15058298592194934908767847 / 9131939205947984819238469632 = 0.0016489705256017..., the lowest upper bound listed on teorth/optimizationproblems constants/89b.md as of 27 November 2026) by -1.910911572138e-7. The witness is a 512-part Rank-2 bilinear non-Cayley balanced sign-refinement of [Pin2026r4]'s 256-part binary Cayley step graphon on F_2^8, exploiting the hidden bipartiteness of the 16 fractional offsets (<73, z> = 1 mod 2) so that balanced sign-refinement annihilates all perturbation monomials of degrees 2, 3, 5, 6, 8, and 10, isolating a pure quartic C_4-frustration term minimized by s(x, y) = (-1)^(<x,142><y,135> xor <x,9><y,9>) at p = 299/457 (edge entries in {0, 141/457, 1}). The formalization proves the exact binomial identity 120 * choose5 N = N*(N-1)*(N-2)*(N-3)*(N-4), derives the finite-N coloring existence bound via probabilistic blow-up averaging over finite integer product spaces, reduces the 512-part K_5 homomorphism sum algebraically using 128 exact V_0 gauge-translation automorphisms and stabilizer orbits, and certifies all four compared theorems in Lean's kernel using only standard axioms [propext, Quot.sound, Classical.choice] (zero sorry, zero native_decide).",
+  "authors": [
+    "cybergenesis621"
+  ],
+  "repository": "https://github.com/cybergenesis621/erdos-c89b-k5-ramsey-lean4",
+  "commit": "9b2c6257a68686e9c51cd38203d5d0e697dcd723",
+  "project_path": null,
+  "declarations": [
+    "ErdosC89b.erdos_1962_k5_ramsey_multiplicity_new_world_record",
+    "ErdosC89b.beats_live_nov2026_world_record_Pin2026r4",
+    "ErdosC89b.erdos_1962_k5_ramsey_multiplicity_decimal_bound",
+    "ErdosC89b.choose5_formula"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T10:12:54Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9b2c6257a68686e9c51cd38203d5d0e697dcd723",
+        "fork_repository": "PalomarArchive/cybergenesis621--erdos-c89b-k5-ramsey-lean4--429c8dcedfcc",
+        "source_repository": "cybergenesis621/erdos-c89b-k5-ramsey-lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c0cc2411c5ef2a84a73d98a4b8fef37cfd2946a0da7ffc4014749f0c61c8187c"
+}

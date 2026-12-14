@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000025",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000025",
+  "version": 1,
+  "title": "Critical Mixed Minimal-Index Elements in Transitive Product Actions (Proposition 5.3 of Strong Malle Asymptotics for Concentrated Abelian-Kernel Extensions and Critical Products)",
+  "abstract": "A Lean 4.35.0 formalization of Proposition 5.3 (the exact product-action permutation-index formula and Cauchy mixed-orbit theorem) from \"Strong Malle Asymptotics Hold with Power Savings for Concentrated Abelian-Kernel Extensions and Critical Products\" (Dave Goel, v1.01, 36 pp.). All 30 library modules (lean/StrongMalle/) and lean/RegistrySolution.lean compile with zero sorry, zero custom Lean axioms, and zero native_decide on Lean's three standard axioms (propext, Classical.choice, Quot.sound). The standalone Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, 74 lines, pure term-mode, 3 Mathlib imports, 1 deliberate statement-side sorry placeholder) compares the single unconditional theorem StrongMalleRegistry.critical_mixed_minimizers (Proposition 5.3 complete): for any finite group H acting faithfully and transitively on a finite set X (|X| = m >= 2) and any finite abelian group A acting faithfully and transitively on a finite set Y (|Y| = n >= 2), with p the smallest prime factor of |A|, proves (1) regularity of the A-action, n = |A|, minimum index a(A) = n - n/p, and exact minimizer characterization orderOf x = p; (2) for every (h, x) in H x A with d = orderOf x, the exact index formula ind(h, x) = m n - (n/d) sum_c gcd(len c, d) over all cycles of h including fixed points, both lower bounds max(n ind(h), m ind(x)) <= ind(h, x), and both divisibility equality criteria (d divides every cycle length; every cycle length divides d); and (3) a(H x A) = min(n a(H), m a(A)), criticality equivalence n a(H) = m a(A) iff p a(H) = m(p - 1), and at the critical tie: p divides m, m divides |H|, every order-p element of H acts freely and minimizes index, mixed pairs minimize iff both entries have order p, and such a mixed minimizer exists. The companion proof library (lean/StrongMalle/) additionally proves unconditionally Lemma 4.1 (block-action index comparison), Corollary 1.3's finite permutation concentration threshold a(B) >= 2 for trace-zero semidirect products, Lemma 3.3's finite stabilizer-character algebra (conjugation invariance, unique irreducible-character expansion, integral trivial coefficient counting stabilizer-trivial orbits, and maximal-locus subgroup characterization), Lemma B.1's exact hyperbola identity, Lemma B.1(b) (complete asymmetric power-saving Dirichlet hyperbola convolution), and Lemma B.2 (Vandermonde coefficient decay); and proves conditionally (companion modules only, never imported by StrongMalle.lean, RegistryChallenge.lean, or RegistrySolution.lean) Lemma 2.1(2)-(4) relative base-field transfer and zero-free Dedekind zeta continuation from explicit named Prop hypotheses restating Alpoge's (2026, unrefereed) A1 and A3 inputs. All number-field counting and analytic number theory theorems of the paper (Theorems 1.1, 1.5-1.8, Corollaries 1.2, 1.3 field-counting asymptotic, 1.4, 3.2, 3.6, 7.1, Theorem 2.2, Lemmas 2.1(1),(5), 2.3, 3.1, 3.4, 4.2, 4.3, B.1(a), Theorem 3.5, Propositions 4.4, 5.2, 6.1, and Conjecture 8.1) are NOT formalized in Lean.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_strong-malle-concentrated-abelian-critical-products",
+  "commit": "455fe04301eb7d0a15647e7cf8d46e0e609a2f59",
+  "project_path": "lean",
+  "declarations": [
+    "StrongMalleRegistry.critical_mixed_minimizers"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.GR"
+    ],
+    "msc2020": [
+      "11R45",
+      "11R29",
+      "20B05",
+      "11N37"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T07:04:35Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "455fe04301eb7d0a15647e7cf8d46e0e609a2f59",
+        "fork_repository": "PalomarArchive/david44hello--paper_strong-malle-concentrated-abelian-critical-products--de5ff2a14740",
+        "source_repository": "david44hello/paper_strong-malle-concentrated-abelian-critical-products"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e351148f6a50c1e7f5f1d381f237d791ae98a378766f2f3f0d756cd571205779"
+}

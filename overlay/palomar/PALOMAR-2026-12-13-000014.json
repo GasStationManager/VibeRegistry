@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000014",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000014",
+  "version": 1,
+  "title": "Tight lonely runner sets near the consecutive speeds: classification when 256 r <= N",
+  "abstract": "AI-assisted: the mathematics, the Lean proofs and this text were written by AI agents (Anthropic's Claude and OpenAI's Codex) directed by the author. No human mathematician has refereed them. Setting: one of N runners is at rest and the other N - 1 have distinct positive integer speeds, forming a set V. L(V) is the maximum over real t of the minimum over v in V of the distance from v t to the nearest integer. The lonely runner conjecture, for the runner at rest, says L(V) >= 1/N; V is tight if L(V) = 1/N and strict if L(V) > 1/N. Classification (Reduction.classification): let V be {1, ..., N-1} with r speeds removed and r arbitrary integers >= N inserted, with 256 r <= N. Then V is tight if and only if every removed speed N - d has a partner k (N - d) in V with k >= 2 and 2 k d < N such that gcd(F, N - d) > 1 for every integer d <= F < k d; every other such V is strict. Sufficiency of the gcd condition is a theorem of Goddyn and Wong (2006). The case r = 1 is contained in a theorem of Zhang (2026), and r = 2 overlaps a classification stated by Silver (2026). New here: the converse and the strictness of all other sets for r >= 3 and for r growing with N, and a formal proof. Two-prime criterion (Reduction.strict_of_two_primes): a set of N - 1 positive integers other than {1, ..., N-1}, all at most M, is strict whenever there are primes p < q < 2N with N + floor(M/2) <= p. It is independent of the classification and has no condition on r. For large N it is weaker than theorems of Bohman and Peng and of Pomerance; it is explicit for every N. Scope: the classification requires 256 r <= N; the two-prime criterion can also prove strictness outside that range. Nothing is claimed about the lonely runner conjecture in general.",
+  "authors": [
+    "Alejandro Alvarez"
+  ],
+  "repository": "https://github.com/Gusanidas/lonely-runner-classification",
+  "commit": "05bdb432f9f07084948ce632e833b5ee309d1049",
+  "project_path": null,
+  "declarations": [
+    "Reduction.classification",
+    "Reduction.strict_of_two_primes"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11J13",
+      "11J71",
+      "11B75",
+      "11A05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T03:47:53Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "05bdb432f9f07084948ce632e833b5ee309d1049",
+        "fork_repository": "PalomarArchive/Gusanidas--lonely-runner-classification--34372cfb7494",
+        "source_repository": "Gusanidas/lonely-runner-classification"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5eaa2630d6fb68c06b35aafb130abb339590286c20a4f0f86280cefa96c38dac"
+}

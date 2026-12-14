@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000010",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000010",
+  "version": 1,
+  "title": "Erdos Problem 214: Juhasz 12-Point Euclidean Ramsey Counterexample",
+  "abstract": "Lean 4 formalization of Juhász's upper bound k <= 11 for Erdős Problem 214: there exist a unit-distance-avoiding blue set S subset R^2 and a 12-point planar configuration K whose complement S^c contains no congruent copy of K (that is, ¬ HasRedCopies 12).",
+  "authors": [
+    "znhjsnb"
+  ],
+  "repository": "https://github.com/znhjsnb/palomar-proofs-2",
+  "commit": "456e6f7231be465bc575513f0762a2284c2f2e65",
+  "project_path": "erdos_214",
+  "declarations": [
+    "Erdos214.erdos_214.variants.juhasz_twelve_points"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C10",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T01:56:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "456e6f7231be465bc575513f0762a2284c2f2e65",
+        "fork_repository": "PalomarArchive/znhjsnb--palomar-proofs-2--18565fa5caeb",
+        "source_repository": "znhjsnb/palomar-proofs-2"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d4fb0febaefde753727bb5794e53c65bab1a483699c18349266a312ce7c16568"
+}

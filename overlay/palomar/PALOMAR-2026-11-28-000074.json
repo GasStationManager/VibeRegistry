@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-28-000074",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-28-000074",
+  "version": 2,
+  "title": "Log-concavity in the first columns and second diagonal of the type B q-Stirling arrays",
+  "abstract": "Strict adjacent log-concavity in second-kind column one has threshold rank six for ranks at least two. First-kind column one is unimodal and satisfies the rising-side midpoint and lower-parity inequalities. Both families satisfy the parity inequality on the second diagonal. In each valid column of both arrays the coefficients are positive on the full degree interval and zero outside it.",
+  "authors": [
+    "Tomás Correia"
+  ],
+  "repository": "https://github.com/Toolbloxindex/solved-problems",
+  "commit": "6fccb7bb6f8b30e82d38cf231d1174deddb415d6",
+  "project_path": null,
+  "declarations": [
+    "PalomarStirling.StirlingBoxes.OmissionCenter.column_one_rising_gap",
+    "PalomarStirling.StirlingBoxes.OmissionCenter.column_one_lower_parity",
+    "PalomarStirling.StirlingBoxes.OmissionCenter.column_one_unimodal",
+    "PalomarStirling.StirlingRecurrence.recurrence_support",
+    "PalomarStirling.StirlingRecurrence.recurrence_second_parity",
+    "PalomarStirling.FirstColumn.original_column_strict_iff",
+    "PalomarStirling.FirstColumn.original_column_five_equality_iff"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A15",
+      "05A20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T19:00:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6fccb7bb6f8b30e82d38cf231d1174deddb415d6",
+        "fork_repository": "PalomarArchive/Toolbloxindex--solved-problems--d112160c437a",
+        "source_repository": "Toolbloxindex/solved-problems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:74fffbbc011a7fac48bed3f0ca65ad73062a9f91b6eee2760a9a063ed0de8dbb"
+}

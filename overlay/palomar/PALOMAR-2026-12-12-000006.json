@@ -1,0 +1,102 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000006",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000006",
+  "version": 1,
+  "title": "Counterexamples to the Kiselev–Last–Simon Conjecture for General Backgrounds",
+  "abstract": "Lean proofs of discrete and continuum counterexamples to the Kiselev–Last–Simon conjecture for general backgrounds. Bounded nonnegative decaying background potentials have full free absolutely continuous support. Nonnegative nonincreasing perturbations, belonging to every finite real Lp or ellp space with p>1, destroy the entire absolutely continuous spectrum for every fixed self-adjoint left boundary. One sequence of capped perturbations for the same backgrounds converges to zero in supremum, variation and every fixed such Lp or ellp norm. The continuum operators dominate the free Dirichlet form. The actual essential spectra and isolated finite-multiplicity eigenvalues outside the bands are proved. The development also proves the full general spectral criteria stated in the paper, actual whole-line periodic Floquet spectrum and gap-component equivalence at every real energy, uniform geometry and growth in every gap meeting a compact regular energy interval, smooth complex phase formulas, exact arcsine lengths, signed hyperbolic eigenvalues, products, spatial means and literal block and variation identities. The 52 selected declarations are compared against a separately reviewed Mathlib-only Challenge.",
+  "authors": [
+    "Matthew J. Colbrook"
+  ],
+  "repository": "https://github.com/MColbrook/kiselev-last-simon-conjecture-lean",
+  "commit": "7d69ca51bf758971505572f55dd51ba6894f67d4",
+  "project_path": null,
+  "declarations": [
+    "ACInstability.Verified.period_succ",
+    "ACInstability.Verified.stepCount_mul_stepDrop",
+    "ACInstability.Verified.stepDrop_eq_next_period",
+    "ACInstability.Verified.next_height_le_stepDrop",
+    "ACInstability.Verified.step_value_bounds",
+    "ACInstability.Verified.stepLength_mul_stepDrop",
+    "ACInstability.Verified.stepCount_mul_barrierHeight",
+    "ACInstability.Verified.background_squared_block_cost",
+    "ACInstability.Verified.perturbation_block_mass",
+    "ACInstability.Verified.height_three",
+    "ACInstability.Verified.lpCost_nonneg",
+    "ACInstability.Verified.blockBudget_eq_lpCost",
+    "ACInstability.Verified.finite_step_cost_le_budget",
+    "ACInstability.Verified.lpCost_summable",
+    "ACInstability.Verified.finite_step_cost_summable",
+    "ACInstability.Verified.barrierHeight_tendsto_zero",
+    "ACInstability.Verified.height_tendsto_zero",
+    "ACInstability.Verified.phase_step_relative_tendsto_zero",
+    "ACInstability.Verified.rotation_det",
+    "ACInstability.Verified.discreteFree_det",
+    "ACInstability.Verified.discreteBasis_det",
+    "ACInstability.Verified.discrete_free_conjugacy",
+    "ACInstability.Verified.discrete_barrier_conjugacy",
+    "ACInstability.Verified.shear_rotation_half_trace",
+    "ACInstability.Verified.continuumFree_det",
+    "ACInstability.Verified.continuum_free_conjugacy",
+    "ACInstability.Verified.continuum_period_half_trace",
+    "ACInstability.Verified.invariantForm_covariant",
+    "ACInstability.Verified.invariantForm_preserved",
+    "ACInstability.Verified.invariantForm_rotation",
+    "ACInstability.Verified.continuum_amplitude_identity",
+    "ACInstability.Verified.discrete_free_power_conjugacy",
+    "ACInstability.Verified.discrete_period_conjugacy",
+    "ACInstability.Verified.discrete_period_det",
+    "ACInstability.Verified.cos_sq_lower",
+    "ACInstability.Verified.gap_margin",
+    "ACInstability.Verified.sqrt_metric_ratio_bound",
+    "ACInstability.Verified.endpoint_sum_bound",
+    "ACInstability.Verified.integrated_endpoint_bound",
+    "ACInstability.Verified.zero_of_endpoint_estimates",
+    "ACInstability.Verified.measure_zero_of_endpoint_growth",
+    "ACInstability.Verified.paper_main_and_small_norm_refinement",
+    "ACInstability.Verified.paper_main_refinement_and_essential_spectra",
+    "ACInstability.Verified.general_continuum_spectral_criteria",
+    "ACInstability.Verified.general_discrete_spectral_criteria",
+    "ACInstability.Verified.periodic_discrete_floquet",
+    "ACInstability.Verified.periodic_continuum_floquet",
+    "ACInstability.Verified.periodic_cell_complex_phase_regularities",
+    "ACInstability.Verified.arcsine_full_period_and_counting",
+    "ACInstability.Verified.sl2_hyperbolic_spectral_formula",
+    "ACInstability.Verified.source_product_and_spatial_means",
+    "ACInstability.Verified.uniform_periodic_gap_geometry"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.SP"
+    ],
+    "msc2020": [
+      "34L40",
+      "47B36",
+      "34L05",
+      "47A55"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T01:31:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7d69ca51bf758971505572f55dd51ba6894f67d4",
+        "fork_repository": "PalomarArchive/MColbrook--kiselev-last-simon-conjecture-lean--6c6c80ae30ac",
+        "source_repository": "MColbrook/kiselev-last-simon-conjecture-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:33a977d401a868c58bafadd6591726b1fbe61692e77b592418b25790fed0687a"
+}

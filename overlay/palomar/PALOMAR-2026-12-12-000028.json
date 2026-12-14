@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000028",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000028",
+  "version": 1,
+  "title": "Disproof of Petrunin's (2018) Shortcut Problem and Exact Critical Dimension Two (Theorem 1 and Corollary 1.1)",
+  "abstract": "A 100% unconditional Lean 4.35.0 formalization of Theorem 1 (disproof of Anton Petrunin's 2018 connected-set shortcut problem in every Euclidean dimension n >= 3) and Corollary 1.1 (exact critical Hausdorff and box-counting dimension 2, plus left-slab attachments realizing every prescribed Hausdorff dimension d in [2, n]) from \"Petrunin's (2018) Shortcut Problem Has a Negative Answer in Three and Higher Dimensions\" (Dave Goel, v1.00, 26 pp.). All 99 modules under lean/Shortcut/, root lean/Shortcut.lean, and lean/RegistrySolution.lean (101 zero-sorry proof modules total) compile with zero sorry, zero custom Lean axioms, zero external hypotheses, and zero native_decide on Lean's three standard axioms (propext, Classical.choice, Quot.sound). The standalone Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, 92 lines, 2 deliberate statement-side sorry placeholders) compares both unconditional main theorems: (1) Shortcut.euclidean_shortcut_counterexample (Theorem 1 complete): constructs an explicit compact connected subset K of [0, 1]^3 with opposite-face points p, q in K (p 0 = 0, q 0 = 1) satisfying shortcutDist K p q >= 5e-9 and outsideLength (zeroPad k '' K) gamma >= 5e-9 for every k >= 0 (ambient dimension 3 + k) and every continuous curve gamma joining zeroPad k p to zeroPad k q in R^(3 + k) (allowing infinite total variation); and (2) Shortcut.critical_dimension_shortcut_counterexample (Corollary 1.1 complete): constructs a second compact connected subset K of [0, 1]^3 with opposite-face points p, q satisfying shortcutDist K p q >= 2.5e-9 and dimH K = lowerBoxDim K = upperBoxDim K = 2, and for every k >= 0 and real d in [2, 3 + k], produces a compact connected attachment A in [0, 1]^(3 + k) contained in the left slab x_0 <= 1/20 with zeroPad k p in A, dimH A = dimH (zeroPad k '' K union A) = d, and shortcutDist (zeroPad k '' K union A) (zeroPad k p) (zeroPad k q) >= 2.5e-9. The companion library (lean/Shortcut/) additionally proves unconditionally C^{1,1} Bishop tube regularity and homeomorphic cylinder parametrization (Lemmas 2.1-2.3, Proposition 3.1, Lemma 3.2), Theorem 2(a) complete (every metric continuum with H^2(K) = 0 has vanishing subcontinuum-chain cost, intrinsic shortcut distance, and geodesic ambient outside-length shortcut distance, including Lemma 5.1 Banakh recursion), and Theorem 3(a)'s general geodesic ambient independence and Lipschitz pushforward. Corollary 1.2 (Bing planar embedding, Banakh planar theorem, bi-Lipschitz non-embeddability), Theorem 2(b)-(d), Theorem 3(a)'s Peano/arc identities, Theorem 3(b)-(d), Proposition 7.1, and Open Question 7.1 are NOT formalized in Lean.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_petrunin-2018-shortcut-problem",
+  "commit": "c07841cf715e4dcb106fea1b884bfd58702c245f",
+  "project_path": "lean",
+  "declarations": [
+    "Shortcut.euclidean_shortcut_counterexample",
+    "Shortcut.critical_dimension_shortcut_counterexample"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.GN",
+      "math.CA"
+    ],
+    "msc2020": [
+      "51F99",
+      "54F15",
+      "28A75",
+      "28A78"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T07:37:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c07841cf715e4dcb106fea1b884bfd58702c245f",
+        "fork_repository": "PalomarArchive/david44hello--paper_petrunin-2018-shortcut-problem--199cf2fe5c66",
+        "source_repository": "david44hello/paper_petrunin-2018-shortcut-problem"
+      }
+    ]
+  },
+  "statement_hash": "sha256:988bc67294783c40db2792146aa60d442605ea40f0713903c19835dcc81a60de"
+}

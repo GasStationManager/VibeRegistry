@@ -1,0 +1,108 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000028",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000028",
+  "version": 1,
+  "title": "Lehmer Mahler Measure and Salem Polynomial Theory: Sparsity Barriers, Coupled Mod-8 Salem Congruences, Degree-8 Salem Crossing, and Universal d = 12 Continuous-LP Collapse",
+  "abstract": "For nonzero integer or complex polynomials, substituting x^g (g>=1) preserves Mahler measure. Monic integer P with P(0)!=0 and M(P)=1 satisfies P*=P(0)P unconditionally. Under SmythHypothesis (Smyth 1971), arbitrary-height trinomials and monic height-1 quadrinomials satisfy M=1 or M>=theta_0, and monic P with P(0)=sigma in {-1,1} and M<theta_0 gives P*=sigma P. Four pentanomials attain Omega_0. Monic self-reciprocal R of degree 2r>=4 with M(R)<1324718/10^6 gives |R(4)|>47089/625>75. Normalized even-degree Salem traces with |Q(±2)|=2, Q(0)!=0 give 4 | Q(0) and |Q(2)Q(-2)Q(0)^2|>=64. Two-block polynomials (1<=a<m, ε=±1, |c|>=4) satisfy M>=(|c|+sqrt(c^2-16))/2>=2. Nonempty finite nonconstant trace families admit theta-excision impossibility. Degree-12 continuous cyclotomic LPs collapse on every nonempty finite positive order set, with an explicit degree-12 N=12 certificate at B=8; five separate single-copy N=1 certificates apply at degrees 8, 16, 20, 26, and 50 for B = 1, 2, 4, 6, and 8, respectively. Signed/reflected normalized degree-8 Salems and integer polynomials with |lc|>=2 satisfy M>6/5>Omega_0. https://mathdiscoveries.org/results/lehmer-mahler-measure",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/lehmer-mahler-measure",
+  "commit": "32079a83a2dd4334386e26250c0bac9cdd740622",
+  "project_path": null,
+  "declarations": [
+    "LehmerMahler.log_mahlerMeasure_eq_circleAverage",
+    "LehmerMahler.mahlerMeasureC_expand",
+    "LehmerMahler.mahlerMeasure_expand",
+    "LehmerMahler.recipPoly_eq_constCoeff_mul_of_mahler_eq_one",
+    "LehmerMahler.plasticPoly_mahlerMeasure_bracket",
+    "LehmerMahler.lehmerTracePoly_eval_gammaSub",
+    "LehmerMahler.lehmerTracePoly_roots_structure",
+    "LehmerMahler.omega0_gt_lo",
+    "LehmerMahler.omega0_lt_hi",
+    "LehmerMahler.omega0_lt_six_fifths",
+    "LehmerMahler.six_fifths_lt_theta0",
+    "LehmerMahler.mahlerMeasure_monomial_barrier",
+    "LehmerMahler.mahlerMeasure_binomial_barrier",
+    "LehmerMahler.trinomial_unit_dichotomy",
+    "LehmerMahler.trinomial_mahlerMeasure_barrier",
+    "LehmerMahler.newmanTrinomial_deg5_mahlerMeasure",
+    "LehmerMahler.quadrinomial_diff_factorization",
+    "LehmerMahler.quadrinomial_diff_eq_zero_iff",
+    "LehmerMahler.quadrinomial_height1_selfRecip_factor",
+    "LehmerMahler.quadrinomial_equal_inner_barrier",
+    "LehmerMahler.quadrinomial_height1_barrier",
+    "LehmerMahler.quadrinomial_theta0_witnesses",
+    "LehmerMahler.self_inversive_below_theta0",
+    "LehmerMahler.height1_pentanomial_selfRecip_canonical",
+    "LehmerMahler.prefilter_eval_four_lower_bound",
+    "LehmerMahler.prefilter_gcd_sound",
+    "LehmerMahler.prop1C_pentanomial_omega0_witnesses",
+    "LehmerMahler.trace_eval_two_sub_neg_two_mod_four",
+    "LehmerMahler.trace_eval_two_add_neg_two_sub_two_zero_mod_eight",
+    "LehmerMahler.salem_even_gross_mcmullen",
+    "LehmerMahler.salem_even_mod8_second_branch",
+    "LehmerMahler.salemPoly_mod8_dichotomy",
+    "LehmerMahler.salemDeg8Branch1_sharp",
+    "LehmerMahler.salemDeg8Branch2_sharp",
+    "LehmerMahler.twoBlockPoly_mahlerMeasure_lower_bound",
+    "LehmerMahler.twoBlockPoly_mahlerMeasure_ge_two",
+    "LehmerMahler.twoBlockPoly_c2_deg4_cyclotomic",
+    "LehmerMahler.arcsine_jensen_eq_log_mahlerMeasure",
+    "LehmerMahler.arcsine_jensen_nonneg",
+    "LehmerMahler.theta_excision_duality",
+    "LehmerMahler.finite_resultant_cone_pos_sup",
+    "LehmerMahler.finite_resultant_cone_impossibility",
+    "LehmerMahler.lehmerTracePoly_irreducible_rat",
+    "LehmerMahler.cyclotomicTracePoly_lehmer_resultant_ge_one",
+    "LehmerMahler.universal_d12_continuous_lp_collapse_all_B",
+    "LehmerMahler.universal_d12_lp_bound_all_B",
+    "LehmerMahler.mem_cyclotomicOrdersB8_iff",
+    "LehmerMahler.universalD12Cert_weights_and_domain",
+    "LehmerMahler.universalD12Cert_sound_B8",
+    "LehmerMahler.universalD12Cert_lp_collapse_B8",
+    "LehmerMahler.singleCopyB1Deg8_cert",
+    "LehmerMahler.singleCopyB1Deg8_lp_collapse",
+    "LehmerMahler.sos_deg8_poly_identity",
+    "LehmerMahler.deg8_salem_mahlerMeasure_gt_six_fifths",
+    "LehmerMahler.deg8_barrier_crossing",
+    "LehmerMahler.singleCopyB2Deg16_lp_collapse",
+    "LehmerMahler.singleCopyB4Deg20_lp_collapse",
+    "LehmerMahler.singleCopyB6Deg26_lp_collapse",
+    "LehmerMahler.singleCopyB8Deg50_lp_collapse"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11R06",
+      "11C08",
+      "12D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T06:23:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "32079a83a2dd4334386e26250c0bac9cdd740622",
+        "fork_repository": "PalomarArchive/mathdiscoveries--lehmer-mahler-measure--70d035a1b98e",
+        "source_repository": "mathdiscoveries/lehmer-mahler-measure"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4a1e0245fab64193a4b339b92a630df76f9550dc0ea2c0c974f493430e162583"
+}

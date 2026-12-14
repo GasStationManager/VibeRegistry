@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000058",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000058",
+  "version": 1,
+  "title": "CONDITIONAL on RH: Goldbach numbers in intervals of length 2.19 log^2 x",
+  "abstract": "CONDITIONAL. A Lean 4 proof that, under the Riemann Hypothesis, for every real x at least 4 the interval (x, x + 2.19 (log x)^2] contains a Goldbach number, a sum of two odd primes. This lowers the constant 123 of A. Chirre and M. V. Hagen, On Goldbach numbers in short intervals, arXiv 2512.23534, and 4.45 of the Lean Lab's earlier registered entry, by their method with the weight exp(-(3/2)|v|) in place of exp(-2|v|) and the pairing at the centre x/2. RH enters through one named hypothesis, ZetaZeroFamily gamma Z, taken as an argument, never as an axiom: it states Mathlib's RiemannHypothesis; that gamma lists the ordinates of the nontrivial zeros of the Riemann zeta function with multiplicity, both signs, the number of indices i with gamma i = t being the analytic order of zeta at 1/2 + it; that Z n is the symmetric truncation |gamma| <= T n with T n tending to infinity; and four cited consequences for this family: ExplicitA, the truncated explicit formula of Montgomery and Vaughan, Multiplicative Number Theory I, display 12.1; HadamardKa (3/2), a bound from the Hadamard product; BPTN, the zero count of Brent, Platt and Trudgian, J. Number Theory 238, 2022, Lemma 1; and Ordinates14, every ordinate at least 14 in absolute value. Two further named hypotheses: |theta(u) - u| <= u/10^6 for u >= 10^16, from Schoenfeld, Math. Comp. 30, 1976, Theorem 10; and EvenGoldbachUpTo 4*10^18, the computation of Oliveira e Silva, Herzog and Pardi, Math. Comp. 83, 2014. Everything else is proved, including the diagonal bound with constant 1.0068 from BPTN and Ordinates14. Binary Goldbach is open and is not claimed. An AI agent, Claude, wrote the Lean code.",
+  "authors": [
+    "Steve Hubbard"
+  ],
+  "repository": "https://github.com/sthubbar/goldbach-lean",
+  "commit": "503e4448b0fe916f755e139c36c9a1b0e861b3ff",
+  "project_path": "entries/goldbach219",
+  "declarations": [
+    "LeanLab.Routes.U1556B.goldbach_219_all"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11P32",
+      "11M26",
+      "11N05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T16:47:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "503e4448b0fe916f755e139c36c9a1b0e861b3ff",
+        "fork_repository": "PalomarArchive/sthubbar--goldbach-lean--98d36766e5ae",
+        "source_repository": "sthubbar/goldbach-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c8cd61ce56f3b381a664b3d9df3438f8a79677292187b15350b3ae5c0cf3fed6"
+}

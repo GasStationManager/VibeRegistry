@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000011",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000011",
+  "version": 1,
+  "title": "Erdos Problem 1100: Consecutive Coprime Divisor Counts (Erdos-Hall & Erdos-Tenenbaum Bounds)",
+  "abstract": "Lean 4 formalization of three bounds for Erdos Problem 1100 on consecutive coprime divisors tau_perp(n) and g(k): erdos_tenenbaum_g, erdos_hall, and erdos_tenenbaum_max.",
+  "authors": [
+    "znhjsnb"
+  ],
+  "repository": "https://github.com/XLHsy/palomar-proofs",
+  "commit": "62b2eeac1984d8b767ee9cb8f4094c5ae02513b5",
+  "project_path": "erdos_1100",
+  "declarations": [
+    "Erdos1100.erdos_1100.variants.erdos_tenenbaum_g",
+    "Erdos1100.erdos_1100.variants.erdos_hall",
+    "Erdos1100.erdos_1100.variants.erdos_tenenbaum_max"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B75",
+      "11N99"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T02:15:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "62b2eeac1984d8b767ee9cb8f4094c5ae02513b5",
+        "fork_repository": "PalomarArchive/znhjsnb--palomar-proofs--405aa0fe0243",
+        "source_repository": "XLHsy/palomar-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:19c7c1e033964b973c6737c305e86b02d1b12099c71b6979d9ce54f4c727d8a5"
+}

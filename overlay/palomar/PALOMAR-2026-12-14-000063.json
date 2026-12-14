@@ -1,0 +1,65 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000063",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000063",
+  "version": 1,
+  "title": "Sub-Power, Farey, Boundary, Linear-Ratio, and i = 3 Structural Regimes for Erdős Problem #699",
+  "abstract": "A Lean 4 and Mathlib formalization of fifteen partial theorems and structural reductions toward Erdős Problem #699 (Erdős and Szekeres 1978; Guy, Unsolved Problems in Number Theory, B31), which asks whether for every 1 <= i < j <= n/2 there exists a prime p >= i dividing gcd(choose(n, i), choose(n, j)). Using only standard Mathlib primitives (zero custom definitions in Challenge.lean), this project proves: (1) elementary and boundary closures: all 1 <= i <= 2, the large-n regime j^2 < n, the full central boundary 2j <= n <= 2j + 1 for all 1 <= i < j, and the widened regime j <= 2i for i >= 2^61; (2) explicit near-central ((n - 2j + i)^36 < n - i + 1) and Farey-neighborhood ((|m*n - k*j| + k*i)^(18*(k+1)) < n - i + 1) closures around every reduced rational m/k in (0, 1/2] (stated in Lean with 2 <= k, m < k, gcd(m, k) = 1, where 2j + 2 <= n renders m/k > 1/2 vacuous; i >= 24, i < j, 2j + 2 <= n); (3) full sub-power closures: explicit j^(floor(log_2 i / 2)) <= n^(floor(log_2 i / 2) - 3) for i >= 256, j^b <= n^(b-1) for all b >= 2 and i >= 2^(6b), and for every real eps > 0 a threshold I_0(eps) above which j <= n^(1 - eps) always satisfies Erdős #699; (4) analytic prime-number-theorem regimes (Lean 4 formalizations of regimes classically implied by PNT / short-interval prime bounds): for every c >= 1 an N_1(c) such that n <= c * i satisfies Erdős #699 for all n >= N_1(c) (using the Weak Prime Number Theorem adapted from AlexKontorovich/PrimeNumberTheoremAnd, Apache-2.0, commit 471f10c8), together with a modular polylogarithmic-ratio bridge showing that if |psi(m) - m| <= C * m / (log m)^(B+2) holds eventually (classically proved via de la Vallée Poussin 1899), then there exists N_1 such that all n >= N_1 with i < j <= n/2 and i >= n / (log n)^B satisfy Erdős #699; and (5) deep i = 3 structural eliminations: closing all 32 nmid n, all 3 nmid n with 128 nmid n (v_2(n) in {5, 6}), and reducing any remaining 96 | n hypothetical counterexample to a strict three-bucket odd factorization 2*x*y*z = n - 2 (x, y, z >= 5) satisfying an exact (A, B, C) quadratic Diophantine identity. This formalization does not resolve Erdős Problem #699 in full.",
+  "authors": [
+    "Edwin Jongsma"
+  ],
+  "repository": "https://github.com/dionyziuz/erdos699-palomar",
+  "commit": "8a1043056234e718dc6bb0dc78b150e09b7a8eb8",
+  "project_path": null,
+  "declarations": [
+    "Erdos699.erdos699_i_le_two",
+    "Erdos699.erdos699_j_sq_lt_n",
+    "Erdos699.erdos699_boundary_complete",
+    "Erdos699.erdos699_j_le_two_i",
+    "Erdos699.erdos699_near_central_explicit",
+    "Erdos699.erdos699_farey_explicit",
+    "Erdos699.erdos699_of_j_pow_half_log_le",
+    "Erdos699.erdos699_of_j_pow_le_n_pow_pred",
+    "Erdos699.erdos699_real_subpower",
+    "Erdos699.erdos699_linear_ratio_large_n",
+    "Erdos699.erdos699_polylog_of_psi_err",
+    "Erdos699.erdos699_i3_not_dvd_32",
+    "Erdos699.erdos699_i3_v2_eq_5_not_three_dvd",
+    "Erdos699.erdos699_i3_v2_eq_6_not_three_dvd",
+    "Erdos699.erdos699_i3_ninety_six_dvd_strict_three_buckets"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B65",
+      "11A05",
+      "11N05",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T18:09:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8a1043056234e718dc6bb0dc78b150e09b7a8eb8",
+        "fork_repository": "PalomarArchive/dionyziuz--erdos699-palomar--45b9d62a1b59",
+        "source_repository": "dionyziuz/erdos699-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:74ab6a5f55ee846c936f2ac841e26056e1f6b4490acdb6881c903206f2aa3604"
+}

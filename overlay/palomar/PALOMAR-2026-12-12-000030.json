@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000030",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000030",
+  "version": 1,
+  "title": "Exact POVM Steering Bound for High-Dimensional Werner States",
+  "abstract": "For local dimension d at least two, a Werner state has a common local hidden-state model for all POVMs on nonempty standard Borel outcome spaces exactly up to visibility 1−1/d. At that visibility the tensor square is steerable by finite-outcome projective measurements despite the single-copy model. Both conclusions include local dimension two.",
+  "authors": [
+    "Yu-Xuan Zhang"
+  ],
+  "repository": "https://github.com/xishan2024/lean-formalizations",
+  "commit": "310c0a57946bcac41497c9730b7b08fdba089369",
+  "project_path": null,
+  "declarations": [
+    "WernerPalomar.singleCopy",
+    "WernerPalomar.twoCopies"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph"
+    ],
+    "msc2020": [
+      "81P40",
+      "81P45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T08:14:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "310c0a57946bcac41497c9730b7b08fdba089369",
+        "fork_repository": "PalomarArchive/xishan2024--lean-formalizations--342a65ae6368",
+        "source_repository": "xishan2024/lean-formalizations"
+      }
+    ]
+  },
+  "statement_hash": "sha256:cb7f1e7b07b5b535ac72986bda839f76c8aeb3619171927e5b10f207037fb2af"
+}

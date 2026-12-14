@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T12:33:21Z",
+  "generated_at": "2026-12-14T18:22:19Z",
   "counts": {
-    "total": 2476,
+    "total": 2703,
     "registry": 30,
-    "overlay": 2446,
+    "overlay": 2673,
     "with_informal": 1114,
     "signed_off": 2,
     "mathlib_conflicts": 0
   },
   "mathlib_names": {
     "source": "https://leanprover-community.github.io/mathlib4_docs/declarations/declaration-data.bmp",
-    "fetched_at": "2026-12-07T12:33:20Z",
-    "declarations": 441183,
-    "sha256": "2dd8017f8c2c71188f6acfddd16aa276e85accf328d2dcdf695d20c6ca9335a4",
+    "fetched_at": "2026-12-14T18:22:18Z",
+    "declarations": 442262,
+    "sha256": "44bde15461a483a964b4ccb835ea8a11cb6fa676a35fc746b4c2f9cdf8bd53a0",
     "file": "data/mathlib-names.tsv.gz",
     "note": "Snapshot of current Mathlib docs; entries pin older Mathlib revisions."
   }

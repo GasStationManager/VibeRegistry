@@ -1,0 +1,64 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000060",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000060",
+  "version": 1,
+  "title": "Power-Saving Support Bounds, Total Variation, Frozen Plateaus, and Exact p-Adic Rigidity for Erdős Problem #291",
+  "abstract": "A self-contained, elementary Lean 4 and Mathlib formalization of fourteen partial theorems toward Erdős Problem #291 Part (i) (Erdős–Graham 1980, p. 36), which asks whether writing the n-th harmonic number H_n = sum_{k=1}^n 1/k as a_n / L_n with L_n = lcm(1, ..., n) yields g_n = gcd(a_n, L_n) = 1 for infinitely many n. Using only standard Mathlib primitives (zero custom definitions in Challenge.lean), this project proves: (1) power-saving dyadic mean bounds showing that, over the dyadic block 2^j <= n < 2^{j+1}, the mean of the prime-factor support omega(g_n) is at most 800 * 2^{2 floor(j/5)} for all j >= 30 and the mean of the squareful support omega_2(g_n) is at most 8192 * 2^{2 floor(j/9)} for all j >= 36, together with an exact two-digit base-p characterization of p^2 | a_n (p >= 3 prime, n >= p^2) and unbounded omega_2(g_n) for arbitrary finite sets of primes p >= 5 via Wolstenholme's theorem; (2) quantitative support total variation V(X)^6 <= 906^6 * 1024 * X^5 and squareful-support total variation V_2(X)^33 <= (2^82)^33 * X^26, yielding infinitely many frozen-support plateaus of length H >> n^{1/6} (with omega(g_{n+k})^5 <= 3200^5 (n+k)^2) and frozen-S_2 plateaus of length H >> n^{7/33} (with omega_2(g_{n+k})^9 <= 32768^9 (n+k)^2); (3) for every finite set F of primes, infinitely many n^{1/6}-long frozen-support plateaus simultaneously avoiding every p in F, avoiding all-exponent crown primes, and keeping omega(g_{n+k})^5 <= 25600^5 (n+k)^2; and (4) exact universal p-adic carry rigidity: the r-Lipschitz law #(S_r(n) symmDiff S_r(n+1)) <= r (n >= 1, r >= 1), exact p-adic valuation jump rigidity v_p(g_n) != v_p(g_{n+1}) => p | n+1 and floor(log_p(n+1)) <= min(v_p(g_n), v_p(g_{n+1})) + v_p(n+1), the global multiplicative interval Lipschitz law lcm(g_a, g_b) / gcd(g_a, g_b) | prod_{m in (a, b]} m (1 <= a <= b), exact prime-power gcd stripping g_{p^e} = g_{p^e - 1} / p^{v_p(g_{p^e - 1})}, and coprime-boundary odd prime-power pinning p | n+1 and p^{floor(log_p(n+1))} | n+1. This formalization does not resolve Erdős Problem #291 Part (i).",
+  "authors": [
+    "Edwin Jongsma"
+  ],
+  "repository": "https://github.com/dionyziuz/erdos291-palomar",
+  "commit": "1472cdde8e553945c6cdcdfa25aa9406db055ccc",
+  "project_path": null,
+  "declarations": [
+    "Erdos291.dyadic_sum_omega_gcd_two_fifths_le",
+    "Erdos291.support_total_variation_five_sixths",
+    "Erdos291.infinitely_many_rigid_low_omega_plateaus",
+    "Erdos291.prime_sq_dvd_harmA_iff_two_digits",
+    "Erdos291.dyadic_sum_omega_sq_gcd_two_ninths_le",
+    "Erdos291.infinitely_many_sq_primes_ge_five_dvd_gcd",
+    "Erdos291.sq_support_total_variation_le",
+    "Erdos291.infinitely_many_frozen_sq_support_plateaus",
+    "Erdos291.simultaneous_finite_and_crown_avoidance_plateaus",
+    "Erdos291.card_symmDiff_rpow_support_le",
+    "Erdos291.padicValNat_gcd_jump_rigidity",
+    "Erdos291.lcm_div_gcd_Ioc_dvd",
+    "Erdos291.gcd_prime_pow_eq_div",
+    "Erdos291.coprime_boundary_dominant_prime_pow"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11A05",
+      "11B83",
+      "11N37",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T17:26:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1472cdde8e553945c6cdcdfa25aa9406db055ccc",
+        "fork_repository": "PalomarArchive/dionyziuz--erdos291-palomar--16358be98179",
+        "source_repository": "dionyziuz/erdos291-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:24b500ee00d0bcab47904510d0b0f37f0fab1448ac53104a8bfc68903185d01f"
+}

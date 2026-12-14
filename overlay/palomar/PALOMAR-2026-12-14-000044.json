@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000044",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000044",
+  "version": 1,
+  "title": "Randomized Multislope Ski Rental and Finite-Universe Online Bidding: Exact Convergence Rate and Characterization",
+  "abstract": "Lean 4.36.0 + Mathlib4 formalization resolving the randomized Section 7 open problems of Tylor Meng (arXiv:2612.13287v1) on non-additive Multislope Ski Rental (MSSR), directed quasi-metric power-down systems, randomized level-bidding, and finite-universe online bidding. The 9 selected universal (all n >= 1) declarations in comparator.json (isolated in Mathlib-only Challenge.lean, 298 lines, 3 explicit Mathlib imports) were developed and proved in the accompanying work and establish two focused result families: (1) exact two-sided randomized convergence rate c_1 n^{-2/3} <= e - v_{n+1}^{rand} <= e - OB_n^{rand} <= c_2 n^{-2/3} for every n >= 1 with explicit rational constants c_1 = 1/10000 and c_2 = 60, proved via constructive finite-support schedules (Strategy 1 rounded M=1000-phase PhaseExp alone for 1 <= n <= 9, and a 50/50 mixture of Strategy 1 PhaseExp and Strategy 2 linear-eta Abel-summation renewal for n >= 10) paired with Yao-minimax lower bounds against every valid deterministic bid list or purchase schedule (using a 1-point Dirac adversary for 1 <= n <= 200 where e - 60 n^{-2/3} <= 1, and a quartic polynomial h(t) = t^2 (L - t)^2 dual yielding e - 41 n^{-2/3} for OB and >= e - 60 n^{-2/3} for MSSR via scale-separated embedding for n >= 201); and (2) exact randomized characterizations for all n >= 1: randomized level-bidding equality v_{n+1}^{rand} = W_n^{rand}, exact transfer to directed quasi-metric power-down systems pd_{n+1}^{rand} = v_{n+1}^{rand}, and exact O(n^2) forward-DAG unit-flow LP equivalence and zero-gap strong duality OB^{rand}(U) = obDAGLPVal(U) = obDAGDualVal(U) over every valid n-threshold universe U. Outside comparator.json, the full 13-module repository (MultislopeSki/Statement.lean and Master.lean) additionally contains classical 2-option calibration v_2^{rand} = W_1^{rand} = e/(e - 1), exact small-n benchmarks (OB_1^{rand} = 1, OB_2^{rand} = 4/3, OB^{rand}({1, 2, 4}) = 3/2, OB_3^{rand} >= 102/67), the deterministic OB_n spectral theorem and n <= 6 vs n >= 7 dichotomy with OB_13 > 3, universal Catalan tree-depth / unsigned 3-term elimination reductions toward Conjecture 7.1, and non-vacuity witnesses NV1-NV5.",
+  "authors": [
+    "Yoon-Jong Lee"
+  ],
+  "repository": "https://github.com/kpcpark/multislope-ski-rental",
+  "commit": "cef9300b2792a90e934ffd3ba99b6255cbd53665",
+  "project_path": null,
+  "declarations": [
+    "MultislopeSki.mainThm1_upper_pointwise",
+    "MultislopeSki.vRand_le_upper",
+    "MultislopeSki.obRand_le_vRand",
+    "MultislopeSki.mainThm1_lower_ob_yao",
+    "MultislopeSki.mainThm1_lower_mssr_yao",
+    "MultislopeSki.obRand_ge_lower",
+    "MultislopeSki.vRand_eq_wRand",
+    "MultislopeSki.pdRand_eq_vRand",
+    "MultislopeSki.obRandUniv_eq_dagLP_and_dual"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.DS",
+      "cs.DM",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68W27",
+      "68W20",
+      "90C05",
+      "15B48",
+      "05A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T11:07:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cef9300b2792a90e934ffd3ba99b6255cbd53665",
+        "fork_repository": "PalomarArchive/kpcpark--multislope-ski-rental--1cc5d5f89e7a",
+        "source_repository": "kpcpark/multislope-ski-rental"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4653cdba1662607f8bc682baed35fba381c765045b51a7202aeedaffb7254692"
+}

@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000020",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000020",
+  "version": 1,
+  "title": "A historical improvement of the Behrend constant by a two-band construction",
+  "abstract": "A Lean formalization of the eventual existence of three-term-progression-free subsets of {1,...,N} with cardinality at least N exp(-C sqrt(ln N)) for every C > 2 sqrt(ln(250/73)). This improves the 2024 Behrend-type coefficient using a two-band block of area 73/250. Stronger results appeared subsequently; this entry records the historical bound, not a current record.",
+  "authors": [
+    "Danil Pokulevskii"
+  ],
+  "repository": "https://github.com/555tery/palomar-formalization",
+  "commit": "8ec30758cead60a42d72e5df17a99152e5d128c9",
+  "project_path": null,
+  "declarations": [
+    "BehrendCertificate.main_result"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B25",
+      "05D10",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T05:59:34Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8ec30758cead60a42d72e5df17a99152e5d128c9",
+        "fork_repository": "PalomarArchive/555tery--palomar-formalization--eba4f302fba2",
+        "source_repository": "555tery/palomar-formalization"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3901e9191ca1fb6a85e0e76a23233f42711b2b44d700143d34541d9b18aea927"
+}

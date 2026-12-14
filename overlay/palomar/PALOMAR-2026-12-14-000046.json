@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000046",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000046",
+  "version": 1,
+  "title": "When Parallel Rows of Ellipses Can Be Made Round by a Single Sphere Homeomorphism",
+  "abstract": "For each integer k ≥ 2, take N_k open ellipses in a row at height 1/k. The row sizes are positive integers tending to infinity. The ellipses have horizontal semiaxis 1/(2N_k), vertical semiaxis 1/(4k(k+1)) and centers at ((2j−1)/(2N_k), 1/k) for j from 1 through N_k. A homeomorphism of the entire Riemann sphere carries the complement of their union onto a Schottky set if and only if the sum of 1/N_k converges. A Schottky set is the complement of pairwise disjoint open round disks with distinct boundaries. The linear choice N_k = k gives the counterexample to Ntalampekos's Problem 3.15.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_ntalampekos-topological-schottky-problem",
+  "commit": "007544c8d6df9cd0af62117ca509feb07e587228",
+  "project_path": "lean",
+  "declarations": [
+    "Schottky.chains_threshold"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CV",
+      "math.GN",
+      "math.MG"
+    ],
+    "msc2020": [
+      "30C20",
+      "54F15",
+      "30C62",
+      "52C26",
+      "05C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T12:17:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "007544c8d6df9cd0af62117ca509feb07e587228",
+        "fork_repository": "PalomarArchive/david44hello--paper_ntalampekos-topological-schottky-problem--9c548ac969f5",
+        "source_repository": "david44hello/paper_ntalampekos-topological-schottky-problem"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6e3876d72b0d92e0bf682182a640a451b5bab8bfaaf9a0a0ddd901c7997068c3"
+}

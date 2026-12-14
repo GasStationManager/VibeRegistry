@@ -1,0 +1,63 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000063",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000063",
+  "version": 1,
+  "title": "What the expected site frequency spectrum determines about population-size history: non-identifiability, identifiability of piecewise-constant histories, and the set of realizable first-coalescence vectors",
+  "abstract": "This entry formalizes the neutral theory of identifying a population-size history from the expected site frequency spectrum (SFS) of the Kingman coalescent time-changed by the size history, with Poisson mutations on its branches. Non-identifiability: there is an explicit bounded continuous function, not identically zero, whose Laplace transform vanishes at every rate k(k − 1)/2; from it, for every ε > 0 there is a continuous size history within ε of 1 that differs from 1 on an interval and has the same expected SFS as the constant size, θ/i, for every sample size n, class i, and mutation parameter θ. For any piecewise-constant history with K change points and any n ≤ K + 1 there are histories with K change points, sizes within any relative tolerance, that differ from it on an interval but have the same expected SFS at every sample size up to n. Identifiability: two piecewise-constant histories with K and L change points are equal if their clock Laplace transforms ∫₀^∞ exp(−r Λ(t)) dt agree at K + L + 1 distinct positive rates r, where Λ is the cumulative coalescent intensity, or if their expected SFS agree at a sample size n ≥ K + L + 2 for the same θ ≠ 0. Realizable set: a vector (A, A y_1, …, A y_m) is the vector of clock Laplace transforms of some piecewise-constant history at the rates 1, 3, 6, …, C(m + 2, 2) exactly when A > 0 and y lies in the interior of the convex hull of the curve x ↦ (x^(C(i+2, 2) − 1))_(i = 1..m), 0 ≤ x ≤ 1.",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "70929f6570b87bfa989a64a2038a80e4b825a83c",
+  "project_path": null,
+  "declarations": [
+    "Rhone.Analysis.continuous_laplaceNullFunction",
+    "Rhone.Analysis.bounded_laplaceNullFunction",
+    "Rhone.Analysis.laplaceNullFunction_two_ne_zero",
+    "Rhone.Analysis.integral_exp_mul_laplaceNullFunction",
+    "Rhone.Statistics.exists_size_ne_one_sfs_eq_constant_all_sizes",
+    "Rhone.Statistics.exists_piecewiseSize_ne_same_sfs",
+    "Rhone.Statistics.Identifiability.piecewiseSize_eq_of_epoch_clock_samples",
+    "Rhone.Statistics.Identifiability.piecewiseSize_eq_of_epoch_mean_sfs",
+    "Rhone.Statistics.Identifiability.exists_positive_epochs_kingman_moments_iff"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-bio.PE",
+      "math.PR",
+      "math.ST"
+    ],
+    "msc2020": [
+      "92D10",
+      "60J90",
+      "62F10",
+      "44A10",
+      "52A20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T17:57:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "70929f6570b87bfa989a64a2038a80e4b825a83c",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ffc1249d8a8583bb44496aabfe4a0cb4f5478ca90956e74846ca45532572af1a"
+}

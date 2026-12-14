@@ -1,0 +1,65 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000054",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000054",
+  "version": 1,
+  "title": "Eight Erdős results on extremal graphs, geometry and number theory",
+  "abstract": "The eight results cover triangle counts beyond the Mantel threshold, a degree-four polynomial counterexample, planar unit distances, a local Ramsey bound, harmonic sums under an LCM restriction, the Erdős–Pomerance prime-matching bound, additive subbases and lacunary sequences.",
+  "authors": [
+    "znhjsnb"
+  ],
+  "repository": "https://github.com/XLHsy/palomar-lane-3",
+  "commit": "93c112fd0510603e356f08b9f4354c01f96c6920",
+  "project_path": null,
+  "declarations": [
+    "Erdos1010.erdos_1010.variants.erdos",
+    "Erdos1047.erdos_1047.variants.goodman_simple_roots",
+    "Erdos1084.erdos_1084.variants.upper_d2",
+    "Erdos805.erdos_805.variants.alon_sudakov",
+    "Erdos856.erdos_856.variants.erdos_upper",
+    "Erdos860.erdos_860.variants.erdos_pomerance_upper",
+    "Erdos868.erdos_868.variants.fixed_ε",
+    "Erdos997.erdos_997.variants.lacunary"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.CV",
+      "math.MG",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05C35",
+      "05D10",
+      "30C10",
+      "52C10",
+      "52C17",
+      "11B75",
+      "11A05",
+      "11N99"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T14:34:52Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "93c112fd0510603e356f08b9f4354c01f96c6920",
+        "fork_repository": "PalomarArchive/XLHsy--palomar-lane-3--7180a845ae31",
+        "source_repository": "XLHsy/palomar-lane-3"
+      }
+    ]
+  },
+  "statement_hash": "sha256:29e6a89b7ec4c7e9f6688ba31bb4e3ccd0a822e51e1c569ea10fb30ef24d9cbb"
+}

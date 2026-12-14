@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000050",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000050",
+  "version": 1,
+  "title": "Proof of Written on the Wall II, Conjecture 418b",
+  "abstract": "A complete, elementary Lean 4 proof of Conjecture 418b from Ermelinda DeLaViña's Written on the Wall II (Graffiti.pc): for every finite simple connected graph G on n > 3 vertices, i(G) <= alpha(G[V \\ A]) + |E(G[N(A)])| p(G), where i(G) is the independent domination number, alpha is the independence number, A is the set of minimum-degree vertices, N(A) is its open neighborhood, and p(G) is the path covering number.",
+  "authors": [
+    "Ryan Bethencourt"
+  ],
+  "repository": "https://github.com/rbethencourt/wowii-418b-proof",
+  "commit": "dfb137bf1997e9b6ba1ee612df46cea4e6fb566d",
+  "project_path": null,
+  "declarations": [
+    "WOWII418b.conjecture418b"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T13:27:06Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "dfb137bf1997e9b6ba1ee612df46cea4e6fb566d",
+        "fork_repository": "PalomarArchive/rbethencourt--wowii-418b-proof--0332f1f9c73a",
+        "source_repository": "rbethencourt/wowii-418b-proof"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a59debbade9eda9dd5c6869e8e208ad559c31b78543a275a242734016d7c93af"
+}

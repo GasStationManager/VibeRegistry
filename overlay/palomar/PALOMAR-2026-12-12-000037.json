@@ -1,0 +1,84 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000037",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000037",
+  "version": 1,
+  "title": "Limit theorems for conditioned non-generic Galton–Watson trees",
+  "abstract": "Lean 4 formalization of the numbered results of \"Limit theorems for conditioned non-generic Galton–Watson trees\" by Igor Kortchemski. The offspring law μ satisfies (H_θ): θ > 1, its mean 𝔪 lies in (0,1), and μ_n = 𝓛(n)/n^{1+θ} for n ≥ 1 with 𝓛 slowly varying; τ_n is a Galton–Watson tree with offspring law μ conditioned to have n vertices, and γ = 1 − 𝔪. Eight results are compared with a Mathlib-only statement file. Theorem 1: for B_n = L(n) n^{1/(2∧θ)} with L slowly varying, the maximal out-degree Δ(τ_n) satisfies Δ(τ_n)/(γn) → 1 in probability, the second largest out-degree divided by B_n tends to 0 when θ ≥ 2 and has a Fréchet limit when θ < 2, and (Δ(τ_n) − γn)/B_n converges in distribution to −Y_1, where E[exp(−λY_1)] = exp(λ^{2∧θ}). Theorem 2: the index of the first vertex of maximal degree and the height of that vertex converge in distribution, the height to a geometric law of parameter 1 − 𝔪. Theorem 3: if Z_j(τ_n) is the total size of the first j subtrees grafted on that vertex, the centered, normalized partial-sum process ((Z_⌊Δ(τ_n)t⌋(τ_n) − Δ(τ_n)t/γ)/B_n), t in [0,1], converges in distribution in D([0,1], ℝ) to (Y_t/γ), with Y the spectrally positive Lévy process of index 2∧θ, E[exp(−λY_t)] = exp(tλ^{2∧θ}). Corollary 1: the largest of these subtrees has size o(B_n) when θ ≥ 2 and a Fréchet limit when θ < 2. Theorem 4: the height H(τ_n) is ln(n)/ln(1/𝔪) + O(λ_n) in probability for every λ_n → ∞. Theorem 5: the trees rescaled by 1/ln(n) are not tight for the Gromov–Hausdorff topology. Theorem 6: the heights of the vertices of indices ⌊n t_1⌋, …, ⌊n t_k⌋ converge jointly to (1 + e_0 + e_1, …, 1 + e_0 + e_k) with e_i i.i.d. geometric. Proposition 2.11: E[H(τ_n)^p] ∼ (ln(n)/ln(1/𝔪))^p for p ≥ 1. The repository also proves the other twelve numbered results of Sections 1 and 2, including the cited Theorems 2.1 (Armendáriz–Loulakis, in corrected form) and 2.9 (Jonsson–Stefánsson, Janson: local convergence of τ_n).",
+  "authors": [
+    "Igor Kortchemski"
+  ],
+  "repository": "https://github.com/igor-kortchemski/nongeneric-bgw-trees",
+  "commit": "f702e7245b6613ab4012fd14f1d15df00c46bb26",
+  "project_path": null,
+  "declarations": [
+    "NongenericBGWTrees.theorem1",
+    "NongenericBGWTrees.theorem2",
+    "NongenericBGWTrees.theorem3",
+    "NongenericBGWTrees.corollary1",
+    "NongenericBGWTrees.theorem4",
+    "NongenericBGWTrees.theorem5",
+    "NongenericBGWTrees.theorem6",
+    "NongenericBGWTrees.proposition2_11",
+    "BGW.Skorokhod.dist_eq_j1Dist",
+    "NongenericBGWTrees.isCadlag_attachedPathFun",
+    "NongenericBGWTrees.IsNorming._proof_1",
+    "NongenericBGWTrees.IsStableProcessLaw._proof_1",
+    "NongenericBGWTrees.IsStableProcessLaw._proof_2",
+    "NongenericBGWTrees.IsStableProcessLaw._proof_3",
+    "NongenericBGWTrees.condLaw._proof_1",
+    "NongenericBGWTrees.logScale._proof_1",
+    "NongenericBGWTrees.scaledTreeGH._proof_1",
+    "NongenericBGWTrees.scaledTreeGH._proof_2",
+    "NongenericBGWTrees.theorem3._proof_1",
+    "BGW.PlaneTree.vertexMetricSpace._proof_1",
+    "BGW.PlaneTree.vertexMetricSpace._proof_2",
+    "BGW.PlaneTree.vertexMetricSpace._proof_3",
+    "BGW.PlaneTree.vertexMetricSpace._proof_4",
+    "BGW.PlaneTree.vertexMetricSpace._proof_5",
+    "BGW.PlaneTree.vertexMetricSpace._proof_6",
+    "BGW.PlaneTree.vertexMetricSpace._proof_7",
+    "BGW.PlaneTree.vertexMetricSpace._proof_8",
+    "BGW.Skorokhod.instFunLikeDElemRealIccOfNat._proof_1",
+    "BGW.Skorokhod.D.postcomp._proof_1",
+    "BGW.MetricMeasure.ScaledMetric.instMetricSpace._proof_1",
+    "BGW.MetricMeasure.ScaledMetric.instMetricSpace._proof_2",
+    "BGW.MetricMeasure.ScaledMetric.instMetricSpace._proof_3",
+    "BGW.MetricMeasure.ScaledMetric.instMetricSpace._proof_4",
+    "BGW.MetricMeasure.ScaledMetric.instMetricSpace._proof_5"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60J80",
+      "60F17",
+      "60G50",
+      "05C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T10:19:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f702e7245b6613ab4012fd14f1d15df00c46bb26",
+        "fork_repository": "PalomarArchive/igor-kortchemski--nongeneric-bgw-trees--e294d355e488",
+        "source_repository": "igor-kortchemski/nongeneric-bgw-trees"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3bb2c115e7138d1bf68d11f648b891243d3113edb3b63bb3751be85e66681ebc"
+}

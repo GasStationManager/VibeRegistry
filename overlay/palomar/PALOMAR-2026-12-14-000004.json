@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000004",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000004",
+  "version": 1,
+  "title": "The logarithmic cost of maximality for nonattacking bishops",
+  "abstract": "On a fixed n by n board let A count all nonattacking bishop subsets and M count inclusion-maximal ones. For K greater than one satisfying K log K = n, we prove that log(A/M) divided by the square root of K tends to four. For n at least five the absolute error in approximating log(A/M) by four times the square root of K is at most 192 log n. The proof includes the diagonal decomposition and triangular estimates.",
+  "authors": [
+    "Connor Gallic"
+  ],
+  "repository": "https://github.com/cgallic/bishop-rate",
+  "commit": "43d76f1173329f12868d601ab86e7ce8f2d127ac",
+  "project_path": null,
+  "declarations": [
+    "BishopRate.maximalBishops"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A16"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T00:37:20Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "43d76f1173329f12868d601ab86e7ce8f2d127ac",
+        "fork_repository": "PalomarArchive/cgallic--bishop-rate--544445a9f9ea",
+        "source_repository": "cgallic/bishop-rate"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a6836f89e0b4b1714105590f1fa1d34ed246b0da33041dae75c8bd2dd2b90914"
+}

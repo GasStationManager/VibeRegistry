@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000045",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000045",
+  "version": 1,
+  "title": "Prescribed logarithmic limits for additive representations in Erdős problem 66",
+  "abstract": "For every prescribed real c > 0 there is one infinite set A of positive integers such that the number of ordered pairs in A × A with sum n, divided by the natural logarithm of n, tends to c along all integers. Each diagonal pair counts once. This implies the nonzero-limit assertion in Formal Conjectures. The proof identifies indicator convolution with the cardinality of the set of ordered pairs and also gives any prescribed positive limit for unordered pairs, with or without the diagonal.",
+  "authors": [
+    "Chengyi Fang"
+  ],
+  "repository": "https://github.com/F1Justin/MathLab",
+  "commit": "c10dd69e2898d285a6b277aa6172b3d72cf417b5",
+  "project_path": null,
+  "declarations": [
+    "Erdos66.prescribed_ncard",
+    "Erdos66.sumRep_eq_ncard",
+    "Erdos66.prescribed_sumRep",
+    "Erdos66.erdos_66",
+    "Erdos66.prescribed_unordered",
+    "Erdos66.prescribed_strict"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B34",
+      "11B13"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T11:40:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c10dd69e2898d285a6b277aa6172b3d72cf417b5",
+        "fork_repository": "PalomarArchive/F1Justin--MathLab--d3bdb657afc0",
+        "source_repository": "F1Justin/MathLab"
+      }
+    ]
+  },
+  "statement_hash": "sha256:939807836a0b1d58b2c1e4409c56ca060cc2b44ffcb73d267015eb4bf1d25774"
+}

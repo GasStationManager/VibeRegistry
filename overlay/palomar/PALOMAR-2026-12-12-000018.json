@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000018",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000018",
+  "version": 1,
+  "title": "The maximum number of regions cut by lollipops",
+  "abstract": "The maximum number of complementary regions of n Euclidean circles with outward radial rays is floor(97 n^2 / 32) - n + 1, less one when n is congruent to 1, 2, 8, 14, or 15 modulo 16. The bound holds for arbitrary positive radii, centers, and unit directions, and is attained at every size. The proof uses the sharp joint edge bound floor(33 n^2 / 32), with the same residue correction, for a K4-free and a K5-free graph. That bound is also the exact maximum of the four-cluster integer score. The exact rational placement loop terminates in any order of the prescribed cluster labels and produces an attaining arrangement.",
+  "authors": [
+    "The-Anh Vu-Le"
+  ],
+  "repository": "https://github.com/vltanh/lean4-lollipop",
+  "commit": "57d04bfbd3c284605ab0e4bb864eea5a35b33bbf",
+  "project_path": null,
+  "declarations": [
+    "LollipopChallenge.twoGraph_bound",
+    "LollipopChallenge.graphBound_isGreatest",
+    "LollipopChallenge.graphBound_isGreatest_graphs",
+    "LollipopChallenge.regionFormula_isEuclideanMaximum",
+    "LollipopChallenge.rationalGenerator_correct"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "05C35",
+      "52C30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T05:02:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "57d04bfbd3c284605ab0e4bb864eea5a35b33bbf",
+        "fork_repository": "PalomarArchive/vltanh--lean4-lollipop--0af0005694ad",
+        "source_repository": "vltanh/lean4-lollipop"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7dfe4df57962cd54913413b96cd33acdb5e12ed1e7940dd907e38f3110ad748e"
+}

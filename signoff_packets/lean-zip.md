@@ -1,11 +1,11 @@
 # Sign-off packet — lean-zip
 
-*Generated 2026-12-07 12:33 UTC by `scripts/generate_signoff_packet.py`. Do not edit by hand.*
+*Generated 2026-12-14 18:22 UTC by `scripts/generate_signoff_packet.py`. Do not edit by hand.*
 
 - **Entry**: `lean-zip`
 - **Upstream**: https://github.com/kim-em/lean-zip @ `e76f0813faa2`
 - **Lean**: leanprover/lean4:v4.29.1
-- **Machine checks**: comparator, nanoda — overall **fail** at 2026-12-06T09:54:55Z
+- **Machine checks**: comparator, nanoda — overall **fail** at 2026-12-13T15:33:12Z
 - **Informal statements**: none adopted yet — run `python3 scripts/fetch_blueprint_statements.py entries/lean-zip.toml`
 
 ## What you are attesting

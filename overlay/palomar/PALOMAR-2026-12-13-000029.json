@@ -1,0 +1,72 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000029",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000029",
+  "version": 1,
+  "title": "Free fitness, entropy production, and a fluctuation theorem for evolution on finite genotype spaces",
+  "abstract": "This entry formalizes finite-state statistical mechanics of evolution in the style of Sella and Hirsh, and a fitness-flux fluctuation theorem in the style of Mustonen and Lässig. In substitution dynamics among K genotypes, the rate from i to j is the mutation rate from i to j multiplied by the fixation probability of that same transition. If the mutation rates are symmetric and the fixation probabilities satisfy ρ(i → j) = exp(ν(F_j − F_i)) ρ(j → i), these dynamics are reversible with respect to the Boltzmann law proportional to exp(νF); the reversibility results assume symmetric mutation. The ratio condition holds for the Moran fixation probability with F = log w and ν = N − 1. For the scaled Kimura formula k(dF) = dF/(1 − exp(−ν dF)), with value 1/ν at dF = 0, the identity k(dF) = exp(ν dF) k(−dF) holds for every real ν; at ν = 0, Lean's division convention makes both sides zero. For ν > 0 the scaled Kimura formula is proportional to the weak-selection approximation of Kimura's fixation probability, with ν proportional to the population size. In that regime the identity says that a substitution with fitness gain dF is exp(ν dF) times as likely to fix as its reverse; the formula itself can exceed 1 and is not a probability. The free fitness ⟨F⟩ + S/ν is maximized exactly at the Boltzmann law for ν > 0, and its gap to the maximum is the Kullback-Leibler divergence divided by ν. Take ν ≠ 0 and nonnegative rates reversible with respect to the Boltzmann law. At any time t at which the state weights p(t) are positive and have the master-equation derivative, the free fitness has derivative at t equal to the Schnakenberg entropy production rate divided by ν. For ν > 0 this derivative is nonnegative, and it is strictly positive when in addition p(t) sums to 1 and differs from the Boltzmann law and the rate between every pair of distinct states is positive. Discrete-time paths are taken under kernels satisfying M_t(i, j) = exp(ν(F_t(j) − F_t(i))) M_t(j, i) with a time-dependent fitness F_t. For positive initial and final weights, the forward path weight times the exponential of minus the total entropy production equals the reverse path weight; on paths of positive weight, the ratio of forward to reverse weight is therefore the exponential of the total entropy production. With nonnegative row-stochastic kernels and normalized initial and final weights, this gives an integral fluctuation identity, a nonnegative mean total entropy production, and, when the terminal law is positive, the inequality that entropy change plus mean fitness flux is nonnegative. When every path has positive reverse weight, the mean total entropy production equals the sum over paths of the forward weight times the logarithm of the ratio of forward to reverse weight. With normalized initial and final laws and row-stochastic kernels, both path weights are probability laws and this sum is their Kullback-Leibler divergence.",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "b059873472abec1005974318e6ded1e480df9f8c",
+  "project_path": null,
+  "declarations": [
+    "Rhone.Statistics.EvolutionaryStatMech.moranFixProb_ratio",
+    "Rhone.Statistics.EvolutionaryStatMech.kimuraFixProb_ratio",
+    "Rhone.Statistics.EvolutionaryStatMech.sellaHirsh_detailed_balance",
+    "Rhone.Statistics.EvolutionaryStatMech.sellaHirsh_stationary",
+    "Rhone.Statistics.EvolutionaryStatMech.freeFitness_boltzmann",
+    "Rhone.Statistics.EvolutionaryStatMech.freeFitness_gap_eq_kl_div",
+    "Rhone.Statistics.EvolutionaryStatMech.sellaHirsh_freeFitness_unique_maximizer",
+    "Rhone.Statistics.EvolutionaryStatMech.schnakenbergRate_nonneg",
+    "Rhone.Statistics.EvolutionaryStatMech.schnakenbergRate_pos_of_flux_ne",
+    "Rhone.Statistics.EvolutionaryStatMech.hasDerivAt_freeFitness_eq_schnakenberg",
+    "Rhone.Statistics.EvolutionaryStatMech.hasDerivAt_freeFitness_nonneg",
+    "Rhone.Statistics.EvolutionaryStatMech.hasDerivAt_freeFitness_pos_of_irreducible",
+    "Rhone.Statistics.EvolutionaryStatMech.path_detailed_fluctuation",
+    "Rhone.Statistics.EvolutionaryStatMech.mustonenLassig_fluctuation_theorem",
+    "Rhone.Statistics.EvolutionaryStatMech.mustonenLassig_second_law",
+    "Rhone.Statistics.EvolutionaryStatMech.mustonenLassig_strict_pos_of_irreversible",
+    "Rhone.Statistics.EvolutionaryStatMech.meanTotalEvoEntropyProd_eq_pathKL",
+    "Rhone.Statistics.EvolutionaryStatMech.meanTotalEvoEntropyProd_eq_delta_entropy_add_flux",
+    "Rhone.Statistics.EvolutionaryStatMech.mustonenLassig_entropy_plus_flux_nonneg"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-bio.PE",
+      "cond-mat.stat-mech",
+      "math.PR"
+    ],
+    "msc2020": [
+      "92D15",
+      "92D10",
+      "82C31",
+      "60J10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T08:12:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b059873472abec1005974318e6ded1e480df9f8c",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:90f54c0b1234176929cfd2a7fb2a1a781f732b47efa29d21678836376ad1cf8e"
+}

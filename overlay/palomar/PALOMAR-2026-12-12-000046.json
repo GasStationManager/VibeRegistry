@@ -1,0 +1,102 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000046",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000046",
+  "version": 1,
+  "title": "Four-Moment Martingale Option Pricing: Uniform Black-Scholes Dominance and Globally Regularized Two-Gaussian Mixtures",
+  "abstract": "For European call options priced from log-return variance v, third central moment m_3, and fourth central moment m_4 across the Hamburger moment cone m_4 >= m_3^2/v + v^2 (v > 0), this formalization proves two complementary results. First, on three non-Gaussian martingale families over closed parameter boxes (two-state stochastic volatility, Bernoulli jump, and three-component multi-scale laws), a moment-band lower envelope yields a four-moment operator satisfying the four weak one-maturity call-surface axioms, matching Black-Scholes on Gaussian inputs, and achieving worst-case all-strike pricing error at most 3/4 of the matched-variance Black-Scholes worst-case error uniformly across all three families. Second, explicit two-Gaussian martingale mixtures (including the coupled-cubic M2GM-Reg regularization with strictly positive strict-interior component variances and proved tail-shift bounds) match (v, m_3, m_4) alongside E[e^X] = 1 across the entire cone, alongside a martingale convex blend. Lean 4 + Mathlib verifies 11 of 13 main results (51 of 53 claims); two empirical and numerical benchmarks lie outside Lean. https://mathdiscoveries.org/results/four-moment-martingale-option-pricing",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/four-moment-martingale-option-pricing",
+  "commit": "9712255c0ecbf9a7c3a326ea06e29c03c80cc7f8",
+  "project_path": null,
+  "declarations": [
+    "FourMomentOptionPricing.bsMeasure_mgf_one",
+    "FourMomentOptionPricing.callPrice_homog",
+    "FourMomentOptionPricing.bsCall_homog",
+    "FourMomentOptionPricing.callPrice_arbitrageFree",
+    "FourMomentOptionPricing.bsMeasure_isMartingaleLaw",
+    "FourMomentOptionPricing.svMeasure_isMartingaleLaw",
+    "FourMomentOptionPricing.jumpMeasure_isMartingaleLaw",
+    "FourMomentOptionPricing.multiScaleMeasure_isMartingaleLaw",
+    "FourMomentOptionPricing.svMeasure_moments",
+    "FourMomentOptionPricing.jumpMeasure_moments",
+    "FourMomentOptionPricing.multiScaleMeasure_moments",
+    "FourMomentOptionPricing.MomentBands.surface_free",
+    "FourMomentOptionPricing.MomentBands.surface_fits",
+    "FourMomentOptionPricing.MomentBands.common_surface_iff",
+    "FourMomentOptionPricing.volatilityParams_identified",
+    "FourMomentOptionPricing.jumpParams_identified",
+    "FourMomentOptionPricing.multiParams_identified",
+    "FourMomentOptionPricing.volatility_jump_disjoint",
+    "FourMomentOptionPricing.CertSV.sv_ms_compatible",
+    "FourMomentOptionPricing.CertJump.jump_ms_compatible",
+    "FourMomentOptionPricing.better_than_black_scholes_first_principles",
+    "FourMomentOptionPricing.depressedCubic_exists_pos",
+    "FourMomentOptionPricing.depressedCubicRoot_eq_cardano",
+    "FourMomentOptionPricing.mix2Martingale_isMartingaleLaw",
+    "FourMomentOptionPricing.mix2Martingale_moments",
+    "FourMomentOptionPricing.m2gmJumpMeasure_isMartingaleLaw",
+    "FourMomentOptionPricing.m2gmJumpMeasure_moments",
+    "FourMomentOptionPricing.m2gmMeasure_isMartingaleLaw",
+    "FourMomentOptionPricing.m2gmMeasure_moments",
+    "FourMomentOptionPricing.m2gmJumpCall_gaussian",
+    "FourMomentOptionPricing.m2gmCall_gaussian",
+    "FourMomentOptionPricing.m2gmMeasure_symSV",
+    "FourMomentOptionPricing.m2gmJumpCall_arbitrageFree",
+    "FourMomentOptionPricing.m2gmCall_arbitrageFree",
+    "FourMomentOptionPricing.m2gmMeasure_exact_svMeasure",
+    "FourMomentOptionPricing.m2gmCall_exact_svMeasure",
+    "FourMomentOptionPricing.m2gmCall_supPricingError_svMeasure",
+    "FourMomentOptionPricing.m2gmJumpMeasure_exact_jumpMeasure",
+    "FourMomentOptionPricing.m2gmJumpCall_exact_jumpMeasure",
+    "FourMomentOptionPricing.m2gmJumpCall_supPricingError_jumpMeasure",
+    "FourMomentOptionPricing.m2gmBlendMeasure_isMartingaleLaw",
+    "FourMomentOptionPricing.m2gmBlendCall_eq_callPrice",
+    "FourMomentOptionPricing.m2gmCall_convex_mixture_arbitrageFree",
+    "FourMomentOptionPricing.m2gmBlendCall_gaussian",
+    "FourMomentOptionPricing.m2gmRegCall_gaussian",
+    "FourMomentOptionPricing.m2gmRegMeasure_isMartingaleLaw",
+    "FourMomentOptionPricing.m2gmRegCall_arbitrageFree",
+    "FourMomentOptionPricing.m2gmRegMeasure_moments",
+    "FourMomentOptionPricing.m2gmReg_negSkew_exp_bound",
+    "FourMomentOptionPricing.m2gmReg_posSkew_shift_bound",
+    "FourMomentOptionPricing.m2gmRegMeasure_strictInterior_pos"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-fin.PR",
+      "math.PR"
+    ],
+    "msc2020": [
+      "91G20",
+      "60E05",
+      "60G42",
+      "65G40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T12:48:21Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9712255c0ecbf9a7c3a326ea06e29c03c80cc7f8",
+        "fork_repository": "PalomarArchive/mathdiscoveries--four-moment-martingale-option-pricing--684797287005",
+        "source_repository": "mathdiscoveries/four-moment-martingale-option-pricing"
+      }
+    ]
+  },
+  "statement_hash": "sha256:685186f222c137e486bf42be30a959c451a88350d09d3182ce1c69e3f60bb187"
+}

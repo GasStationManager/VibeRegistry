@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000050",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000050",
+  "version": 1,
+  "title": "A strictly increasing counterexample to MathOverflow 515847",
+  "abstract": "We refute a conjecture on balancing the sign choices of long prefixes of positive integer sequences. A strictly increasing sequence has divergent total distance to every real lattice of spacing greater than one, and its term-to-preceding-sum ratios are eventually at most 3/4. At the end of every complete three-term block, the smallest possible absolute signed sum is exactly 2. This gives infinitely many prefixes that fail the proposed bound of 1.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/mo-515847-lean",
+  "commit": "dd776f869cee8a08d4c2be5f19201292b144317d",
+  "project_path": null,
+  "declarations": [
+    "MO515847.disproof"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B13",
+      "11B75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T13:52:48Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "dd776f869cee8a08d4c2be5f19201292b144317d",
+        "fork_repository": "PalomarArchive/Ranbaixin--mo-515847-lean--45c2709aff38",
+        "source_repository": "Ranbaixin/mo-515847-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:61dd90494c18d6beb0305bc5d1d2b410ca7fcc7cf327728d43362937e4644798"
+}

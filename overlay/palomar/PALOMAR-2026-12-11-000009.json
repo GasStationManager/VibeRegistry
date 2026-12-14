@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-11-000009",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-11-000009",
+  "version": 2,
+  "title": "Delcourt–Postle: colouring small K_t-minor-free graphs, Lemma 4.2, the Norin–Postle bipartite density theorem and small highly connected subgraphs",
+  "abstract": "A Lean 4 / Mathlib formalization of parts of Delcourt and Postle, Reducing linear Hadwiger's conjecture to coloring small graphs. Unconditional: duchet_meyniel (Duchet–Meyniel 1982, the paper's Theorem 3.3 with 2t − 3 in place of 2(t − 1): for t ≥ 2, if G has no K_t minor then every vertex set S contains an independent set I with |S| ≤ (2t − 3)|I|); colorable_of_hallRatio (Lemma 3.1 and Corollary 3.2: if every vertex set S contains an independent set I with |S| ≤ p|I|, where p is a positive integer (p ≥ 1), then χ(G) ≤ ⌊(2 + max(log(|V|/p), 0))·p⌋); colorable_of_not_isMinor (a K_t-minor-free graph on n vertices, t ≥ 2, is ⌊(2 + max(log(n/(2t − 3)), 0))·(2t − 3)⌋-colourable); little_lemma (Lemma 4.2: for r > 2, δ > 0 and (r − 2)e(G[S]) > (r − 1)δ|S| + e(S, V∖S), some nonempty S' ⊆ S has minimum degree at least δ in G[S'] and deg_G(v) ≤ r|N(v) ∩ S'| for v ∈ S'). Conditional, with the missing theorems as explicit hypotheses: thm15_of_thm16 (Section 3: if Theorem 1.6 holds with some constant C, stated as the Prop Thm16 C, then there is C' > 0 with χ(G) ≤ ⌈C' t log log t⌉ for every t ≥ 3 and every finite graph G without a K_t minor; this is Theorem 1.5 conditional on Theorem 1.6); small_dense_subgraph_of_np (Theorem 2.3 before its final appeal to Mader's lemma, assuming the Norin–Postle unbalanced bipartite density theorem, Theorem 4.1, stated as the Prop NPBipartite C₁: there is an integer C ≥ 1 such that for integers 1 ≤ t ≤ k every finite graph with at least one vertex ([Nonempty V]) and at least Ck|V| edges and no K_t minor has a nonempty vertex set R with |R| ≤ C² t log³ t spanning at least 2k|R| edges). Version 2 adds: np_bipartite (Norin–Postle, Connectivity and choosability of graphs with no K_t minor, Theorem 3.2 = Theorem 4.1 of Delcourt–Postle, unconditional: there is a real C₁ such that for every t ≥ 3, every finite graph G without a K_t minor and all disjoint vertex sets A, B, the number of edges between A and B is at most C₁ t √(log t) √(|A||B|) + (t − 2)(|A| + |B|); C₁ is existential, 600 times the existential Kostochka–Thomason constant); small_dense_subgraph (the conclusion of small_dense_subgraph_of_np without hypothesis); small_connected_subgraph_of_np (Theorem 2.3 of Delcourt–Postle assuming NPBipartite C₁: there is an integer C ≥ 1 such that for integers 1 ≤ t ≤ k every finite graph with at least one vertex ([Nonempty V]) and at least Ck|V| edges and no K_t minor has a nonempty vertex set S with |S| ≤ C² t log³ t such that G[S] is k-connected, i.e. has more than k vertices and stays connected after deleting any set of fewer than k vertices); small_connected_subgraph (the same without hypothesis: Theorem 2.3). Theorem 1.5 and Theorem 1.6 are not proved unconditionally. Minors are branch-set models with the definition of the registered entry PALOMAR-2026-10-16-000001; k-connectivity is the definition of the registered entry PALOMAR-2026-10-23-000016; the Kostochka–Thomason bound comes from PALOMAR-2026-11-04-000001 and Mader's theorem from PALOMAR-2026-10-23-000016 (pinned dependencies). log is the natural logarithm (Real.log). Ten statements.",
+  "authors": [
+    "Juan Pablo Traverso Gianini"
+  ],
+  "repository": "https://github.com/jtraverso/delcourt-postle-small-graphs",
+  "commit": "e99a456c4dac27c7d34dbfb56347a5a0f2814550",
+  "project_path": null,
+  "declarations": [
+    "DelcourtPostle.duchet_meyniel",
+    "DelcourtPostle.colorable_of_hallRatio",
+    "DelcourtPostle.colorable_of_not_isMinor",
+    "DelcourtPostle.thm15_of_thm16",
+    "DelcourtPostle.little_lemma",
+    "DelcourtPostle.small_dense_subgraph_of_np",
+    "DelcourtPostle.np_bipartite",
+    "DelcourtPostle.small_dense_subgraph",
+    "DelcourtPostle.small_connected_subgraph_of_np",
+    "DelcourtPostle.small_connected_subgraph"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C83",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T05:23:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e99a456c4dac27c7d34dbfb56347a5a0f2814550",
+        "fork_repository": "PalomarArchive/jtraverso--delcourt-postle-small-graphs--c46be9099824",
+        "source_repository": "jtraverso/delcourt-postle-small-graphs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:40c5e62b8dd953f31e5249ad42f4926689a50b03448a4248ecfc1b5d3c01b3f2"
+}

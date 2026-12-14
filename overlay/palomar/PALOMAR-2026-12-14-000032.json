@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000032",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000032",
+  "version": 1,
+  "title": "Unconditional Certified Lower Bound for the Erdős Maximum-Term Constant (C_51a >= 58507881967451358 / 10^17)",
+  "abstract": "Self-contained Lean 4.36.0 + Mathlib v4.36.0 formalization proving that the set of beta(f) values over all transcendental entire functions is bounded above and that its supremum C_51a (teorth/optimizationproblems constant 51a, Erdős Problem #513) satisfies C_51a >= 58507881967451358 / 10^17 > 585078819674513478 / 10^18, strictly exceeding both André Röhrig's recorded lower bound 0.5850788196744 ([R2026b]) on C_51a and Arhan Canli's certified upper endpoint 0.585078819674513477028434145442 ([Can2026d]) for beta(f) of the specific [R2026b] witness function. Adapts the two-parameter Clunie-Hayman generalization f_{K, eps} of He and Tang (arXiv:2602.12217) and proves their Theorem 2.8 from first principles using elementary discrete roots-of-unity Cauchy estimates (C51a.Defs) and a Hadamard h(w)^m bilateral-Laurent annulus maximum-modulus argument (C51a.ScalingTheorem). Newly instantiates an exact Pythagorean-rational parameter pair (K_rat, eps_rat) and certifies the full cosine-series bound |P(theta)| <= 10^17 / 58507881967451358 (C51a.MarkovLukacsCert) by combining a degree-15 polynomial nonnegativity decomposition on [0, 1] with x = cos^2 theta (a positive multiple of x^15 plus (1 - x) times two degree-7 squares and 15 nonnegative monomials x^k (1 - x)^(14 - k), verified by ring and positivity) with exact rational arithmetic (norm_num) that verifies the step-by-step dyadic coefficient approximations (total error <= 5 / 10^21) and bounds the omitted infinite geometric tail by 26 / 10^21, under standard axioms [propext, Classical.choice, Quot.sound].",
+  "authors": [
+    "G. Du"
+  ],
+  "repository": "https://github.com/math-optimization-problems/c51a-erdos-maximum-term-constant",
+  "commit": "4a894cd8627da9c60113be42073393e28e3a53ff",
+  "project_path": "lower-bound-lean",
+  "declarations": [
+    "C51a.c51a_erdos_max_term_lower_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CV",
+      "math.CA"
+    ],
+    "msc2020": [
+      "30D15",
+      "30D20",
+      "65G20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T07:33:57Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4a894cd8627da9c60113be42073393e28e3a53ff",
+        "fork_repository": "PalomarArchive/math-optimization-problems--c51a-erdos-maximum-term-constant--09a2030e3265",
+        "source_repository": "math-optimization-problems/c51a-erdos-maximum-term-constant"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1503b6d312c951bcc70367b84ee7d0a602f229034330d51a747158a1b90ba762"
+}

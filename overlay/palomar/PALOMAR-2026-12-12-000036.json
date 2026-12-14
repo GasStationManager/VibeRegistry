@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000036",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000036",
+  "version": 1,
+  "title": "Independent Lean 4 Disproof of Uniqueness of Minimum-Surface Integral Boxes",
+  "abstract": "Rotge and Tenenbaum (2026) asked whether minimum-surface k-dimensional integral boxes of exact volume n are unique for k >= 3 (Tenenbaum 1976 proved k = 2; checked n <= 10^8 for k in {3, 4, 5}). Earlier disproofs were posted by Robert Smith (2026-11-29; k = 3 volume 3232819590, Lean proof), Yi Yu (2026-12-06, doi:10.5281/zenodo.24889582; all k >= 3), and Josh Roberts (2026-12-09, doi:10.5281/zenodo.25026287; Lean 4.36 deposit). Adapting the four core problem definitions and target uniqueness statement from google-deepmind/formal-conjectures (Apache-2.0), this package gives an independent Lean 4 / Mathlib derivation and formalization at volume 136541609120 (distinct from Smith's 3232819590), where (3838, 5656, 6290) and (4040, 4921, 6868) are the exact two minimizers (half-surface 81424988), lifting via prime-cube scaling (q > 81424988) and the sharp prime-padding threshold p >= 3607 (exact multiplicity 2) for all k >= 4, plus k = 2 uniqueness. All 9 proved declarations use standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/integral-box-uniqueness-refutation",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/integral-box-uniqueness-refutation",
+  "commit": "280e4c1c70b839c50a2318fd1f6942ad717fae7d",
+  "project_path": null,
+  "declarations": [
+    "IntegralBoxUniqueness.not_minimum_surface_box_unique",
+    "IntegralBoxUniqueness.counterexample_dim_three",
+    "IntegralBoxUniqueness.nonunique_all_dims_infinitely_many",
+    "IntegralBoxUniqueness.unique_dim_two",
+    "IntegralBoxUniqueness.halfSurfaceArea_eq_volume_mul_inv_sum",
+    "IntegralBoxUniqueness.edge_le_volume",
+    "IntegralBoxUniqueness.counterexample_dim_three_prime_scale",
+    "IntegralBoxUniqueness.counterexample_dim_three_exact_minimizers",
+    "IntegralBoxUniqueness.padded_boxes_minimal_iff_ge_3607"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11N25",
+      "11N37",
+      "52C17",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T10:02:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "280e4c1c70b839c50a2318fd1f6942ad717fae7d",
+        "fork_repository": "PalomarArchive/mathdiscoveries--integral-box-uniqueness-refutation--dfb65e5a2668",
+        "source_repository": "mathdiscoveries/integral-box-uniqueness-refutation"
+      }
+    ]
+  },
+  "statement_hash": "sha256:909f0212b8749c47c7372705cb83141765fcc87ebfcff872a92237fdb3473ee3"
+}

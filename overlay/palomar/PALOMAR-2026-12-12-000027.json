@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000027",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000027",
+  "version": 1,
+  "title": "Limits of Prodisjunctivity (Proposition 1.4), Torus Averaging Principle (Theorem 5.3), and Uniform Real-Analytic Sublevel-Set Decay (Lemma 5.4) for Linear Recurrence Value Sets",
+  "abstract": "A Lean 4.35.0 formalization of three unconditional core mathematical engines from \"The monadic theory of non-degenerate simple linear recurrence values is decidable for three dominant roots\" (Dave Goel, v1.06, 33 pp.). All library modules (lean/RecurrenceMSO/) and lean/RegistrySolution.lean compile with zero sorry, zero custom Lean axioms, and zero native_decide on Lean's three standard axioms (propext, Classical.choice, Quot.sound). The standalone Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, 276 lines, pure term-mode, three deliberate statement-side sorry placeholders) compares three unconditional research engines: (1) prop_1_4_limits_of_method (Proposition 1.4, Parts (1)-(2) complete, unconditional): Part (1) exhibits the order-5 simple non-degenerate integer linear recurrence uOrder5 with 5 dominant roots of modulus 25, connected identity component (q0 = 2), one positive component (a = 0) and one zero-reaching component (a = 1), together with sharp minimality showing no non-degenerate conjugate-closed dominant system with r <= 4 roots (hence no simple non-degenerate integer LRS of order k <= 4) has both a positive and a zero-reaching component; Part (2) exhibits both order-8 simple non-degenerate integer linear recurrences uOrder8D2 (D = 2, R = 6500) and uOrder8D1 (D = 1, R = 5000), each with 7 dominant roots, connected identity component (q0 = 2, plus explicit 2-torus surjectivity at D = 2), one positive and one zero-reaching component, whose infinite non-negative value sets take residues 1 and 3 mod 4 infinitely often while never realizing the consecutive block (1, 1, 1) mod 4 (proving neither increasing enumeration is prodisjunctive); (2) thm_5_3_averaging_principle (Theorem 5.3, discrete-to-continuous averaging principle on T^D, unconditional): for any torus dimension D, irrational rotation q0 * theta_0, continuous component functions F_a with measure-zero zero sets and level boundaries, sequence growth |v_m| >= R^((2/3) m) for m >= N0, and continuous pattern data (I, b, delta, D0) meeting conditions (a)-(d) (with ENNReal tail sum < volume I / 10) together with two Haar-null frontier hypotheses added in Lean because Lean generalizes from semialgebraic I and trigonometric-polynomial F_a to arbitrary open I and continuous F_a — namely that the pattern region I has Haar-null frontier (volume (frontier I) = 0) and that every slice set at offset d >= D0 (including offsets d = b_j excluded from the tail sum) has Haar-null frontier — proves that for all sufficiently large N at least (4/5)(mu(I)/T) N integers n in [N, 2N] with n = t_0 (mod T) realize (DPR) via n_j = n + b_j, and hence (DPR) holds for every N >= 1; and (3) lem_5_4_analytic_sublevel (Lemma 5.4, uniform sublevel-set measure decay, unconditional): for any dimension k0 >= 1, sup-norm compact ball U0 = closedBall x0 r in R^{k0} (r > 0), and finite-dimensional real vector space V of functions real-analytic at every point of U0, proves there exist uniform constants C > 0 and M >= 1 such that for every g in V not identically zero on U0 and every zeta > 0, vol({x in U0 : |g(x)| <= zeta}) <= C (zeta / sup_{U0} |g|)^(1/M). The companion proof library (lean/RecurrenceMSO/) additionally proves unconditionally Corollary 5.5 (exponential decay of slice-set measures for trigonometric polynomials), Lemma 5.7 in dimension D = 1 (clean open sub-arcs avoiding slice sets), Lemma 5.8(2) (finiteness and cardinality bound |H_bad(V0)| <= s * q0), Lemma 3.1 (effective Cauchy and log R lower bounds), Corollary 3.4 (sign agreement), Lemma 3.5(1)-(2) (order transfer and sparsity), Section 4 Step 1 (bounded sorting window), and Section 7 (automatic no-lower-resonant-partner structural classification for disconnected r = 3); and proves conditionally (Lemma 3.6 and Proposition 3.7, existence of classical r <= 3 growth and separation thresholds) from explicit named Prop inequalities on abstract height functions (MatveevUnitBound and OneAngleLowerBound, plus explicit height-compatibility and Liouville lower-bound hypotheses in Lemma 3.6 and explicit base-height and linear shifted-height-growth hypotheses in Proposition 3.7; companion library only, never in the Comparator). The paper's main MSO decidability theorems (Theorems 1.1-1.3), Lemma 5.6, Lemma 5.7 for D >= 2, Theorem 5.9, and all decidability, effective computability, and automata/transducer claims are NOT formalized in Lean.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_monadic-theory-linear-recurrence-values",
+  "commit": "1befdb8bd7e581b8ad8d85a0b665e5260849178a",
+  "project_path": "lean",
+  "declarations": [
+    "RecurrenceMSORegistry.prop_1_4_limits_of_method",
+    "RecurrenceMSORegistry.thm_5_3_averaging_principle",
+    "RecurrenceMSORegistry.lem_5_4_analytic_sublevel"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.DS",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "68Q60",
+      "11B37",
+      "11J86",
+      "37A44"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T07:18:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1befdb8bd7e581b8ad8d85a0b665e5260849178a",
+        "fork_repository": "PalomarArchive/david44hello--paper_monadic-theory-linear-recurrence-values--f4538ecf3382",
+        "source_repository": "david44hello/paper_monadic-theory-linear-recurrence-values"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f3c3f66661f34131c8af47d29c489af10f077030a0083124e627f4a6915a6bd2"
+}

@@ -1,0 +1,71 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000018",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000018",
+  "version": 1,
+  "title": "Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity",
+  "abstract": "Main results of Paper III (preprint 1.0), stated with Mathlib definitions only, for a finite simple graph G on a finite type V with edge vectors indexed by G.edgeSet. A feasible correction is a real symmetric A with I + A positive semidefinite and A_ij = 0 whenever i, j are not adjacent (so the diagonal vanishes); Q_r(G) is the set of edge vectors (|A_ij|^r) over feasible corrections and H_r(G) its convex hull; the matching polytope is the convex hull of the incidence vectors of the matchings of G. (1) Theorem 3.1: for r > 0, H_r(G) is a polytope iff G is triangle-free (r >= 2) or every vertex has degree at most one (0 < r < 2); Corollary 3.2: H_r(G) is a polytope iff it equals the matching polytope. (2) Theorem 4.1: Q_r(G) is convex iff G is a forest (0 < r < 1), has no theta subgraph, equivalently (for nonempty V) is a cactus (r = 1), is a disjoint union of stars and triangles (1 < r <= 2), or has maximum degree at most one (r > 2). (3) Proposition 2.2 (lifted description of Q_2(K_3)) and Lemma 4.2 (Q_r(K_3) convex for 1 < r <= 2). (4) Theorem 5.2: for r >= 2, H_r(G) is the convex hull of the block assignment image U_r(G), for a block list of G (tree-like list of maximal nonseparable vertex sets). (5) Theorem 6.1: if every block is a triangle or triangle-free, H_2(G) is the projection of the system (6.1) (local matching polytopes, one 3 x 3 PSD block per triangle, coupling degree inequalities); Corollary 6.2: if every nonseparable vertex set has at most two vertices or is an induced cycle (cactus), the matching polytopes can be replaced by degree inequalities plus one odd-cycle inequality. (6) Identity (8.1): for r > 0 and any tree-like list of vertex sets covering every vertex and every edge (e.g. the blocks), Q_r(G) is the set of x with x_ij = (d_iB d_jB)^(r/2) z^B_ij, z^B in Q_r(G[B]), d >= 0 and sum_{B containing i} d_iB = 1. (7) Theorem 7.2, the reduction: for the complement of H plus k anchors with 0/1 weights, the optimum of sum over anchor edges of A_e^2 equals n iff H has a real orthogonal representation in R^k (attained and supremum forms). (8) Theorem 7.3, the combinatorial content of the two-prism reduction: the gadget value is |V(G)| - 3 = 12|E| for a properly 3-colourable source graph; Appendix A: orthonormal triples a, b, x in R^n with a_i orthogonal to b_i, b_i orthogonal to x_i and projection loss at most 5/43 give each x_i a unique a_j with squared overlap above 1/2; soundness: if every 3-colouring of a multigraph with |E| edges leaves at least delta |E| monochromatic edges (any real delta), every feasible correction has objective at most (1 - 5 delta/172) 12|E|; for delta = 172/2925 this is (1 - 1/585) 12|E|.",
+  "authors": [
+    "Juan Pablo Traverso Gianini"
+  ],
+  "repository": "https://github.com/jtraverso/psd-powered-images",
+  "commit": "a4b5512f4b55731ec05b8b7f3dda31c9183bbffe",
+  "project_path": null,
+  "declarations": [
+    "PSDPoweredImages.isPolytope_powerHull_iff",
+    "PSDPoweredImages.isPolytope_powerHull_iff_eq_matchingHull",
+    "PSDPoweredImages.theorem_4_1",
+    "PSDPoweredImages.block_assignment_identity_blocks",
+    "PSDPoweredImages.theorem_6_1_blocks",
+    "PSDPoweredImages.corollary_6_2_cactus",
+    "PSDPoweredImages.corollary_6_2_blocks",
+    "PSDPoweredImages.identity_8_1",
+    "PSDPoweredImages.reduction_attained_iff",
+    "PSDPoweredImages.reductionValue_eq_card_iff",
+    "PSDPoweredImages.mem_sqTri_iff_lift",
+    "PSDPoweredImages.convex_powTri",
+    "PSDPoweredImages.two_prism",
+    "PSDPoweredImages.gadget_identity",
+    "PSDPoweredImages.gadgetObjective_le",
+    "PSDPoweredImages.gadget_complete",
+    "PSDPoweredImages.gadget_sound",
+    "PSDPoweredImages.gadget_gap"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.OC"
+    ],
+    "msc2020": [
+      "05C50",
+      "90C22",
+      "05C70",
+      "15B48",
+      "52A05",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T05:05:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a4b5512f4b55731ec05b8b7f3dda31c9183bbffe",
+        "fork_repository": "PalomarArchive/jtraverso--psd-powered-images--6d7b759a03de",
+        "source_repository": "jtraverso/psd-powered-images"
+      }
+    ]
+  },
+  "statement_hash": "sha256:cbb5807c404f012bdd6975398b65d3a5763926715003106be679f0166b866cd3"
+}

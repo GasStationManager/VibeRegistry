@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000032",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000032",
+  "version": 1,
+  "title": "Structural universality in hypergraph Turán theory for every uniformity at least three",
+  "abstract": "For each uniformity r at least three, a binary word determines a finite family of forbidden simple r-uniform hypergraphs. If the fixed universal evaluator runs forever on the word, the family's Turán density equals a fixed algebraic number, and every nearly extremal free hypergraph sequence approaches one finite profile in edge-edit distance. If it halts, the density is strictly larger and the extremal space splits into two disjoint nonempty compact phases. Each phase is homeomorphic to the entire extremal space for a single forbidden three-graph constructed from the same word. Two fixed test graphs distinguish the phases by their individual homomorphism densities. The construction is computable jointly in the uniformity and the word, and primitive recursive in the word for each fixed uniformity.",
+  "authors": [
+    "Xizhi Liu"
+  ],
+  "repository": "https://github.com/xliu2022/turan-universality-lean",
+  "commit": "e97276f00b33cda3640464c31dc0c2370ee18449",
+  "project_path": null,
+  "declarations": [
+    "TuranUniversality.Registry.structural_v5_main_theorem"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.LO"
+    ],
+    "msc2020": [
+      "05C65",
+      "05C35",
+      "03D35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T08:39:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e97276f00b33cda3640464c31dc0c2370ee18449",
+        "fork_repository": "PalomarArchive/xliu2022--turan-universality-lean--9b8318dc3423",
+        "source_repository": "xliu2022/turan-universality-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e800c2191d606710509a558424b9027ee1bd1a0856bd801f9d3cd0956d2c9e45"
+}

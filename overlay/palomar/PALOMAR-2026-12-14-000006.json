@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000006",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000006",
+  "version": 1,
+  "title": "The Incentive Cost of Correlated Information in Decision Environments",
+  "abstract": "A source information structure for a group of players is replaced by a target structure with the same prior over a finite state. The replication cost asks how large an ex-ante deviation gain must be tolerated so that every Bayes correlated equilibrium outcome of the source can be reproduced exactly under the target. This entry restricts attention to decision environments: finite games without payoff externalities, in which each player's payoff depends only on the state and its own action, played under a source rule in which each player independently best-responds to its own signal. Three results are formalized. First, the cost over decision environments equals a game-free quantity, the decision simulation error: the smallest, over couplings of the two structures, of the largest player's total-variation distance between the joint law of the state with its old and new signals and the best law obtainable from its old signal alone by a private randomization. Every decision environment can be reproduced within this bound, and a labelled environment, in which player i chooses among |S_i|^2 |T_i| labelled actions with payoffs in [0,1], forces a deviation gain at least this large on every exact reproduction. The decision simulation error never exceeds the general replication cost. Second, the decision simulation error vanishes exactly when some coupling makes each player's new signal conditionally independent of the state given its old signal. Third, in an explicit two-player example with a fair binary state, in which one player additionally learns whether the other's two forecasts agree, the decision simulation error is 0 while the general replication cost is exactly 3/40, so restricting to decision environments can miss a change in the information structure that games with payoff externalities detect.",
+  "authors": [
+    "Arthur Freitas Ramos"
+  ],
+  "repository": "https://github.com/Arthur742Ramos/private-forecast",
+  "commit": "63af413a177292bc955c80ceac6c49c78d2be791",
+  "project_path": null,
+  "declarations": [
+    "PrivateForecast.PalomarDecision.decisionEnvironments",
+    "PrivateForecast.PalomarDecision.decisionZero",
+    "PrivateForecast.PalomarDecision.agreementExample"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "econ.TH",
+      "cs.GT"
+    ],
+    "msc2020": [
+      "91A27",
+      "91B44",
+      "62B15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T00:49:03Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "63af413a177292bc955c80ceac6c49c78d2be791",
+        "fork_repository": "PalomarArchive/Arthur742Ramos--private-forecast--243c22fe37c5",
+        "source_repository": "Arthur742Ramos/private-forecast"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0b08a78d73e1c74dbb138ad074d6b207df65dec3f82b5ac35831707774e02ecc"
+}

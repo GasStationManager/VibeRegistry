@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000047",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000047",
+  "version": 1,
+  "title": "Frankl's conjecture for bipartite graphs of treewidth at most three",
+  "abstract": "Each side of a finite bipartite graph of treewidth at most three with an edge has a vertex in at most half of the inclusion-maximal independent sets.",
+  "authors": [
+    "Haowen Deng"
+  ],
+  "repository": "https://github.com/emerardd/frankl-treewidth3-lean",
+  "commit": "dca83985e03a8caa3698d9848b0419472ce0fb6e",
+  "project_path": null,
+  "declarations": [
+    "Frankl.frankl_treewidth_three"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C69",
+      "05D05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T12:36:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "dca83985e03a8caa3698d9848b0419472ce0fb6e",
+        "fork_repository": "PalomarArchive/emerardd--frankl-treewidth3-lean--9cb565a82610",
+        "source_repository": "emerardd/frankl-treewidth3-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b2a6dd4b44d3753447b083a81de10ffb564d9d141bb9a21d7ce11e96959b7041"
+}

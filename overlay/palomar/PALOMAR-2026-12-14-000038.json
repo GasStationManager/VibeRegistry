@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000038",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000038",
+  "version": 1,
+  "title": "Explicit Twelve Stationary Pairs on Two Coplanar Confocal Ellipses (Theorem 1.1 Counterexample)",
+  "abstract": "A 100% unconditional Lean 4.35.0 formalization of the explicit rational counterexample in Theorem 1.1 of \"The Gronchi-Bau-Grassi Coplanar Conjecture Is False: Exact Stationary-Point Maxima Are 12 (Coplanar Ellipses) and 5 (Non-Obtuse Parabolas)\" (Dave Goel, v1.08, 29 pp.). The standalone Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, 47 lines, 1 deliberate statement-side sorry placeholder) compares Confocal.twelve_stationary with exact definition matching strictly on Lean's three standard axioms (propext, Classical.choice, Quot.sound), proving that the printed rational pair of distinct noncircular coplanar confocal ellipses (ecc1 = 39999/40001, minor1 = 400/40001, ecc2 = 399/401, minor2 = 40/401, axis2 = 21*ecc1/(20*ecc2), tiltCos = 4095/4097, tiltSin = 128/4097) admits exact cardinality 12 distinct real stationary pairs for squared distance across both full orbits (including the two zero-length intersection chords and ten nonzero parallel-normal chords), refuting the conjectured coplanar upper bound of 10. Supporting modules under lean/Confocal/ and lean/Supporting.lean (28 additional audited theorems, 29 total in PrintAxioms.lean) prove exact orbital parameter identities, equivalence between geometric normal-orthogonality stationarity and simultaneous vanishing of both partial derivatives of squared distance in eccentric anomalies, exact branch counts (2 intersection + 10 parallel-normal), and simplicity of all 12 roots of the univariate eliminant. Geometric 2D Hessian nondegeneracy, Morse indices, open perturbative persistence, universal coplanar and collinear upper bounds in Theorem 1.1, global coprimality and spatial capacity (Theorem 2.2), Proposition 3.5 (non-confocal concentric ellipses), Theorem 4.1 (circle-ellipse), Theorem 5.1 (confocal parabolas), and Theorem 6.1 (6D spatial interval-arithmetic atlas) are NOT formalized in Lean.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_confocal-conics-stationary-points",
+  "commit": "6e417e52a2248fc997982700075affa5eb1ab088",
+  "project_path": "lean",
+  "declarations": [
+    "Confocal.twelve_stationary"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AG",
+      "math.DS",
+      "math.NA"
+    ],
+    "msc2020": [
+      "70F15",
+      "70F10",
+      "14P05",
+      "65G20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T09:39:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6e417e52a2248fc997982700075affa5eb1ab088",
+        "fork_repository": "PalomarArchive/david44hello--paper_confocal-conics-stationary-points--18dabbaf1fbf",
+        "source_repository": "david44hello/paper_confocal-conics-stationary-points"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a64bf609e21c4af2be827227b950ff9c67fac0835091f6242f01ddb8d95b3ac3"
+}

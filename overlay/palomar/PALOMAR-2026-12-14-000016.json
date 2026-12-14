@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000016",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000016",
+  "version": 1,
+  "title": "Two questions attached to Erdős Problem 169 follow from Erdős Problem 3",
+  "abstract": "Lean 4 / Mathlib proof of two conditional statements. Let f(k) be the supremum of the sum of 1/n over sets of positive integers with no k-term arithmetic progression (Erdős Problem 169). Assume the statement of Erdős Problem 3: a set of positive integers whose reciprocals have a divergent sum contains arbitrarily long arithmetic progressions. Then (1) for every k ≥ 3 and ε > 0 there is N such that every set of integers ≥ N with no k-term arithmetic progression has reciprocal sum less than ε, which is a question of Erdős (1980) recorded on erdosproblems.com/169; and (2) f(k) is finite for every k ≥ 3. The proof of (1) places finite parts of hypothetical counterexamples in blocks, each starting beyond twice the end of the previous one; the union has a divergent reciprocal sum and no (k+1)-term progression. (2) follows from (1). Problem 3 itself is a hypothesis here and is not proved or imported.",
+  "authors": [
+    "ukniusanqian-alt"
+  ],
+  "repository": "https://github.com/ukniusanqian-alt/erdos169-tail-lean",
+  "commit": "fb76218ffa9c5bc1e31c249185d9685e56612e37",
+  "project_path": null,
+  "declarations": [
+    "Erdos169.erdos_169.variants.uniform_tail_of_erdos_3",
+    "Erdos169.erdos_169.variants.finite_extremal_sums_of_erdos_3"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B25",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T03:26:21Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fb76218ffa9c5bc1e31c249185d9685e56612e37",
+        "fork_repository": "PalomarArchive/ukniusanqian-alt--erdos169-tail-lean--66668163824d",
+        "source_repository": "ukniusanqian-alt/erdos169-tail-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c68174d6ce9478c96db88fd3209ef2522ec596cf9f9e7bcfa6e558d9ebab21cc"
+}

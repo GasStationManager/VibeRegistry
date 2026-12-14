@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000015",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000015",
+  "version": 1,
+  "title": "Wilson's theorem for clique decompositions",
+  "abstract": "Lean 4 formalization of Wilson's theorem for clique decompositions. For each q ≥ 2 and every n ≥ 2^(2^(2^10 q^3)), the complete graph K_n decomposes into copies of K_q exactly when q - 1 divides n - 1 and binom(q, 2) divides binom(n, 2).",
+  "authors": [
+    "Gabriel Dahia"
+  ],
+  "repository": "https://github.com/gdahia/ExistenceOfSteinerSystems",
+  "commit": "6c87b1a6e462286f9c3aa43d9d53c97c6d30b2b2",
+  "project_path": null,
+  "declarations": [
+    "SimpleGraph.exists_isCliqueDecomposition_iff_dvd'"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05B05",
+      "05C70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T04:07:29Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6c87b1a6e462286f9c3aa43d9d53c97c6d30b2b2",
+        "fork_repository": "PalomarArchive/gdahia--ExistenceOfSteinerSystems--b10f1962314b",
+        "source_repository": "gdahia/ExistenceOfSteinerSystems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ca8e1228d6f19e3264ced9daedb16f538ba7632bd0b14b5704cc8f57ba0383dc"
+}

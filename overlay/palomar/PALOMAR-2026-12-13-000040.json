@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000040",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000040",
+  "version": 1,
+  "title": "Sub-7/48 Asymptotic, Explicit All-n, and Corank-Gap Reset-Threshold Bounds for Synchronizing Automata",
+  "abstract": "Standalone Lean 4.35.0 formalization over Mathlib proving seven headline theorems on reset thresholds and corank-length gaps of complete synchronizing deterministic finite automata (DFAs) over arbitrary alphabets: (1) an all-n quadratic-remainder bound rt(A) <= (7/48 - 121/10^15) n^3 + quadConst * n^2 for all synchronizing DFAs on n >= 1 states (exists_quad_resetThreshold_le_sub_121_ten_pow_fifteen); (2) a pure asymptotic cubic bound rt(A) <= (7/48 - 1/10^13) n^3 for all synchronizing DFAs with n >= thresholdStates (exists_threshold_resetThreshold_le_sub_ten_pow_thirteen); (3) an explicit all-n bound rt(A) <= (41/250) n^3 + 41 n^2 for every strongly connected synchronizing DFA on n >= 1 states (Automaton.stronglyConnected_resetThreshold_le_fortyOne_twoFifty); (4) an explicit all-n bound rt(A) <= (41/250) n^3 + 42 n^2 for every synchronizing DFA on n >= 1 states (Automaton.resetThreshold_le_fortyOne_twoFifty); (5) a source-defect exact-transversal corank-gap bound delta(r) <= lambda(r) + max(r - d_1(A), 0) + 1 (written in Lean with natural-number subtraction r - A.sourceDefect truncated at 0) for every synchronizing n-state DFA and every 1 <= r with r + 1 < n (Automaton.corankGap_le_minCorankLength_add_sub_sourceDefect); (6) exact tightness and arbitrarily large separation d on the explicit infinite binary synchronizing family sourceExtendedCernyFour d for every d >= 1 at r = d + 1 > d (exists_automaton_strict_sourceDefect_improvement); and (7) a fiber-multiplicity cheap-gap theorem: for every synchronizing n-state DFA, every target corank 1 <= r with r + 1 < n, every tau with tau + 1 < n, and any length-lambda(r) word v of corank at least r satisfying |singletonFibers v| >= 2 and k = n - |singletonFibers v| < delta(tau), delta(r) <= lambda(tau) + k (Automaton.corankGap_le_minCorankLength_add_nonSingletonDefect). Provenance and distinction of contributions: (a) mathematically, Theorems (1)-(5) adapt and strengthen the existential sub-7/48 bound, explicit (24646/149769) n^3 + 50 n^2 bound, and global bound delta(r) <= lambda(r) + r + 1 of unrefereed Hexagon preprint 2611.00932v1 (accompanied by cerny-lean v1.0.0, doi:10.5281/zenodo.24463928), while Theorem (7) adapts and extends Shitov's (2019, arXiv:1901.06542) cheap-gap bound delta(r) <= lambda(tau) + 2 r, on top of background methods of Pin-Frankl (1982/1983), Szykula (2018), and Hexagon preprints 2611.00172v1 and 2611.00506v1 (sponsor Sungbin Hong); (b) all Lean 4.35.0 definitions and proofs in this repository are written independently from scratch over Mathlib without reusing code from cerny-lean v1.0.0 or existing Palomar entries; and (c) the new results proved here are the concrete 121/10^15 and 1/10^13 sub-7/48 savings, the unconditional (41/250) n^3 + 42 n^2 (41 n^2 strongly connected) all-state bounds, the source-defect corank-gap bound delta(r) <= lambda(r) + max(r - d_1(A), 0) + 1 with the explicit witness family sourceExtendedCernyFour d, and the fiber-multiplicity extension. Scope boundaries: quadConst and thresholdStates in Theorems (1)-(2) are existential in Challenge.lean and witnessed internally by explicit constants that are astronomically large (>= 2^(10^31)), whereas practical finite state counts are addressed separately by Theorems (3)-(4); Cerny's quadratic conjecture (n - 1)^2 and any subcubic o(n^3) bound remain open and outside scope. All seven theorems in Solution.lean are verified in Lean 4.35.0 with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/cerny-cubic-reset-bound",
+  "commit": "d6f8ccb5ec559e903e4aecc6fd2989e11c6ebfa3",
+  "project_path": null,
+  "declarations": [
+    "CernyCubicResetBound.exists_quad_resetThreshold_le_sub_121_ten_pow_fifteen",
+    "CernyCubicResetBound.exists_threshold_resetThreshold_le_sub_ten_pow_thirteen",
+    "CernyCubicResetBound.Automaton.stronglyConnected_resetThreshold_le_fortyOne_twoFifty",
+    "CernyCubicResetBound.Automaton.resetThreshold_le_fortyOne_twoFifty",
+    "CernyCubicResetBound.Automaton.corankGap_le_minCorankLength_add_sub_sourceDefect",
+    "CernyCubicResetBound.exists_automaton_strict_sourceDefect_improvement",
+    "CernyCubicResetBound.Automaton.corankGap_le_minCorankLength_add_nonSingletonDefect"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.FL",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68Q45",
+      "05C20",
+      "68R10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T10:35:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d6f8ccb5ec559e903e4aecc6fd2989e11c6ebfa3",
+        "fork_repository": "PalomarArchive/truth-mines--cerny-cubic-reset-bound--c6498976985d",
+        "source_repository": "truth-mines/cerny-cubic-reset-bound"
+      }
+    ]
+  },
+  "statement_hash": "sha256:266da69f4872e8417320781092ce0420fd1b561d6a6991144c7e526897adff9d"
+}

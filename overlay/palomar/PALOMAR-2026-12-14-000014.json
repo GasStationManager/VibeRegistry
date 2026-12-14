@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000014",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000014",
+  "version": 1,
+  "title": "Total Coloring with Δ + 4 Colors",
+  "abstract": "For every finite simple graph G, χ″(G) ≤ χ′(G) + 3 ≤ Δ(G) + 4. Given a proper edge coloring with q ≥ 1 colors, Theorem U extends any prescribed proper vertex coloring from a palette of q + 3 colors. Edges with neither endpoint in the original conflict set keep their colors. Each edge receiving an extra color can be assigned a distinct endpoint in that set. The development proves Vizing's edge-coloring theorem and constructs a proper vertex coloring as well.\nLemma U concerns an involution m : V → V on a finite set V, allowing fixed points. Each row a ∈ X ⊆ V has at least two options in Y a ⊆ V. Distinct rows have disjoint option sets. Row a excludes a and m a, equivalently y ≠ a and m y ≠ a for every y ∈ Y a. We can choose one f a ∈ Y a per row and an active set A ⊆ X such that, with B = f '' A, every x ∈ X satisfies x ∈ A ↔ x ∉ B ∧ (m x = x ∨ m x ∈ B). Thus x is active exactly when no active row selects x and either m fixes x or an active row selects m x.",
+  "authors": [
+    "Ali Uyar"
+  ],
+  "repository": "https://github.com/aliuyar1234/total-coloring-delta-plus-four-lean4",
+  "commit": "edf248e7d7faeafecdcad5614fdf3916b8a91589",
+  "project_path": null,
+  "declarations": [
+    "TotalColoring.Results.lemmaU",
+    "TotalColoring.Results.vizing_edge_coloring",
+    "TotalColoring.Results.theoremU_extension_support",
+    "TotalColoring.Results.theoremU_extension",
+    "TotalColoring.Results.total_coloring_le_maxDegree_add_four"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T02:48:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "edf248e7d7faeafecdcad5614fdf3916b8a91589",
+        "fork_repository": "PalomarArchive/aliuyar1234--total-coloring-delta-plus-four-lean4--9fb2da8a99cd",
+        "source_repository": "aliuyar1234/total-coloring-delta-plus-four-lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:bbbe5ffa6421279013a33d4adbc5df0574dc99dcc3b35532636b808d4a7bf7ca"
+}

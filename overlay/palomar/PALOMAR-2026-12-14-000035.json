@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000035",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000035",
+  "version": 1,
+  "title": "Ohba's conjecture: chromatic-choosability of graphs on at most 2χ(G)+1 vertices (Noel–Reed–Wu)",
+  "abstract": "A Lean 4 / Mathlib proof of Ohba's conjecture as proved by Noel, Reed and Wu (A proof of a conjecture of Ohba, J. Graph Theory 79(1) (2015) 86–102, doi:10.1002/jgt.21819; arXiv:1211.1999): every finite graph G with |V(G)| <= 2 chi(G) + 1 satisfies ch(G) = chi(G). List colourings use the definitions ListColourable and ChoosableWith of PALOMAR-2026-10-15-000005 v2 (imported, not copied): ListColourable G L means there is a proper colouring c : G.Coloring C with c v in L v for every v; ChoosableWith G C k means every assignment of lists L v : Finset C with at least k elements is ListColourable. (1) OhbaNRW.ohba: for every finite vertex type V, every graph G on V, every k with G.Colorable k and card V <= 2k + 1, and every colour type C (in any universe, possibly empty), ChoosableWith G C k. (2) OhbaNRW.ohba_chromatic_choosable: if card V <= 2 chi + 1 with chi = G.chromaticNumber.toNat (finite for finite V), then G is ChoosableWith over every colour type with chi colours, and ChoosableWith G (Fin k) k implies chi <= k; together ch(G) = chi(G). (3) OhbaNRW.ohba_core, the complete multipartite form used in the proof: a complete multipartite graph is encoded by a part map p : V -> ℕ and a vertex set S : Finset V (u, v adjacent iff p u != p v); if S meets at most k parts (numParts p S = #(S.image p) <= k), #S <= 2k + 1 and every list L v (v in S) has at least k colours of a nonempty type C with decidable equality, then there is f : V -> C with f v in L v for v in S and f u != f v whenever u, v are both in S and p u != p v (Colourable p S L). (4) Sanity checks: K_{3,3} (6 > 2·2 + 1 vertices) is not 2-choosable over ℕ (K33_not_two_choosable, lists {1,2}, {1,3}, {2,3} on both sides); the complete k-partite graph K_{2,...,2} (cocktailParty k on Fin k × Fin 2, adjacency by different first coordinates) is k-choosable over every colour type (cocktailParty_choosable, the Erdős–Rubin–Taylor theorem, a corollary of (1)); K_{2,2,2} is 3-choosable over ℕ (K222_three_choosable).",
+  "authors": [
+    "Juan Pablo Traverso Gianini"
+  ],
+  "repository": "https://github.com/jtraverso/ohba-conjecture-noel-reed-wu",
+  "commit": "98dcae82a3cb294cfcf131118dbba1af7701e6de",
+  "project_path": null,
+  "declarations": [
+    "OhbaNRW.ohba",
+    "OhbaNRW.ohba_chromatic_choosable",
+    "OhbaNRW.ohba_core",
+    "OhbaNRW.K33_not_two_choosable",
+    "OhbaNRW.cocktailParty_choosable",
+    "OhbaNRW.K222_three_choosable"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T08:28:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "98dcae82a3cb294cfcf131118dbba1af7701e6de",
+        "fork_repository": "PalomarArchive/jtraverso--ohba-conjecture-noel-reed-wu--f6fe42b9ea51",
+        "source_repository": "jtraverso/ohba-conjecture-noel-reed-wu"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c1e149d6e0e0253667d8d78fccba4f2cd0f9d6ae614a5b991ba650a0095940bc"
+}

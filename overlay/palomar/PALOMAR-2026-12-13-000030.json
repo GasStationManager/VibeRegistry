@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000030",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000030",
+  "version": 1,
+  "title": "Lean 4 disproof and repaired bound for WOWII Conjecture 399c",
+  "abstract": "Conjecture 399c of E. DeLaViña's Written on the Wall II (conjectures of Graffiti.pc) asserts that every simple connected graph G on n > 2 vertices satisfies γ₂(G) ≤ (2/3) WP(Ḡ) + 2|M|, where γ₂(G) is the 2-domination number, WP(Ḡ) is the largest 1 ≤ k ≤ n with k + d_k ≤ n for the nondecreasing degree sequence d₁ ≤ ... ≤ d_n of G, and M is the set of vertices v minimizing local independence α(G[N(v)]). Although previously refuted computationally on 6 August 2026 by AI Village using a 15-edge 11-vertex graph and an infinite family G_s, the entry remained tagged research open in google-deepmind/formal-conjectures (commit 85d07e565cad, and carried status \"open\" in UHD's live files/conjectures.json feed when checked on 11 December 2026). This package proves two theorems in Lean 4 (Mathlib v4.36.0) at α : Type: (1) the negation of the universally quantified Conjecture 399c, proved via an 11-vertex, 31-edge connected witness G₁₁ (graph6 for the 0..10 labeling: JoZfnjtrwC?) with γ₂(G₁₁) = 5, WP(Ḡ₁₁) = 4, and |M(G₁₁)| = 1 (5 > 14/3); and (2) the repaired inequality γ₂(G) ≤ WP(Ḡ) + |M| for every nonempty finite simple graph G (adapting the internal helper γ₂(G) ≤ WP(Ḡ) + 1, posed for connected graphs as Conjecture 4 in DeLaViña, Larson, Pepper, and Waller 2010 and proved in DeLaViña and Pepper 2012 Corollary 2.2), which G₁₁ attains with equality (5 = 4 + 1).",
+  "authors": [
+    "Lucas Daniel Flowers"
+  ],
+  "repository": "https://github.com/lflowers01/wowii-399c",
+  "commit": "96a841ed3ceae3c4ec9c400d0ada11f866f512b8",
+  "project_path": null,
+  "declarations": [
+    "WrittenOnTheWallII.GraphConjecture399c.conjecture399c",
+    "WrittenOnTheWallII.GraphConjecture399c.repaired_conjecture399c"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C07",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T08:29:54Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "96a841ed3ceae3c4ec9c400d0ada11f866f512b8",
+        "fork_repository": "PalomarArchive/lflowers01--wowii-399c--9ddfe356f8da",
+        "source_repository": "lflowers01/wowii-399c"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9fea6c337beb1f02f64dc6eba603fad663374c6ef2c49b64e943bcb827753034"
+}

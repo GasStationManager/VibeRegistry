@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000079",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000079",
+  "version": 1,
+  "title": "Metric Simultaneous Approximation on the Exponential Graph",
+  "abstract": "A Lean 4 proof of an almost-everywhere quantitative lower bound on simultaneous approximation of the real and complex exponential graphs by tuples of complex algebraic numbers, in terms of joint field degree and maximum absolute logarithmic Weil height. One dimension-dependent constant applies to both cases.",
+  "authors": [
+    "Quanyu Tang",
+    "Lei Wu",
+    "Shenhao Xu"
+  ],
+  "repository": "https://github.com/QuanyuTang-alt/exponential-graph-metric-palomar",
+  "commit": "ebb1bc0636896cd229b29ed05ac3364851c4dd21",
+  "project_path": null,
+  "declarations": [
+    "ExponentialGraph.metric_simultaneous_approximation"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.LO"
+    ],
+    "msc2020": [
+      "11J83",
+      "11J91",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T23:21:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ebb1bc0636896cd229b29ed05ac3364851c4dd21",
+        "fork_repository": "PalomarArchive/QuanyuTang-alt--exponential-graph-metric-palomar--782278570352",
+        "source_repository": "QuanyuTang-alt/exponential-graph-metric-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d669689ebbf7bd2abf315ddd74b09f2be2930897d26056bfdb5b8b04ba30a335"
+}

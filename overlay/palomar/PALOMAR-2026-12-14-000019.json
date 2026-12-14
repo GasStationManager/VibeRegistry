@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000019",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000019",
+  "version": 1,
+  "title": "Erdos Problem 126: Erdos-Turan Bounds log n << f(n) << n / log n",
+  "abstract": "Lean 4 formalization of the Erdos-Turan (1934) asymptotic bounds log n << f(n) << n / log n for the minimum number of prime factors of prod_{a != b in A} (a + b) over n-element sets A.",
+  "authors": [
+    "znhjsnb"
+  ],
+  "repository": "https://github.com/znhjsnb/palomar-proofs-6",
+  "commit": "f3ca6fed4d7348cc50e0e806ac6f4937bf717d84",
+  "project_path": "erdos_126",
+  "declarations": [
+    "Erdos126.erdos_126.variants.IsBigO"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N25",
+      "11B75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T04:13:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f3ca6fed4d7348cc50e0e806ac6f4937bf717d84",
+        "fork_repository": "PalomarArchive/znhjsnb--palomar-proofs-6--faa1a7048e6d",
+        "source_repository": "znhjsnb/palomar-proofs-6"
+      }
+    ]
+  },
+  "statement_hash": "sha256:730637afb58d6faa53c525f99c5f163e9d466397dcf6f914e3ea9dae7f6d0da5"
+}

@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000072",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000072",
+  "version": 1,
+  "title": "Upper Bound C_89c <= 0.7406877629353 * 2^(-14) for the Ramsey Multiplicity of K_6",
+  "abstract": "Self-contained Lean 4.36.0 + Mathlib v4.36.0 formalization proving the exact rational upper bound C_89c <= 164822746211390042296618987193 / 3645876183002948623203822745944064 = 0.7406877629352644... * 2^(-14) <= 0.7406877629353 * 2^(-14) for the Ramsey multiplicity constant of K_6, strictly improving [Par2026] (291642684592835492281149 / 6451130939727446197512699904) and [Jac2026]. The witness is a vertex-transitive 2,048-block non-Cayley balanced sign-split step graphon over F_2^3 x F_2^4 x F_2^3 x F_2 taking edge values in {0, 183/422, 1} (p = 605/844, delta = 239/844), formally verified using standard Lean axioms [propext, Classical.choice, Quot.sound] without native_decide.",
+  "authors": [
+    "G. Du"
+  ],
+  "repository": "https://github.com/math-optimization-problems/c89c-ramsey-multiplicity-k6",
+  "commit": "834b98b2b97ec83816a40ba15d0d753ff7e23a72",
+  "project_path": "upper-bound-lean",
+  "declarations": [
+    "QuenchCerts.c89c_le_exact",
+    "QuenchCerts.c89c_le_07406877629353_mul_2pow_neg14",
+    "QuenchCerts.c89c_strictly_improves_par2026"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T21:19:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "834b98b2b97ec83816a40ba15d0d753ff7e23a72",
+        "fork_repository": "PalomarArchive/math-optimization-problems--c89c-ramsey-multiplicity-k6--213275b5ccfc",
+        "source_repository": "math-optimization-problems/c89c-ramsey-multiplicity-k6"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a16c10846bc55c48b009265843c395574ab4129a5d2dfc8892119ae4f097651b"
+}

@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000039",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000039",
+  "version": 1,
+  "title": "An asymptotic lower bound for the number of irrational even beta values",
+  "abstract": "For sufficiently large even s the number of irrational even Dirichlet beta values through β(s) is at least (2√(κ/3) − ε)√(s log log s / log s) for every fixed ε > 0, with κ = ζ(2)ζ(3)/ζ(6).",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/dirichlet-series",
+  "commit": "051f0e3885a25eb5450a625cda930b1ee7f1222b",
+  "project_path": "asymptotic-even-beta-counts/lean",
+  "declarations": [
+    "AsymptoticBeta.irrational_count"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72",
+      "11M06"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T09:57:16Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "051f0e3885a25eb5450a625cda930b1ee7f1222b",
+        "fork_repository": "PalomarArchive/twinheterodox--dirichlet-series--e5d33e3b8465",
+        "source_repository": "twinheterodox/dirichlet-series"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0aab8d9518e0ee8e55fe32d2410e7b3c107d6eb3cc8a5d31ad65640398656617"
+}

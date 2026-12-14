@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-10-000020",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-10-000020",
+  "version": 2,
+  "title": "Mean monochromatic cluster size in plane tilings (MO 407222)",
+  "abstract": "Formal solution of MathOverflow question 407222. Colours are drawn independently and uniformly, and one samples either a cluster uniformly or a cell uniformly. The development proves the exact finite inclusion-exclusion identity for every finite patch, the infinite fixed-tile mean, and, for the square, triangular, hexagonal and Penrose kite-and-dart families, convergence of the spatial limiting mean, the limit being represented by the liminf of the finite-window edge sums and not evaluated separately for those families. For plane tilings in general it also proves that the limiting mean is not determined by the limiting corner valence, under either sampling convention, so the corner-universality question posed in the source has a negative answer.",
+  "authors": [
+    "xunmenghuanyujian"
+  ],
+  "repository": "https://github.com/xunmenghuanyujian/mo407222-palomar",
+  "commit": "ead8d86e61f50a5ba83aaffefb1aa72248c1339f",
+  "project_path": null,
+  "declarations": [
+    "OMA.S_mo_407222.main"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020": [
+      "05B45",
+      "60K35",
+      "52C20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T06:31:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ead8d86e61f50a5ba83aaffefb1aa72248c1339f",
+        "fork_repository": "PalomarArchive/xunmenghuanyujian--mo407222-palomar--2ff98aa14c90",
+        "source_repository": "xunmenghuanyujian/mo407222-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:52e02b659e4d3471a1bda2c2f4e9091d2c68562faad39e6bdeacd6785fb6c24c"
+}

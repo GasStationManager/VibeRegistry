@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000003",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000003",
+  "version": 1,
+  "title": "Irrational even beta values in shifted intervals",
+  "abstract": "For every positive odd m, at least one even Dirichlet beta value from m + 1 through 19m − 1 is irrational. For every positive integer B, at least B values are irrational through C_B m − 1, where D_B is the sum of Euler's totient over odd d from 1 to 2B − 1 and C_B = 1 + 2 ceil(D_B (9 + (40/9) log(2B − 1))).",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/dirichlet-series",
+  "commit": "28628040f708591984469fdaaa0364a4a3d4e4bc",
+  "project_path": "shifted-even-beta/lean",
+  "declarations": [
+    "ShiftedEvenBeta.one_irrational",
+    "ShiftedEvenBeta.interval_count",
+    "ShiftedEvenBeta.sharp_one",
+    "ShiftedEvenBeta.individual_counts"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72",
+      "11M06",
+      "11J13"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T00:27:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "28628040f708591984469fdaaa0364a4a3d4e4bc",
+        "fork_repository": "PalomarArchive/twinheterodox--dirichlet-series--e5d33e3b8465",
+        "source_repository": "twinheterodox/dirichlet-series"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1ad4380ef05497f81f533edbfc4cefbca07dda81a65bea0b9f9adc7dd59ec34c"
+}

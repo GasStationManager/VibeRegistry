@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000007",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000007",
+  "version": 1,
+  "title": "Prefix sorting and divergence updates of the positional Burrows-Wheeler transform",
+  "abstract": "This entry formalizes the two core recursions of Durbin's positional Burrows-Wheeler transform (PBWT) for binary haplotypes: the stable partition that builds the prefix ordering of the samples from one site to the next, and the divergence update that tracks, for each sample, where its longest exact match with the preceding sample in that ordering begins. For every number of sites k, the ordering is a permutation of the initial list and is sorted by the reversed prefixes of length k. The match start of two samples is the site at which the longest common suffix of their length-k prefixes begins, and for three samples in sorted order the match start of the outer pair is the maximum of the match starts of the two adjacent pairs. The two-maximum divergence update applied to the annotation of an order sorted at k equals the annotation computed directly at k + 1, so the state produced by the algorithm is valid at every k.",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "a7210f6b95f05bc6c263ba452d01073ac2fe1fcb",
+  "project_path": null,
+  "declarations": [
+    "Rhone.Computation.Pbwt.orders_perm",
+    "Rhone.Computation.Pbwt.orders_sorted",
+    "Rhone.Computation.Pbwt.matchStart_suffix",
+    "Rhone.Computation.Pbwt.matchStart_previous_mismatch",
+    "Rhone.Computation.Pbwt.matchStart_between",
+    "Rhone.Computation.Pbwt.update_refines",
+    "Rhone.Computation.Pbwt.states_refines",
+    "Rhone.Computation.Pbwt.states_valid"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-bio.GN",
+      "cs.DS"
+    ],
+    "msc2020": [
+      "68W32",
+      "68P05",
+      "92D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T01:41:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a7210f6b95f05bc6c263ba452d01073ac2fe1fcb",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d422dcda9f57ddc4bca04f7426aa84712172832f5f9e396b95743fe1c09ccad0"
+}

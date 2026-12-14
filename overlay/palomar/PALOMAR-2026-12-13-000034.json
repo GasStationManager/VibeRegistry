@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000034",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000034",
+  "version": 1,
+  "title": "Collatz density by additive routing",
+  "abstract": "For every natural N, at least ⌊N / 2^(2^2560)⌋ odd n strictly between\nN/5 and N reach 1 within both ⌊10.42818 ln n⌋ ordinary steps and\n⌊3.47606 ln n⌋ Syracuse steps. This implies the integer exponent K = 12\nin the notation 1/2^(2^(2^K)). The earlier Lean bound had K = 87.\nInverse words of 62 odd steps give translations after their low ternary\ndigits and total valuation are fixed. A signed binary expansion proves\na difference-set covering. The Plünnecke–Ruzsa inequality then bounds the\ngrowth of the reachable and missing classes in opposite directions.\nThis supplies the seed for the existing fixed binary time density argument.\nThere are no hypotheses and no GPU inputs.",
+  "authors": [
+    "Rahil Banthia"
+  ],
+  "repository": "https://github.com/anotb/collatz-density-local",
+  "commit": "0f1a66dc3d2ceb5f80d608447a8b6fc637759502",
+  "project_path": null,
+  "declarations": [
+    "CollatzLocal.localized_positive_density"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B83",
+      "11B30",
+      "11K31"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T09:18:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0f1a66dc3d2ceb5f80d608447a8b6fc637759502",
+        "fork_repository": "PalomarArchive/anotb--collatz-density-local--d7ebcc3856d0",
+        "source_repository": "anotb/collatz-density-local"
+      }
+    ]
+  },
+  "statement_hash": "sha256:27816ebfe0bb11e3366d2504bb881fa5fe66a66ff240fcbd6066827b88619c00"
+}

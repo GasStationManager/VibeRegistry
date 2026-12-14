@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000036",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000036",
+  "version": 1,
+  "title": "Exact minimum diameters and congruence uniqueness for Erdős Problem #103 at n = 10, 12, 13",
+  "abstract": "This Lean 4 formalization proves the exact minimum diameter D(n) and congruence uniqueness h(n) = 1 for n = 10, 12, 13 in Erdős Problem #103. Here h(n) is the number of pairwise noncongruent unit-separated n-point planar diameter minimizers, modulo planar isometries including reflections, and the problem asks whether h(n) -> infinity. The Challenge is stated over Mathlib alone and uses the core definitions of PALOMAR-2026-11-30-000030 and PALOMAR-2026-12-09-000040, which restate those of DeepMind's Formal Conjectures over Mathlib.\n\nFor n = 12 we prove D(12) = sqrt(5 + 2 sqrt 3). For n = 10 (resp. 13) we prove D(n) = sqrt(z), where z is the unique real root in [7.71, 7.72] (resp. [9.93, 9.94]) of an explicit monic integer polynomial of degree 22 (resp. 18), and we also isolate z in a tighter bracket with endpoints written to 50 decimals (width about 1.19e-34 for n = 10 and 2.0e-38 for n = 13), which lies inside the paper's 30-digit enclosure. In all three cases Erdos103.h n = 1. This confirms global optimality and uniqueness of the candidate configurations credited to Ingo Rechenberg (n = 12, 2006) and David Cantrell (n = 10, 13, 2009). Each proof combines exact algebraic certificates for the candidate configuration and its diameter with the local-rigidity frames of the manuscript's Lemma 2.4 (called Lemma 3.1 in the Lean sources, after the local-rigidity Lemma 3.1 of Huang 2026 that Lemma 2.4 adapts). It adds kernel evaluation (decide +kernel) of a replay program for a Nat-only verification machine that closes every canonical root region of the branch-and-bound search, and soundness proofs for that machine over the reals. All five compared theorems are proved without sorry, native_decide, or nonstandard axioms.\n\nThis entry covers the exact-diameter and congruence-uniqueness conclusions of Theorem 1.1 of the companion manuscript (Zenodo DOI: 10.5281/zenodo.25035738). Outside its scope are the symmetry groups and chirality (Theorem 1.2) and the unit equilateral triangle counts (Corollary 1.3, the Erdős Problem #99 instances). Also outside its scope are irreducibility and real-root counts of the polynomials, enclosures of D(n) itself, all other n, and h(n) -> infinity.",
+  "authors": [
+    "Mingyu Jeong"
+  ],
+  "repository": "https://github.com/rathmango/erdos-103",
+  "commit": "06403d798e9a9b3173b6d3bebe5855d03435ef92",
+  "project_path": null,
+  "declarations": [
+    "N101213Release.erdos103_n10",
+    "N101213Release.erdos103_n10_seal",
+    "N101213Release.erdos103_n12",
+    "N101213Release.erdos103_n13",
+    "N101213Release.erdos103_n13_seal"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.CO"
+    ],
+    "msc2020": [
+      "52C15",
+      "52C10",
+      "52A40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T09:57:30Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "06403d798e9a9b3173b6d3bebe5855d03435ef92",
+        "fork_repository": "PalomarArchive/rathmango--erdos-103--469c05531e28",
+        "source_repository": "rathmango/erdos-103"
+      }
+    ]
+  },
+  "statement_hash": "sha256:36e3506cf15bf498174bf45ecf95d948b86e5cc813531aca427d62388797c6d2"
+}

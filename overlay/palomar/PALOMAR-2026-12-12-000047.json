@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000047",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000047",
+  "version": 1,
+  "title": "Erdős Problem 176: two cubic finite forcing bounds",
+  "abstract": "The second-moment proof in Formal Conjectures PR #6758 yields a finite forcing length 50 k^3 for discrepancy at least 2 when k >= 2, and length 4 ceil(2/(1-c^2))^2 k^3 for discrepancy at least c sqrt(k) when 0 <= c < 1 and k >= 1.",
+  "authors": [
+    "AItoBit"
+  ],
+  "repository": "https://github.com/AItoBit/erdos176-palomar",
+  "commit": "7292196cfdd3822cc9005cd3ba4fe02b5ed07899",
+  "project_path": null,
+  "declarations": [
+    "Erdos176.apProp_two",
+    "Erdos176.apProp_sqrt"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05D10",
+      "11B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T13:05:38Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7292196cfdd3822cc9005cd3ba4fe02b5ed07899",
+        "fork_repository": "PalomarArchive/AItoBit--erdos176-palomar--d388d867e699",
+        "source_repository": "AItoBit/erdos176-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:187fe63dbec439d30fad11816822e2a3f3779baa0aa33709ba076d2d2711d59c"
+}

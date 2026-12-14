@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000021",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000021",
+  "version": 1,
+  "title": "Prior skew and the existence of Crawford–Sobel cheap-talk equilibria (linear tilt)",
+  "abstract": "A Lean 4 / Mathlib research note on how skewing the prior changes when N-cell communication is possible in the quadratic Crawford–Sobel cheap-talk game. The sender has upward bias b ≥ 0 and the uniform prior on [0,1] is replaced by the linear tilt 1 + e(2θ - 1), |e| < 1. The equilibrium notion is the genuine pure-strategy one: the receiver best-responds among all real actions under the Bayes posterior (ProbabilityTheory.cond of the tilted prior), and every type weakly prefers its message to every message; sender strategies are ordered interval partitions into N positive-length cells with either tie assignment. The critical bias b̄_N(e) is the supremum of the biases admitting such an equilibrium. For every N ≥ 2 the compared statements are: the existence set is [0, b̄) or [0, b̄]; b̄_N(0) = 1/(2N(N - 1)); b̄_N(e) is strictly above that value for every e in (0,1) and strictly below it for every e in (-1,0) (a comparison with the uniform prior only, not monotonicity in e); and e ↦ b̄_N(e) is differentiable at 0 with derivative (N² - N + 1)/(9N²(N - 1)²). A concrete N = 3 check shows that at b = 1/12 a three-cell equilibrium exists for e = 1/2 but not for e = 0 or e = -1/2. The supporting library, including the uniform Crawford–Sobel Section 4 example, is machine-checked but outside the Comparator surface.",
+  "authors": [
+    "Arthur742Ramos"
+  ],
+  "repository": "https://github.com/Arthur742Ramos/crawford-sobel-lean",
+  "commit": "00009177cfda71912a8d47dc70cc021bc96582d8",
+  "project_path": null,
+  "declarations": [
+    "CrawfordSobel.Main.tiltBiasSet_threshold",
+    "CrawfordSobel.Main.tiltCriticalBias_zero",
+    "CrawfordSobel.Main.tiltCriticalBias_pos_gt",
+    "CrawfordSobel.Main.tiltCriticalBias_neg_lt",
+    "CrawfordSobel.Main.tiltCriticalBias_hasDerivAt",
+    "CrawfordSobel.Main.tilt_three_cells_at_uniform_critical"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "econ.TH"
+    ],
+    "msc2020": [
+      "91A28",
+      "91A27",
+      "91B44"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T05:36:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "00009177cfda71912a8d47dc70cc021bc96582d8",
+        "fork_repository": "PalomarArchive/Arthur742Ramos--crawford-sobel-lean--641aa5f6cdd8",
+        "source_repository": "Arthur742Ramos/crawford-sobel-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a5923b4e625ac056e411d740e060153ea598598febe0b80001c82821fa29ec39"
+}

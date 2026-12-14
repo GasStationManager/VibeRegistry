@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000033",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000033",
+  "version": 1,
+  "title": "Unconditional Sub-Exponential abc Inequality over Arbitrary Algebraic Number Fields",
+  "abstract": "Standalone Lean 4.35.0 formalization over Mathlib adapting Hector Pasten's rational weighted-interpolation and determinant-contraction framework (arXiv:2612.02284, unrefereed preprint) from Q to prove an unconditional sub-exponential abc inequality over every fixed algebraic number field K ([Field K] [NumberField K]) of degree d = [K : Q], with zero hypotheses on class number, unit rank, or prime factors, and without Baker's theory of linear forms in logarithms. Let h_K(x) = Height.logHeight₁ x / d denote the absolute logarithmic Weil height (absoluteLogHeight) and let r_K(x) denote the degree-normalized logarithmic radical (logarithmicRadical), summing log N_{K/Q}(p) / d over all height-one prime ideals p of O_K where v_p(x) != 1 or v_p(1 - x) != 1. Three headline theorems are formalized: (1) number_field_abc_subexponential_quantitative: for every number field K, there exists C_K > 0 such that for all x in K \\ {0, 1} with W = max(r_K(x), 16), log+(h_K(x)) <= C_K * (W * log(log W) / log W); (2) number_field_abc_subexponential: for every K and every epsilon > 0, there exists C > 0 such that for all x in K \\ {0, 1}, h_K(x) <= C * exp(epsilon * r_K(x)); (3) number_field_abc_triple_subexponential: for every K and every epsilon > 0, there exists C > 0 such that for all a, b, c in K \\ {0} with a + b = c, Height.logHeight ![a, b, c] / d <= C * exp(epsilon * r_K(a / c)). Carried over from Pasten's Q proof are the sub-exponential bound strategy, the weighted-degree polynomial interpolation grid (gridV, gridS) and evaluation injectivity, the Pasten interpolation matrix and nonsingular minor extraction, finite binomial row reduction, determinant contraction against projective height, and dyadic prime / Fejer-kernel arc selection. New to this number-field extension are the extension to arbitrary fixed number fields K of degree d = [K : Q], the place-by-place Weil-height and logarithmic-radical framework across all finite and infinite places with global Product Formula determinant contraction (without coprimality hypotheses), archimedean and non-archimedean valuation bookkeeping via S_3-involution proximity extraction, Dedekind prime-ideal counting with explicit d-dependence, class-group/torsion/Dirichlet-unit generator balancing, measure-free Z-basis shell pigeonholing across residue classes and complex polar boxes, and an independently written Lean 4.35.0 formalization over Mathlib. This breaks the standing published exponential barrier log+(h_K(x)) <<_K 1 + r_K(x) of Gyory-Yu (2006) and Gyory (2008, 2022) over arbitrary number fields K. Scope boundaries: the quantitative bound carries a log(log W) numerator factor (whereas Pasten proves W / log W over Q); the constants C_K and C(K, epsilon) depend on K and are existentially quantified in the headline statements; and the linear Oesterle-Masser-Vojta abc conjecture over number fields remains open and outside scope. Verified in Lean 4.35.0 with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/number-field-subexponential-abc",
+  "commit": "e92dc93a86e2d164fd0f4148809d153c9ed3fb7a",
+  "project_path": null,
+  "declarations": [
+    "NumberFieldSubexponentialAbc.number_field_abc_subexponential_quantitative",
+    "NumberFieldSubexponentialAbc.number_field_abc_subexponential",
+    "NumberFieldSubexponentialAbc.number_field_abc_triple_subexponential"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D75",
+      "11G50",
+      "11R04",
+      "11R27"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T08:54:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e92dc93a86e2d164fd0f4148809d153c9ed3fb7a",
+        "fork_repository": "PalomarArchive/truth-mines--number-field-subexponential-abc--ddf70359d453",
+        "source_repository": "truth-mines/number-field-subexponential-abc"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1b878d154000fde3946425c5eeb540875ecd179ade68505fb89488a3b701126d"
+}

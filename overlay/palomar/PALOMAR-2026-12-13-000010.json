@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000010",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000010",
+  "version": 1,
+  "title": "Upper Bound on the Hypercube C10 Edge Turán Density (< 27/100) and Negative Resolution of Pejić's Question",
+  "abstract": "Standalone Lean 4.35.0 formalization over Mathlib combining an original unconditional upper bound on the asymptotic edge Turán density of the 10-cycle C10 in the n-dimensional hypercube Qn with a self-contained formalization of Marston Conder's 1993 C6-free lower bound, establishing pi_square(C10) <= 566231 / 2097152 < 27 / 100 < 1 / 3 <= pi_square(C6) and negatively resolving Marko Pejić's open question \"Is pi_square(C10) = pi_square(C6)?\" (arXiv:2608.12237, Section 4). For every n >= 4 and every C10-free subgraph G <= Qn, the original upper-bound proof establishes edgeDensity G <= 566231 / 2097152 + 123879 / (n - 3), yielding edgeDensity G < 1 / 3 for all n >= 1,955,987, edgeDensity G < 27 / 100 for all n >= 6,494,827,315,204, and the asymptotic bound pi_square(C10) <= 566231 / 2097152 (~0.2699999809) < 27 / 100. Numerically, 566231 / 2097152 is more than 0.1055 below Pejić's cited Q3 flag-algebra upper bound of 0.3755 (arXiv:2608.12237) and more than 0.0633 below Conder's cited 1 / 3 lower bound for C6 (doi:10.1002/jgt.3190170405); broader literature-wide priority beyond the cited benchmarks is unknown. The original C10 upper-bound proof combines: (1) two zero-density subcube obstruction lemmas ruling out P5-dirty Q3-subcubes (O(1/n) density) and B5-dirty Q4-subcubes (O(1/(n-3)) density) in any C10-free subgraph of Qn; (2) an exact integer Q4 flag-algebra / Kronecker SDP certificate at scale S^2 = 65536 (DENOM = 6,291,456, TARGET_NUM = 1,698,693) with a rank-4 Q1 -> Q2 block and a rank-7 Q2 -> Q3 block across all 6 Q2 isomorphism classes (765 clean extension rows), certified purely inside Lean's kernel via decide +kernel on zero-Mathlib modules using single-multiplication Kronecker dot products; (3) exhaustive verification over all 74 canonical Aut(Q3) orbits covering the 1,969 P5-clean Q3 subgraphs, with 18 orbits pruned directly by the additive upper bound and 56 surviving canonical roots certified across 14 pure-kernel verification shards using depth-4 lookup tables, a pure-Nat B5 trie, and 2D (XMin, XMax) face bucketing; and (4) full Aut(Q4) symmetry, dirty-subcube slack lifting (G_DIRTY = 486,807,195), and oriented Q4 averaging over Qn. On the lower-bound side, ConderLowerBound.lean formalizes Conder's (1993) explicit edge 3-coloring of Qn for all n >= 1, proving that every color class is C6-free and extracting a C6-free subgraph of edge density >= 1 / 3, hence 1 / 3 <= pi_square(C6). Because these two selected lower-bound declarations formalize Conder's published theorem, repository provenance is source-based while the C10 upper bound and Pejić separation are original proofs developed directly in this Lean formalization without a prior paper source. All 10 headline theorems in Solution.lean match Challenge.lean with zero sorry outside Challenge.lean, zero native_decide, and only Lean's three standard axioms (propext, Classical.choice, Quot.sound).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/hypercube-c10-turan",
+  "commit": "89fd3e9fcabe95047aa6789e932f2c172f69955d",
+  "project_path": null,
+  "declarations": [
+    "HypercubeC10Turan.hypercube_c10_edge_density_le_exact_const",
+    "HypercubeC10Turan.hypercube_c10_edge_density_lt_third",
+    "HypercubeC10Turan.hypercube_c10_edge_density_lt_twenty_seven_hundredths",
+    "HypercubeC10Turan.hypercube_c10_asymptotic_exact_bound",
+    "HypercubeC10Turan.hypercubeTuranDensity_c10_le",
+    "HypercubeC10Turan.hypercubeTuranDensity_c10_lt_twenty_seven_hundredths",
+    "HypercubeC10Turan.conder_c6_lower_bound",
+    "HypercubeC10Turan.hypercubeTuranDensity_c6_ge",
+    "HypercubeC10Turan.pejic_c10_lt_c6_turan_density",
+    "HypercubeC10Turan.pejic_c10_ne_c6_turan_density"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C38",
+      "90C22"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T02:37:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "89fd3e9fcabe95047aa6789e932f2c172f69955d",
+        "fork_repository": "PalomarArchive/truth-mines--hypercube-c10-turan--76c8edbc8217",
+        "source_repository": "truth-mines/hypercube-c10-turan"
+      }
+    ]
+  },
+  "statement_hash": "sha256:40a648ba2dcee288661fff8f32a531e861a9294c406e43c12bcdc6b298b3ff01"
+}

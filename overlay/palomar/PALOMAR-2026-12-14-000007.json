@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000007",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000007",
+  "version": 1,
+  "title": "AIAssistedLeanGourevitch",
+  "abstract": "An unconditional Lean 4 formalization of Gourevitch's 2002 Ramanujan-type identity for 32/pi^3, including a central-binomial benchmark statement, a pole-free WZ proof, strip-growth estimates, a periodic Carlson theorem, and Euler's Gamma reflection formula.",
+  "authors": [
+    "Krishna Pusuluri <pusuluri.krishna@gmail.com>"
+  ],
+  "repository": "https://github.com/pusulurikrishna/AIAssistedLeanGourevitch",
+  "commit": "2247c571c16752e7ca7efe437cf0f141cef85e4d",
+  "project_path": null,
+  "declarations": [
+    "Gourevitch.gourevitch_series_identity"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.LO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "03B35",
+      "11Y60",
+      "33C20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T01:03:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2247c571c16752e7ca7efe437cf0f141cef85e4d",
+        "fork_repository": "PalomarArchive/pusulurikrishna--AIAssistedLeanGourevitch--53c57b70f859",
+        "source_repository": "pusulurikrishna/AIAssistedLeanGourevitch"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d62c05d7ad5e9700efe3206873772e6360690183099a0347b48fbd411d93e59a"
+}

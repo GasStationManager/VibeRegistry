@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000059",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000059",
+  "version": 1,
+  "title": "Irrationality sequences with prescribed growth: Theorem 2.7 of Kovač–Tao (Erdős Problem 264)",
+  "abstract": "A Lean 4 proof of Theorem 2.7 of Kovač and Tao, \"On several irrationality problems for Ahmes series\", for functions F with natural number values. A sequence of natural numbers a_n is an irrationality sequence if the sum of 1/(a_n + b_n) is irrational for every bounded sequence of integers b_n such that b_n and a_n + b_n are nonzero for all n. The theorem: if F(n+1)/F(n) tends to infinity, then some irrationality sequence a_n is asymptotic to F(n). For example, some irrationality sequence is asymptotic to n!. Erdős Problem 264 asks whether 2^n and n! are irrationality sequences; this theorem does not answer that question. The statement is Erdos264.erdos_264.variants.ko_tao_pos of google-deepmind/formal-conjectures. The proof uses a version of the separation lemma of the paper (Lemma 6.2). It replaces the random construction of the paper with a deterministic diagonal construction.",
+  "authors": [
+    "Adam Haytoumi"
+  ],
+  "repository": "https://github.com/ahaytoumi97/palomar-erdos-264-ko-tao-pos",
+  "commit": "0d7b66b1a096044f541f5e1ddb080a519e614449",
+  "project_path": null,
+  "declarations": [
+    "Erdos264.erdos_264.variants.ko_tao_pos"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72",
+      "11D68",
+      "40A05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T17:05:09Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0d7b66b1a096044f541f5e1ddb080a519e614449",
+        "fork_repository": "PalomarArchive/ahaytoumi97--palomar-erdos-264-ko-tao-pos--aa30a47e44e5",
+        "source_repository": "ahaytoumi97/palomar-erdos-264-ko-tao-pos"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3e727f4bc9d2f365e04aba0ed801ef147ec13f29c2b0a746d13d3bd0db3b5c98"
+}

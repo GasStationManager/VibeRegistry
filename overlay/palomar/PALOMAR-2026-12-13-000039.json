@@ -1,0 +1,69 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000039",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000039",
+  "version": 1,
+  "title": "The multivariate Gaussian breeder's equation under nonlinear selection, and the reduction of genetic variance by one generation of selection",
+  "abstract": "This entry formalizes the response to one generation of selection in a Gaussian quantitative-genetic model with explicit Mendelian transmission, and the reduction of genetic variance by one generation of selection (the Bulmer effect). Each parent carries two homologous haplotype vectors, independent of each other and each centred Gaussian with covariance G/2 (G may have nonzero off-diagonal entries), and an independent Gaussian environmental deviation with covariance E (when E is positive semidefinite; three of the Bulmer covariance statements also allow other E, for which the environmental deviation is zero), so that the phenotype is m + (breeding value) + (environment). Parents are weighted by a fitness function w of the phenotype, and an offspring receives one randomly chosen homologue from each of two independently selected parents plus a fresh environmental deviation. For any measurable nonnegative fitness with the stated integrability, the change in mean phenotype is Gβ with β = (G + E)^(-1) S, where S is the selection differential (the Lande–Arnold breeder's equation; in one dimension R = h^2 S). For nonnegative bounded C^1 fitness with bounded derivative and positive mean fitness, a multivariate Gaussian Stein identity shows that β is the average fitness gradient divided by the mean fitness and equals the gradient of log mean fitness with respect to m. Selection leaves the covariance G of the within-individual difference between homologues unchanged, and, under free assortment of the coordinates at meiosis and bounded fitness, the covariance of offspring breeding values is half the selected covariance of breeding values plus half the diagonal of G. In the classical one-trait setting, truncation selection and Gaussian stabilizing selection reduce the additive variance V_A by k h^2 V_A, with k = i(i − x) in (0, 1) and k = V_P/(V_P + ω^2) respectively.",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "0167695fc180049254f09a611a23b0a473621210",
+  "project_path": null,
+  "declarations": [
+    "Rhone.Statistics.GaussianBreeder.multivariateGaussian_stein_direction",
+    "Rhone.Statistics.GaussianBreeder.phenotypeGaussian_stein_score",
+    "Rhone.Statistics.GaussianBreeder.gaussian_nonlinear_average_fitness_gradient",
+    "Rhone.Statistics.GaussianBreeder.gaussian_nonlinear_log_mean_fitness_derivative",
+    "Rhone.Statistics.GaussianBreeder.gaussian_conditional_breeding_mean",
+    "Rhone.Statistics.GaussianBreeder.selectedParent_linear_mean",
+    "Rhone.Statistics.GaussianBreeder.gaussian_mendelian_nonlinear_response",
+    "Rhone.Statistics.GaussianBreeder.gaussian_mendelian_scalar_response",
+    "Rhone.Statistics.GaussianBulmer.selected_difference_covariance",
+    "Rhone.Statistics.GaussianBulmer.selected_breeding_difference_covariance_zero",
+    "Rhone.Statistics.GaussianBulmer.gaussian_input_gamete_covariance",
+    "Rhone.Statistics.GaussianBulmer.gaussian_input_free_assortment_covariance",
+    "Rhone.Statistics.GaussianBulmer.gaussian_input_free_assortment_variance",
+    "Rhone.Statistics.GaussianBulmer.gaussian_stabilizing_free_assortment_variance",
+    "Rhone.Statistics.BulmerEffect.truncation_variance_reduction_factor_mem_Ioo",
+    "Rhone.Statistics.BulmerEffect.breeding_value_truncation_shift",
+    "Rhone.Statistics.BulmerEffect.breeding_value_stabilizing_shift"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-bio.PE",
+      "math.PR"
+    ],
+    "msc2020": [
+      "92D15",
+      "92D10",
+      "60E05",
+      "62E10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T10:18:12Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0167695fc180049254f09a611a23b0a473621210",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fd30750152a3799d4fdcd3a293011b93165223fa1b81af15c77caf51dfd948cd"
+}

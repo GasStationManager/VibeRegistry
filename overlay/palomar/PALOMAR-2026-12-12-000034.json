@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000034",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000034",
+  "version": 1,
+  "title": "Unconditional two-sided quarter-power oscillations of averaged Möbius rounding variance",
+  "abstract": "The selected theorem jointly establishes a pointwise square-root upper bound and unconditional two-sided quarter-power oscillations for the cumulative cutoff-averaged variance of periodic Möbius rounding errors. There exist real constants C ≥ 1/384, K ≥ 0 and c > 0 such that the complete-period variance V(B) satisfies |V(B) − C B| ≤ K √B for every positive integer cutoff B and every positive common period, meaning a period divisible by every integer from 1 to B. The same coefficient C centers the averaged remainder R(X) = (1/X) ∫₀ˣ V(⌊t⌋) dt − C X/2 for real X ≥ 1, where V(0) = 0 and ⌊t⌋ denotes the greatest integer at most t. Beyond every real threshold X₀ ≥ 1, there exist real X₊ ≥ X₀ and X₋ ≥ X₀ with R(X₊) ≥ c X₊^(1/4) and R(X₋) ≤ −c X₋^(1/4). These are positive and negative oscillation thresholds, not enclosing bounds. As a mathematical consequence of the pointwise estimate, integrating it and accounting for the bounded floor correction gives −K √X − C ≤ R(X) ≤ K √X + C for every X ≥ 1. Thus two outer square-root bounds confine the averaged remainder, whereas the two inner quarter-power thresholds must be reached or crossed at arbitrarily large cutoffs; c may be reduced if necessary to place the thresholds inside the outer bounds. The two outer inequalities are consequences of the selected statement, not additional explicit clauses of the Comparator theorem. The proof uses a Möbius-weighted GCD-energy Dirichlet series, unconditional nonreal poles of its centered Mellin continuation, a positive-measure Landau argument and a quantitative boundary comparison valid for arbitrary pole multiplicity. The bounded harmonic correction transfers the energy excursions to variance. No Riemann hypothesis, zero simplicity, or numerical zero certification is assumed. The result rules out a uniform averaged remainder with exponent below 1/4 but does not establish a matching quarter-power upper bound, sharp constants, excursion frequency, or a converse to the Riemann hypothesis. Mathematical originality and independent specialist review remain open assessments.",
+  "authors": [
+    "Alessandro Odasso"
+  ],
+  "repository": "https://github.com/alexodas/TruncatedSieveFlux",
+  "commit": "28b1c10f01f9dce305d556ff7bc3b8a540f052f4",
+  "project_path": null,
+  "declarations": [
+    "TruncatedSieveFluxOscillationComparator.variance_quarterPower_oscillation"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.LO"
+    ],
+    "msc2020": [
+      "11N37",
+      "11M06",
+      "11M26",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T09:12:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "28b1c10f01f9dce305d556ff7bc3b8a540f052f4",
+        "fork_repository": "PalomarArchive/alexodas--TruncatedSieveFlux--9954b7c05720",
+        "source_repository": "alexodas/TruncatedSieveFlux"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a9aefd1df314638b0cdada3ab28244ccc27cdb63d55a1f6879d751c4f449d80a"
+}

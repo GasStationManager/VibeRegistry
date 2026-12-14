@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000003",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000003",
+  "version": 1,
+  "title": "The two-locus Wright–Fisher diffusion generator: a stationary law exists, and is unique without selection",
+  "abstract": "This entry proves existence, and uniqueness in the neutral case, of the stationary law of the generator of the two-locus Wright–Fisher diffusion with K_A and K_B alleles, parent-independent mutation, recombination, and genic selection on one allele at the first locus. The state is the simplex of gamete frequencies x_ij. Stationarity is in generator form: a probability measure ν on the simplex is stationary when the integral of L_σ f against ν is 0 for every real polynomial f in the gamete frequencies. For nonnegative mutation and recombination rates and target vectors that are probability vectors, a stationary law exists for every real selection coefficient σ. Without selection (σ = 0), with both mutation rates positive, recombination rate ρ ≥ 0, and target vectors summing to 1, any two stationary laws are equal. Stationarity as invariance under the semigroup of a constructed process is not part of the entry.",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "310a8c2f3fecd68700c4c257f4e0d73253562b9a",
+  "project_path": null,
+  "declarations": [
+    "Rhone.Palomar.TwoLocusStationaryLaw.exists_isStationaryLaw",
+    "Rhone.Palomar.TwoLocusStationaryLaw.stationaryLaw_unique_of_zero"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "q-bio.PE"
+    ],
+    "msc2020": [
+      "60J60",
+      "60J70",
+      "92D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T00:35:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "310a8c2f3fecd68700c4c257f4e0d73253562b9a",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:05d4e0eb2c16fff8f4e5a846ab2b5540703348cffa5e5ef68b4fa9af89eb3ae7"
+}

@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000024",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000024",
+  "version": 1,
+  "title": "Erdos Problem 1195: Infinite-Measure Integer-Ratio-Free Set",
+  "abstract": "Lean 4 formalization of the Haight-Szemeredi theorem for Erdos Problem 1195: there exists a measurable subset S of (0, infinity) of infinite Lebesgue measure containing no distinct x, y with integer ratio x/y.",
+  "authors": [
+    "znhjsnb"
+  ],
+  "repository": "https://github.com/XLHsy/palomar-lane-4",
+  "commit": "efd79d02f7347128c238423d2222ed6533cd3b11",
+  "project_path": "erdos_1195",
+  "declarations": [
+    "Erdos1195.erdos_1195.variants.exists_set"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CA"
+    ],
+    "msc2020": [
+      "11K55",
+      "28A75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T05:25:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "efd79d02f7347128c238423d2222ed6533cd3b11",
+        "fork_repository": "PalomarArchive/XLHsy--palomar-lane-4--4929e1aed1e1",
+        "source_repository": "XLHsy/palomar-lane-4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:00c9fee9eaf3cd0e084718aaeb58964cd92064afc37dc64d4a4a25ab0a11c2e3"
+}

@@ -1,0 +1,65 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000048",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000048",
+  "version": 1,
+  "title": "Yang-Mills mass gap: a reduction of the transfer gap to collar decay",
+  "abstract": "Abstract Hilbert-space statements behind a reduction of the Yang-Mills transfer-matrix gap to uniform decay of predictor variances across time collars, written for the stopped blocked law of the HumanizeYM v3 manuscript. For a bounded self-adjoint transfer T and trial words with dense linear span whose trial moments converge to the even correlations Re <w, T^(2n) w>, each of several collar-decay hypotheses with one common rate (relative shell loss, a restarted future budget, a two-collar inequality, future-only predictors at the full separation) gives ||T|| < 1. Also, for a gapped three-mode Gaussian model, the coefficient plateau and the Hilbert-space projection formula at zero noise, by which the uniform two-collar inequality fails for one linear reading, so a spectral gap does not imply that form. That Gaussian conditional expectation is this projection, the application of the abstract retention bound to the model, and the same plateau shape for the bounded sign are supplied outside the kernel. Proved here but not compared, on finite probability spaces: the collar-move chain (the conditional variance given finer frozen data, also on a good event, is bounded by the two-collar loss), and the two-collar inequality with geometric decay from a floor on threshold ratios, through the classical level-set (Cheeger) bound. This entry does not prove the mass gap and constructs no gauge theory; the estimate on the actual stopped law is open.",
+  "authors": [
+    "Stephanie Alexander"
+  ],
+  "repository": "https://github.com/stalex444/yang-mills-collar-reduction",
+  "commit": "b50085b61faefc67027e1104f748faefdfd4070d",
+  "project_path": null,
+  "declarations": [
+    "YMCollarReduction.norm_le_of_cofinal_trial_word_moments",
+    "YMCollarReduction.norm_le_of_cofinal_shell_losses",
+    "YMCollarReduction.norm_le_of_cofinal_finite_shell_losses",
+    "YMCollarReduction.finite_restarted_budget_geometric",
+    "YMCollarReduction.norm_le_of_cofinal_restarted_budgets",
+    "YMCollarReduction.finite_two_collar_geometric",
+    "YMCollarReduction.norm_le_of_cofinal_two_collar_budgets",
+    "YMCollarReduction.norm_le_of_cofinal_full_future_budgets",
+    "YMCollarReduction.two_collar_counterexample",
+    "YMCollarReduction.inner_O_O",
+    "YMCollarReduction.predictor_variance",
+    "YMCollarReduction.norm_F_sq",
+    "YMCollarReduction.retention_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "math.FA",
+      "math.PR"
+    ],
+    "msc2020": [
+      "81T13",
+      "81T25",
+      "47A30",
+      "60G10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T13:33:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b50085b61faefc67027e1104f748faefdfd4070d",
+        "fork_repository": "PalomarArchive/stalex444--yang-mills-collar-reduction--fa534d98ba7f",
+        "source_repository": "stalex444/yang-mills-collar-reduction"
+      }
+    ]
+  },
+  "statement_hash": "sha256:95a9b74595fa0a635205a30463d49f9cf42ec1686ef1da00803a6e6629a49288"
+}

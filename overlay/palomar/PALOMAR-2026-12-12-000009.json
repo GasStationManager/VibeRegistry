@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000009",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000009",
+  "version": 1,
+  "title": "Predicting a central spin from a noisy cubic shell",
+  "abstract": "At fixed low activity, the selected Gibbs state on the cubic lattice gives a sharp inverse-radius scale for squared detector bias in center-spin prediction. The weak regime includes heat-conditioned output smoothing. In the strong regime a decoder on one open face reaches the thermal floor. At fixed strict detector bias, the risk of observing just two opposite panels is governed by a continuous two-adic profile. Its Haar pushforward is the singular weak limit of the empirical risk laws, and the largest power of two dividing the radius determines when the risk tends to the floor.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c202-lean",
+  "commit": "c2e815f3429d40d5737dc614f6ca45284005a123",
+  "project_path": null,
+  "declarations": [
+    "C202.selectedPhysicalLaw",
+    "C202.weakPrediction",
+    "C202.weakLimits",
+    "C202.conditionalPatternIndependence",
+    "C202.strongPrediction",
+    "C202.inverseRadiusThreshold",
+    "C202.oppositePanelProfileLaw"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "math.PR",
+      "math.IT"
+    ],
+    "msc2020": [
+      "82B20",
+      "62C10",
+      "28C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T02:14:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c2e815f3429d40d5737dc614f6ca45284005a123",
+        "fork_repository": "PalomarArchive/VanGogh7777--c202-lean--514ba4375ba4",
+        "source_repository": "VanGogh7777/c202-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a15df70fe4614b3e4229d67c335e84e18fe57cb7ebf63629f6df4cff7987f1c5"
+}

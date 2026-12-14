@@ -1,0 +1,82 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000001",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000001",
+  "version": 1,
+  "title": "List Chromatic Number, Critical Graphs, Perfect Rulers (Restricted Difference Bases), and Discrete Geometry",
+  "abstract": "Sorry-free Lean 4.35.0 / Mathlib formalization consolidating 25 checked statements from `google-deepmind/formal-conjectures` across 2 thematic sub-bundles (ListChromaticSubsetSumFreeAndCriticalGraphs, GeometryGraphsRulersAndSeries). The umbrella module `Palomar.GraphColoringCriticalityAndGeometryI.Challenge` imports Mathlib and states all 25 compared theorems directly, while `Palomar.GraphColoringCriticalityAndGeometryI.Solution` re-exports the 2 sub-bundle Solution modules. All compared theorems are proved using only Mathlib and standard axioms (`propext`, `Classical.choice`, `Quot.sound`), with their exact hypotheses fixed in `Challenge.lean` and summarized in the README and alignment entries. Per-sub-bundle plain-language summaries: [ListChromaticSubsetSumFreeAndCriticalGraphs — Bipartite List Chromatic Numbers, Subset-Sum-Free Sequences, and Edges in Critical Graphs (15 theorems)] Standalone Lean 4 / Mathlib clean-room formalizations of fifteen solved theorems across hypergraph and list coloring, additive subset-sum-free sequences, and extremal color-critical graphs, matching `google-deepmind/formal-conjectures` at commit `3c015386985e74819d9e30929dda3ed181f2d08e` verbatim: (1) Erdős #629 (`Erdos629.erdos_629.variants.property_b`, `ert_bounds`, `hmt_recursion`, `radhakrishnan_srinivasan`, `n_three`): Erdős–Rubin–Taylor's (1980) Property B comparison `m(k) ≤ n(k) ≤ 2 m(k)` for `k ≥ 2` and strict bounds `2^(k-1) < n(k) < k^2 2^(k+2)` for `k ≥ 1`, Hanson–MacGillivray–Toft's (1996) recurrence `n(k) ≤ k n(k-2) + 2^k` for `k ≥ 2` and exact determination `n(3) = 14`, and Radhakrishnan–Srinivasan's (2000) `Ω(2^k √(k / log k))` lower bound via a purely discrete Cherkashin–Kozik (2015) random greedy coloring; (2) Erdős #876 (`Erdos876.erdos_876.variants.density_zero`, `recip_sum_lt`, `recip_sum_bounds`, `dem_ratio`, `dem_polynomial`): Erdős's (1962) density-zero and `< 103` reciprocal-sum theorems, Levine–O'Sullivan's (1977) `< 4` upper bound (proved to `≤ 3.98` via disjoint-translate bounds and a 1D layer-cake integral) paired with Abbott's (1987) `> 2.064` lower bound (proved via a two-layer arithmetic-progression extension), and Deshouillers–Erdős–Melfi's (1999) `a_{k+1}/a_k → 1` construction together with `dem_polynomial` (for every `δ > 0`, an infinite subset-sum-free sequence `A` and constant `C`, both allowed to depend on `δ`, satisfying `a_k ≤ C (k + 1)^(3 + δ)` for all `k`) via golden-ratio Fibonacci discrepancy; and (3) Erdős #917 (`Erdos917.erdos_917.parts.i`, `variants.lower_construction`, `variants.not_asymptotic`, `parts.iii`, `variants.stiebitz_upper`): Toft's (1970) quadratic edge density `f_k(n) ≫_k n^2` for all `k ≥ 4`; Toft/Stiebitz's dense `k`-critical constructions (`lower_construction`) attaining `f_k(n) ≥ ½(1 - 1/(⌊k/3⌋ + δ_k)) n^2` (`δ_k ∈ {0, 1/7, 24/69}`) along arbitrarily large orders `n` for each `k ≥ 6`; pointwise refutation (`not_asymptotic`) of the conjectured asymptotic `f_k(n) ~ ½(1 - 1/⌊k/3⌋) n^2` for each `k ≥ 6` with `3 ∤ k`, and `parts.iii` refuting the universal claim that `f_k(n) ~ ½(1 - 1/⌊k/3⌋) n^2` holds for every `k ≥ 6`; and Stiebitz's (1987) upper bound `f_k(n) < ex(n; K_{k-1})` for `k ≥ 4` and sufficiently large `n` via regularity-free Kővári–Sós–Turán, Erdős–Stone stability, and Simonovits max-cut refinement. [GeometryGraphsRulersAndSeries — Empty Pentagons, Polynomial Lemniscates, Triangle Supersaturation, Triangle-Free Degree Sequences, Perfect Rulers, Euclidean Ramsey APs, and Ahmes Series (10 theorems)] Standalone Lean 4 / Mathlib clean-room formalizations of ten solved theorems across discrete and Euclidean geometry, extremal graph theory, complex polynomial lemniscates, restricted difference bases (perfect rulers), and irrationality sequences, matching `google-deepmind/formal-conjectures` at commit `3c015386985e74819d9e30929dda3ed181f2d08e` verbatim (with Erdős #170 copied from `5df6107b116f0228108cccd7ef0a8158c8aa7234` and verified byte-identical at `3c015386985e74819d9e30929dda3ed181f2d08e`): (1) Green #70: Abel–Ballinger–Bose–Collette–Dujmović–Hurtado–Kominers–Langerman–Pór–Wood (2011) generalised empty-pentagon theorem (`Green70.green_70.variants.empty_pentagon`) and five-mutually-visible points theorem (`Green70.green_70.variants.five_visible`), proved via purely algebraic `ccw` planar geometry, Erdős–Szekeres cup–cap, a 4-zone empty-pentagon engine, and arc-sector counting; (2) Erdős #1041: Erdős–Herzog–Piranian (1958) Component Lemma (`Erdos1041.exists_connected_component_contains_two_roots`) showing that for every monic complex polynomial `f ∈ ℂ[X]` of degree `≥ 2` whose roots all lie in the open unit disk `|z| < 1`, some connected component of `{z : |f(z)| < 1}` contains at least two roots counted with multiplicity (proved via Vandermonde Hadamard inequality and logarithmic-derivative contour-integral local constancy); (3) Erdős #1010: Erdős's (1962) triangle supersaturation bound `t * ⌊n/2⌋` triangles for `e(G) = ⌊n²/4⌋ + t` with `t < c n` (`Erdos1010.erdos_1010.variants.erdos`, explicit `c = 1/1000`), proved directly via Moon–Moser minimum-degree bounds and a maximum-cut internal-degree dichotomy; (4) Erdős–Fajtlowicz–Staton (1991): characterization of connected triangle-free graphs with degree-sequence multiplicity 2 (`SimpleGraph.theorem1`: every connected triangle-free graph with `f = 2` is bipartite, has minimum degree `δ = 1`, and has a compact degree sequence, proved via Mantel/Turán equality across `N mod 4`) and induced embedding of every connected triangle-free graph into a triangle-free graph with multiplicity 3 (`SimpleGraph.theorem2`); (5) Erdős #170 (Perfect Rulers / Restricted Difference Bases): existence of `lim F(N)/√N` (proved independently by Erdős–Gál 1948 and Rédei–Rényi 1949; formalized via Singer difference bases and Kronecker density of `4^a 9^b`), together with Leech's (1956) cosine lower bound (refining Rédei–Rényi) and Wichmann's (1963) `√3` upper bound (`Erdos170.erdos170.existing_bounds`); (6) Erdős #188: Juhász's (1979) lower bound `M ≥ 5` (explicit 6-vertex unit-circle/equilateral obstruction) and Erdős–Graham–Montgomery–Rothschild–Spencer–Straus's (1975) upper bound `M ≤ 10^7` (explicit `k = 6,000,000` via hexagonal macro-cells and 110-angle cone tilings) for unit-distance/unit-AP plane colorings (`Erdos188.erdos_188.variants.nonempty`, `Erdos188.erdos_188.variants.estimate`); and (7) Erdős #263: Kovač–Tao's (2024) sub-doubly-exponential non-irrationality criterion (`Erdos263.erdos_263.variants.sub_doubly_exponential`) showing that no strictly increasing positive integer sequence `a` with summable reciprocals `∑ 1/a_n < ∞` and `a(n+1)/a(n)² → 0` is an irrationality sequence, proved via greedy Kakeya interval covering.",
+  "authors": [
+    "Skyler Niedzielski"
+  ],
+  "repository": "https://github.com/ChironTheCentaur/formal-conjectures-proofs",
+  "commit": "f3043aeea679b12dae5f447c0b11adab07bbde77",
+  "project_path": null,
+  "declarations": [
+    "Erdos629.erdos_629.variants.property_b",
+    "Erdos629.erdos_629.variants.ert_bounds",
+    "Erdos629.erdos_629.variants.hmt_recursion",
+    "Erdos629.erdos_629.variants.radhakrishnan_srinivasan",
+    "Erdos629.erdos_629.variants.n_three",
+    "Erdos876.erdos_876.variants.density_zero",
+    "Erdos876.erdos_876.variants.recip_sum_lt",
+    "Erdos876.erdos_876.variants.recip_sum_bounds",
+    "Erdos876.erdos_876.variants.dem_ratio",
+    "Erdos876.erdos_876.variants.dem_polynomial",
+    "Erdos917.erdos_917.parts.i",
+    "Erdos917.erdos_917.variants.lower_construction",
+    "Erdos917.erdos_917.variants.not_asymptotic",
+    "Erdos917.erdos_917.parts.iii",
+    "Erdos917.erdos_917.variants.stiebitz_upper",
+    "Green70.green_70.variants.empty_pentagon",
+    "Green70.green_70.variants.five_visible",
+    "Erdos1041.exists_connected_component_contains_two_roots",
+    "Erdos1010.erdos_1010.variants.erdos",
+    "SimpleGraph.theorem1",
+    "SimpleGraph.theorem2",
+    "Erdos170.erdos170.existing_bounds",
+    "Erdos188.erdos_188.variants.nonempty",
+    "Erdos188.erdos_188.variants.estimate",
+    "Erdos263.erdos_263.variants.sub_doubly_exponential"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT",
+      "math.MG",
+      "math.CV"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C35",
+      "05C65",
+      "11B75",
+      "52C10",
+      "05C07",
+      "30C15",
+      "11B13"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T00:18:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f3043aeea679b12dae5f447c0b11adab07bbde77",
+        "fork_repository": "PalomarArchive/ChironTheCentaur--formal-conjectures-proofs--63f2d980366f",
+        "source_repository": "ChironTheCentaur/formal-conjectures-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3849746aaf7a971744b502fecb276b6c197872a159ffc369fec22276c3b9e168"
+}

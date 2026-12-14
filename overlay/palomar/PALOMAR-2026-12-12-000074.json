@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000074",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000074",
+  "version": 1,
+  "title": "Erdos Problem 1128: Prikry-Mills Counterexamples (Abstract & Explicit omega_1)",
+  "abstract": "Lean 4 formalization of both Prikry-Mills 2-colouring counterexamples for Erdos Problem 1128 (erdos_1128.prikryMills and erdos_1128.variants.prikryMills_explicit). Each theorem gives a 2-colouring with no monochromatic box A_1 x B_1 x C_1 whose three factors are countably infinite.",
+  "authors": [
+    "znhjsnb"
+  ],
+  "repository": "https://github.com/znhjsnb/palomar-proofs-3",
+  "commit": "a7e44d7899639bffc8be52bdee3671021335bb27",
+  "project_path": "erdos_1128",
+  "declarations": [
+    "Erdos1128.erdos_1128.prikryMills",
+    "Erdos1128.erdos_1128.variants.prikryMills_explicit"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.LO",
+      "math.CO"
+    ],
+    "msc2020": [
+      "03E05",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T21:49:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a7e44d7899639bffc8be52bdee3671021335bb27",
+        "fork_repository": "PalomarArchive/znhjsnb--palomar-proofs-3--c3890969f5bc",
+        "source_repository": "znhjsnb/palomar-proofs-3"
+      }
+    ]
+  },
+  "statement_hash": "sha256:11342585e076951fa3dfb9ca480d3993163e4cd4f5392bf2a2e0aed2f1018f3e"
+}

@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000076",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000076",
+  "version": 1,
+  "title": "Improved Upper Bounds for Planar Dirichlet Laplacian Eigenvalue Ratios",
+  "abstract": "Standalone Lean 4.35.0 formalization over Mathlib proving universal upper bounds for the ratios of the first three Dirichlet Laplacian eigenvalues 0 < lam1 <= lam2 <= lam3 of any bounded open planar domain Omega subset R^2 equipped with a sufficient weak-spectral interface (DirichletFirstThreeSpectrum Omega, where rayleigh_lam3 requires S.lam3 only to be a lower bound on Rayleigh quotients orthogonal to u1 and u2, so applying the bounds to the actual Dirichlet spectrum relies externally on the classical min-max theorem to supply the true third eigenvalue lam3). Under the sole external spectral theorem hypothesis lam2 / lam1 <= (j_{1,1} / j_{0,1})^2 (Ashbaugh-Benguria 1992, doi:10.2307/2946578), Theorem 1.1 proves lam3 / lam1 < 3775663 / 1024000 (< 3.6872, improving upon the cited 3.83103 benchmark of Ashbaugh-Benguria 1996) and (lam2 + lam3) / lam1 < 5400747 / 1024000 (< 5.2742, improving upon the cited 5.3507 benchmark of Chen-Zheng 2011); because no exhaustive literature search was performed, universal novelty beyond these two named benchmarks (whether equivalent or stronger estimates have already appeared elsewhere) is unknown. The formalization combines: (1) concrete C^1_c(Omega), H^1_0(Omega), and W^{1,1}_0(Omega) Sobolev calculus from Mathlib primitives (with weak gradients in MemH1Zero defined by H^1(R^2)-norm Sobolev approximation from C^1_c(Omega) test functions) and truncated-power closure u^s in H^1_0(Omega) for s > 1, accompanied separately by the classical C^2 Laplacian comparison with Mathlib's Laplacian.laplacian after coordinate change and classical Green's first identity pairing a C^2 function with a compactly supported C^1 test function; (2) a Lean formalization from Mathlib primitives of the planar (n = m = 2) case of Yang's first inequality (Yang 1991, yang_first_inequality_planar), following Yang's projected coordinate trial-function and Cauchy-Schwarz argument in H^1_0(Omega) to cover lam2 / lam1 <= 189 / 125; (3) alternating-series remainder bounds on the first positive zeros j_{0,1}, j_{1,1} of Mathlib's Complex.besselJ proving (j_{1,1} / j_{0,1})^2 < 367067281 / 144576576 < 2539 / 1000; and (4) a 29-moment semidefinite relaxation of affine-weighted trial functions built from f_0 = u_1 and f_1 = u_1^beta / ||u_1^beta||_2, refuted over all (p, m, c) in [0, infty) x [0, 1]^2 across 13 rational subintervals covering [189/125, 2539/1000] by 360 kernel-checked exact integer dual SDP certificates with shifted-Cholesky plus strict diagonal-dominance witnesses and linear-size BSP coverage trees (Theorem 1.2). Under the additional planar reciprocal-gap hypothesis of Li, Tang, and Zhang (2026 unrefereed preprint, arXiv:2607.01135), Corollary 1.3 further gives (lam2 + lam3) / lam1 < 1345251 / 256000 (< 5.2549). Provenance: yang_first_inequality_planar formalizes the planar n = m = 2 case of Yang (1991), while the eigenvalue-ratio bounds of Theorem 1.1, the 13-segment certified curve of Theorem 1.2, and Corollary 1.3 were obtained in this project (accompanied by self-contained Lean-verified classical statements for the C^2 planar Laplacian and Green's first identity, and rational enclosures of the classical Bessel zeros j_{0,1}, j_{1,1} and Ashbaugh-Benguria constant K), with global novelty beyond the named benchmarks unknown. Scope boundaries: constructing the spectral resolution of the Dirichlet Laplacian on general bounded open planar domains, instantiating DirichletFirstThreeSpectrum Omega on a concrete domain in Lean, establishing the classical min-max theorem externally supplying the true third eigenvalue lam3, formally relating MemH1Zero's Sobolev-approximated weak gradient to a Mathlib weak derivative, proving the Ashbaugh-Benguria 1992 inequality in Lean, and proving the reciprocal-gap hypothesis in Lean are outside the scope of this formalization. All 10 theorems in Solution.lean are verified in Lean 4.35.0 with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/dirichlet-eigenvalue-ratio-bounds",
+  "commit": "d36b68c9cd458787a57cc3f803de7d9c19d349fc",
+  "project_path": null,
+  "declarations": [
+    "DirichletEigenvalueRatioBounds.planarLaplacian_eq_mathlib_laplacian",
+    "DirichletEigenvalueRatioBounds.greens_first_identity_testFunction",
+    "DirichletEigenvalueRatioBounds.besselFirstZeroZero_mem_and_bounds",
+    "DirichletEigenvalueRatioBounds.besselFirstZeroOne_mem_and_bounds",
+    "DirichletEigenvalueRatioBounds.ashbaughBenguriaConstant_lt_rational",
+    "DirichletEigenvalueRatioBounds.yang_first_inequality_planar",
+    "DirichletEigenvalueRatioBounds.planar_dirichlet_certified_curve_lt",
+    "DirichletEigenvalueRatioBounds.planar_dirichlet_third_eigenvalue_ratio_lt",
+    "DirichletEigenvalueRatioBounds.planar_dirichlet_sum_eigenvalue_ratio_lt",
+    "DirichletEigenvalueRatioBounds.planar_dirichlet_reciprocal_gap_sum_ratio_lt"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.SP",
+      "math.AP"
+    ],
+    "msc2020": [
+      "35P15",
+      "35J05",
+      "49R05",
+      "90C22",
+      "33C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T22:21:53Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d36b68c9cd458787a57cc3f803de7d9c19d349fc",
+        "fork_repository": "PalomarArchive/truth-mines--dirichlet-eigenvalue-ratio-bounds--034ed021998d",
+        "source_repository": "truth-mines/dirichlet-eigenvalue-ratio-bounds"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1587f0b6f4ea6528c2478e1a14d09ea446f2986ec1f8be3d368b86889e1bd4c0"
+}

@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000010",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000010",
+  "version": 1,
+  "title": "Erdős Problem 367: the abc upper bound r/(r-1) for two consecutive integers",
+  "abstract": "Write B_r(m) for the r-full part of m. Assuming the abc conjecture (stated as an explicit hypothesis), this formalization proves that for every r >= 2 and every epsilon > 1/(r-1), B_r(n) B_r(n+1) / n^(1+epsilon) tends to 0. Every prime exponent of B_r(m) is at least r, which gives rad(m)^r B_r(m)^(r-1) <= m^r, and the abc conjecture applied to (n, 1, n+1) finishes the proof. The result is known in substance from de Weger and van de Woestijne and from Shorey and Tijdeman; this entry is a formalization of it.",
+  "authors": [
+    "Manan Gupta"
+  ],
+  "repository": "https://github.com/mnn31/erdos-367-abc-palomar",
+  "commit": "5bedfdfb8b43f1647f3f7203bbcd271f40f1a0d5",
+  "project_path": null,
+  "declarations": [
+    "Erdos367.erdos_367.variants.higher_full_parts_abc_two"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N25",
+      "11D75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T02:35:00Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5bedfdfb8b43f1647f3f7203bbcd271f40f1a0d5",
+        "fork_repository": "PalomarArchive/mnn31--erdos-367-abc-palomar--8a5319ad7d7e",
+        "source_repository": "mnn31/erdos-367-abc-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:697a2b135c68021c7542e3fc67232db50dfa5763261f52707210f5a50892b4e5"
+}

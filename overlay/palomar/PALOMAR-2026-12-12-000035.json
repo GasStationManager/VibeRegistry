@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000035",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000035",
+  "version": 1,
+  "title": "Upper Bound C_10c <= 1157 / 400 on the Spencer Discrepancy Constant",
+  "abstract": "Self-contained Lean 4.36.0 + Mathlib v4.36.0 formalization establishing the unconditional all-n upper bound C_10c <= 1157 / 400 = 2.8925 on the Spencer discrepancy constant: for every natural number n and every matrix A in [-1, 1]^(n x n), there exists x in {-1, 1}^n with ||A x||_infty <= (1157 / 400) * sqrt(n). Combines a deterministic potential-barrier minimization theorem, a Sherman-Morrison rank-1 trace-inverse decomposition on the Hessian-rescaled tangent subspace, inductive Karamata l1 rounding, Bernstein-certified degree-12 coordinate barrier bounds, a C^2 cubic-glued rational-Gaussian row potential with Hermite second-order and cleared-polynomial tail certificates, and a 63-chunk all-n verification with infinite tail, improving the prior all-n bounds of Reis-Song (2026, 3.999112) and the candidate bound of Iqbal (2026, 2.899*). All steps are proved in Lean 4.36.0 using only standard axioms [propext, Classical.choice, Quot.sound] without native_decide.",
+  "authors": [
+    "G. Du"
+  ],
+  "repository": "https://github.com/math-optimization-problems/c10c-spencer-discrepancy-constant",
+  "commit": "af8d1c489abcba19db9866d7e9a878679e2b49cd",
+  "project_path": "upper-bound-lean",
+  "declarations": [
+    "C10c.c10c_spencer_upper_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.CA"
+    ],
+    "msc2020": [
+      "11K38",
+      "05D99",
+      "65G20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T09:47:53Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "af8d1c489abcba19db9866d7e9a878679e2b49cd",
+        "fork_repository": "PalomarArchive/math-optimization-problems--c10c-spencer-discrepancy-constant--e1ac8cc9158a",
+        "source_repository": "math-optimization-problems/c10c-spencer-discrepancy-constant"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d4c81c6936b60631a418ec278e23fc1481ad31d0bdb760d61592da9e00228b1a"
+}

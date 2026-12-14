@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000006",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000006",
+  "version": 1,
+  "title": "The van Trees inequality, and local asymptotic normality of replicated Poisson counts with observed exposure",
+  "abstract": "This entry formalizes two information lower-bound results for a real parameter. First, the van Trees inequality (the Bayesian Cramér–Rao bound) in its joint-density form: if θ and the observation x have a joint density f(θ, x) with respect to Lebesgue measure times an arbitrary measure on the sample space, differentiable in θ and satisfying stated integrability conditions, then every regular estimator T has Bayes risk E(T − θ)^2 at least 1/J, where J is the joint Fisher information ∫∫ (∂f/∂θ)^2/f. No boundary condition on the prior is assumed beyond these integrability conditions. Second, local asymptotic normality (LAN) at θ = 0 for independent replicates of a pair (a, N), where the exposure a ≥ 0 has an arbitrary law ρ with finite positive mean and, given a, the count N is Poisson with mean e^θ a: the laws have explicit likelihood ratios, the score N − a has mean 0 and variance E(a), the normalized score sums converge in distribution to N(0, E(a)), and the local log-likelihood ratio equals hΔ_n − h^2 E(a)/2 up to a remainder that tends to 0 in probability, also along bounded sequences of local parameters.",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "310a8c2f3fecd68700c4c257f4e0d73253562b9a",
+  "project_path": null,
+  "declarations": [
+    "Rhone.Palomar.VanTreesAndCoxLAN.vanTrees_joint",
+    "Rhone.Palomar.VanTreesAndCoxLAN.coxCountLaw_eq_withDensity",
+    "Rhone.Palomar.VanTreesAndCoxLAN.integral_coxScore",
+    "Rhone.Palomar.VanTreesAndCoxLAN.integral_coxScore_sq",
+    "Rhone.Palomar.VanTreesAndCoxLAN.coxReplicateLaw_eq_withDensity",
+    "Rhone.Palomar.VanTreesAndCoxLAN.cox_replicates_lan",
+    "Rhone.Palomar.VanTreesAndCoxLAN.cox_replicates_lan_sequential"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.ST",
+      "stat.TH"
+    ],
+    "msc2020": [
+      "62F15",
+      "62F12",
+      "62B10",
+      "60F05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T01:24:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "310a8c2f3fecd68700c4c257f4e0d73253562b9a",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9a1f979699c0401517a6aa005582f1d9546f85d393a4a448b5ef8d810809cbec"
+}

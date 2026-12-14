@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000053",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000053",
+  "version": 1,
+  "title": "Fractional packings of transitive 4-tournaments",
+  "abstract": "Every tournament on n vertices has a fractional packing of transitive 4-tournaments (TT4) of total weight at least (3/4)(C(n,2) - t_7(n)), where t_7(n) is the number of edges of the balanced complete 7-partite (Turan) graph; for n <= 16 the minimum over n-vertex tournaments is exactly C(n,2) - t_7(n), attained by a blow-up of the quadratic-residue tournament on 7 vertices. By the Nutov-Yuster theorem as used in Kabiya and Yuster (Annals of Combinatorics, 2008, Corollaries 2.2-2.3; not formalized), every tournament then has (3/56)n^2 - o(n^2) arc-disjoint TT4s, improving the lower bound 113/3000 of Kabiya and Yuster. The proof deletes a seven-set of minimum fractional cover weight and uses an eight-vertex local lemma, proved by exact rational LP certificates for all 58,368 marked eight-vertex cases, checked in the Lean kernel; LP duality is proved by Hahn-Banach separation. The proof was found and formalized with AI assistance.",
+  "authors": [
+    "wispiANt"
+  ],
+  "repository": "https://github.com/wispiANt/lean-proofs",
+  "commit": "fa0fe8a326a65e4f661b716e5aac8d88bd3a20c9",
+  "project_path": "fractional-tt4-packing",
+  "declarations": [
+    "FracTT4.nu4Star_ge",
+    "FracTT4.nu4Star_ge_exact",
+    "FracTT4.nu4Star_exact_attained",
+    "FracTT4.f_exact",
+    "FracTT4.local8"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C20",
+      "05C70",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T14:13:37Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fa0fe8a326a65e4f661b716e5aac8d88bd3a20c9",
+        "fork_repository": "PalomarArchive/wispiANt--lean-proofs--76327c5eaa20",
+        "source_repository": "wispiANt/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:aa6dec219c3b1009c4580088612541478754637a08fbcc50d0032142a39a7efc"
+}

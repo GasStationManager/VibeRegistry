@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000027",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000027",
+  "version": 1,
+  "title": "The Bernoulli convolution at two thirds has a square-integrable density",
+  "abstract": "Let D₀, D₁, … be independent fair bits. The law of the sum of (2/3)ⁿ Dₙ has a nonnegative Borel density f with integral of f² at most 6/5. The formal statement characterizes the law as the unique probability fixed by the two equally weighted maps x ↦ 2x/3 and x ↦ 1 + 2x/3. The proof bounds the squared Fourier transform on unit intervals by a five-step transfer estimate. Lean checks the finite inequalities by integer arithmetic.",
+  "authors": [
+    "Rahil Banthia"
+  ],
+  "repository": "https://github.com/anotb/bernoulli-two-thirds",
+  "commit": "713e5bd60f87fec9d14571b6fe0e37506e6054e5",
+  "project_path": null,
+  "declarations": [
+    "Bernoulli23.exists_unique_law",
+    "Bernoulli23.square_integrable_density"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.PR"
+    ],
+    "msc2020": [
+      "42A85",
+      "28A80"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T06:07:34Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "713e5bd60f87fec9d14571b6fe0e37506e6054e5",
+        "fork_repository": "PalomarArchive/anotb--bernoulli-two-thirds--9c7a2fde3cab",
+        "source_repository": "anotb/bernoulli-two-thirds"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d627b0e87a7748db8a743aa79451800cf894024d1d511c36c6f4d52274092974"
+}

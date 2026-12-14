@@ -1,0 +1,87 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000038",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000038",
+  "version": 1,
+  "title": "Asymptotic Density, Ramsey Theory, Bondy Longest Cycles, and Catalytic Majorization",
+  "abstract": "Sorry-free Lean 4.35.0 / Mathlib formalization consolidating 29 checked statements from `google-deepmind/formal-conjectures` across 3 thematic sub-bundles (NumberTheoryDensityRamseyAndAnalysis, CatalyticMajorizationAndMaximalSumFreeSets, GraphTheoryAndRamseyIII). The umbrella module `Palomar.DensityRamseyQuantumAndCyclesI.Challenge` imports Mathlib and states all 29 compared theorems directly, while `Palomar.DensityRamseyQuantumAndCyclesI.Solution` re-exports the 3 sub-bundle Solution modules. All compared theorems are proved unconditionally using only Mathlib and standard axioms (`propext`, `Classical.choice`, `Quot.sound`), except where an explicit hypothesis is stated verbatim in the theorem signature and alignment entry. Per-sub-bundle plain-language summaries: [NumberTheoryDensityRamseyAndAnalysis — Power-of-Two Avoidance, Ordinal Ramsey, Factorial Divisors, Entire Functions, Hypergraphs, and Powerful Sums (15 theorems)] Standalone Lean 4 / Mathlib clean-room formalizations of fifteen solved theorems across combinatorial and analytic number theory, set-theoretic Ramsey theory, complex analysis, and hypergraph coloring, matching `google-deepmind/formal-conjectures` at commit `3c015386985e74819d9e30929dda3ed181f2d08e` verbatim: (1) Erdős #1136: multiples of 3 (`Erdos1136.erdos_1136.variants.multiples_of_three`) and Müller's (2011) optimal density `1/2` power-of-two-avoiding set and upper bound (`mueller`, `upper_bound`); (2) Erdős #590: Specker's (1957) ordinal partition theorems `ω² → (ω², 3)²` (`Erdos590.erdos_590.variants.two`) and `ω^n ↛ (ω^n, 3)²` for `n ≥ 3` (`ge_three_false`), universe-polymorphic; (3) Erdős #420: Erdős–Graham–Ivić–Pomerance (1996, Corollary 2) divisor-ratio inequalities `F(c log n, n) < 2` (`Erdos420.erdos_420.variants.log_frequently_lt_two`) and the sharp iterated-logarithm Rankin bound (`rankin_frequently_lt_two`), proved elementarily via an explicit Selberg sieve, Mertens/Rankin smooth bounds, and three-stage CRT covering without PNT; (4) Erdős #1119: Erdős's (1964) complete resolution of Wetzel's problem on pointwise-countable families of entire functions both under `ℵ₁ < 𝔠` (`Erdos1119.erdos_1119.variants.erdos_wetzel`) and under CH `𝔠 = ℵ₁` (`erdos_wetzel_ch`); (5) Erdős #1022: Wood's (2013) `c_t < 2` hypergraph Property B threshold (`Erdos1022.erdos_1022.variants.lt_two`); and (6) Erdős #939: infinitely many coprime `r`-powerful `(r-2)`-term sums for all `r ≥ 6` (`Erdos939.erdos_939.variants.infinite_of_six_le`, `finite`, `seven`, `eight`) and Nitaj's (1995) infinite family of coprime `3`-powerful triples `a + b = c` (`triples`). [CatalyticMajorizationAndMaximalSumFreeSets — Catalytic Majorization (Open Quantum Problem #4) and Maximal Sum-Free Sets (Erdős #877) (6 theorems)] Standalone Lean 4 / Mathlib clean-room formalizations of six solved theorems in quantum information theory and additive combinatorics, matching `google-deepmind/formal-conjectures` at commit `3c015386985e74819d9e30929dda3ed181f2d08e` verbatim: (1) Open Quantum Problem #4 (`OpenQuantumProblem4.catalytic_majorization_positive`, `catalytic_majorization`, `catalytic_majorization.variants.approximate`, `catalytic_majorization.variants.approximate_majorizing`): complete proof of the Turgut (2007) and Klimesh (2007) exact characterization of catalytic majorization (trumping) via Klimesh's one-parameter Rényi/Burg functionals `klimeshFn`/`klimeshFnEReal` (proved via exponential-hinge Hardy–Littlewood–Pólya duality, bilateral Laplace negativity, discretized Gaussian catalysts, and doubly-stochastic zero-entry perturbations), together with the Brandão–Horodecki–Ng–Oppenheim–Wehner (2015) approximate catalytic majorization theorems; and (2) Erdős #877 (`Erdos877.erdos_877.variants.cameron_erdos`, `erdos_877.variants.balogh_liu_sharifzadeh_treglown`): Cameron–Erdős's (1990) lower bound `2^(n/4) < fm n` and the Balogh–Liu–Sharifzadeh–Treglown (2015) sharp asymptotic `log_2(fm n) / n -> 1/4` for the number of maximal sum-free subsets of `{1, ..., n}`, proved via Green's sum-free removal lemma, a self-contained 2-stage 3-uniform Schur hypergraph container lemma, sharp sum-free stability, Moon–Moser, and Hujter–Tuza link-graph maximal independent set bounds. [GraphTheoryAndRamseyIII — Extremal Graph Theory, Longest Cycles, and Ramsey Bounds III (Babai 1979, Dirac/Nash-Williams, Erdős #78, #1013, #1034) (8 theorems)] Standalone Lean 4 / Mathlib formalizations of eight solved theorems in extremal graph theory, Hamiltonian/longest cycles, and Ramsey theory matching `google-deepmind/formal-conjectures` at commit `5df6107b116f0228108cccd7ef0a8158c8aa7234` verbatim: (1) Lovász conjecture: Babai's (1979) theorem that every connected vertex-transitive graph on `n ≥ 3` vertices contains a cycle of length at least `√(3n)` (including Watkins's 3-connectivity theorem and 3-vertex intersection of longest cycles); (2) Bondy longest-cycle conjecture: Dirac's (1952) `k = 1` theorem (`δ ≥ n/2`) and Nash-Williams's (1971) `k = 2` theorem (`2`-connected with `δ ≥ (n+2)/3`); (3) Erdős #78: Erdős's (1947) non-constructive exponential lower bound `R(k, k) > C^k`; (4) Erdős #1013: Graver–Yackel's (1968) lower bound `h_3(k) ≫ k^2 log k / log log k` for minimum triangle-free `k`-chromatic graphs (proved via a stronger Shearer-type `k^2 log k` bound); and (5) Erdős #1034: the `1/6 - ε` lower bound via the Bollobás–Nikiforov book inequality, the `2 - √(5/2) + ε` upper bound (proved via a six-clique split graph yielding `5/12 < 2 - √(5/2)`), and the `K_4`-free `2√3 - 3 + ε` upper bound (Ma–Tang 2025).",
+  "authors": [
+    "Skyler Niedzielski"
+  ],
+  "repository": "https://github.com/ChironTheCentaur/formal-conjectures-proofs",
+  "commit": "1b6a767a78688d7b6eec732ea62e65cc127d3fb7",
+  "project_path": null,
+  "declarations": [
+    "Erdos1136.erdos_1136.variants.multiples_of_three",
+    "Erdos1136.erdos_1136.variants.mueller",
+    "Erdos1136.erdos_1136.variants.upper_bound",
+    "Erdos590.erdos_590.variants.two",
+    "Erdos590.erdos_590.variants.ge_three_false",
+    "Erdos420.erdos_420.variants.log_frequently_lt_two",
+    "Erdos420.erdos_420.variants.rankin_frequently_lt_two",
+    "Erdos1119.erdos_1119.variants.erdos_wetzel",
+    "Erdos1119.erdos_1119.variants.erdos_wetzel_ch",
+    "Erdos1022.erdos_1022.variants.lt_two",
+    "Erdos939.erdos_939.variants.infinite_of_six_le",
+    "Erdos939.erdos_939.variants.finite",
+    "Erdos939.erdos_939.variants.seven",
+    "Erdos939.erdos_939.variants.eight",
+    "Erdos939.erdos_939.variants.triples",
+    "OpenQuantumProblem4.catalytic_majorization_positive",
+    "OpenQuantumProblem4.catalytic_majorization",
+    "OpenQuantumProblem4.catalytic_majorization.variants.approximate",
+    "OpenQuantumProblem4.catalytic_majorization.variants.approximate_majorizing",
+    "Erdos877.erdos_877.variants.cameron_erdos",
+    "Erdos877.erdos_877.variants.balogh_liu_sharifzadeh_treglown",
+    "LovaszConjecture.lovasz_conjecture.variants.babai",
+    "Arxiv2606_03696.bondy_conjecture.variants.one",
+    "Arxiv2606_03696.bondy_conjecture.variants.two",
+    "Erdos78.erdos_78.variants.nonconstructive",
+    "Erdos1013.erdos_1013.variants.graver_yackel",
+    "Erdos1034.erdos_1034.variants.lower_bound",
+    "Erdos1034.erdos_1034.variants.upper_bound",
+    "Erdos1034.erdos_1034.variants.k4_free"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO",
+      "math.LO",
+      "math.CV",
+      "quant-ph"
+    ],
+    "msc2020": [
+      "11B05",
+      "11N25",
+      "11D41",
+      "03E02",
+      "30D20",
+      "05C65",
+      "81P45",
+      "15B51"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T10:36:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1b6a767a78688d7b6eec732ea62e65cc127d3fb7",
+        "fork_repository": "PalomarArchive/ChironTheCentaur--formal-conjectures-proofs--63f2d980366f",
+        "source_repository": "ChironTheCentaur/formal-conjectures-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:33fc8191748c449fca94b60b10c28407c9ed74cf8492ac545809c9b372ce1f13"
+}

@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000021",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000021",
+  "version": 1,
+  "title": "Erdős Problem 708: the unrestricted factor-two bound",
+  "abstract": "For every n-element set A of distinct integers at least two and every block I of max(A) consecutive positive integers, there is a subset B of I with at most 2n elements and product divisible by the product of A. The direct existence theorem and g(n) <= 2n for the least universal covering size are the two compared declarations. The proof also treats all signed shifts and uses an exact finite arithmetic certificate to initiate an induction over all primes.",
+  "authors": [
+    "John Tripodo"
+  ],
+  "repository": "https://github.com/jjtripodo-lgtm/erdos-708-unrestricted",
+  "commit": "4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa",
+  "project_path": null,
+  "declarations": [
+    "Erdos708.Unrestricted.cover",
+    "Erdos708.Unrestricted.two_n"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11A05",
+      "11B75",
+      "11N35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T04:38:20Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa",
+        "fork_repository": "PalomarArchive/jjtripodo-lgtm--erdos-708-unrestricted--eee2591f9959",
+        "source_repository": "jjtripodo-lgtm/erdos-708-unrestricted"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e4c1c14cd371894b920a9bc92c214b53ead6b20bc2d87baf4e7435115631b81e"
+}

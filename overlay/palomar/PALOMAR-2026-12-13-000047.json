@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000047",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000047",
+  "version": 1,
+  "title": "Explicit lower bounds for the number of irrational even beta values",
+  "abstract": "For every even s at least 160, at least floor(π sqrt(2/135) sqrt(s / log s)) of the even Dirichlet beta values through s are irrational. The proof also gives the unrounded estimate from 42170, a uniform endpoint for each positive count and nine sharper endpoints.",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/dirichlet-series",
+  "commit": "d1428b01a8ce54345cd1c92de84517b1859416f1",
+  "project_path": "even-beta-counts/lean",
+  "declarations": [
+    "EvenBetaCounts.even_beta_irrational_count",
+    "EvenBetaCounts.even_beta_family_count",
+    "EvenBetaCounts.even_beta_sharper_counts",
+    "EvenBetaCounts.even_beta_unrounded_count"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72",
+      "11M06"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T12:17:38Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d1428b01a8ce54345cd1c92de84517b1859416f1",
+        "fork_repository": "PalomarArchive/twinheterodox--dirichlet-series--e5d33e3b8465",
+        "source_repository": "twinheterodox/dirichlet-series"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0ddf094884f6f785743270267051641cc8dd72c5320e7f45bf1935ab62703ef5"
+}

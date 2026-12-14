@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000041",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000041",
+  "version": 1,
+  "title": "weak-bsd-32a",
+  "abstract": "Weak Birch–Swinnerton-Dyer for the curves E_p : y² = x³ − p²x, in Lean 4 and Mathlib: the set of primes p ≡ 3 (mod 8) such that E_p has an entire L-function agreeing with Mathlib's LSeries on Re s > 3/2, L(E_p, 1) ≠ 0, and E_p(ℚ) is finite, is infinite. In fact every prime p ≡ 3 (mod 8) has the three properties.",
+  "authors": [
+    "Tristan Martin"
+  ],
+  "repository": "https://github.com/tristan-mrtn/weak-bsd-32a-palomar",
+  "commit": "776f0caecfcdd2ca7b47ba2a301ee9c7018bd252",
+  "project_path": null,
+  "declarations": [
+    "WeakBSD32a.weak_bsd_32a"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11G05",
+      "11G40",
+      "11F67"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T11:20:35Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "776f0caecfcdd2ca7b47ba2a301ee9c7018bd252",
+        "fork_repository": "PalomarArchive/tristan-mrtn--weak-bsd-32a-palomar--e24964d222c6",
+        "source_repository": "tristan-mrtn/weak-bsd-32a-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:89f640ab949d83479527343bed7038e2673dc963efd67b5655d6d18720e16ec1"
+}

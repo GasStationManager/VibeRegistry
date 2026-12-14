@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000037",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000037",
+  "version": 1,
+  "title": "Metered storage and readout of a conserved thermal register",
+  "abstract": "For fixed finite binary names of a real offset and positive temperature, every positive rate below full-charge capacity admits a generated code with exponential maximal message reliability for one integer-Gaussian specimen and a fixed number of complete modular reports. A single polynomial bounds setup, writing and reading at all sufficiently large depths. The theorem also gives sparse-array operating bounds and the ideal exact-origin and uncoded-command comparisons.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c200-lean",
+  "commit": "d472ac323b94ff483b4236d04ccf4037bf55559d",
+  "project_path": "storage-readout",
+  "declarations": [
+    "C200.P6.Public.metered_storage_and_three_tasks"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.IT",
+      "math.PR"
+    ],
+    "msc2020": [
+      "94B05",
+      "60J27"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T10:06:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d472ac323b94ff483b4236d04ccf4037bf55559d",
+        "fork_repository": "PalomarArchive/VanGogh7777--c200-lean--dbb20122e564",
+        "source_repository": "VanGogh7777/c200-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:54b9b587ef910ae04231ec149bf91ea7e092666aa649bd19113af6019d6be89b"
+}

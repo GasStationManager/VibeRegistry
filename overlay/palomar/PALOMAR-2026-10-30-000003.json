@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-10-30-000003",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-10-30-000003",
+  "version": 3,
+  "title": "Sharp reset thresholds for bounded-response synchronization games with a sink",
+  "abstract": "Lean 4 / Mathlib statements of the theorem M(n,k) = sum_{i=1}^{n-1} ceil(i/k) for k = 1 or n <= k+3 (Lipin-Volkov k-game on automata with a sink), rendered as an upper and a lower bound, with the case M(5,2) = 6, proved in Solution.lean from the development SinkReset.Plan. Attribution. Lipin and Volkov (arXiv:2601.18362) prove M(n,n-1) = n-1, recall Rystsov's tight bound M(n,1) = n(n-1)/2, and exhibit automata L^k_m with reset threshold sum_{i=1}^{n-1} ceil(i/k), which already give the lower bound in the intermediate cases n = k+2 and n = k+3, including (5,2). The statements of record prove these known results independently (the lower bounds by other witnesses, docs/PROOF.md Lemmas 12 to 14). The remaining content is the upper bounds M(k+2,k) <= k+2 and M(k+3,k) <= k+4 for k >= 2 (docs/PROOF.md Proposition 10), which with the known lower bounds give equality; this includes the non-divisible pairs (4,2) and (5,3), which the Lipin-Volkov conjecture (stated for k | n-1 only) does not cover. Priority is unknown. The only source inspected in full is arXiv:2601.18362v1 (sections 2.1 and 3.4), in which no proof of these upper bounds was located; the later conference chapter (CiE 2026, doi:10.1007/978-3-032-31348-5_24) was not inspected in full text, and no wider literature search is documented. Arithmetically, (5,2) is the first pair with k | n-1 that is neither endpoint, and (4,2) is the first non-endpoint pair of all. Production. The development was written in the conductor formalize run 2026-10-25_formalize-sinkresetthresholds (GPT-6 Astra planner and reviewer, Claude Opus prover) and rewritten on 2026-12-11 by Claude Fable 5.2 in a Claude Code session outside that run (SinkReset/Plan.lean, 2149 to 1074 lines; the statements, Solution.lean and SinkReset/Basic.lean unchanged). The October judgment and model reviews cover the October development only; the rewrite was checked mechanically (build, axiom sweep, leanchecker, statement fidelity, comparator; CORRESPONDENCE.md section 8) and has had no model or external review.",
+  "authors": [
+    "Ben Keene"
+  ],
+  "repository": "https://github.com/benkeene/sink-reset-thresholds",
+  "commit": "b09ffa52d602e441b1e0f9877fbd5811839c63b6",
+  "project_path": null,
+  "declarations": [
+    "SinkReset.reset_word_le_of_isAk",
+    "SinkReset.exists_isAk_reset_ge",
+    "SinkReset.five_two_reset_word_le",
+    "SinkReset.five_two_exists_isAk_reset_ge"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.FL",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68Q45",
+      "68Q70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T11:59:24Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b09ffa52d602e441b1e0f9877fbd5811839c63b6",
+        "fork_repository": "PalomarArchive/benkeene--sink-reset-thresholds--5ab2cff24b71",
+        "source_repository": "benkeene/sink-reset-thresholds"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d1c3e9ece74f5b0fbe60e84b4298489140dd19b1c70317c82db2932a83292996"
+}

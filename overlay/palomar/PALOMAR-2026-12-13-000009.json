@@ -1,0 +1,80 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000009",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000009",
+  "version": 1,
+  "title": "Sharp Lee-Yang-Fisher Zero-Free Polydisks, Mayer-Sum Tree Universality, and Periodic Transfer-Matrix Pinching for Multi-Species Repulsive Lattice Gases",
+  "abstract": "For finite simple graphs, 27 compared Lean 4 statements cover six theorem groups (proved in the audited library with zero sorry, zero native_decide, and standard axioms only). Site deletion and rescaling give an inhomogeneous tree-gauge criterion. For q>=1, dissipative couplings |W|<=1, and Mayer cap F>0, the bounded-degree polydisk is open for Delta in {1,2} and closed for Delta>=3, with sharpness witnesses for 0<F<=2q, while a ferromagnetic K_11 shows the need for dissipativity. For integers Delta>=1 and q>=1, strict scalar-objective gaps hold against Scott-Sokal Cor. 5.2 (q=1, F>0), BFPS at F=1 except (1,1) (supremum 1/2), Temmel at F=1 (q>=2), and the shifted-species baseline (q>=2). Forest partitions agree for color-blind fugacities and matching color-independent edge row sums; K_3 separates Potts from soft-core Widom-Rowlinson (unlike weight 1/2), and finite Bethe trees give near-boundary zeros. Cycles satisfy a transfer-trace identity and unconditional O(1/n^2) real-zero pinching for even n>=4 and w_0,w_1 in [0,1] with F>0. Unequal bipartite degree bounds admit strictly larger radii, with quantified finite-graph bidisk corollaries for (4,2), (6,3), and (3,2). Companion archive: https://mathdiscoveries.org/results/multi-species-lattice-gas-zero-free-polydisk",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk",
+  "commit": "09e68ecc40554386845c6de0cf758a50ab5a4490",
+  "project_path": null,
+  "declarations": [
+    "MultiSpeciesLatticeGas.grandPartition_erase_add_damped",
+    "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum",
+    "MultiSpeciesLatticeGas.grandPartition_update_site_ratio",
+    "MultiSpeciesLatticeGas.single_neighbor_damping_bound",
+    "MultiSpeciesLatticeGas.rStar_pos_and_quad",
+    "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow",
+    "MultiSpeciesLatticeGas.polydisk_zero_free_open",
+    "MultiSpeciesLatticeGas.polydisk_zero_free_closed",
+    "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample",
+    "MultiSpeciesLatticeGas.alphaCrit_isGreatest_treeGaugePhi",
+    "MultiSpeciesLatticeGas.scott_sokal_soft_strict_lt",
+    "MultiSpeciesLatticeGas.bfps_strict_lt",
+    "MultiSpeciesLatticeGas.temmel_scub_strict_lt",
+    "MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal",
+    "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson",
+    "MultiSpeciesLatticeGas.K2_boundary_zero",
+    "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit",
+    "MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace",
+    "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero",
+    "MultiSpeciesLatticeGas.ring_real_zero_sandwich",
+    "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free",
+    "MultiSpeciesLatticeGas.bipartite_asymmetric_strict_enhancement",
+    "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates",
+    "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp",
+    "MultiSpeciesLatticeGas.shifted_species_strict_lt",
+    "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional",
+    "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech",
+      "math.CO"
+    ],
+    "msc2020": [
+      "82B20",
+      "82B26",
+      "05C31",
+      "30C15",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T02:16:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "09e68ecc40554386845c6de0cf758a50ab5a4490",
+        "fork_repository": "PalomarArchive/mathdiscoveries--multi-species-lattice-gas-zero-free-polydisk--e61736172b34",
+        "source_repository": "mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5e122bbdc625480c1e3a7a5afa2d066bae4eafa43f9c35ff4ad51f7c1f5acf64"
+}

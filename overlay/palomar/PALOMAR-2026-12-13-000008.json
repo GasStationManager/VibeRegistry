@@ -1,0 +1,90 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000008",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000008",
+  "version": 1,
+  "title": "Sum-Free Sets, Lemniscates, Consecutive Powers, Tree Packing, and Unit Distances",
+  "abstract": "Sorry-free Lean 4.35.0 / Mathlib formalization consolidating 33 checked statements from `google-deepmind/formal-conjectures` across 3 thematic sub-bundles (SumFreeLemniscatesAndRestrictedBases, UnitDistanceQuadraticFormsTreePackingRamseyAndLcm, ErdosSelfridgeConsecutivePowers). The umbrella module `Palomar.SumFreeLemniscatesPowersAndPackingI.Challenge` imports Mathlib and states all 33 compared theorems directly, while `Palomar.SumFreeLemniscatesPowersAndPackingI.Solution` re-exports the 3 sub-bundle Solution modules. All compared theorems are proved using only Mathlib and standard axioms (`propext`, `Classical.choice`, `Quot.sound`), with their exact hypotheses fixed in `Challenge.lean` and summarized in the README and alignment entries. Per-sub-bundle plain-language summaries: [SumFreeLemniscatesAndRestrictedBases — Sum-Free Subsets, Polynomial Lemniscate Components, and Restricted Additive Bases (16 theorems)] Standalone Lean 4 / Mathlib clean-room formalizations of sixteen solved theorems across sum-avoiding subsets in additive combinatorics, complex polynomial lemniscates, and restricted orders of asymptotic additive bases, matching `google-deepmind/formal-conjectures` at commit `3c015386985e74819d9e30929dda3ed181f2d08e` verbatim: (1) Erdős #787 (`Erdos787.erdos_787.variants.integers`, `klarner`, `choi`, `ruzsa`): bounds on `g(G, n)`, the largest size `m` such that every `n`-element subset `A ⊆ G` contains a subset `B ⊆ A` of cardinality `≥ m` whose sums of two distinct elements all lie outside `A` — Choi's reduction `g(ℤ, n) = g(ℝ, n)`, Klarner's greedy lower bound `g(ℝ, n) ≥ c log n`, Choi's (1971) eventual upper bound `g(ℝ, n) ≤ n^(2/5 + ε)`, and Ruzsa's (2005) eventual upper bound `g(ℝ, n) ≤ exp(C √(log n))` for some `C > 0`; (2) Erdős #1048 (`Erdos1048.erdos_1048.variants.pommerenke_ncard_components`, `pommerenke_diam_tendsto_zero`, `r_le_one`, `diam_ge_two`, `diam_ge_two_is_best`, `diam_gt_inv_r`, `diam_gt_two_sub_sq`): Pommerenke's (1961) diameter and connected-component results for monic complex polynomial lemniscates, including `z^n - r^n` for `r > 1` (`n` components in `{|f| ≤ 1}` with diameters tending to 0), and for any monic `f ∈ ℂ[X]` of degree `≥ 1` whose roots all satisfy `|z_i| ≤ r`: origin-component diameter bounds in the closed level set `{|f| ≤ 1}` of `≥ 2` (`0 ≤ r ≤ 1/2`, sharp with exact diameter `2` attained by `z^n` in `diam_ge_two_is_best`), `> 1/r` (`1/2 < r ≤ (√5 - 1)/2`), and `> 2 - r^2` (`(√5 - 1)/2 ≤ r ≤ 1`), plus existence of a connected component of the open level set `{|f| < 1}` with diameter `> 2 - r` (`0 < r ≤ 1`); and (3) Erdős #338 (`Erdos338.erdos_338.variants.bateman`, `kelly`, `kelly_lowerDensity`, `squares`, `hegyvari_hennecart_plagne`): results on asymptotic additive bases where `A ⊆ ℕ` has ordinary order `h` (resp. restricted order `t`) if every sufficiently large integer is a sum of at most `h` elements of `A` allowing repetition (resp. at most `t` distinct elements of `A`), and exact `basisOrder` / `restrictedOrder` are the least such bounds — Bateman's order-`h` basis (`h ≥ 3`) with no restricted order, Kelly's (1957) restricted-order bounds `≤ 4` for all order-2 bases and `≤ 3` for positive lower-density order-2 bases (via Roth's 3-AP theorem), Lagrange/Pall's determination `(basisOrder, restrictedOrder) = (4, 5)` for the squares (using Ankeny's 1957 Dirichlet + Minkowski lattice proof that integers `≡ 2, 5, 6 (mod 8)` are sums of three squares to supply distinct squares in the required residue classes), and Hegyvári–Hennecart–Plagne's (2007) exact `(k, 2^(k-2) + k - 1)` construction for `k ≥ 2`. [UnitDistanceQuadraticFormsTreePackingRamseyAndLcm — Unit-Distance Chromatic Numbers, Kaplansky's u-Invariant, Tree Packings, Odd-Cycle Ramsey Numbers, and Pairwise LCM Sets (15 theorems)] Standalone Lean 4 / Mathlib clean-room formalizations of fifteen solved theorems across discrete geometry, quadratic forms over fields, extremal graph theory, multicolour Ramsey theory, and multiplicative combinatorics, matching `google-deepmind/formal-conjectures` at commit `3c015386985e74819d9e30929dda3ed181f2d08e` verbatim: (1) Erdős #704 (`Erdos704.erdos_704.variants.frankl_wilson`, `parts.i`): Frankl and Wilson's (1981) `(1 - ε) 1.2^n` chromatic lower bound for the unit-distance graph `G_n` on `ℝ^n` (via elementary Chebyshev short-interval primes and `ZMod p` incidence operators), paired in `parts.i` with the eventual exponential upper bound `∃ C ∈ ℝ, ∀ᶠ n, χ(G_n) ≤ C^n` (classically due to Larman–Rogers 1972; proved independently in Lean with witness `C = 9` via an auxiliary Zorn-net Haar ball volume-packing and Tychonoff compactness coloring theorem); (2) Kaplansky's u-invariant (`KaplanskyUInvariant.u_invariant_values.variants.not_three`, `not_five`, `not_seven`): Kaplansky's (1953) and Elman–Lam's (1973) theorems (as presented in Lam 2005) ruling out `u(F) ∈ {3, 5, 7}` over every field of characteristic not 2 via diagonalization, Brahmagupta–Fibonacci identities, Householder Witt cancellation, and 3-fold Pfister hyperbolicity; (3) Erdős #743 (`Erdos743.erdos_743.variants.stars_or_paths`, `all_but_two_stars`): Gyárfás and Lehel's (1978) tree-packing theorems packing one tree of each order `2, …, n` into `K_n` with pairwise edge-disjoint images when every tree is a star or path, or when all but two trees are stars; (4) Erdős #554 (`Erdos554.erdos_554.variants.lower_bound`, `upper_bound`, `acjmr`, `day_johnson`): Bondy–Erdős's (1973) `n 2^k + 1` lower bound, Erdős–Graham's (1975) `2n (k+2)!` upper bound, Axenovich–Cames van Batenburg–Janzer–Michel–Rundström's (2026) `(4n - 2)^k k^(k/n) + 1` upper bound (via BFS-layer coloring and strong-induction weight bounds), and Day–Johnson's (2017) theorem that for each fixed odd cycle length `2n + 1` (`n ≥ 1`), there exists `c > 0` (possibly depending on `n`) such that `R_k(C_{2n+1}) > 2n (2 + c)^(k - 1)` for all sufficiently large color counts `k` (via Bohman–Holzman 2003 separated vectors and lexicographic products); and (5) Erdős #441 (`Erdos441.erdos_441.variants.lower_bound`, `erdos_upper_bound`, `chen_dai_upper_bound`, `chen`): Erdős's (1951) shifted bounds `∃ C, ∀ N, √(9N/8) - C ≤ g(N)` and `∃ C, ∀ N, g(N) ≤ √(4N) + C`, Chen's (1998) asymptotic `g(N) ~ √(9N/8)`, and Dai–Chen's (2006) `O(√(N / log N) log log N)` error bound via an elementary multi-prime bilinear product theorem. [ErdosSelfridgeConsecutivePowers — Erdős–Selfridge Theorem: The Product of Consecutive Integers Is Never a Power (Erdős #930) (2 theorems)] Standalone Lean 4 / Mathlib clean-room formalization of the classic Erdős–Selfridge (1975) theorem that the product of two or more consecutive positive integers is never a perfect power, matching both solved theorems in `google-deepmind/formal-conjectures` (`FormalConjectures/ErdosProblems/930.lean`) at commit `3c015386985e74819d9e30929dda3ed181f2d08e` verbatim: `Erdos930.erdos_930.variants.consecutive_strong` (Theorem 2: for `k ≥ 3`, `l ≥ 2`, and `nextPrime k ≤ n + k`, some prime `p ≥ k` has `¬ (l ∣ v_p((n+1)⋯(n+k)))`) and `Erdos930.erdos_930.variants.consecutive_integers` (Theorem 1: for all `n` and `k ≥ 2`, `(n+1)⋯(n+k)` is not a perfect power). Proved cleanly via the full Erdős–Selfridge method: `l = 2` square-part graph/inclusion-exclusion bounds, smooth-deletion contradiction and chunked prime covers for `3 ≤ k < 1400`, telescoping Legendre/Stirling bounds, `l = 3` and `l ≥ 5` lexicographic stripped-product lower bounds with Chebyshev prime-counting bounds, and Bertrand's postulate for small `n + k < nextPrime k`.",
+  "authors": [
+    "Skyler Niedzielski"
+  ],
+  "repository": "https://github.com/ChironTheCentaur/formal-conjectures-proofs",
+  "commit": "f3043aeea679b12dae5f447c0b11adab07bbde77",
+  "project_path": null,
+  "declarations": [
+    "Erdos787.erdos_787.variants.integers",
+    "Erdos787.erdos_787.variants.klarner",
+    "Erdos787.erdos_787.variants.choi",
+    "Erdos787.erdos_787.variants.ruzsa",
+    "Erdos1048.erdos_1048.variants.pommerenke_ncard_components",
+    "Erdos1048.erdos_1048.variants.pommerenke_diam_tendsto_zero",
+    "Erdos1048.erdos_1048.variants.r_le_one",
+    "Erdos1048.erdos_1048.variants.diam_ge_two",
+    "Erdos1048.erdos_1048.variants.diam_ge_two_is_best",
+    "Erdos1048.erdos_1048.variants.diam_gt_inv_r",
+    "Erdos1048.erdos_1048.variants.diam_gt_two_sub_sq",
+    "Erdos338.erdos_338.variants.bateman",
+    "Erdos338.erdos_338.variants.kelly",
+    "Erdos338.erdos_338.variants.kelly_lowerDensity",
+    "Erdos338.erdos_338.variants.squares",
+    "Erdos338.erdos_338.variants.hegyvari_hennecart_plagne",
+    "Erdos704.erdos_704.variants.frankl_wilson",
+    "Erdos704.erdos_704.parts.i",
+    "KaplanskyUInvariant.u_invariant_values.variants.not_three",
+    "KaplanskyUInvariant.u_invariant_values.variants.not_five",
+    "KaplanskyUInvariant.u_invariant_values.variants.not_seven",
+    "Erdos743.erdos_743.variants.stars_or_paths",
+    "Erdos743.erdos_743.variants.all_but_two_stars",
+    "Erdos554.erdos_554.variants.lower_bound",
+    "Erdos554.erdos_554.variants.upper_bound",
+    "Erdos554.erdos_554.variants.acjmr",
+    "Erdos554.erdos_554.variants.day_johnson",
+    "Erdos441.erdos_441.variants.lower_bound",
+    "Erdos441.erdos_441.variants.erdos_upper_bound",
+    "Erdos441.erdos_441.variants.chen_dai_upper_bound",
+    "Erdos441.erdos_441.variants.chen",
+    "Erdos930.erdos_930.variants.consecutive_strong",
+    "Erdos930.erdos_930.variants.consecutive_integers"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO",
+      "math.CV",
+      "math.RA"
+    ],
+    "msc2020": [
+      "11B13",
+      "11B75",
+      "30C10",
+      "05C15",
+      "05C55",
+      "05C70",
+      "11E04",
+      "11B83"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T02:00:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f3043aeea679b12dae5f447c0b11adab07bbde77",
+        "fork_repository": "PalomarArchive/ChironTheCentaur--formal-conjectures-proofs--63f2d980366f",
+        "source_repository": "ChironTheCentaur/formal-conjectures-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:da2be8474cc6548a211befcd302722879c05b68107abbfde0fb33694115a16d0"
+}

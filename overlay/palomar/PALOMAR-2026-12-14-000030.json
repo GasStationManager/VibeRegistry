@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000030",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000030",
+  "version": 1,
+  "title": "A √3 growth criterion for weighted reciprocal series",
+  "abstract": "The divergence of the upper limit of log(aₙ)/(√3)ⁿ implies irrationality of the sum of 1/(aₙ² aₙ₊₁) for strictly increasing positive integers. The general statement allows repetitions and numerators subject to the polynomial bounds in the paper.",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/diophantine-approximation",
+  "commit": "f56bb8fd3778c571d46fa60a40efb7134f4f97de",
+  "project_path": "weighted-reciprocal-growth/lean",
+  "declarations": [
+    "Weighted.sqrt_three",
+    "Weighted.sqrt_three_general"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T06:57:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f56bb8fd3778c571d46fa60a40efb7134f4f97de",
+        "fork_repository": "PalomarArchive/twinheterodox--diophantine-approximation--303744d4485b",
+        "source_repository": "twinheterodox/diophantine-approximation"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2436352a6558179945aefcd68438381d5191f808b5cf724edf3e97b799ad7c84"
+}

@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000067",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000067",
+  "version": 1,
+  "title": "An explicit cubic upper bound for two-colour descending waves",
+  "abstract": "For every positive k, this self-contained package states the verified bound f(k) ≤ 78m³ + 3m² + 7m with m = ceil(k/8) for Erdős Problem 781. The bound yields the leading upper coefficient 39/256. The Challenge compares the finite inequality. Its limsup consequence is stated in prose.",
+  "authors": [
+    "Tanmay Patil"
+  ],
+  "repository": "https://github.com/TanmayPatil-1/math-research-records",
+  "commit": "9541b6c0ad7491e249cbf4f49774e908d9470d87",
+  "project_path": null,
+  "declarations": [
+    "Erdos781.erdos_781.variants.upper_bound_39_256"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D10",
+      "11B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T19:49:20Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9541b6c0ad7491e249cbf4f49774e908d9470d87",
+        "fork_repository": "PalomarArchive/TanmayPatil-1--math-research-records--517aacc4d10e",
+        "source_repository": "TanmayPatil-1/math-research-records"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8cc922a5673b0d0457be0d0be1cf475a0902519d79e949a5c29e5e2de67b1b77"
+}

@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000062",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000062",
+  "version": 1,
+  "title": "Fourier Entropy and Influence on Product Spaces",
+  "abstract": "For every real weighted threshold under any independent bit law, including deterministic bits, the corrected nonempty Fourier entropy in bits satisfies H⁺ ≤ (35/4)(D − V), where D is spectral influence and V is variance. This holds for trees of threshold gates of arbitrary depth and fan-in on disjoint inputs. A single threshold on fair bits satisfies H ≤ log₂(24 + 2e) I and H < 4.88 I for positive influence I. If every fair restriction of a Boolean function, including itself, satisfies the corrected inequality at C, then all product laws satisfy it at max(C, 15/2) + 17/8. Finally, the expected number of added bits under conditional spectral-superset sampling divided by influence is unbounded on monotone read-once AND/OR trees, positive weighted thresholds and disjunctions of two monotone read-once trees sharing inputs.",
+  "authors": [
+    "Ali Uyar"
+  ],
+  "repository": "https://github.com/aliuyar1234/fourier-entropy-influence-lean4",
+  "commit": "3ccf33d0f062cb3d783db30a315ff49e86b0a4bf",
+  "project_path": null,
+  "declarations": [
+    "FEI.Results.weightedProduct",
+    "FEI.Results.weightedTree",
+    "FEI.Results.ordinaryFair",
+    "FEI.Results.transfer",
+    "FEI.Results.no_endpoint_constant"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020": [
+      "06E30",
+      "42A61"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T18:02:22Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3ccf33d0f062cb3d783db30a315ff49e86b0a4bf",
+        "fork_repository": "PalomarArchive/aliuyar1234--fourier-entropy-influence-lean4--cbcde12ac43d",
+        "source_repository": "aliuyar1234/fourier-entropy-influence-lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:429744fba0fd5b7070471097f1a17e177b946fac0b6f005991338ba82dc61832"
+}

@@ -1,0 +1,88 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000005",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000005",
+  "version": 1,
+  "title": "Anticomplete Graphs, Binomial Bases, Cosets, Hankel Determinants, and Primes",
+  "abstract": "Sorry-free Lean 4.35.0 / Mathlib formalization consolidating 31 checked statements from `google-deepmind/formal-conjectures` across 4 thematic sub-bundles (AnticompleteBinomialBasisHausdorffCosetsAndCycles, 5 theorems from GraphsAnalysisAndPrimes, AdditiveAndEgyptianNT, HankelDeterminantsCofactorsHarmonicRankingAndRectanglePacking). The umbrella module `Palomar.CombinatoricsCosetsAndDeterminantsI.Challenge` imports Mathlib and states all 31 compared theorems directly, while `Palomar.CombinatoricsCosetsAndDeterminantsI.Solution` re-exports the 3 sub-bundle Solution modules together with the 5 corresponding proof modules (`Erdos165ShearerFC`, `SnakeInTheBoxBoundsFC`, `HardyLittlewoodIncompatibleFC`, `Erdos509CartanFC`, `Erdos503IsoscelesFC`). All compared theorems are proved using only Mathlib and standard axioms (`propext`, `Classical.choice`, `Quot.sound`), with their exact hypotheses (including Continuum Hypothesis `ℵ₁ = 𝔠` in `Erdos1154.erdos_1154.variants.continuumHypothesis_field`) fixed in `Challenge.lean` and summarized in the README and alignment entries. Per-sub-bundle plain-language summaries: [AnticompleteBinomialBasisHausdorffCosetsAndCycles — Anticomplete Subgraphs, Central Binomial Primes, Minimal Additive Bases, Hausdorff Dimension, Sumset Cosets, and Cycle Length Gaps (13 theorems)] Standalone Lean 4 / Mathlib clean-room formalizations of thirteen solved theorems across structural graph theory, analytic and additive number theory, fractal geometry, and additive combinatorics, matching `google-deepmind/formal-conjectures` at commit `3c015386985e74819d9e30929dda3ed181f2d08e` verbatim: (1) Erdős #1111 (`Erdos1111.erdos_1111.variants.three_three`, `el_zahar_erdos`): El-Zahar and Erdős's (1985) anticomplete 3-chromatic subgraph theorem `d(3, 3) ≤ 8` (every finite triangle-free graph with chromatic number `≥ 8` contains two anticomplete induced subgraphs of chromatic number `≥ 3`) and existence of `d(t, 3)` for every `t ≥ 1`; (2) Erdős #377 (`Erdos377.erdos_377.variants.limit.i`, `limit.ii`, `ae`): Erdős–Graham–Ruzsa–Straus's (1975) first-moment, second-moment, and natural-density-1 normal-order theorems for `f(n)`, the sum of reciprocals of primes `p ≤ n` not dividing `C(2n, n)` (converging to `γ₀ = ∑_{k ≥ 0} log(k + 2) / 2^(k + 2)`), proved elementarily via Kummer digit counting, Mertens estimates, and an explicit Fejér trigonometric majorant; (3) Erdős #868 (`Erdos868.erdos_868.variants.fixed_ε`): Erdős and Nathanson's (1979) existence of a minimal asymptotic additive basis `B ⊆ A` of order 2 whenever `A` is an order-2 asymptotic basis with `r_A(n) > c log n` eventually for some `c > (log (4/3))⁻¹`, proved via elementary finite powerset conditional expectations; (4) Erdős #1154 (`Erdos1154.erdos_1154.variants.group`, `continuumHypothesis_field`): Erdős–Volkmann's (1966) additive subgroups of `ℝ` of arbitrary Hausdorff dimension `a ∈ [0, 1]` and Mauldin's (2016) subfields of `ℝ` of arbitrary Hausdorff dimension `a ∈ [0, 1]` under the Continuum Hypothesis (`ℵ₁ = 𝔠`) via large-intersection `G_δ` hulls, binary-tree min-cut/max-flow duality, and transfinite induction; (5) Green #51 (`Green51.green_51.lower`, `upper`): for every `0 < α ≤ 1`, existence of `c > 0` such that eventually in `n`, every `A ⊆ 𝔽₂^n` of density `≥ α` has an affine coset of dimension `≥ c n` in `A + A` (via Walsh–Fourier orthogonality, Chang's lemma, and density increment), together with the upper obstruction showing there exists `0 < α ≤ 1` such that eventually `guaranteedMaxCosetDim n α < n - √n` via Hamming balls; and (6) Erdős #751 (`Erdos751.erdos_751.variants.bondy_vince`, `parts.i`, `parts.ii`): Bondy and Vince's (1998) theorem that every finite graph of minimum degree `≥ 3` contains two cycles whose lengths differ by `1` or `2` (via Thomassen non-separating induced cycles and 2-cut splicing), lifted via de Bruijn–Erdős compactness to refute the existence of 4-chromatic graphs with arbitrarily large cycle-length gaps (`parts.i`) even with arbitrarily large girth (`parts.ii`). [GraphsAnalysisAndPrimes — Ramsey Theory, Hypercube Snakes, Cartan's Lemma, Isosceles Sets, and Hardy–Littlewood Incompatibility (5 theorems)] Standalone Lean 4 / Mathlib formalizations of five solved theorems across extremal graph theory, complex analysis, discrete geometry, and prime number theory, matching `google-deepmind/formal-conjectures` at commit `5df6107b116f0228108cccd7ef0a8158c8aa7234` verbatim: (1) Erdős #165: Shearer's (1983) Ramsey upper bound `R(3, k) ≤ (1 + ε) k² / log k` for all `ε > 0` and sufficiently large `k` (`Erdos165.erdos_165.variants.upper`); (2) Snake-in-the-Box: Danzer–Klee's (1967) upper bound `LongestSnakeInTheBox n ≤ 2^(n - 1)` for all `n ≥ 1` (`SnakeInBox.snake_upper_bound`, proved via Huang's signed hypercube operator); (3) Hardy–Littlewood Conjectures: Richards's (1974) incompatibility theorem showing that the first and second Hardy–Littlewood conjectures cannot both hold (`HardyLittlewood.not_first_and_secondHardyLittlewoodConjecture`, verified via an explicit admissible 1411-tuple of even offsets with diameter 11774 and `π(11775) = 1409` using kernel `decide` and zero `native_decide`); (4) Erdős #509: Cartan's (1928) lemma covering the lemniscate `{z ∈ ℂ : ‖f(z)‖ ≤ 1}` of any monic non-constant complex polynomial `f` by closed discs of total radius at most `2e` (`Erdos509.erdos_509.variants.Cartan_bound`); and (5) Erdős #503: Alweiss's lower bound constructing an isosceles subset of `ℝ^n` of cardinality at least `C(n + 1, 2)` for every `n ∈ ℕ` (`Erdos503.erdos_503.variants.lower_bound`). [AdditiveAndEgyptianNT — Additive Number Theory and Egyptian Fractions (Erdős Problems #126, #168, #294, #295, #345) (5 theorems)] Standalone Lean 4 / Mathlib formalizations of five solved theorems in additive number theory and Egyptian fractions from the Erdős problem collection, matching `google-deepmind/formal-conjectures` at commit `5df6107b116f0228108cccd7ef0a8158c8aa7234` verbatim: (1) Erdős #126: Erdős and Turán's (1934) two-sided order-of-magnitude bounds `log n ≪ f(n) ≪ n / log n` (`Erdos126.erdos_126.variants.IsBigO`) on the greatest integer `f(n)` such that every `n`-element set `A ⊆ ℕ` satisfies `ω(∏_{a ≠ b ∈ A} (a + b)) ≥ f(n)`; (2) Erdős #168: Graham, Spencer, and Witsenhausen's (1977) theorem that the asymptotic density limit `lim_{N → ∞} F(N) / N` exists (`Erdos168.erdos_168.variants.limit_exists`), where `F(N)` is the largest cardinality of a subset of `{1, ..., N}` containing no triple `{n, 2n, 3n}`; (3) Erdős #294: Erdős and Graham's (1980) upper bound `t(N) ≪ N / log N` (`Erdos294.erdos_294.variants.erdos_graham_upper`) on the least positive integer `t(N)` such that `1` has no representation as a sum of distinct unit fractions with least denominator `t(N)` and largest denominator at most `N`; (4) Erdős #295: the Erdős–Straus bounds showing there exist constants `C > 0` and `O > 0` such that eventually `-C < k(N) - (e - 1) N ≤ O · N / log N` (`Erdos295.erdos_295.variants.erdos_straus`), where `k(N)` is the fewest distinct integers `N ≤ n_1 < ... < n_k` whose reciprocals sum to `1`; and (5) Erdős #345: additive completeness of the positive `k`-th powers (`Erdos345.kthPowers_isAddComplete`), proving that for every positive integer `k ≥ 1`, every sufficiently large natural number is a sum of distinct positive `k`-th powers (Sprague 1948; cited via Kim 2017 in upstream). [HankelDeterminantsCofactorsHarmonicRankingAndRectanglePacking — Hankel Determinants Mod p, Cofactor Thresholds, Harmonic Joint Ranking, and Reciprocal Rectangle Packing (8 theorems)] Standalone Lean 4 / Mathlib clean-room formalizations of eight solved theorems across combinatorial number theory, analytic asymptotics, and discrete packing geometry, matching `google-deepmind/formal-conjectures` at commit `3c015386985e74819d9e30929dda3ed181f2d08e` verbatim: (1) OEIS A228304 (`OeisA228304.conjecture_1`, `conjecture_2`): anti-triangular Hankel determinant reduction in `ZMod p` via Lucas's theorem showing that for every odd prime `p`, the `p × p` Hankel matrices built from `a(n) = ∑_{k=0}^n (-1)^k C(n,k)^4` and `c(n) = ∑_{k=0}^n (-1)^k C(n,k)^2 C(2k,k) C(2(n-k), n-k)` satisfy `det(a(i+j)) ≡ (-1)^((p-1)/2) (mod p)` and `det(c(i+j)) ≡ 1 (mod p)` (conjectures from OEIS A228304; known LLM-generated proofs cited upstream in Adamczewski, `arXiv:2608.11941`, with our Lean proofs developed independently and prior human proof history uncertain); (2) Erdős #539 (`Erdos539.erdos_539.variants.sq_isBigO`, `isBigO_sq_cube_root`): Erdős–Szemerédi lower bound `√n ≪ h(n)` via cofactor-pair injectivity and Granville–Roesler upper bound `h(n) ≪ n^(2/3)` via a two-prime diagonal strip `2^x 3^(k^2 - x + s)`, where `h(n)` (`cofactorThreshold n`) is the greatest `m` such that every `n`-element `A ⊆ ℕ` determines at least `m` distinct quotients `a / gcd(a, b)` for `a, b ∈ A`; (3) OEIS A206911 (`OeisA206911.conjecture_1`, `conjecture_2`): proof that consecutive differences of `a(n) = n + ⌊exp(H_n) - 1⌋` lie in `{2, 3}` for all `n ≥ 1` and the ratio `count3(N)/count2(N)` converges to a limit `l ∈ (3.5, 3.6)` (witnessed inside the proof by `(exp γ - 1) / (2 - exp γ)`; conjectures from Kimberling / OEIS A206911; known proofs cited upstream in `arXiv:2608.11941`, with our Lean proofs developed independently and prior human proof history uncertain); and (4) MathOverflow #34145 (`Mathoverflow34145.rectangles_pack_square_133_div_132`, `rectangles_pack_square_501_div_500`): explicit binary guillotine partition of `[0, 501/500]^2` combined with a telescoping greedy shelf-packing lemma packing the infinite family of `1/(n+1) × 1/(n+2)` (`n ≥ 0`) rectangles into the `501/500` square (Bálint 1992) and hence into the `133/132` square (Jennings 1994).",
+  "authors": [
+    "Skyler Niedzielski"
+  ],
+  "repository": "https://github.com/ChironTheCentaur/formal-conjectures-proofs",
+  "commit": "f3043aeea679b12dae5f447c0b11adab07bbde77",
+  "project_path": null,
+  "declarations": [
+    "Erdos1111.erdos_1111.variants.three_three",
+    "Erdos1111.erdos_1111.variants.el_zahar_erdos",
+    "Erdos377.erdos_377.variants.limit.i",
+    "Erdos377.erdos_377.variants.limit.ii",
+    "Erdos377.erdos_377.variants.ae",
+    "Erdos868.erdos_868.variants.fixed_ε",
+    "Erdos1154.erdos_1154.variants.group",
+    "Erdos1154.erdos_1154.variants.continuumHypothesis_field",
+    "Green51.green_51.lower",
+    "Green51.green_51.upper",
+    "Erdos751.erdos_751.variants.bondy_vince",
+    "Erdos751.erdos_751.parts.i",
+    "Erdos751.erdos_751.parts.ii",
+    "Erdos165.erdos_165.variants.upper",
+    "SnakeInBox.snake_upper_bound",
+    "HardyLittlewood.not_first_and_secondHardyLittlewoodConjecture",
+    "Erdos509.erdos_509.variants.Cartan_bound",
+    "Erdos503.erdos_503.variants.lower_bound",
+    "Erdos126.erdos_126.variants.IsBigO",
+    "Erdos168.erdos_168.variants.limit_exists",
+    "Erdos294.erdos_294.variants.erdos_graham_upper",
+    "Erdos295.erdos_295.variants.erdos_straus",
+    "Erdos345.kthPowers_isAddComplete",
+    "OeisA228304.conjecture_1",
+    "OeisA228304.conjecture_2",
+    "Erdos539.erdos_539.variants.sq_isBigO",
+    "Erdos539.erdos_539.variants.isBigO_sq_cube_root",
+    "OeisA206911.conjecture_1",
+    "OeisA206911.conjecture_2",
+    "Mathoverflow34145.rectangles_pack_square_133_div_132",
+    "Mathoverflow34145.rectangles_pack_square_501_div_500"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT",
+      "math.MG",
+      "math.CV"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C38",
+      "11B13",
+      "11N37",
+      "28A78",
+      "11B30",
+      "05C55",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T01:07:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f3043aeea679b12dae5f447c0b11adab07bbde77",
+        "fork_repository": "PalomarArchive/ChironTheCentaur--formal-conjectures-proofs--63f2d980366f",
+        "source_repository": "ChironTheCentaur/formal-conjectures-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e8401838919b8ec93d343e047270df30ae4e8c773a53129d81f1e71895043a05"
+}

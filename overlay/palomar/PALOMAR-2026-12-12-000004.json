@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000004",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000004",
+  "version": 1,
+  "title": "The measure-valued Fleming-Viot process with mutation and fertility selection: uniqueness, existence, and stationary laws",
+  "abstract": "This entry formalizes the Fleming-Viot process on a compact metric type space E, with parent-independent mutation at rate θ/2 towards a probability measure ν₀ and diploid fertility selection given by a continuous function σ on E × E, as a martingale problem for continuous paths in the space of probability measures on E. The test functions are the moment functions μ ↦ ∫ φ dμ^m for continuous φ on E^m. For θ ≥ 0 and every σ, two solutions with the same initial law are equal. For θ ≥ 0 and σ ≥ 0, a solution exists from every deterministic initial state, and all these solutions lie in one compact set of path laws. For θ > 0, the Dirichlet process with parameter θν₀, constructed by stick-breaking, is the initial law of a stationary solution of the neutral martingale problem, and, for symmetric σ ≥ 0, the law with density proportional to exp(∫∫ σ dμ dμ) with respect to that Dirichlet process is the initial law of a stationary solution of the martingale problem with selection. By uniqueness, these stationary solutions are the solutions from these initial laws.",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "2ec8de1d8d92d1b5a3c2c32aaf747004dad65046",
+  "project_path": null,
+  "declarations": [
+    "Rhone.Coalescent.IsFVPathLaw.unique",
+    "Rhone.Coalescent.fvPathLaw_exists_uniform",
+    "Rhone.Coalescent.neutralFV_dirichletProcess_stationaryPathLaw",
+    "Rhone.Coalescent.selectedFV_fertilityTilted_stationaryPathLaw"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "q-bio.PE"
+    ],
+    "msc2020": [
+      "60J68",
+      "60G57",
+      "60J25",
+      "92D15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T01:04:22Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2ec8de1d8d92d1b5a3c2c32aaf747004dad65046",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:567d5c2086f05cd9214e23729610c03f51bebe5851e4f4314b4de71f81dbab78"
+}

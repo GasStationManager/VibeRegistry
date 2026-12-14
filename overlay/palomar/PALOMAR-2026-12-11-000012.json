@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-11-000012",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-11-000012",
+  "version": 3,
+  "title": "Erdős Problem 1033: a triangle of degree sum more than 4574n/3125 in every graph with more than n²/4 edges, for every n, and the exact value h(3682) = 5390",
+  "abstract": "Lean 4 / Mathlib proofs for a problem of Bollobás and Erdős. For n ≥ 3 let h(n) be the largest number such that every graph on n vertices with more than n²/4 edges contains a triangle whose vertex degrees sum to at least h(n); for n ≤ 2 no graph has more than n²/4 edges and h(n) is not defined. Fan (1988) proved h(n) ≥ (21/16) n. This project proves, for every n and with no lower threshold on n, that every graph on n vertices with more than n²/4 edges (more generally: with at least n²/4 edges and at least one triangle) has a triangle whose degrees sum to more than (4574/3125) n, where 4574/3125 = 1.46368. For n ≥ 3 this says h(n) > (4574/3125) n. It also proves an upper bound from an explicit graph: for every k ≥ 1 there is a graph on 3682 k vertices with more than n²/4 edges in which every triangle has degree sum at most 5390 k (a blow-up of the butterfly graph with integer part sizes and circulant bipartite graphs; 5390/3682 = 385/263 = 1.4638783…). The two bounds differ by less than 1 at n = 3682, which gives the exact value h(3682) = 5390. The lower bound uses a 7-vertex flag-algebra certificate in the formulation of L. Eriksson (the edge hypothesis is used inside the certificate, the degree-sum hypothesis is multiplied by sums of squares of triangle-rooted flags, and the conclusion is that the triangle density vanishes). The certificate inequality is summed over all maps from a 7-element set to the vertex set, injective or not, so that every identity is exact: there is no error term, no threshold on n and no stability or deletion lemma. The finite certificate inequality is checked by kernel evaluation for 1044 labelled 7-vertex graphs, one in each isomorphism class, summed over 2520 relabellings (half of the 5040; the weight is symmetric under exchanging two of the vertices); every other labelled graph is reduced to these by relabellings that decrease its code. Mantel's theorem supplies the triangle. The library also contains independent proofs of the same statements with the constant 99/68 from a 6-vertex certificate and with the constant 143/100 from a 5-vertex certificate.",
+  "authors": [
+    "ukniusanqian-alt"
+  ],
+  "repository": "https://github.com/ukniusanqian-alt/erdos1033-k3-lean",
+  "commit": "342e35ca5ffd6d5c2a92985eca8f077caa6f3c1b",
+  "project_path": null,
+  "declarations": [
+    "Erdos1033.erdos_1033.variants.lower_4574_3125",
+    "Erdos1033.erdos_1033.variants.lower_4574_3125_of_triangle",
+    "Erdos1033.erdos_1033.variants.lower_99_68",
+    "Erdos1033.erdos_1033.variants.lower_99_68_of_triangle",
+    "Erdos1033.erdos_1033.variants.upper_385_263",
+    "Erdos1033.erdos_1033.variants.exact_3682"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T07:53:22Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "342e35ca5ffd6d5c2a92985eca8f077caa6f3c1b",
+        "fork_repository": "PalomarArchive/ukniusanqian-alt--erdos1033-k3-lean--b8892b9ffd0d",
+        "source_repository": "ukniusanqian-alt/erdos1033-k3-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:daac3322b77d2072b9ba9cfbfc95d4f0110b7c6682302e7881ed1edeaae72e77"
+}

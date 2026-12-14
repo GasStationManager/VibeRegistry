@@ -1,0 +1,63 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000071",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000071",
+  "version": 1,
+  "title": "Harmonic, Sub-Harmonic, Logarithmic, and Curvature-Band Irrationality Criteria for Erdős Problem #263",
+  "abstract": "A self-contained, elementary, Real.log-free and Real.rpow-free Lean 4 and Mathlib formalization of five core irrationality criteria and eight explicit specializations (thirteen public theorems total) toward Erdős Problem #263 Part (i) (Erdős–Graham 1980, p. 64; cf. Erdős 1975), which asks whether every positive-integer sequence (b_n) with b_n / 2^(2^n) -> 1 has irrational reciprocal sum sum_{n >= 0} 1 / b_n. Using only standard Mathlib primitives (zero custom definitions) and explicit positivity (forall n, 0 < b n), this project proves: (1) for every real constant c, irrationality whenever b_n = floor(2^(2^n)(1 + c/(n+1))), b_n = ceil(2^(2^n)(1 + c/(n+1))), or |b_n - 2^(2^n)(1 + c/(n+1))| <= C * 2^n (for some C >= 0) eventually; (2) a general plateau ratio-explosion theorem (for m_n > 0, m_n -> infinity, m_n * rho^n -> 0, 0 < rho < 1, and infinitely many constant plateaus [n0, n0 + L] with L >= 1 and sum_{k < n0} 1 / m_k <= B * L) yielding irrationality for every real c whenever |b_n / 2^(2^n) - (1 + c / m_n)| <= C * rho^n holds for all n along integer-floor logarithmic scales m_n = floor(log_2(n+2)) + 1, square-root floor scales m_n = floor(sqrt(n+1)), every sub-harmonic rational-power floor m_n = floor((n+1)^(a/d)) (1 <= a < d), general doubling plateaus (1 <= m_n <= n + 2, m_n -> infinity, constant on [n0, 2 n0] with n0 >= 1 infinitely often), and integer-floor iterated-logarithm scales m_n = floor(log_2(log_2(n+4))) + 1; (3) a smooth fractional-power Liouville theorem proving irrationality for every coprime a >= 1, d >= 2, nonzero rational r/s, smooth positive y_n with y_n^d = (n+1)^a (in particular y_n = sqrt(n+1)), and 0 < rho < 1 whenever |b_n / 2^(2^n) - (1 + (r/s)/y_n)| <= C * rho^n for all n; and (4) within the asymptotic regime b_n / 2^(2^n) -> 1, irrationality whenever adjacent pairs (n, n+1) realize rational floors b_n = floor(2^(2^n) p0/q0), b_{n+1} = floor(2^(2^(n+1)) p1/q1) for positive integers p0, q0, p1, q1 with q0^2 * q1 <= 2^(2^n) / 4^n infinitely often, or whenever for some 0 < rho < 1 the multiplicative curvature kappa_n = b_{n+1}^2 / b_{n+2} - b_n^2 / b_{n+1} enters the forbidden band [-rho^n, -4 * 2^(-2^n)] union [-(1/4) * 2^(-2^n), rho^n] infinitely often. Theorems 1–3 ($c > 0$), Theorems 5–9 ($c > 0$), and Theorems 10–11 ($r > 0$ with $1 \\le a < d$) cover divergent-product subcases ($\\sum 1/m_n = \\infty$) lying outside the classical bounded-product criterion (Erdős–Straus 1964), while unifying them in single statements with the bounded-product subcases ($c \\le 0$; $r < 0$ or $a > d$; and in Theorem 4 also fast-growing positive-coefficient scales such as $m_n = 4^j$ on $2^j \\le n+1 < 2^{j+1}$ with $\\sum 1/m_n < \\infty$). Eventual sub-Sylvester growth ($b_{n+1} < b_n^2 - b_n + 1$) holds for the regularly decaying positive-coefficient families (Theorems 1–3, 5–7, 9 for $c > 0$, and Theorems 10–11 for $r > 0$, $1 \\le a < d$), whereas the general plateau hypotheses in Theorems 4 and 8 also permit non-monotone sequences whose growth crosses both sides of the Sylvester threshold $b_n^2 - b_n + 1$ infinitely often. This formalization does not resolve Erdős Problem #263.",
+  "authors": [
+    "Edwin Jongsma"
+  ],
+  "repository": "https://github.com/dionyziuz/erdos263-palomar",
+  "commit": "46ac8be49a7cc7075a37444ebf0c9c1d41db3e64",
+  "project_path": null,
+  "declarations": [
+    "Erdos263.irrational_of_harmonic_floor_all_real",
+    "Erdos263.irrational_of_harmonic_ceil_all_real",
+    "Erdos263.irrational_of_harmonic_exp_err_all_real",
+    "Erdos263.irrational_of_plateau_ratio_explosion",
+    "Erdos263.irrational_of_log2_perturbation_all_real",
+    "Erdos263.irrational_of_sqrt_floor_perturbation_all_real",
+    "Erdos263.irrational_of_subharmonic_rat_root_floor_all_real",
+    "Erdos263.irrational_of_doubling_plateau_all_real",
+    "Erdos263.irrational_of_iterated_log_floor_all_real",
+    "Erdos263.irrational_of_smooth_rat_pow_perturbation",
+    "Erdos263.irrational_of_real_sqrt_perturbation_rat",
+    "Erdos263.irrational_of_rat_floor_io",
+    "Erdos263.irrational_of_mult_curvature_forbidden_band_io"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72",
+      "11D68",
+      "11B37",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T20:47:58Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "46ac8be49a7cc7075a37444ebf0c9c1d41db3e64",
+        "fork_repository": "PalomarArchive/dionyziuz--erdos263-palomar--23c119d2c5b6",
+        "source_repository": "dionyziuz/erdos263-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c6c08c1944ef0c1e8722bc53d51ce70f953fd8f521f28e3d061b1bee2b92446e"
+}

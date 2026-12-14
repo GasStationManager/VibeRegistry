@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000073",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000073",
+  "version": 1,
+  "title": "The mean of Tajima's D under neutrality: strict negativity for four sequences, a Gamma-mixture representation, and exact formulas under variable population size",
+  "abstract": "This entry studies the expectation of Tajima's D itself, with its random denominator, under Kingman's coalescent with infinitely many sites, where the numerator π − S/a₁ has mean exactly 0. For a sample of n = 4 sequences and every mutation parameter θ > 0, the mean of D is strictly negative. For every n ≥ 4 the reciprocal of the denominator √(e₁S + e₂S(S − 1)) is written as an integral over a product of two Gamma laws with shape 1/2, which gives an exact mixture formula for D sample by sample and for its mean, and a criterion: if the generating function z ↦ E[(π − S/a₁) z^S] has a constant strict sign on 0 < z < 1, then the mean of D has the same sign. For a coalescent time-changed by any admissible population-size history and every n ≥ 4, the mean of D equals the mean, over genealogies, of an explicit size-biased Poisson expression, and it is the sum of the series over s of E[(π − S/a₁); S = s] / √(e₁s + e₂s(s − 1)).",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "70929f6570b87bfa989a64a2038a80e4b825a83c",
+  "project_path": null,
+  "declarations": [
+    "Rhone.Statistics.markedKingman_four_tajimaD_integral_neg",
+    "Rhone.Statistics.markedKingmanTajimaD_gamma_mixture",
+    "Rhone.Statistics.markedKingman_tajimaD_gamma_expectation",
+    "Rhone.Statistics.markedKingman_tajimaD_integral_sign_of_centered_pgf",
+    "Rhone.Statistics.VariableSizeTajimaExpectation.variableSizeTajimaD_exact",
+    "Rhone.Statistics.VariableSizeTajimaExpectation.variableSizeTajimaD_sector_series"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-bio.PE",
+      "math.PR"
+    ],
+    "msc2020": [
+      "92D10",
+      "60J90",
+      "62F03",
+      "62P10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T21:33:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "70929f6570b87bfa989a64a2038a80e4b825a83c",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fc7b3c8dcb5cf4dce87934e3baab5fc004569677680f9a7d0cc9a02bf9ade01f"
+}

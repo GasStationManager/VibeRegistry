@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000057",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000057",
+  "version": 1,
+  "title": "Hadwiger's conjecture for vertex-transitive graphs of prime order with independence number at most 2",
+  "abstract": "AI-assisted: the proof, the Lean code and this text were written by AI agents (OpenAI's Codex and Anthropic's Claude) directed by the author. No human mathematician has refereed them. Result: every vertex-transitive graph G with a prime number p of vertices and independence number at most 2 has a clique minor of order chi(G), as Hadwiger's conjecture predicts, in which every branch set is a single vertex or the two ends of an edge. If p is odd and G is not complete, then chi(G) = (p + 1) / 2 and the branch sets can be chosen to partition the vertex set into one vertex and (p - 1) / 2 edges. Both statements are given for vertex-transitive graphs on any finite vertex type and for Mathlib's circulant graphs on the integers modulo p. The second form answers, in the affirmative, the prime-order case of Question 4.7 of Costa, Luu, Wood and Yip (arXiv:2512.17114), which the paper records as open; the maximality hypothesis of that question is not needed. Not covered: graphs of composite order and graphs that are not vertex-transitive. The repository also proves three related results that are not among the compared statements: the same conclusion for circulant graphs of even order with independence number at most 2, for the complete join of two copies of a finite graph, and for uniform clique blow-ups of the prime-order graphs.",
+  "authors": [
+    "Alejandro Alvarez"
+  ],
+  "repository": "https://github.com/Gusanidas/prime-order-hadwiger",
+  "commit": "44cfe40693a533bca95dc6fa84b973f7d3751027",
+  "project_path": null,
+  "declarations": [
+    "PrimeOrderHadwiger.prime_transitive_hadwiger",
+    "PrimeOrderHadwiger.prime_transitive_tiling",
+    "PrimeOrderHadwiger.prime_circulant_hadwiger",
+    "PrimeOrderHadwiger.prime_circulant_tiling"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C83",
+      "05C15",
+      "05C25",
+      "05C69"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T16:03:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "44cfe40693a533bca95dc6fa84b973f7d3751027",
+        "fork_repository": "PalomarArchive/Gusanidas--prime-order-hadwiger--cfb1cfa489a7",
+        "source_repository": "Gusanidas/prime-order-hadwiger"
+      }
+    ]
+  },
+  "statement_hash": "sha256:373c0d8b020afcbbbce8cf4f15b2c466d8cd611c0d59016cc87449fcb747f943"
+}

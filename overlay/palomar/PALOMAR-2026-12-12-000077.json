@@ -1,0 +1,67 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000077",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000077",
+  "version": 1,
+  "title": "Sign patterns in Knuth's Gould triangle",
+  "abstract": "The first column of Knuth's Gould triangle counts partitions whose last block has one member when the blocks are ordered by their smallest elements. Subtracting a real multiple of the Bell triangle from the Gould triangle gives at most one circular block of each strict sign per row. The Euler–Gompertz constant is the unique multiplier giving both signs in every row. A polynomial barrier of degree d permits at most d + 3 crossings, a bound attained in every degree. Down the first column, successive sign changes have gaps asymptotic to half the logarithm of the row index. Positive peaks and negative troughs both have sharp normalized logarithmic rate −2π² relative to the Bell numbers.",
+  "authors": [
+    "The-Anh Vu-Le"
+  ],
+  "repository": "https://github.com/vltanh/lean4-knuth-gould-signs",
+  "commit": "035bbafc719c72d5ac1872f142ecb26e6c241eb2",
+  "project_path": null,
+  "declarations": [
+    "KnuthGouldChallenge.printed_row_four",
+    "KnuthGouldChallenge.euler_gompertz_integral",
+    "KnuthGouldChallenge.cyclic_variation",
+    "KnuthGouldChallenge.critical_cyclic_variation",
+    "KnuthGouldChallenge.unique_mixed_slope",
+    "KnuthGouldChallenge.uniform_ratio_error",
+    "KnuthGouldChallenge.polynomial_crossing_bound",
+    "KnuthGouldChallenge.polynomial_crossing_sharp",
+    "KnuthGouldChallenge.critical_horizontal_crossings",
+    "KnuthGouldChallenge.critical_minimum_row",
+    "KnuthGouldChallenge.first_upper_saddle",
+    "KnuthGouldChallenge.scalar_change_brackets",
+    "KnuthGouldChallenge.scalar_run_spacing",
+    "KnuthGouldChallenge.scalar_phase_count_bounded",
+    "KnuthGouldChallenge.scalar_count_asymptotic",
+    "KnuthGouldChallenge.scalar_signed_peak_rate",
+    "KnuthGouldChallenge.scalar_signed_peak_window"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.CV"
+    ],
+    "msc2020": [
+      "05A15",
+      "05A20",
+      "30E15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T22:41:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "035bbafc719c72d5ac1872f142ecb26e6c241eb2",
+        "fork_repository": "PalomarArchive/vltanh--lean4-knuth-gould-signs--e5d5e684c6b3",
+        "source_repository": "vltanh/lean4-knuth-gould-signs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:029982eb217edad78b82a45e3ceec396ff7e137b63b5064a75ac2e6e64e25149"
+}

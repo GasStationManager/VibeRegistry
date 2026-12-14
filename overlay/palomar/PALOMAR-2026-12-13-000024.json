@@ -1,0 +1,90 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000024",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000024",
+  "version": 1,
+  "title": "Generalized Stafford: Theorem A",
+  "abstract": "Lean formalization of affine generation over simple right Noetherian rings with infinite centre. For a right ideal I containing a regular element with Kdim(R/I) finite, every x and nonzero t admit H with I + (x + H t)R = R (Theorem A'). For a regular d with Kdim(R/dR) finite, every nonzero a and every B admit H, U, V with 1 = d*U + (B + H*a)*d*V (Theorem A). Corollaries: Theorems A and A' hold for every regular d and every right ideal with a regular element when Kdim R <= omega (B); prescribed cyclic generators of finite Goldie-torsion modules (C.1); two-generated right ideals (C.2). Applications: Weyl algebras in characteristic zero (including Stafford's Conjecture 3.8), simple filtered algebras with commutative Noetherian associated graded ring, simple quotients of enveloping algebras, and differential operators on smooth affine domains in characteristic zero, several also in left-sided form.",
+  "authors": [
+    "Christopher Albert"
+  ],
+  "repository": "https://github.com/itpplasma/generalized-stafford-formal",
+  "commit": "58f18c9f591b9c3a3accf22c482335e55a91873d",
+  "project_path": null,
+  "declarations": [
+    "GeneralizedStaffordChallenge.fixedIdeal",
+    "GeneralizedStaffordChallenge.fixedAnchor",
+    "GeneralizedStaffordChallenge.knownDimension_hAll_of_omega",
+    "GeneralizedStaffordChallenge.corollaryB_fixedAnchor",
+    "GeneralizedStaffordChallenge.corollaryB_fixedIdeal",
+    "GeneralizedStaffordChallenge.corollaryC1",
+    "GeneralizedStaffordChallenge.corollaryC1_hAll",
+    "GeneralizedStaffordChallenge.corollaryC1_omega",
+    "GeneralizedStaffordChallenge.corollaryC1_stable",
+    "GeneralizedStaffordChallenge.corollaryC2_fullRank",
+    "GeneralizedStaffordChallenge.corollaryC2_prescribed",
+    "GeneralizedStaffordChallenge.corollaryC2",
+    "GeneralizedStaffordChallenge.corollaryC2_omega",
+    "GeneralizedStaffordChallenge.weylTwoGeneratedRight",
+    "GeneralizedStaffordChallenge.weylTwoGeneratedLeft",
+    "GeneralizedStaffordChallenge.weylConjecture38",
+    "GeneralizedStaffordChallenge.weylAffineForm",
+    "GeneralizedStaffordChallenge.weylFixedIdeal",
+    "GeneralizedStaffordChallenge.weylTorsionCyclicRight",
+    "GeneralizedStaffordChallenge.weylTorsionCyclicLeft",
+    "GeneralizedStaffordChallenge.weylPrescribedCyclicRight",
+    "GeneralizedStaffordChallenge.weylPrescribedCyclicLeft",
+    "GeneralizedStaffordChallenge.weylPrescribedTwoGeneratedRight",
+    "GeneralizedStaffordChallenge.weylPrescribedTwoGeneratedLeft",
+    "GeneralizedStaffordChallenge.filteredHypotheses",
+    "GeneralizedStaffordChallenge.filteredTheoremA",
+    "GeneralizedStaffordChallenge.filteredFixedIdeal",
+    "GeneralizedStaffordChallenge.filteredPrescribedCyclic",
+    "GeneralizedStaffordChallenge.filteredTwoGenerated",
+    "GeneralizedStaffordChallenge.filteredDomain",
+    "GeneralizedStaffordChallenge.envelopingHypotheses",
+    "GeneralizedStaffordChallenge.envelopingTheoremA",
+    "GeneralizedStaffordChallenge.envelopingFixedIdeal",
+    "GeneralizedStaffordChallenge.envelopingPrescribedCyclic",
+    "GeneralizedStaffordChallenge.envelopingTwoGenerated",
+    "GeneralizedStaffordChallenge.diffOpTwoGeneratedRight",
+    "GeneralizedStaffordChallenge.diffOpTwoGeneratedLeft",
+    "GeneralizedStaffordChallenge.diffOpFixedAnchor",
+    "GeneralizedStaffordChallenge.diffOpGlobalStafford",
+    "GeneralizedStaffordChallenge.diffOpCyclicRight",
+    "GeneralizedStaffordChallenge.diffOpCyclicLeft"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.RA"
+    ],
+    "msc2020": [
+      "16P40",
+      "16P60",
+      "16D25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T06:54:22Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "58f18c9f591b9c3a3accf22c482335e55a91873d",
+        "fork_repository": "PalomarArchive/itpplasma--generalized-stafford-formal--ea9cbfa13648",
+        "source_repository": "itpplasma/generalized-stafford-formal"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9516df6413a211af647f874d3cbf19d5279a99ac7f70b7ab17c3a012b17f7e93"
+}

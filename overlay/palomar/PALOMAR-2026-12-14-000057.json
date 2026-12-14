@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000057",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000057",
+  "version": 1,
+  "title": "Rado’s boundedness conjecture fails in 32 variables",
+  "abstract": "The minimum number of colours needed to avoid positive monochromatic solutions is unbounded among homogeneous equations in 32 variables whose integer coefficients have no nonempty zero subsum.",
+  "authors": [
+    "Lynn Hughes"
+  ],
+  "repository": "https://github.com/LynnAnalytics/Green21-Palomar",
+  "commit": "fa97e9ce3e82296d1ddcd75408e8661e36eabb82",
+  "project_path": null,
+  "declarations": [
+    "Green21.unbounded_32",
+    "Green21.not_green_21"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05D10",
+      "11B75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T16:39:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fa97e9ce3e82296d1ddcd75408e8661e36eabb82",
+        "fork_repository": "PalomarArchive/LynnAnalytics--Green21-Palomar--13c0d30abefe",
+        "source_repository": "LynnAnalytics/Green21-Palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2da71aa9c901a1db30b9125e592935a6f75999df8d9b0f7c7cc9672aac497b4f"
+}

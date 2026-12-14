@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000055",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000055",
+  "version": 1,
+  "title": "Unrestricted Hilbert–Smith in Lean: a source-based extension",
+  "abstract": "This Lean development establishes Hilbert5.hilbert_smith_conjecture as stated in Formal Conjectures, for faithful jointly continuous actions of locally compact topological groups on connected Hausdorff finite-dimensional topological manifolds without boundary. Neither the group nor the manifold is assumed second-countable. The conclusion gives a topological group isomorphism to a finite-dimensional Hausdorff real-analytic Lie group, using the convention that Lie groups need not be second-countable. The development builds on the p-adic exclusion and compact torsion-free embedding results of the pinned Dabrowski formalization and adapts prior reductions, Newman's theorem and the analytic no-small-subgroups theorem. It supplies the bridge from the second-countable inputs to the unrestricted group statement. This is source-based formalization and assembly, not a claim of a new mathematical proof, mathematical or formalization priority, or formalization of the separate OpenAI manuscript. The separately named unrestricted p-adic declaration is not selected for verification.",
+  "authors": [
+    "Umberto Perna"
+  ],
+  "repository": "https://github.com/UPerna/hilbert-smith-lean",
+  "commit": "20a5027133b20dcbd0d92cad88e9f66cbe99bb1e",
+  "project_path": null,
+  "declarations": [
+    "Hilbert5.hilbert_smith_conjecture"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.GT",
+      "math.GR"
+    ],
+    "msc2020": [
+      "57S10",
+      "22D05",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T14:58:38Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "20a5027133b20dcbd0d92cad88e9f66cbe99bb1e",
+        "fork_repository": "PalomarArchive/UPerna--hilbert-smith-lean--6b6b9e7905d4",
+        "source_repository": "UPerna/hilbert-smith-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a7c4159f134f65170985c37a79f3b0ab763e9a6b839c7faf02fbaa4c9e01c091"
+}

@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000045",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000045",
+  "version": 1,
+  "title": "The coincidence count against (4/beta)^n for the eleven polynomials of a published table",
+  "abstract": "Kernel-checked proof, in Lean 4 + Mathlib, of one statement about a counting function. For a polynomial f with integer coefficients and a natural number n, let Z_n(f) be the number of pairs (i, j) of words of length n in the letters 0, 1 such that f divides the polynomial sum_k (i_k - j_k) X^k in ZZ[X]. The compared statement, CoincidenceTable.eleven_rows, is a conjunction of eleven clauses, one for each of the eleven polynomials of Table 1 of Akiyama, Feng, Kempton and Persson, \"On the Hausdorff dimension of Bernoulli convolutions\" (2020), whose caption is \"Lower bounds for all hyperbolic beta of degree 2, 3 and 4\". Each clause is about every positive root beta of f in an arbitrary linearly ordered field. For the five polynomials that the table labels \"not Pisot\" (x^4 - x^3 - x^2 + x - 1, x^4 - x^3 + x^2 - x - 1, x^4 - x^2 - 1, x^4 - x - 1, x^4 + x^3 - x^2 - x - 1): Z_n(f) < (4/beta)^n for every n >= 1. For the six that it labels \"Pisot\" (x^2 - x - 1, x^3 - x^2 - x - 1, x^4 - x^3 - x^2 - x - 1, x^3 - x^2 - 1, x^3 - x - 1, x^4 - x^3 - 1): (4/beta)^n < Z_n(f) for some n >= 1. The comparison of Z_n(f) with (4/beta)^n is the hypothesis of Lemma 2.3(b) of Feng and Wang (2004) at alpha = 2, a published test for the density of a Bernoulli convolution not being square-integrable. Scope: the statement is about the integers Z_n(f) only. Bernoulli convolutions are not defined in the repository, and Feng and Wang's lemma and the identification of Z_n(f) with the sum in that lemma are not formalized; nothing is stated about a measure or a density. The statement does not say which of the eleven polynomials are Pisot or that they are irreducible (the split into five and six follows the table's labels), and no n is claimed to be least. The eleven comparisons agree with the table's printed column (numerical, five decimals), where they appear as dimension bounds; what the repository adds is the statement about Z_n(f) itself, from the definition, in exact arithmetic checked by the kernel: for every n >= 1 in the five rows and for some n >= 1 in the six. Whether the eleven comparisons have been stated in this form before is unknown; none was found in a thin search of 2026-12-01 (four web searches and the texts of Akiyama, Feng, Kempton and Persson and of Feng and Wang). Proved in the repository and not compared: uniqueness and (over the reals) existence of the positive root in each row; controls showing that each clause moved to the other group is false at the positive real root and, for the row x^4 - x - 1, that the constant 4 cannot be replaced by 2 and that the hypotheses n >= 1 and beta > 0 are needed; the six \"for some n\" clauses at explicit values of n, and at smaller explicit values (125, 15, 13, 3541, 640049, 708944); and, for the row x^4 - x - 1, a kernel check of the witness of the certificate of Theorem 1 of the author's unpublished draft of 17 July 2026 (a positive integer vector v on the 1253 states and rationals theta < mu with theta v <= A^T v <= mu v entrywise), with the finite bounds Z_n(f) <= mu^n and theta^n <= 1253 Z_(n+22)(f) for every n.",
+  "authors": [
+    "Stephanie Alexander"
+  ],
+  "repository": "https://github.com/stalex444/coincidence-table-eleven-rows",
+  "commit": "ad3e680d5abf211499f66691ed14383f4ca9219b",
+  "project_path": null,
+  "declarations": [
+    "CoincidenceTable.eleven_rows"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.DS"
+    ],
+    "msc2020": [
+      "11K16",
+      "28A80",
+      "11R06",
+      "15B48",
+      "37B10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T11:47:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ad3e680d5abf211499f66691ed14383f4ca9219b",
+        "fork_repository": "PalomarArchive/stalex444--coincidence-table-eleven-rows--204faf4c108f",
+        "source_repository": "stalex444/coincidence-table-eleven-rows"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b61f7a4922df5c244165359a9d3815e4486c1a83d1b4fac64e8cb5477f751d65"
+}

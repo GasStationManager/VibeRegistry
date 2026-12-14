@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000044",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000044",
+  "version": 1,
+  "title": "The functional equation, root number −1 and central zero of L(ψ, s) for a Hecke character of ℚ(ζ₁₂)",
+  "abstract": "Let K = ℚ(ζ₁₂) and ψ the Hecke character of K given on π = c₀ + c₁ζ + c₂ζ² + c₃ζ³ with norm prime to 6 by ψ(π) = Φ₁(N₁π)Φ₂(N₂π), where N₁, N₂ are the relative norms to ℚ(i) and ℚ(ρ), Φ₁(a + bi) = (−1)^b ω₁(a + bi)(a − bi) with ω₁ a character of (ℤ[i]/3)ˣ of order 8 and Φ₂(c + dρ) = ω₂(c + dρ)(c + dρ)² with ω₂ a character of (ℤ[ρ]/2)ˣ of order 3; ψ vanishes on ideals of norm not prime to 6. Its infinity type is σ₁²σ₇³σ₁₁. Proved: (1) ψ is completely multiplicative on the ideals of 𝓞_K; (2) Σ_𝔞 ψ(𝔞)N𝔞^{−t} converges absolutely for Re t > 5/2; (3) there is an entire function Λ, not identically zero, equal to 2·144^{t−1}π^{1−t}(4π)^{−t}Γ(t − 1)Γ(t)Σ_𝔞 ψ(𝔞)N𝔞^{−t} for Re t > 7/2, with Λ(4 − t) = −Λ(t) for all t; hence Λ(2) = 0. Method: the ideal sum is identified, coefficient by coefficient at every prime including 2 and 3, with the Rankin–Selberg series of f₁ = ¼Σ_{α∈ℤ[i]}Φ₁(α)q^{N(α)} ∈ S₂(Γ₀(144), χ₁₂) and f₂ = η(2z)³η(6z)³ (both written as forms in Lean, f₂ by the Newman–Ligozat criteria): at p ≥ 5 both local series are the inverse of the same quartic, read off the splitting of p in K. The Rankin–Selberg integral of f₂ against f₁ times a weight-one Eisenstein series with character is unfolded at Γ₀(144) in Shimura's manner; its continuation and functional equation come from those of the Eisenstein series, and the sign −1 from evaluating the dual integral at the two cusp orbits of Γ₀(144). The supporting files also show that this sign is Tate's root number W_∞χ_u(12)τ(χ_f)/√144 computed from local Gauss sums (RankinTate.completedRS_four_sub_tateW).",
+  "authors": [
+    "Richard Morley-Smith"
+  ],
+  "repository": "https://github.com/rmorleysmith/morley-smith-formal",
+  "commit": "5460f5b9a8c9bf7d26aa9376868b0f4d688ce2ca",
+  "project_path": "tau-track",
+  "declarations": [
+    "HeckeZeta12.psi_mul",
+    "HeckeZeta12.psi_top",
+    "HeckeZeta12.summable_psi",
+    "HeckeZeta12.functional_equation"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11R42",
+      "11F66",
+      "11F67",
+      "11R18"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T12:18:22Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5460f5b9a8c9bf7d26aa9376868b0f4d688ce2ca",
+        "fork_repository": "PalomarArchive/rmorleysmith--morley-smith-formal--c62fec5eab58",
+        "source_repository": "rmorleysmith/morley-smith-formal"
+      }
+    ]
+  },
+  "statement_hash": "sha256:58b422dba2c0f497d55c4d4886c861fa94bcbc957af5a1df5969a6965ab1dbfe"
+}

@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000031",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000031",
+  "version": 1,
+  "title": "Foundational Lean lemmas for approximate stable roommates",
+  "abstract": "Source-based formalization of selected foundational results accompanying Formal Conjectures PR #8616. The comparator checks ten exact theorem signatures from the pinned PR commit, including the finite-graph existence theorem with [Finite α], complete-market ceil-half bound, monotonicity, exact thresholds at 0 and 3 through 6, and the five-agent witness and general witness lower bound.",
+  "authors": [
+    "Ying Chen"
+  ],
+  "repository": "https://github.com/yingchen066/stable-roommates-threshold-lean",
+  "commit": "3b53bea0e6a3e168e3a70a10c9e5078db876f13e",
+  "project_path": "roommates-foundations-palomar",
+  "declarations": [
+    "Roommates.stabilityThreshold_mono",
+    "Roommates.exists_isKStable_of_self_rank_le",
+    "Roommates.stabilityThreshold_le_ceil_half",
+    "Roommates.stabilityThreshold_zero",
+    "Roommates.stabilityThreshold_three",
+    "Roommates.stabilityThreshold_four",
+    "Roommates.stabilityThreshold_five",
+    "Roommates.stabilityThreshold_six",
+    "Roommates.CompleteProfile.not_isTwoStable_fiveWitness",
+    "Roommates.le_stabilityThreshold_of_witness"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cs.GT"
+    ],
+    "msc2020": [
+      "05C70",
+      "91A12"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T08:32:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3b53bea0e6a3e168e3a70a10c9e5078db876f13e",
+        "fork_repository": "PalomarArchive/yingchen066--stable-roommates-threshold-lean--f5388718cb36",
+        "source_repository": "yingchen066/stable-roommates-threshold-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:dfc28ce1dc756947dd47f5216be0dfd0da2a5fe9e79023a89138309dd16c0c08"
+}

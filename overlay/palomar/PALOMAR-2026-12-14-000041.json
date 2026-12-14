@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000041",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000041",
+  "version": 1,
+  "title": "H(2) = 4 for the quadratic case of Hilbert's sixteenth problem",
+  "abstract": "The second part of Hilbert's sixteenth problem asks how many limit cycles a planar polynomial vector field can have and how they can be arranged. For real fields of degree at most two, at most three limit cycles enclose any one equilibrium and at most four occur in the plane. Four occur only in two nests of sizes three and one. A field attaining four exists, so the supremum H(2) equals four. If the Jacobian determinant of the homogeneous quadratic part is nonpositive at some nonzero point, the whole plane contains at most three limit cycles.",
+  "authors": [
+    "Alex Gerko"
+  ],
+  "repository": "https://github.com/agerko1729/hilbert-16-quadratic",
+  "commit": "01071278ca1967fa0933a0a9ba58d9a193069f71",
+  "project_path": null,
+  "declarations": [
+    "QuadraticODE.Palomar.bound",
+    "QuadraticODE.Palomar.hilbert_number_eq_four",
+    "QuadraticODE.Palomar.corollary_1_2"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS"
+    ],
+    "msc2020": [
+      "34C07",
+      "34C05",
+      "37G15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T10:27:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "01071278ca1967fa0933a0a9ba58d9a193069f71",
+        "fork_repository": "PalomarArchive/agerko1729--hilbert-16-quadratic--62f4db126c2f",
+        "source_repository": "agerko1729/hilbert-16-quadratic"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ef4ecdd62df12096ee0d951fb10c73f29016ed236972e16174e3774ee30ce066"
+}

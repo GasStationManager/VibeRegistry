@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000042",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000042",
+  "version": 1,
+  "title": "Counting binary expansions in a real base",
+  "abstract": "Fix 1 < b < 2. Let μ be the law of the independent fair binary sum with weights b⁻¹, b⁻², …, and h the Lebesgue density of its absolutely continuous part. For a word w of length n let R_w(x) = bⁿ(x − S_w), where S_w is the corresponding partial sum. At Lebesgue almost every x, simultaneously on every bounded closed interval J, (b/2)ⁿ times the number of words with R_w(x) in J converges to h(x) times the length of J. In particular this proves Kempton's Conjecture 1. When μ is absolutely continuous, for Lebesgue almost every x in I = [0,1/(b−1)], the remainders in I with equal weight per admissible word converge to the uniform law, uniformly over closed subintervals.",
+  "authors": [
+    "Rahil Banthia"
+  ],
+  "repository": "https://github.com/anotb/kempton-counting",
+  "commit": "fe46f4171a59d3968ff45a56080448f3a5b48853",
+  "project_path": null,
+  "declarations": [
+    "Kempton.binary_law",
+    "Kempton.interval_counts",
+    "Kempton.prefix_limit",
+    "Kempton.uniform_remainders"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "math.CA"
+    ],
+    "msc2020": [
+      "11K16",
+      "28A80",
+      "42A85"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T10:43:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fe46f4171a59d3968ff45a56080448f3a5b48853",
+        "fork_repository": "PalomarArchive/anotb--kempton-counting--0765246fb930",
+        "source_repository": "anotb/kempton-counting"
+      }
+    ]
+  },
+  "statement_hash": "sha256:941fba3123fa454f046785f677344c7694abb313838ae2d41c119bcbbadeb239"
+}

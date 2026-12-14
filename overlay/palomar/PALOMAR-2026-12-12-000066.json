@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000066",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000066",
+  "version": 1,
+  "title": "Bundle metrics do not force paracompactness",
+  "abstract": "A Hausdorff space can admit continuous inner products on every finite-rank real vector bundle and still fail to be paracompact.",
+  "authors": [
+    "Tomás Correia"
+  ],
+  "repository": "https://github.com/Toolbloxindex/solved-problems",
+  "commit": "847760568b143b0eef74eacef9db9b0ceacb3579",
+  "project_path": null,
+  "declarations": [
+    "OMA.disproof"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.GN"
+    ],
+    "msc2020": [
+      "54D20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T19:14:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "847760568b143b0eef74eacef9db9b0ceacb3579",
+        "fork_repository": "PalomarArchive/Toolbloxindex--solved-problems--d112160c437a",
+        "source_repository": "Toolbloxindex/solved-problems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e4440257e00264b700ed7a834e2313e9d292ef1dc5e8b8400b282c15451c8f89"
+}

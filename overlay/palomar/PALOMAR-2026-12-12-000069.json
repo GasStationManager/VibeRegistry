@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000069",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000069",
+  "version": 1,
+  "title": "Refutation of the Disjoint Golomb Rulers Conjecture",
+  "abstract": "Xiu, Fan, and Liang (2014) and Xu, Xiu, Fan, and Liang (2024) conjectured that H(I, J) = Y(I, J) for all positive integers I and J, where H(I, J) is the least N such that {1, ..., N} contains I disjoint J-mark Golomb rulers and Y(I, J) is the least N such that every N-element set of positive integers does. This Lean 4 package with Mathlib disproves Conjecture 1 at two explicit parameter pairs: at (2, 9), H(2, 9) = 46 while the 46-element set {1, ..., 47} \\ {2} admits no two disjoint 9-mark rulers; and at (1, 10), H(1, 10) = 56 while the 56-element set {1, ..., 58} \\ {3, 56} admits no 10-mark ruler. All 10 claims are verified in the pure kernel with zero sorry and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/disjoint-golomb-rulers-refutation",
+  "commit": "c8057b1ac7a45e7d5be3eddddd47aca52f9b0539",
+  "project_path": null,
+  "declarations": [
+    "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers",
+    "DisjointGolombRulersRefutation.counterexample_two_nine",
+    "DisjointGolombRulersRefutation.counterexample_one_ten",
+    "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46",
+    "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0",
+    "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44",
+    "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine",
+    "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten",
+    "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1",
+    "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05B10",
+      "11B13",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T20:24:30Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c8057b1ac7a45e7d5be3eddddd47aca52f9b0539",
+        "fork_repository": "PalomarArchive/mathdiscoveries--disjoint-golomb-rulers-refutation--bb3ecd3be2a2",
+        "source_repository": "mathdiscoveries/disjoint-golomb-rulers-refutation"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1eef78ae1b903990563db89dcebcb15708cb4851446c74edd9da5d6887140e98"
+}

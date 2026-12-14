@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000016",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000016",
+  "version": 1,
+  "title": "Beal's equation A^17 + B^17 = C^5",
+  "abstract": "A Lean 4 / Mathlib proof that a^17 + b^17 = c^5 has no solution in integers with abc ≠ 0 and gcd(a, b, c) = 1, and so that positive solutions of A^17 + B^17 = C^5 have a common divisor greater than 1 (the formal-conjectures Beal statement at exponents (17, 17, 5)). The proof is unconditional. It descends over Q(zeta_85) to curves Y^2 = X^5 + beta^2, compares a local calculation at 5 with a global descent along 1 - rho, and needs one class-group fact: no nontrivial 5-torsion ideal class of Q(zeta_85) is inverted by the automorphism of exponent 16. That fact is proved in Lean from h(Q(zeta_85)) = 6205 [O^x : W] (W the cyclotomic units), itself proved from the zeta residue, Bernoulli numbers and the regulator, and a fifth-power residue calculation showing 5 does not divide the index.",
+  "authors": [
+    "Thor Matthiasson"
+  ],
+  "repository": "https://github.com/Thormatt/seventeen-seventeen-five",
+  "commit": "f2c85bf5d8ab6fe4e9fe64bc5d3786e800162ca2",
+  "project_path": null,
+  "declarations": [
+    "SeventeenSeventeenFive.beal",
+    "SeventeenSeventeenFive.no_primitive_solution"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D41",
+      "11R18",
+      "11R29",
+      "11G30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T04:14:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f2c85bf5d8ab6fe4e9fe64bc5d3786e800162ca2",
+        "fork_repository": "PalomarArchive/Thormatt--seventeen-seventeen-five--649738c1f43b",
+        "source_repository": "Thormatt/seventeen-seventeen-five"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fca28c0c83a96d96e281a33c257170c9d8aa88956d6f82a4648cae1e119913f2"
+}

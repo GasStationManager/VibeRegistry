@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000035",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000035",
+  "version": 1,
+  "title": "The infinite exchangeable Ewens partition of the natural numbers: existence and uniqueness",
+  "abstract": "For every real θ > 0 there is exactly one probability measure on the equivalence relations on the natural numbers whose restriction to {0, …, n − 1} has the labelled Ewens (Chinese restaurant) law with parameter θ for every n. This law is invariant under every permutation of the natural numbers, and its restriction along any injection of a finite label set into the natural numbers again has the Ewens law. Two finite measures on these equivalence relations with the same restrictions to every initial segment are equal. Any measure, not assumed finite, whose restriction to {0, …, n − 1} is the Ewens law for every n is this law: the restriction to the empty segment (n = 0) gives it total mass 1, so no separate normalization or exchangeability hypothesis is needed.",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "b059873472abec1005974318e6ded1e480df9f8c",
+  "project_path": null,
+  "declarations": [
+    "Rhone.Coalescent.ewensPartitionLaw_unique",
+    "Rhone.Coalescent.ewensPartitionLaw_sampling",
+    "Rhone.Coalescent.infiniteEwensLaw_existsUnique"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "q-bio.PE"
+    ],
+    "msc2020": [
+      "60G09",
+      "60C05",
+      "92D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T09:33:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b059873472abec1005974318e6ded1e480df9f8c",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b5d2174bf7ed7e5b27a5519f8871ffc65a69600485f4501881653bed165f8b22"
+}

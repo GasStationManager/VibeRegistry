@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000081",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000081",
+  "version": 1,
+  "title": "Explicit positive density for Collatz convergence at 1/2^2^2^87",
+  "abstract": "A Lean proof that for every N at least ⌊N/2^2^2^87⌋ of the odd n < N reach 1 within ⌊10.46 log n⌋ Collatz steps and within ⌊3.4881 log n⌋ accelerated Collatz steps, with no hypotheses. This improves the constant 1/2^2^2^163 of Kenny Lau's explicit positive-density theorem for target 1, as formalized by Axiom Math, and also gives the ordinary clock alone. Lau's 3-adic density chain is run at fixed binary time, which lowers the conductor from about 2^162 to about 2^121.58 (the schedule row B). The seed is a multi-step backward Syracuse seed at that conductor, obtained from a Fourier covering argument on ZMod 3^n. Its window sums of e(a 2^x/3^t) are bounded by an explicit finite-window theorem proved here by the classical Vinogradov mean-value method and Korobov's double-sum argument, with explicit constants, at conductors above 40ℓ, and by elementary 3-adic van der Corput differencing below.",
+  "authors": [
+    "Rahil Banthia"
+  ],
+  "repository": "https://github.com/anotb/collatz-density-87",
+  "commit": "b4f13fb5773eef57d9d4f98de1f6d2850a8ec2ce",
+  "project_path": null,
+  "declarations": [
+    "Collatz87.positive_density_collatz_reaches_one",
+    "Collatz87.positive_density_collatz_and_collatzAccel_reaches_one"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B83",
+      "11L07",
+      "11L15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T23:58:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b4f13fb5773eef57d9d4f98de1f6d2850a8ec2ce",
+        "fork_repository": "PalomarArchive/anotb--collatz-density-87--d16e41ef97cf",
+        "source_repository": "anotb/collatz-density-87"
+      }
+    ]
+  },
+  "statement_hash": "sha256:456f7cd4956b4221374a4c52f4b8032411f89ca4310e166a90c234918a97fd2a"
+}

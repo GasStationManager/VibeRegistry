@@ -1,0 +1,97 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000056",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000056",
+  "version": 1,
+  "title": "LockedPhase: the constants of the argument law of a pinned quartic L-value",
+  "abstract": "For a prime p = 5 mod 8 and the quartic character chi with chi(2) = i, the argument of L(1, conj chi) is a sum over primes of the arguments of the Euler factors. In the random Euler product model, where chi(q) at odd q is replaced by independent uniform fourth roots of unity, the development proves the constants of the resulting argument law: the mean over mu_4 of R_q^m, R_q(z) = (1 - conj z/q)/(1 - z/q) (for q != 0 and z != q the squared phase of the Euler factor (1 - z/q)^{-1}), is cos^2(m arctan(1/q)); the factor at 2 is (3 - 4i)/5 = exp(-2i arctan(1/2)) and the centre is arctan(3/4) = pi/2 - 2 arctan(1/2); Pi_1 = prod over odd primes of cos^2(arctan(1/q)) = pi^2/12 and Pi_2 = 4/9; Pi_m > 0 for every m, because (q + i)/(q - i) is not a root of unity for an integer q >= 2; the model mean over finite sets of odd primes tends to Pi_m; the locking constant (pi^2/12)(4 + 3i)/5 and the pinning constant (4/5) pi^2/12 = pi^2/15. It also proves the axis lemma for the Euler factor at z in mu_4, the rotation principle for the model sum, E e^{t Re z/q} = cosh^2(t/(2q)) and Lambda_4(t) = 2 Lambda_2(t/2), and that the model phase -arctan(1/2) - sum arctan(1/q) passes -pi/2 with the thirteen smallest odd primes and with no set of at most twelve odd primes. Version 1.1 builds the infinite model as a probability space (the product of uniform measures on Fin 4 over the odd primes) and proves its pinning theorems for the unwrapped model phase Theta = -arctan(1/2) + sum_q s_q, the real sum of the angles of the local Euler factors, not reduced modulo 2 pi (so not a principal argument; its tails are unbounded in both directions): the model series for the argument and for log |L|^2 converge almost surely; P(Theta <= c - V) > 0 and P(Theta <= c - V - delta)/P(Theta <= c - V) -> 0, c = -arctan(1/2); given Theta <= c - V, chi(q) = i at every fixed odd prime with conditional probability tending to 1, and the model log modulus converges in conditional probability to log(pi^2/15), which under the class-number normalization h^-/p = |L(1, chi)|^2/(2 pi^2) corresponds to the model prediction h^-/p = 1/30; and given log |L|^2 >= T or <= -T, Theta converges in probability to c; and P(Theta >= L)/P(Theta <= -L)^k -> 0 for every k (Proposition B'), the crossings being one-sided. The proofs use Doob's martingale convergence, Chernoff and Chebyshev bounds, Chebyshev's prime counting bound, and the symmetries z = 1 <-> -1 and z = i <-> -i of the model. The class-number formula and the passage from the model to the primes p are outside the formalized scope.",
+  "authors": [
+    "Joseph S. Farland"
+  ],
+  "repository": "https://github.com/jkfarland-bot/Lockedphase",
+  "commit": "374ffdadb906188ee7624921e131778e545f55bf",
+  "project_path": null,
+  "declarations": [
+    "LockedPhase.R_eq_div_conj",
+    "LockedPhase.phase_eq_exp",
+    "LockedPhase.factor_at_two",
+    "LockedPhase.centre_eq",
+    "LockedPhase.exp_centre",
+    "LockedPhase.R_mean_pow",
+    "LockedPhase.R_mean",
+    "LockedPhase.axis_real_one",
+    "LockedPhase.axis_real_neg_one",
+    "LockedPhase.axis_imag",
+    "LockedPhase.rotation",
+    "LockedPhase.rotation_re_im",
+    "LockedPhase.rotation_symm",
+    "LockedPhase.phaseMean_eq",
+    "LockedPhase.mgf_local",
+    "LockedPhase.Lambda4_eq",
+    "LockedPhase.hasProd_Pi_one",
+    "LockedPhase.hasProd_Pi_two",
+    "LockedPhase.Pi_one",
+    "LockedPhase.Pi_two",
+    "LockedPhase.not_rootOfUnity",
+    "LockedPhase.cos_ne_zero",
+    "LockedPhase.Pi_pos",
+    "LockedPhase.tendsto_phaseMean",
+    "LockedPhase.lockConst_eq",
+    "LockedPhase.pinConst_eq",
+    "LockedPhase.twelve_steps_short",
+    "LockedPhase.thirteen_steps_cross",
+    "LockedPhase.one_add_I_mul_eq",
+    "LockedPhase.R_two_neg_I",
+    "LockedPhase.hasProd_Pi",
+    "LockedPhase.hasProd_one_add_inv_sq",
+    "LockedPhase.hasProd_ratio_sq",
+    "LockedPhase.summable_Lambda2",
+    "LockedPhase.summable_Lambda4",
+    "LockedPhase.model_converges",
+    "LockedPhase.arg_tail_pos",
+    "LockedPhase.arg_tail_ratio_tendsto",
+    "LockedPhase.arg_pin_tendsto",
+    "LockedPhase.pinned_value",
+    "LockedPhase.deep_crossing_class_number",
+    "LockedPhase.large_L_phase",
+    "LockedPhase.small_L_phase",
+    "LockedPhase.arg_tail_ratio_pow_tendsto",
+    "LockedPhase.one_sided_crossing",
+    "LockedPhase.means_summable",
+    "LockedPhase.large_L_tail_pos",
+    "LockedPhase.small_L_tail_pos"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11M06",
+      "11K65",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T15:18:12Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "374ffdadb906188ee7624921e131778e545f55bf",
+        "fork_repository": "PalomarArchive/jkfarland-bot--Lockedphase--63dc4182913d",
+        "source_repository": "jkfarland-bot/Lockedphase"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4095bb9170360d0468240ea000bb9faaed10b819c2f29f00f55c8f96a10f13ac"
+}

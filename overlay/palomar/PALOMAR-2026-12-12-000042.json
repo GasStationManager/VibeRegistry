@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000042",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000042",
+  "version": 1,
+  "title": "Unconditional Algebraic and Arithmetic Structure of Terminal Decomposable and Norm Form Equations (Lemmas 5.1, 5.3, 6.1, 7.2 and Corollary 3.5 Core)",
+  "abstract": "A Lean 4.35.0 formalization of the unconditional algebraic and arithmetic core of \"Norm Form and Decomposable Form Equations Are Effectively Solvable\" (Dave Goel, v1.99, 28 pp.). The standalone Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, 249 lines, 12 deliberate statement-side sorry placeholders) compares twelve 100% unconditional theorems with exact definition matching strictly on Lean's three standard axioms (propext, Classical.choice, Quot.sound): (1) NormForms.terminal_etale_structure (Lemma 5.1(1) algebraic core: base-field isomorphism turning a terminal splitting decomposable form over a char-0 field into a scalar times weighted product of field norms from intermediate fields); (2) NormForms.terminal_norm_form and (3) NormForms.terminal_multiplication_table (Lemma 6.1 complete: projective-class count equals [ratioField : K], characterization of terminal subspaces as scalar multiples of intermediate fields, pairwise basis multiplication test, and tower norm formula); (4)-(10) NormForms.arithmetic_norm_families, NormForms.norm_fiber_infinite_iff, NormForms.weighted_norm_families, NormForms.integral_norm_families, NormForms.integral_norm_infinite_iff_signature, NormForms.localization_residue_surjective, and NormForms.localization_hasFiniteQuotients (Lemma 5.3 and Definition 5.2 algebraic/arithmetic orbit core: finite congruence-unit orbit decomposition with explicit residue-ring bounds for single and weighted-product finite free algebras over finite-quotient domains, Z, and localizations, infinitude equivalence with congruence-unit kernel, and Schmidt's signature criterion 1 < |InfinitePlace K| via Dirichlet's unit theorem); (11) NormForms.vanishing_unit_ratios (Corollary 3.5 algebraic minimal-subsum partition into nondegenerate unit equations of sum 1); and (12) NormForms.rank_defect_infinite (Lemma 7.2 integral kernel translation direction yielding an infinite integral line of solutions). A separate isolated companion library (lean/Companion.lean and lean/Companion/EffectiveInput.lean, never imported by NormForms.lean, RegistryChallenge.lean, or RegistrySolution.lean) restates the UNREFEREED statements-only announced effective Subspace Theorem (Section 2 and Appendix C; December 7, 2026 release) as an explicit named Prop hypothesis (zero Lean axioms) and derives height_of_avoids_bounded_relations from an explicit proof argument. Global effective height bounds, descent-tree height recursion, explicit fundamental-domain / unit-generator / Smith-normal-form bounds, splitting-field shear bounds, and the global decision algorithm (Theorems 1.1, 1.2, 3.2, 5.4, Proposition 2.2, Lemma 2.3, Lemmas 4.2-4.4, height/conductor parts of Lemmas 5.1 and 5.3, Lemma 7.1 / Appendix B, Dedekind-domain HNF pseudo-basis of Lemma 7.2, and Lemmas A.1-A.3) are NOT formalized in Lean.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_norm-and-decomposable-form-equations-effective",
+  "commit": "69aa5ad1e8eb190562b7fb532ec3c1fa924b0fb2",
+  "project_path": "lean",
+  "declarations": [
+    "NormForms.terminal_etale_structure",
+    "NormForms.terminal_norm_form",
+    "NormForms.arithmetic_norm_families",
+    "NormForms.norm_fiber_infinite_iff",
+    "NormForms.terminal_multiplication_table",
+    "NormForms.vanishing_unit_ratios",
+    "NormForms.rank_defect_infinite",
+    "NormForms.integral_norm_families",
+    "NormForms.localization_residue_surjective",
+    "NormForms.localization_hasFiniteQuotients",
+    "NormForms.weighted_norm_families",
+    "NormForms.integral_norm_infinite_iff_signature"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D57",
+      "11D61",
+      "11J87",
+      "11Y50"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T11:40:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "69aa5ad1e8eb190562b7fb532ec3c1fa924b0fb2",
+        "fork_repository": "PalomarArchive/david44hello--paper_norm-and-decomposable-form-equations-effective--c9f56113940c",
+        "source_repository": "david44hello/paper_norm-and-decomposable-form-equations-effective"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4b381ad268638dc0e3dd666a8fcab3ea8ccf9ad2ca1f82c491d493c7107351a5"
+}

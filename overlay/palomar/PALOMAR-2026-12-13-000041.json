@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000041",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000041",
+  "version": 1,
+  "title": "Certified Multi-Radius Lower Bound for Bloch's Constant (B >= 0.44841271)",
+  "abstract": "Standalone Lean 4.35.0 formalization over Mathlib proving an unconditional, pure-kernel lower bound on Bloch's constant B, the supremum of radii r such that every holomorphic function f on the open unit disk D = ball(0, 1) with f'(0) = 1 maps some open subdomain S subset D injectively onto an open disk ball(x, r). In this work, we prove the certified rational lower bound B >= 44841271 / 100000000 = 0.44841271 (blochConstant_ge_rational), together with its radical corollary B >= sqrt(3) / 4 + 77 / 5000 = sqrt(3) / 4 + 0.0154 (blochConstant_lower_bound_improved) and the strict numerical comparison B > sqrt(3) / 4 + 153 / 10000 (blochConstant_gt_wikstrom_2026). Numerically, 0.44841271 exceeds Wikstrom's cited August 2026 lower bound sqrt(3) / 4 + 0.0153 approx 0.44831270189 (arXiv:2608.17660, Theorem 1.1) by approximately 1.00008 * 10^-4 (and sqrt(3) / 4 + 0.0154 exceeds it by exactly 10^-4), and also exceeds the cited lower bounds of Ahlfors (1938, sqrt(3) / 4), Bonk (1990, sqrt(3) / 4 + 10^-14), and Chen and Gauthier (1996, sqrt(3) / 4 + 2 * 10^-4); broader mathematical priority in the literature beyond these cited benchmarks has not been established by an exhaustive literature search and is unknown. Because the Comparator selection also includes BlochConstantLowerBound.blochConstant_lower_bound (the Chen-Gauthier 1996 bound B >= sqrt(3) / 4 + 2 * 10^-4, matching the unproved target statement and blochConstant definition in google-deepmind/formal-conjectures, FormalConjectures/Wikipedia/Bloch.lean), proved independently here as a corollary of the stronger rational bound, the structured provenance in sources is source-based with Chen and Gauthier (1996) marked independently-proves. This package establishes lower bounds on Bloch's constant B only and does not claim any bound on Landau's constant L. The proof combines: (1) a normal-family-free hyperbolic reduction to Bloch-normalized derivatives f = G' satisfying (1 - |z|^2)|f(z)| <= 1 with Klein-four rotation/conjugation normalization a_2(G') = -r_2 (r_2 in [0, 1]) and a_3(G') = u_3 + i v_3 (u_3, v_3 >= 0), together with a first-principles proof of Bonk's 1990 sharp real-part distortion theorem on |z| < 1 / sqrt(3) and Ahlfors's bound sqrt(3) / 4 <= B; (2) 2^160-scaled biased-Nat dual linear-programming certificates with analytic Cauchy tail bounds beyond truncation degree K = 220 certifying |a_3(G')| <= 33 / 10, radial positivity slice chains Re G'(z) > 0 beyond Bonk's radius 1 / sqrt(3), and affine radial-integral minorants; and (3) a four-strip multi-radius partition over |a_3(G')| in [0, 33 / 10] comprising closed-form analytic center shifts on the inner strip (|a_3| <= 11 / 50, r = 1467 / 2500) and low-mid strip (|a_3| in (11 / 50, 9 / 20], r = 5841 / 10000), and 2^40-scaled 3D primal branch-and-bound trees with 8-octant Chebyshev unit-circle arc covers on the high-mid strip (|a_3| in (9 / 20, 39 / 50], r = 2904 / 5000; 1,435 3D boxes, 66,839 arc leaves) and outer strip (|a_3| in (39 / 50, 33 / 10], r = 28867513 / 50000000 < 1 / sqrt(3); 583 3D boxes, 30,015 arc leaves), totaling 2,018 3D parameter boxes across the entire proof. All 4 headline theorems in Challenge.lean are proved unconditionally in Lean 4.35.0 with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/bloch-constant-lower-bound",
+  "commit": "73806a7d9065eaa7267c56624451b9357f6f5876",
+  "project_path": null,
+  "declarations": [
+    "BlochConstantLowerBound.blochConstant_ge_rational",
+    "BlochConstantLowerBound.blochConstant_lower_bound_improved",
+    "BlochConstantLowerBound.blochConstant_gt_wikstrom_2026",
+    "BlochConstantLowerBound.blochConstant_lower_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CV"
+    ],
+    "msc2020": [
+      "30C25",
+      "30C55",
+      "30C80",
+      "30C50",
+      "30-04"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T10:46:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "73806a7d9065eaa7267c56624451b9357f6f5876",
+        "fork_repository": "PalomarArchive/truth-mines--bloch-constant-lower-bound--5fdea405f638",
+        "source_repository": "truth-mines/bloch-constant-lower-bound"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4da1f6524291a08d66f05f8acde814102400939ee6ebc169de78218e87c7f389"
+}

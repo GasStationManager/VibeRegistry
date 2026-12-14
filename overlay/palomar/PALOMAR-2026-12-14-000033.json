@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000033",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000033",
+  "version": 1,
+  "title": "Erdos Problem 1111: El-Zahar-Erdos d(3,3) <= 8",
+  "abstract": "Lean 4 formalization of the El-Zahar-Erdos theorem d(3,3) <= 8: every finite triangle-free graph with chromatic number at least 8 contains two anticomplete induced subgraphs each of chromatic number at least 3.",
+  "authors": [
+    "znhjsnb"
+  ],
+  "repository": "https://github.com/XLHsy/palomar-lane-6",
+  "commit": "34b9ede931ead158d5b5b7b90dfa23898c29bcfb",
+  "project_path": "erdos_1111",
+  "declarations": [
+    "Erdos1111.erdos_1111.variants.three_three"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T08:03:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "34b9ede931ead158d5b5b7b90dfa23898c29bcfb",
+        "fork_repository": "PalomarArchive/XLHsy--palomar-lane-6--fdd1fc1ce24f",
+        "source_repository": "XLHsy/palomar-lane-6"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4c49090f4fb61772feb1d0effac048af4960ae2dfbe204469c93696829e807f0"
+}

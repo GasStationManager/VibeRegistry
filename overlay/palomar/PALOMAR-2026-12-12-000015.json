@@ -1,0 +1,74 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000015",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000015",
+  "version": 1,
+  "title": "Goldberg's space-filling hexahedra: twenty-six entries, twenty-five from his 1977 table (one, 6-XX-0, reconstructed) and 6-XXI (1980), fill space, for all parameters in the stated ranges",
+  "abstract": "Michael Goldberg's table of the known convex space-filling hexahedra (1977) has twenty-eight symbols, most of them families with free parameters, and he added 6-XXI in 1980. Twenty-six entries (single tiles and parameterized families), 6-XXI among them, are rebuilt exactly from his constructions (6-XX-0, for which his text gives no construction, is a reconstruction and is marked as such; at unit stretch it is 6-XX itself; 6-XX-1 and 6-XX-2 cannot be rebuilt from the text and are not included; the twenty-eighth symbol, 6-XX-0-s, is the same piece as 6-XX: of the twenty-eight, twenty-five are rebuilt, 6-XX-0-s is 6-XX, and 6-XX-1 and 6-XX-2 are not included). For each of the twenty-six, and for every value of its parameters in the stated ranges, the hexahedron, defined as the convex hull of its corners, fills Euclidean 3-space in a strict sense: it is a compact convex body with non-empty interior, and countably many isometric copies cover space, have pairwise disjoint interiors and are locally finite. Routes: exact tiling certificates evaluated in the kernel for one rational member, carried to every member by linear maps that commute with the linear parts of the motions; truncated prisms over any polygon and parallelepipeds; a lattice covering argument with real symbolic data for prisms over centrally symmetric hexagons; a volume route for pieces cut from a space-filler through a symmetry axis (symmetric copies in the sectors of the cutting planes, with enough volume); and a half lemma for pieces cut off by a plane that an involutive symmetry of the parent reverses. The definitions and library of DICTO's Part I entry (paper #129, the pentahedra) are carried over unchanged. This formalises Theorem 1 of DICTO's paper #134.",
+  "authors": [
+    "DICTO"
+  ],
+  "repository": "https://github.com/DICTOR-Master/goldberg-revisited-part2-lean",
+  "commit": "823768bc8a5d4a3acec9698e6fa6d00f36467c32",
+  "project_path": null,
+  "declarations": [
+    "GoldbergRevisited.Hexahedra.goldberg6I_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6II1_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6II0_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6III1_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6III0_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6IV1_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6IV0_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6V1_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6V0_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6VI_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6VII_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6VIII_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6IX_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6X_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XI_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XII_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XIII_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XIV_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XV_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XVI_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XVII_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XVIII_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XIX_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XX_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XX0_fillsSpace",
+    "GoldbergRevisited.Hexahedra.goldberg6XXI_fillsSpace"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C22",
+      "52B10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T03:54:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "823768bc8a5d4a3acec9698e6fa6d00f36467c32",
+        "fork_repository": "PalomarArchive/DICTOR-Master--goldberg-revisited-part2-lean--cc52b7e343b5",
+        "source_repository": "DICTOR-Master/goldberg-revisited-part2-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d517a23a5f4e30820840777669f5d27b372acaa09f64535a591b273ddc3523b9"
+}

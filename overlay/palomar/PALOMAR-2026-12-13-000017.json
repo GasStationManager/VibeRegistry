@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000017",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000017",
+  "version": 1,
+  "title": "A five-face polyhedron with no edge unfolding",
+  "abstract": "A concave quadrangular pyramid with integer coordinates has no nonoverlapping rigid edge-tree placement with its original faces intact. The obstruction holds for all real parameters 0 < r ≤ 1 under the transverse scaling (x, y, z) ↦ (x, √r y, √r z).",
+  "authors": [
+    "The-Anh Vu-Le"
+  ],
+  "repository": "https://github.com/vltanh/lean4-ununfoldability",
+  "commit": "935daba2896cb101081dcbecb6fa56c607875063",
+  "project_path": null,
+  "declarations": [
+    "UnunfoldabilityChallenge.edgeCounterexample",
+    "UnunfoldabilityChallenge.family_edgeCounterexample"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "cs.CG"
+    ],
+    "msc2020": [
+      "52B10",
+      "52B70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T04:31:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "935daba2896cb101081dcbecb6fa56c607875063",
+        "fork_repository": "PalomarArchive/vltanh--lean4-ununfoldability--c71d9e177e02",
+        "source_repository": "vltanh/lean4-ununfoldability"
+      }
+    ]
+  },
+  "statement_hash": "sha256:98043d9847bebef8589fd57bf69d697fe979bcc3a404e2dc1891f0c3791aa1e8"
+}

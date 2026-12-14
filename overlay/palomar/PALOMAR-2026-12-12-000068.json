@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000068",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000068",
+  "version": 1,
+  "title": "A drawing strategy for ordinary six-cube tic-tac-toe",
+  "abstract": "An opening book and disjoint local defenses settle the ordinary six-cube as a draw after every opening.",
+  "authors": [
+    "The-Anh Vu-Le"
+  ],
+  "repository": "https://github.com/vltanh/lean4-tic-tac-toe",
+  "commit": "1a370e0883bc52ebbe3ae9a1362bb830c4f57477",
+  "project_path": null,
+  "declarations": [
+    "SixCube.Board.cell_count",
+    "SixCube.Board.line_count",
+    "SixCube.Board.endpoints_nodup",
+    "SixCube.disjoint_defenses",
+    "SixCube.Board.draw_of_book",
+    "SixCube.Board.six_cube_draw",
+    "TicTacToe.ordinary_six_cube_draw"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "91A46",
+      "05C65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T20:06:03Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1a370e0883bc52ebbe3ae9a1362bb830c4f57477",
+        "fork_repository": "PalomarArchive/vltanh--lean4-tic-tac-toe--e399506a8eb1",
+        "source_repository": "vltanh/lean4-tic-tac-toe"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b2395ec5b05879256ceb2319665ed9936d6eb7e7e3af7d8f432dd916037d3c44"
+}

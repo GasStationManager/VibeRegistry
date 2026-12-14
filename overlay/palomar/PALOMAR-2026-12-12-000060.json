@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000060",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000060",
+  "version": 1,
+  "title": "Predicting the Gauss circle error at prime-scaled radii",
+  "abstract": "Count lattice points in closed disks of radii p√a, using the same prime p congruent to 3 modulo 4 for each positive integer scale a. In the limiting law the centered reading at p√2 explains between 51.29526% and 51.29530% of the variance at p. The optimal predictor and conditional symmetry of its residual persist after any fixed finite list of additional even scales is observed. On the primes the baseline and fixed affine prediction risks converge to the corresponding model risks. For any fixed family of distinct positive scales, different inert-signature groups are mutually independent, equal-signature pairs have positive covariance, and the empirical joint law approaches the limiting law uniformly on rectangles at order (log log T)^(-1/8).",
+  "authors": [
+    "Marcin Bartosiak"
+  ],
+  "repository": "https://github.com/mrbartosiak/common-prime-lean",
+  "commit": "a54ac714426bd1a42fc77acc849879686b3df725",
+  "project_path": null,
+  "declarations": [
+    "CommonPrime.Palomar.model_conditional_mean",
+    "CommonPrime.Palomar.model_conditional_symmetry",
+    "CommonPrime.Palomar.model_prediction_loss",
+    "CommonPrime.Palomar.variance_reduction_enclosure",
+    "CommonPrime.Palomar.actual_prime_risks",
+    "CommonPrime.Palomar.actual_prime_fractional_reduction",
+    "CommonPrime.Palomar.independence",
+    "CommonPrime.Palomar.positive_covariance",
+    "CommonPrime.Palomar.rectangle_rate"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11P21",
+      "11N13"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T17:02:34Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a54ac714426bd1a42fc77acc849879686b3df725",
+        "fork_repository": "PalomarArchive/mrbartosiak--common-prime-lean--374c70386eb2",
+        "source_repository": "mrbartosiak/common-prime-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:285e875b96df9f75a1fdba1c6f64d18c368236975c21558d48ae6b81f1ea7ec5"
+}

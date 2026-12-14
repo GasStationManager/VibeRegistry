@@ -1,0 +1,80 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000028",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000028",
+  "version": 1,
+  "title": "Conformal meta-learners for predictive inference of individual treatment effects — selected Lean results",
+  "abstract": "Finite-sample and asymptotic prediction coverage, causal score dominance, supporting lemmas and counterexamples in Lean 4.",
+  "authors": [
+    "Ahmed Alaa"
+  ],
+  "repository": "https://github.com/ahmedmalaa/conformal-metalearners-lean",
+  "commit": "293ed2ffc0edb156f37f201c24a7382dd182ee3a",
+  "project_path": null,
+  "declarations": [
+    "ConformalMeta.theorem1i_symmetricITE_of_iid_observations",
+    "ConformalMeta.theorem1ii_symmetricITE_of_iid_observations",
+    "ConformalMeta.theorem2i_x_not_dominate",
+    "ConformalMeta.theorem2i_oracle_not_dominate",
+    "ConformalMeta.xFairLaw_propensity",
+    "ConformalMeta.theorem2ii_raw_score_laws",
+    "ConformalMeta.theorem2ii_extended",
+    "ConformalMeta.theorem2ii_shifted_tail",
+    "ConformalMeta.theorem3_symmetricITE_of_iid_observations",
+    "ConformalMeta.lemmaA1_fosd",
+    "ConformalMeta.lemmaA1_sosd",
+    "ConformalMeta.lemmaA1_mcx",
+    "ConformalMeta.lemmaA2_finite",
+    "ConformalMeta.lemmaA2_extended",
+    "ConformalMeta.cdf_last_crossing_of_mcx",
+    "ConformalMeta.signed_score_sosd_of_mix",
+    "ConformalMeta.quantileScore_mcx_of_mix",
+    "ConformalMeta.quantileScore_le_iff",
+    "ConformalMeta.a5_dr_branch_scores",
+    "ConformalMeta.a5_exact_last_crossing",
+    "ConformalMeta.a5_asymptotic_undercoverage",
+    "ConformalMeta.a5_arbitrarily_small_alphaStar",
+    "ConformalMeta.a5_nominal_gap",
+    "ConformalMeta.original_sosd_x_countermodel",
+    "ConformalMeta.original_sosd_no_uniform_alphaStar",
+    "ConformalMeta.lemmaA3_mcx_equal_law_obstruction",
+    "ConformalMeta.trainingCoverage_lower_bound",
+    "ConformalMeta.trainingCoverage_asymptotic_lower_bound",
+    "ConformalMeta.ipw_score_observed",
+    "ConformalMeta.dr_score_observed"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "msc2020": [
+      "62G15",
+      "62D20",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T08:01:52Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "293ed2ffc0edb156f37f201c24a7382dd182ee3a",
+        "fork_repository": "PalomarArchive/ahmedmalaa--conformal-metalearners-lean--8e75b0f474d9",
+        "source_repository": "ahmedmalaa/conformal-metalearners-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:dac78cfce58da48ccb7be7c4e8c5dfd4eb4c4dd059ae278e4d4701a8fb98eb45"
+}

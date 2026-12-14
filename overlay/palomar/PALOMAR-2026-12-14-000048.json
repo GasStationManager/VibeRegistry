@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000048",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000048",
+  "version": 1,
+  "title": "NonmatricialTrace",
+  "abstract": "A Lean 4 formalisation of the failure of the Connes embedding property, as follows.\n(1) There is a tracial state on a unital C*-algebra containing finitely many elements whose moments cannot be approximated by normalised matrix traces along an ultrafilter.\n(2) There is a separable II₁ factor that has no trace-preserving embedding into R^ω, the tracial ultrapower of the hyperfinite II₁ factor, for any nonprincipal ultrafilter ω on the natural numbers.",
+  "authors": [
+    "Rupert Levene"
+  ],
+  "repository": "https://github.com/levene-math/connes-embedding-lean",
+  "commit": "9e66315078ef5d0b47177e1213f0e155e3b5d38b",
+  "project_path": null,
+  "declarations": [
+    "NonmatricialTrace.ConnesChallenge.exists_II1_factor_not_embeddable"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.OA",
+      "quant-ph"
+    ],
+    "msc2020": [
+      "46L10",
+      "46L06",
+      "81P45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T12:54:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9e66315078ef5d0b47177e1213f0e155e3b5d38b",
+        "fork_repository": "PalomarArchive/levene-math--connes-embedding-lean--e49c0aa1377b",
+        "source_repository": "levene-math/connes-embedding-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:36cf59e909c1ccecc70e19da6e434c8aed2a280a2c76f4bbd168a8f4759f3cf4"
+}

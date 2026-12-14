@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000064",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000064",
+  "version": 1,
+  "title": "Ribbons in Armstrong's sum-two slice for odd parameters",
+  "abstract": "A uniform partition of the sum-two slice of the tilted box into saturated chains of the original prescribed length.",
+  "authors": [
+    "Tomás Correia"
+  ],
+  "repository": "https://github.com/Toolbloxindex/solved-problems",
+  "commit": "94dd3b615fda4ebb89e08ab9758a0442b630ad0a",
+  "project_path": null,
+  "declarations": [
+    "PalomarArmstrong.c2_ribbon_partition"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05E10",
+      "06A07"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T18:20:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "94dd3b615fda4ebb89e08ab9758a0442b630ad0a",
+        "fork_repository": "PalomarArchive/Toolbloxindex--solved-problems--d112160c437a",
+        "source_repository": "Toolbloxindex/solved-problems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ed466f66b67a176a10687f3c28295cbc606933e4f77ea2fc88a6b9eeda78c025"
+}

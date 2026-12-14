@@ -1,0 +1,61 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000044",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000044",
+  "version": 1,
+  "title": "Wright's path formula for kinship on a pedigree",
+  "abstract": "This entry formalizes Wright's path formula for the kinship coefficient on a finite pedigree in which every parent has a smaller index than its child. Ancestor chains in such a pedigree are acyclic. Wright's path-counting sum runs over common ancestors a and pairs of chains that meet only at a, and adds (1/2)^(sum of the two chain lengths + 1) times (1 + the inbreeding coefficient of a). The entry proves that this sum, computed by an executable chain enumeration, equals the kinship coefficient defined by the Malécot recursion.",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "0167695fc180049254f09a611a23b0a473621210",
+  "project_path": null,
+  "declarations": [
+    "Rhone.Combinatorics.Pedigree.parent_lt",
+    "Rhone.Combinatorics.Pedigree.follow_le",
+    "Rhone.Combinatorics.Pedigree.follow_eq_self_iff",
+    "Rhone.Combinatorics.Pedigree.visited_le",
+    "Rhone.Computation.WrightPath.parentAt_eq",
+    "Rhone.Computation.WrightPath.mem_branch",
+    "Rhone.Computation.WrightPath.chainsF_nodup",
+    "Rhone.Computation.WrightPath.mem_visited",
+    "Rhone.Computation.WrightPath.visited_test_iff",
+    "Rhone.Computation.WrightPath.pathSum_eq_kinship"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-bio.PE",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "92D10",
+      "05C38",
+      "68V15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T11:30:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0167695fc180049254f09a611a23b0a473621210",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0bdd9415bdf065fc6d10bfe8c97792266c5f5e8f35a424d1987ce140c268d54e"
+}

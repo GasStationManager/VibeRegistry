@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000061",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000061",
+  "version": 1,
+  "title": "The minimum defect of the Mondrian art puzzle is unbounded",
+  "abstract": "For every C there is n >= 3 such that the n-by-n square can be partitioned into at least two pairwise non-congruent integer-sided rectangles, and every such partition has two areas differing by more than C. In other words the limsup of the minimum defect M(n) of the Mondrian art puzzle is infinite.",
+  "authors": [
+    "Ho Kim"
+  ],
+  "repository": "https://github.com/skyho0526/mondrian-defect-unbounded",
+  "commit": "a0251bf0825e17a3041ff834e97faaec308880a5",
+  "project_path": null,
+  "declarations": [
+    "Mondrian.minimum_defect_unbounded"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05B45",
+      "11N37",
+      "52C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T17:43:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a0251bf0825e17a3041ff834e97faaec308880a5",
+        "fork_repository": "PalomarArchive/skyho0526--mondrian-defect-unbounded--c48240449c99",
+        "source_repository": "skyho0526/mondrian-defect-unbounded"
+      }
+    ]
+  },
+  "statement_hash": "sha256:419b70e2ed9b1bfdb628a4563d79ff6530e16f5d4f5c82056450f9c2ca6eee7f"
+}

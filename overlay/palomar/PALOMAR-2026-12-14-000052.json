@@ -1,0 +1,63 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000052",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000052",
+  "version": 1,
+  "title": "Audited Multitask Contracts under Verification Bottlenecks: Phase Transitions, Adaptivity Separations, and TP2 Threshold Reductions",
+  "abstract": "Lean 4.36.0 + Mathlib4 formalization of Audited Multitask Contracts under Verification Bottlenecks (AMC-VB), developed in the accompanying study extending combinatorial contracts (Dütting et al., FOCS 2021 / SICOMP, arXiv:2109.14260v2), costly single-task adaptive AI delegation (Saig et al., ICML 2026, arXiv:2603.17212v2), and free full-observation multitask bundling (Saig, Talgam-Cohen, and Tolkowsky, arXiv:2612.06008v1) with downward-closed audit families F, additive verification costs v_i >= 0, and finite per-outcome transfer caps B. The 11 selected declarations in comparator.json (isolated in Mathlib-only Challenge.lean, 277 lines, 9 explicit Mathlib imports; classical baselines in FoundationSpec are excluded) establish two focused result families (novelty relative to the wider literature outside the three cited anchors is unknown): (1) adaptive vs. non-adaptive contracts under verification bottlenecks — universal B = infinity Min-Pay collapse from valid nonnegative full-effort-IC randomized adaptive trees (AuditTree) to LP_MinPay(F) and AoN non-adaptive contracts (mainTheorem1a), strict finite-B adaptivity separation on a 3-task k = 2 family I(delta) with adaptive upper bound B_ad <= 3/(3 - 4 delta) vs. non-adaptive lower bound B_na >= 3/(2(1 + delta)) whose quotient tends to 3/2 as delta -> 0+ as a lower bound on the limiting adaptivity gap (mainTheorem1c_adaptivity_gap), universal Budget-Verification Uncertainty Principle sum_i v_i c_i / (p_i - q_i) <= B * E_K[auditCost] over all valid, B-bounded, full-effort-IC adaptive trees (uncertainty_principle), attainment of the minimum expected transfer plus verification cost among valid, B-bounded randomized adaptive trees making full effort a weak best response under any feasible finite cap B > 0 (finite_budget_equilibrium_attainment; equilibrium interpretation restricted to the full-effort problem under standard indifference tie-breaking), and the 3-regime anti-bundling phase bounds for identical valid tasks with p < 1, v > 0, p + q >= 1, and lambda = v/B (lower bounds adaptive_k1_optimal_of_bellman and regime2_nonAdapt_lower holding for all B > 0 and giving k = 1 optimality whenever B >= mc/(p - q), paired with strict k = 2 witnesses regime2_adaptive_strict_witness—realized by a fail-fast tree in the proof—and regime3_nonAdapt_strict_witness for m >= 2 and B >= mc/(p - q)); and (2) arbitrary-k Hypergeometric-Binomial distribution theory — division-free Hypergeometric-Binomial TP_2 / MLRP (hyperBinomPMF_tp2), universal randomized k-audit threshold (s, alpha) optimality for Min-Budget and Budgeted Min-Pay including p = 1 (threshold_optimality_3a), and exact 2-constraint IC reduction to full shirk S = empty and single-task shirk S = K \\ {i} for all 1 <= k <= m (two_constraint_reduction_3b). Outside comparator.json, the full 12-module repository (AuditedMultitask/Statement.lean and Master.lean) additionally contains classical baselines (FoundationSpec: k = m A3 / Laux 2001 recovery, general separable optima, Mitten 1960 / Simon-Kadane 1975), PoSep(m, k) = k, Stirling-free binomial peak and Russo-Abel/TV barriers, bounded AoN batch cap and low-reliability reversal witnesses, IC-slack submodularity, k = 2 s-t Min-Cut, m = 5 non-prefix witness, Partition NP-hardness equivalence, and non-vacuity witnesses NV1-NV5.",
+  "authors": [
+    "Yoon-Jong Lee"
+  ],
+  "repository": "https://github.com/kpcpark/audited-multitask-contracts",
+  "commit": "bb84128979deb74a7eebad6e18699a9574d715d6",
+  "project_path": null,
+  "declarations": [
+    "AuditedMultitask.mainTheorem1a",
+    "AuditedMultitask.mainTheorem1c_adaptivity_gap",
+    "AuditedMultitask.uncertainty_principle",
+    "AuditedMultitask.finite_budget_equilibrium_attainment",
+    "AuditedMultitask.adaptive_k1_optimal_of_bellman",
+    "AuditedMultitask.regime2_nonAdapt_lower",
+    "AuditedMultitask.regime2_adaptive_strict_witness",
+    "AuditedMultitask.regime3_nonAdapt_strict_witness",
+    "AuditedMultitask.hyperBinomPMF_tp2",
+    "AuditedMultitask.threshold_optimality_3a",
+    "AuditedMultitask.two_constraint_reduction_3b"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.GT",
+      "econ.TH",
+      "cs.DS"
+    ],
+    "msc2020": [
+      "91A27",
+      "91B41",
+      "68Q17",
+      "90C27"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T13:54:46Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bb84128979deb74a7eebad6e18699a9574d715d6",
+        "fork_repository": "PalomarArchive/kpcpark--audited-multitask-contracts--ec1e70d55a5e",
+        "source_repository": "kpcpark/audited-multitask-contracts"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b78bb32f74a37a6c856bdfc3c2d4cca7af90ceb5b03562c3330fb258fd2d38a1"
+}

@@ -1,0 +1,66 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000002",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000002",
+  "version": 1,
+  "title": "Positive finite cubature for vector-valued integrals in finite dimension, and stability of exact matching under perturbation",
+  "abstract": "This entry formalizes, in a finite-dimensional real normed space E of dimension d, exact finite cubature for integrals of vector-valued maps and the stability of exact matching under perturbation of the map. If a probability measure μ and an integrable map f satisfy f(x) ∈ s for almost every x, then the integral of f lies in the convex hull of s. If s has full measure and f is integrable, the integral of f equals a convex combination, with strictly positive weights, of at most d + 1 values f(x_i) at points x_i of s; a variant holds for a finite measure restricted to a measurable set, with strictly positive weights summing to the measure of the set, and for a continuous map on a compact space the weights are nonnegative with exactly d + 1 nodes. If a point m lies in the interior of the convex hull of the range of p and the maps q_n converge pointwise to p, then for all large n, m is a strictly positive convex combination of at most d + 1 points of the range of q_n; the same holds for the relative interior when the q_n take values in the affine span of the range of p. For a continuous integrable map p and a probability measure that charges every nonempty open set, the integral of p lies in the relative interior of the convex hull of the range of p. As an application, a point in the interior of the convex hull of the exponential features (e^(-s_i t))_i, for t > 0, is for all large n an exact strictly positive mixture of at most d + 1 of the rational-power features ((1 + s_i t/(n + 2))^(-(n + 2)))_i, and for s_i ≥ 0 an exact mixture of at most d + 1 Erlang Laplace transforms (r/(r + s_i))^(n+2).",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "310a8c2f3fecd68700c4c257f4e0d73253562b9a",
+  "project_path": null,
+  "declarations": [
+    "Rhone.Probability.isCompact_convexHull_range_of_continuous",
+    "Rhone.Probability.exists_finite_cubature_of_continuous",
+    "Rhone.Probability.integral_mem_convexHull_of_ae_mem",
+    "Rhone.Probability.exists_positive_cubature_of_integrable_ae_mem",
+    "Rhone.Probability.exists_finite_measure_cubature_of_integrableOn",
+    "Rhone.Algebra.FinitePanelGeometry.ball_subset_convexHull_of_vertex_perturbation",
+    "Rhone.Algebra.FinitePanelGeometry.exists_finite_inscribed_polytope",
+    "Rhone.Algebra.FinitePanelGeometry.curve_eventually_exists_positive_exact_match",
+    "Rhone.Algebra.FinitePanelGeometry.relativeInterior_eventually_exists_positive_exact_match",
+    "Rhone.Algebra.FinitePanelGeometry.integral_mem_relativeInterior_convexHull_of_fullSupport",
+    "Rhone.Algebra.FinitePanelGeometry.boundedContinuous_expectation_approximants_exact_match",
+    "Rhone.Algebra.Identifiability.ErlangApproximation.eventually_positive_power_match",
+    "Rhone.Algebra.Identifiability.ErlangApproximation.eventually_positive_rate_power_match"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "math.MG",
+      "math.FA"
+    ],
+    "msc2020": [
+      "52A20",
+      "52A27",
+      "28A25",
+      "65D32"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T00:26:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "310a8c2f3fecd68700c4c257f4e0d73253562b9a",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4fa03892078db8aea6705346bca47234c36c757f62155477127055259d652541"
+}

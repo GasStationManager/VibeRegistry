@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000001",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000001",
+  "version": 1,
+  "title": "A quadratic model with strict normal crossings for an explicit toric pencil",
+  "abstract": "An explicit four-dimensional toric pencil has a smooth quadratic model covered by eleven open sectors. Their pairwise intersections are Cartesian, their two projections lie over the specified original face maps, and the triple transitions satisfy the projection and cocycle identities. On an affine cover of the target, the relative normalization has section rings identified over the base with the integral closures in the target rings' total fraction rings. The model covers the target, including the exceptional coefficient-zero locus. Its reduced central fiber has strict normal crossings, with local branches matched to global irreducible components. At the pointed original germ the completed local ring is that of the simultaneous sign quotient, and the original parameter maps to minus the quartic divided by the sparse coefficient.",
+  "authors": [
+    "Juan Pablo Traverso Gianini"
+  ],
+  "repository": "https://github.com/jtraverso/e11-quadratic-central-fiber-palomar",
+  "commit": "61d6b2d02d544c2c0e393f5bab793e5cab6fef09",
+  "project_path": null,
+  "declarations": [
+    "E11Palomar.quadratic_model_and_pointed_germ"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AG"
+    ],
+    "msc2020": [
+      "14M25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T00:02:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "61d6b2d02d544c2c0e393f5bab793e5cab6fef09",
+        "fork_repository": "PalomarArchive/jtraverso--e11-quadratic-central-fiber-palomar--66690d120a86",
+        "source_repository": "jtraverso/e11-quadratic-central-fiber-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1d0bc698756477f34f9e6012d47a568e8c540289e04db71c4942b6d17ab59d1f"
+}

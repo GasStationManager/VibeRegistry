@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000070",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000070",
+  "version": 1,
+  "title": "Unconditional Upper and Lower Bounds on the Sidon Distinct Distance Constant (DDC < 2.19)",
+  "abstract": "Standalone Lean 4.35.0 formalization over Mathlib combining an original unconditional record upper bound on the Distinct Distance Constant (DDC, also denoted S(B_2)), a formalization of Riblet and Schehr's infinite doubling completion theorem, and an adapted lower-bound witness derived from the 130-term prefix of Kleinwaks's OEIS A384729 sequence. Here DDC is the supremum of reciprocal sums sum_{s in S} 1/s over all positive Sidon sets (B_2-sequences) S subset N^+. Original upper-bound contribution: we prove that every finite or infinite positive Sidon set has summable reciprocals bounded by 2189998999999 / 10^12, hence DDC <= 2189998999999 / 10^12 < 219 / 100 = 2.19. This improves the historical upper bounds of Levine (1980, < 2.37366), Yovanof and Taylor (2000, < 2.24732646), and Riblet and Schehr (Acta Math. Hungar. 178(2), 2026; arXiv:2505.20851v2, <= 2.247307) by more than 0.0573, closing 66.8% (66.79%) of the previously open gap (2.1615001, 2.247307] down to Kleinwaks's 2025 lower-bound construction. The upper-bound proof combines: (1) an exact discrete refined Lindstrom difference inequality 6 T (T + 1) + (r - 1) r (r + 1) (r + 2) <= 6 r (r + 1) (s_{k-1} - s_0) proved from first principles in Lean without continuous square- or fourth-root relaxations; (2) a pure rational two-block telescoping tail bound beyond cutoff 1000 using order r = 45 on [1001, 5000] and r = 139 on [5001, infty), together with integer lookup tables verified inside Lean's kernel via definitional reduction (rfl); and (3) a compact 2,521-node witness-guided branch-and-bound certificate tree (1,260 branch nodes and 1,261 leaf nodes across three modules) replayed entirely by Lean's kernel via definitional reduction (rfl) on Nat/Bool arithmetic at scale 10^12 with zero native_decide. Formalized and adapted lower-bound results: alongside the equivalence of pairwise-sum and positive-difference Sidon definitions and the equality of finite and infinite reciprocal-sum suprema, we formalize Riblet and Schehr's infinite doubling completion theorem (K union {2^m max(K) : m >= 1} is an infinite positive Sidon set) and adapt the 130-term initial prefix (max = 50670) of Kleinwaks's OEIS A384729 sequence. A pure-kernel BitTrie verifier (checkPositiveSidonTrie) certifies strict positivity, strict monotonicity, and the Sidon property via rfl, while a separate fixed-point computation (sumFloorRecipScaled at scale 10^12) proves via rfl that the prefix's reciprocal sum strictly exceeds 43201 / 20000 = 2.16005; doubling-completing this prefix yields an explicit infinite positive Sidon set establishing 43201 / 20000 = 2.16005 < DDC. All 9 theorems in Solution.lean are completely unconditional (zero external unproved hypotheses), verified in Lean 4.35.0 with zero sorry outside Challenge.lean, zero native_decide, and only the three standard Lean axioms (propext, Classical.choice, Quot.sound).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/sidon-distinct-distance-constant",
+  "commit": "82d9a76f8cefa2e94e2c3f244c70db753b1bc5f3",
+  "project_path": null,
+  "declarations": [
+    "SidonDistinctDistanceConstant.isPositiveSidonSet_iff_diff_inj",
+    "SidonDistinctDistanceConstant.finsetReciprocalSum_le_certified_bound",
+    "SidonDistinctDistanceConstant.summable_and_sidonReciprocalSum_le",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_eq_sSup_finset",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_le_certified_bound",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_lt_two_hundred_nineteen_div_hundred",
+    "SidonDistinctDistanceConstant.isPositiveSidonSet_doublingCompletion",
+    "SidonDistinctDistanceConstant.exists_infinite_positiveSidonSet_gt_lower_bound",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_gt_lower_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B83",
+      "11B30",
+      "05B10",
+      "11Y60"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T20:38:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "82d9a76f8cefa2e94e2c3f244c70db753b1bc5f3",
+        "fork_repository": "PalomarArchive/truth-mines--sidon-distinct-distance-constant--93f62e8c0ebc",
+        "source_repository": "truth-mines/sidon-distinct-distance-constant"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2f2038f0cb352c3266fc9c8afb499bc9e619d1a84e0518e9a91c796f132296ec"
+}

@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000065",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000065",
+  "version": 1,
+  "title": "Vertices of two evenly spaced fans",
+  "abstract": "Two fans start at (−1, 0) and (1, 0). For each integer s from 1 through floor((n−1)/2), the left fan has a ray at angle π−2πs/n and the right fan has a ray at angle 2πs/n. Count both origins, the distinct crossings of a ray from each fan strictly above the axis, and their reflections below it. The parity formula holds for positive n, the recurrence starts at n = 6, and the ordinary generating series has zero constant term.",
+  "authors": [
+    "Tomás Correia"
+  ],
+  "repository": "https://github.com/Toolbloxindex/solved-problems",
+  "commit": "8c4afba100301fc726c7eccc1fcc4ec11a118467",
+  "project_path": null,
+  "declarations": [
+    "OMA.solution"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T18:39:43Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8c4afba100301fc726c7eccc1fcc4ec11a118467",
+        "fork_repository": "PalomarArchive/Toolbloxindex--solved-problems--d112160c437a",
+        "source_repository": "Toolbloxindex/solved-problems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3d3cba9a549e143fc127a506374f36c2c19ce508c6fcd0127549c2086799dd90"
+}

@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000022",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000022",
+  "version": 1,
+  "title": "A Non-Trivial Minimal Subshift of Finite Type on a Non-Finitely Generated Group",
+  "abstract": "In Dense and comeager conjugacy classes in zero-dimensional dynamics (arXiv:2507.05474, Section 7.3), Doucha, Melleray, and Tsankov asked in Question 7.18(i) (restated as Question 1 in Salo, arXiv:2507.06599) whether there exists a countable non-finitely generated group admitting a non-trivial minimal subshift of finite type. We answer this question affirmatively by constructing a non-trivial minimal binary subshift of finite type on a countable, non-finitely generated semidirect product.",
+  "authors": [
+    "Linh V. H. Le"
+  ],
+  "repository": "https://github.com/linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i",
+  "commit": "c19a9d38037c570329d1475f7bb486aa52e47a61",
+  "project_path": null,
+  "declarations": [
+    "DMT2507.main_target"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "math.GR"
+    ],
+    "msc2020": [
+      "37B10",
+      "20F65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T06:25:52Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c19a9d38037c570329d1475f7bb486aa52e47a61",
+        "fork_repository": "PalomarArchive/linh-math-proofs--doucha-melleray-tsankov-2507-05474-q718i--c5d569910462",
+        "source_repository": "linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i"
+      }
+    ]
+  },
+  "statement_hash": "sha256:afef97f8644535c77704eac388932fe6cf89d6119846d15dc4c32dd9dcd7aab6"
+}

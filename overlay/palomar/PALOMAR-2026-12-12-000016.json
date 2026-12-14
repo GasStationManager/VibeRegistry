@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-12-000016",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-12-000016",
+  "version": 1,
+  "title": "Elliptic Curve over Q of Rank at Least 32",
+  "abstract": "Formal Lean 4 proof of `EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo` in google-deepmind/formal-conjectures. Constructs the reduced integral short Weierstrass model of ICARM curve #4239 (Elkies, Klagsbrun, and Li), proves Mordell's finite-generation theorem self-contained over Mathlib for nonsingular integral short Weierstrass models over Q whose defining cubic is irreducible over Q (a hypothesis satisfied by this witness) via cubic-field 2-descent and naive height descent, and certifies Z-linear independence of 32 explicit integral points via 32 unramified p-adic 2-descent homomorphisms and an explicit 32x32 inverse matrix over F_2.",
+  "authors": [
+    "Mira Leung"
+  ],
+  "repository": "https://github.com/miraleung/formal-conjectures-proofs",
+  "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+  "project_path": "elliptic-curve-rank-32",
+  "declarations": [
+    "EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11G05",
+      "14G05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-12T04:12:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "fork_repository": "PalomarArchive/miraleung--formal-conjectures-proofs--afa4385c0b4e",
+        "source_repository": "miraleung/formal-conjectures-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6f4b33fc73a82abde71cf95398373ea3b3e2c238dedeb0ff047a8f7f68eaf676"
+}

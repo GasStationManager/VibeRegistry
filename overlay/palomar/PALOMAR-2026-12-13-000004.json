@@ -1,0 +1,63 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000004",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000004",
+  "version": 1,
+  "title": "Percolation on random triangulations and stable looptrees",
+  "abstract": "Lean 4 formalization of every numbered statement of \"Percolation on random triangulations and stable looptrees\" by Nicolas Curien and Igor Kortchemski. On the type I uniform infinite planar triangulation (UIPT) with Bernoulli site percolation of parameter a, conditioned on the root edge going from a white vertex to a black vertex, let H°_a be the hull of the white cluster of the origin. Nine statements are compared with a Mathlib-only statement file: for a = 1/2, the probability that the perimeter of H° is n is asymptotic to 4·3^{1/6}/Γ(−2/3)² · n^{−4/3} (Theorem 1.1, corrected constant); given that H°_a is finite with perimeter n, its boundary rescaled by n^{−1}, n^{−2/3}, n^{−1/2} converges in distribution for the Gromov–Hausdorff topology to a circle of length C_a for 1/2 < a < 1, to 3^{−1/3} times the stable looptree of index 3/2 for a = 1/2 (corrected constant), and to C_a times the tree coded by the Brownian excursion for 0 < a < 1/2 (Theorem 1.2); the near-critical asymptotics of C_a (Theorem 1.3); the law of the white hull and of the black perimeter given the percolation is nice (Proposition 4.2, corrected normalisation); and the existence and uniqueness of the UIPT and the existence of its Bernoulli percolation, which show that the hypotheses of the other statements are satisfiable. The repository also proves the other numbered statements, among them the necklace surgery (Proposition 2.1), the two-type Galton–Watson structure of Boltzmann triangulations with exposure (Proposition 3.2), the Janson–Stefánsson reduction (Proposition 3.6), the colour symmetry of the hulls (Proposition 4.1), the identification of the scooped-out triangulation with a contracted looptree in a vertex-metric form (Lemma 4.3), and the technical estimates of Section 6, as well as Remark 3.3 (the means of the offspring laws of the two-type Galton–Watson tree, critical if and only if a = 1/2). This file describes the whole repository; the four Palomar entries drawn from it (Theorem 1.1; Theorem 1.2 (i), (iii); Theorem 1.2 (ii); Theorem 1.3) have their own formalization.yaml in palomar/E1, palomar/E2a, palomar/E2b and palomar/E3.",
+  "authors": [
+    "Igor Kortchemski"
+  ],
+  "repository": "https://github.com/igor-kortchemski/percolation-looptrees",
+  "commit": "02f94cff7f342caefcb407fb1f0c53bcdf042eb8",
+  "project_path": null,
+  "declarations": [
+    "PercolationLooptrees.theorem_1_1",
+    "PercolationLooptrees.theorem_1_1_joint",
+    "PercolationLooptrees.exists_uipt",
+    "PercolationLooptrees.IsUIPT.unique",
+    "PercolationLooptrees.exists_isBernoulliPercolation",
+    "BGW.RandomMaps.ExposureBoundaryMap.exposedVertexCount_some_ofRaw",
+    "BGW.RandomMaps.rawBoundaryMapIso_equivalence",
+    "BGW.RandomMaps.BoundaryMap.ofRaw_surjective",
+    "BGW.RandomMaps.RawBoundaryMap.perimeter_eq_of_iso",
+    "BGW.RandomMaps.RawBoundaryMap.innerVertexCount_eq_of_iso",
+    "BGW.RandomMaps.RawBoundaryMap.isTriangulation_eq_of_iso",
+    "PercolationLooptrees.LocalMap.realize._proof_1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60K35",
+      "05C80",
+      "60J80",
+      "60D05",
+      "05C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T00:50:29Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "02f94cff7f342caefcb407fb1f0c53bcdf042eb8",
+        "fork_repository": "PalomarArchive/igor-kortchemski--percolation-looptrees--2e2da0e5b95f",
+        "source_repository": "igor-kortchemski/percolation-looptrees"
+      }
+    ]
+  },
+  "statement_hash": "sha256:01bcb8902d6cdfafb895abc9d15ecbff22c0b38be98072563d646e11db759348"
+}

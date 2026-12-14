@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000051",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000051",
+  "version": 1,
+  "title": "The spectral radius of k-colorable uniform hypergraphs",
+  "abstract": "For r ≥ 3, k ≥ 2, p ≥ 1 and n > (r−1)k, the balanced complete k-colorable r-uniform hypergraph maximizes the p-spectral radius. Equality characterizes it up to a permutation of the vertices. The Lean development follows the authors’ optimized proof of this extremal result.",
+  "authors": [
+    "Xizhi Liu",
+    "Junchi Luo"
+  ],
+  "repository": "https://github.com/junchi2022/kcolorable-spectral-radius",
+  "commit": "1671c2f7369e7c62f8445afd313ba38a6d8f87ba",
+  "project_path": null,
+  "declarations": [
+    "KColorable.main_theorem"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C65",
+      "05C50"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T13:38:48Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1671c2f7369e7c62f8445afd313ba38a6d8f87ba",
+        "fork_repository": "PalomarArchive/junchi2022--kcolorable-spectral-radius--fcea9baa4989",
+        "source_repository": "junchi2022/kcolorable-spectral-radius"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a1f0660fd23ec151286ebe3bdf681fd3fc35a7296b7d2deb35dbec9d72131dde"
+}

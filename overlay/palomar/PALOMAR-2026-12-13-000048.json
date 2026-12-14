@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000048",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000048",
+  "version": 1,
+  "title": "Erdos Problem 283: Burr Multiset Variant and van Doorn Linear Variant",
+  "abstract": "Lean 4 formalization of two variants of Erdos Problem 283: Burr's multiset variant for all powers x^k (k >= 1) and van Doorn's linear polynomial variant for p(x) = x + b (1 <= b <= 5000).",
+  "authors": [
+    "znhjsnb"
+  ],
+  "repository": "https://github.com/znhjsnb/palomar-proofs-4",
+  "commit": "436bbb2cba456b8c5573cb0455f74a067d1b9507",
+  "project_path": "erdos_283",
+  "declarations": [
+    "Erdos283.erdos_283.variants.burr",
+    "Erdos283.erdos_283.variants.van_doorn_linear"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B75",
+      "11D68"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T12:28:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "436bbb2cba456b8c5573cb0455f74a067d1b9507",
+        "fork_repository": "PalomarArchive/znhjsnb--palomar-proofs-4--0541c5148e2e",
+        "source_repository": "znhjsnb/palomar-proofs-4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9545930571e5cbb99a6a57ca9fbc70926c16dfd9d00a2546365fb76f2017e89a"
+}

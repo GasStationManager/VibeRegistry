@@ -1,0 +1,79 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-13-000033",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-13-000033",
+  "version": 1,
+  "title": "The House-of-Cards mutation–selection model: condensation phase transition, finite-population quasi-stationary limits, and Gaussian rare-mutation limits",
+  "abstract": "This entry formalizes the House-of-Cards model of mutation–selection balance with Gaussian stabilizing selection, in four parts. First, for finitely many mutant effect classes and an optimum class, it gives the explicit equilibrium and the two-sided bound 2 S u ≤ M₂ ≤ (2 S + Σ_i ν_i a_i²) u on the raw second moment M₂ = Σ_i w_i a_i² of the effects under the equilibrium weights w, where ν is the redraw law. This bound concerns the second moment about zero, with no assumption that the equilibrium mean is zero, so it is not a bound on a variance. It shows that a stationary law with positive mass at the optimum exists exactly when the equilibrium optimum mass is positive, and it gives the limits of that mass for rare mutation, including a trichotomy for geometric effect tails. It also gives the spectral form of the threshold and, for 0 < u < 1 and every ν_i > 0, geometric convergence of the iterates to the equilibrium when both the equilibrium and the initial law have positive optimum mass: for each fixed ε > 0, one geometric bound holds uniformly over all initial laws with optimum mass at least ε. Second, for a finite population of N individuals, each redrawn independently from the House-of-Cards update of the current type frequencies, it proves limits as N grows for stationary and quasi-stationary laws, including, in the subcritical case, convergence of the quasi-stationary law of the number of optimum individuals to the quasi-stationary law of a count chain whose transition from count k is Poisson with mean proportional to k and, in the critical case, two-sided envelopes of order n^(-1/2) for one minus the survival eigenvalue of the census chain killed at loss of the optimum. Third, for mutant effects redrawn from a centred Gaussian reference law, it proves existence and uniqueness of the normalizing constant, stationarity and mean zero of the equilibrium law, and, for the variance V of that centred law, the limit V / (2 S u) → 1 under rare mutation of small effect, which is Turelli's House-of-Cards approximation V ≈ 2 S u in that limit. Fourth, it gives explicit error bounds for marginal selection on a diploid trait under Gaussian viability and the exact diagonal covariance of the diploid Gaussian-increment life cycle.",
+  "authors": [
+    "X. Lee",
+    "N. Volkov"
+  ],
+  "repository": "https://github.com/cenozoic-works/rhone-theory",
+  "commit": "b059873472abec1005974318e6ded1e480df9f8c",
+  "project_path": null,
+  "declarations": [
+    "Rhone.MarkovChain.HouseOfCards.equilibrium_stationary",
+    "Rhone.MarkovChain.HouseOfCards.stationary_second_moment_bounds",
+    "Rhone.MarkovChain.HouseOfCards.tendsto_optimumMass_of_scaled_inverseEffectSecondMoment",
+    "Rhone.MarkovChain.HouseOfCards.exists_stationary_optimum_pos_iff",
+    "Rhone.MarkovChain.HouseOfCards.tendsto_optimumMass_geometric_subcritical",
+    "Rhone.MarkovChain.HouseOfCards.tendsto_optimumMass_geometric_critical",
+    "Rhone.MarkovChain.HouseOfCards.tendsto_optimumMass_geometric_supercritical",
+    "Rhone.MarkovChain.HouseOfCards.effectFace_rate_ge_optimum_iff",
+    "Rhone.MarkovChain.HouseOfCards.exists_full_iterate_l1_bound_of_optimum_pos",
+    "Rhone.MarkovChain.HouseOfCards.mutationSelection_iterate_eq_optimumEffectPower",
+    "Rhone.MarkovChain.exists_optimumEffect_normalized_power_l1_le",
+    "Rhone.Palomar.HouseOfCardsPhaseTransition.tendsto_census_stationary_frequency",
+    "Rhone.Palomar.HouseOfCardsPhaseTransition.existsUnique_census_quasiStationary",
+    "Rhone.Palomar.HouseOfCardsPhaseTransition.tendsto_census_quasiStationary_frequency",
+    "Rhone.Palomar.HouseOfCardsPhaseTransition.tendsto_census_quasiStationary_effect_frequency",
+    "Rhone.Palomar.HouseOfCardsPhaseTransition.census_subcritical_survival_envelope_and_limit",
+    "Rhone.Palomar.HouseOfCardsPhaseTransition.census_subcritical_quasiStationary_poissonQSD_limit",
+    "Rhone.Palomar.HouseOfCardsPhaseTransition.exists_critical_census_quasiStationary_envelopes",
+    "Rhone.Palomar.HouseOfCardsPhaseTransition.exists_critical_census_quasiStationary_survival_lower_envelope",
+    "Rhone.MarkovChain.GaussianHouseOfCards.gaussian_hoc_normalizer_exists_unique",
+    "Rhone.MarkovChain.GaussianHouseOfCards.gaussian_hoc_stationary_law",
+    "Rhone.MarkovChain.GaussianHouseOfCards.gaussian_hoc_mean_zero",
+    "Rhone.MarkovChain.GaussianHouseOfCards.gaussian_hoc_joint_rare_mutation_small_effect_limit",
+    "Rhone.MarkovChain.DiploidMarginalSelection.diploidGaussianViability_marginal_error",
+    "Rhone.MarkovChain.DiploidMarginalSelection.diploidGaussianViability_relative_cost_error",
+    "Rhone.MarkovChain.DiploidMarginalSelection.diploidGaussianLifecycleUpdate_diagonal_covariance"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-bio.PE",
+      "math.PR",
+      "math.DS"
+    ],
+    "msc2020": [
+      "92D10",
+      "60J10",
+      "60J80",
+      "37N25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-13T09:11:58Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b059873472abec1005974318e6ded1e480df9f8c",
+        "fork_repository": "PalomarArchive/cenozoic-works--rhone-theory--fb903f3fec24",
+        "source_repository": "cenozoic-works/rhone-theory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a0b60e666f5d58b24bfff064ec52b1383e3c685b040d60b3b3c9c764484ade18"
+}

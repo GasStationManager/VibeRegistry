@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-14-000037",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-14-000037",
+  "version": 1,
+  "title": "A (2 + ε)-approximation for maximum weight independent set of rectangles",
+  "abstract": "Given n axis-parallel rectangles with nonnegative weights, let OPT be the maximum weight of a pairwise disjoint subfamily. For every ε > 0, a modified guillotine dynamic program returns a packing of weight at least OPT/(2 + ε). If successive straight cuts must isolate the rectangles of the packing, the worst-case ratio of OPT to the best such weight is Θ(1 + log* n), even for unit weights. A second algorithm returns a packing of weight at least the optimum of the clique linear program divided by 2^18. This implies that the fractional chromatic number of a rectangle intersection graph is at most 2^18 times its clique number. Lean verifies these mathematical guarantees and selected counting bounds. The manuscript gives the full running-time analyses.",
+  "authors": [
+    "Rishikesh Gajjala"
+  ],
+  "repository": "https://github.com/rishigajjala/weighted-misr-lean",
+  "commit": "4bb7cc8100b0d505f45bef4aff6e0753ad141f6a",
+  "project_path": null,
+  "declarations": [
+    "Article.modified_table",
+    "Article.guillotine_bounds",
+    "Article.ordinary_dp",
+    "Article.clique_lp",
+    "Article.fractional_coloring"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CG",
+      "cs.DS"
+    ],
+    "msc2020": [
+      "68W25",
+      "68U05",
+      "05C69",
+      "52C15",
+      "90C05",
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-14T09:21:35Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4bb7cc8100b0d505f45bef4aff6e0753ad141f6a",
+        "fork_repository": "PalomarArchive/rishigajjala--weighted-misr-lean--2815183a8f69",
+        "source_repository": "rishigajjala/weighted-misr-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:995027d24bc86bd9105288e38b1ea9e15f116dd0717d3f2283eebd1e9a91e3c7"
+}
