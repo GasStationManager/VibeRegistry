@@ -1,0 +1,28 @@
+[project]
+id = "einstein-c19-green-slice"
+name = "C19 Green function transverse discriminant bound"
+description = "The discriminant of the normal Fourier recurrence for the C19 Green kernel is at least max(|x|, |y|)/π throughout the closed transverse frequency square. This quantitative estimate controls the singularity in the inverse operator near zero momentum."
+url = "https://github.com/gpartin/LeanEinsteinDerivation"
+commit = "e30a7ca6ec72e5f1f3bb55879993af4def112fe8"
+branch = "main"
+
+[lean]
+toolchain = "leanprover/lean4:v4.35.0-rc2"
+mathlib_tag = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[theorems]]
+spec_module = "Registry.C19GreenSlice"
+impl_module = "LeanEinstein.Stage2.C19GreenSlices"
+names = ["LeanEinstein.c19_slice_discriminant_lower"]
+permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
+
+[checks]
+comparator = true
+nanoda = true
+definitions = false
+safe_verify = false
+lean4checker = false
+
+[build]
+strategy = "copy"
+targets = "LeanEinstein Registry"
