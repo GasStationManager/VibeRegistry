@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000155",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000155",
+  "version": 1,
+  "title": "An induced path whose edge deletion preserves vertex connectivity",
+  "abstract": "In every finite simple graph of vertex connectivity at least 7776 k^4 + k + 2, any two specified vertices can be joined by an induced path whose edges can be deleted while leaving a k-connected graph. All vertices remain. We prove the existence of a sufficient bound by maximizing a weighted count of vertices that can still reach a fixed highly connected set after small cuts.",
+  "authors": [
+    "Yerko Montenegro"
+  ],
+  "repository": "https://github.com/ymontenegro/formal-conjectures-palomar",
+  "commit": "2e7d692193aae0bd0a52608028b545957e219521",
+  "project_path": "lovasz-path-removal-edge",
+  "declarations": [
+    "LovaszPathRemoval.lovasz_path_removal.variants.edge_removal"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C40",
+      "05C38"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T21:29:46Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2e7d692193aae0bd0a52608028b545957e219521",
+        "fork_repository": "PalomarArchive/ymontenegro--formal-conjectures-palomar--eb88888c0afe",
+        "source_repository": "ymontenegro/formal-conjectures-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:984a4a3517476f349a8debbc9647cdc6cf080afca36a697b3149905240538ad5"
+}

@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-03-000043",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-03-000043",
+  "version": 2,
+  "title": "WeakPathwiseIto — A pathwise Ito formula for weakly differentiable functions in Lean 4",
+  "abstract": "A Lean 4 / Mathlib formalization of Anna Ananova and Rama Cont, \"A pathwise Ito formula for weakly differentiable functions\", arXiv:2608.07365v3. Paths of finite quadratic variation along a sequence of partitions, discrete weighted occupation measures, the path-dependent Sobolev space W^2_{ω,π} (Definition 4.3), the weak pathwise integral and covariation and the change-of-variable formula (Theorem 5.1); for Brownian motion under the mesh summability condition (16), convergence of the discrete weighted occupation measures against L^p_loc functions outside a polar set of starting points (Theorem 5.2, proved twice: an alternative truncation / Borel–Cantelli proof developed for this formalization (whose novelty in the literature is unknown) and the original authors' Appendix B martingale proof), the Sobolev trace W^{2,p} ∩ W^{2,1} ⊂ W^2_{B,π} almost surely (Corollary 5.3), the identification of the pathwise integral with the Itô integral and of the covariation with the time integral of the weak Laplacian (Proposition 5.4), and, for balanced partitions, the pathwise integral and covariation as limits of Riemann sums of the weak gradient (Proposition 5.5). This is version 2 of PALOMAR-2026-12-03-000043, updated from arXiv:2608.07365v2 to the new source version arXiv:2608.07365v3 at the authors' request. Rama Cont audited and corrected the proof after the formalization, and the authors acknowledge Lars Warren Ericson in v3. The WeakPathwiseIto library and the eight compared Solution theorems are sorry-free and declare no Lean `axiom`; every listed theorem depends only on propext, Classical.choice and Quot.sound. The only `sorry` proofs in this repository's Lean sources are the intended statement stubs in WeakPathwiseItoComparator/Challenge.lean. Unfinished (`sorry`) declarations were removed from vendored BrownianMotion on 2026-12-02 (see vendor/FROZEN.txt); vendored formal-mathfin has no sorry proofs. The Lake dependency carleson still contains unfinished proofs in modules this project does not import.",
+  "authors": [
+    "Lars Warren Ericson"
+  ],
+  "repository": "https://github.com/catskillsresearch/ananova-cont-2026",
+  "commit": "a6e7a37feee26d0f2d563070c87689a11acff693",
+  "project_path": null,
+  "declarations": [
+    "WeakPathwiseIto.theorem_5_1",
+    "WeakPathwiseIto.theorem_5_1_tendsto",
+    "WeakPathwiseIto.theorem_5_1_unique",
+    "WeakPathwiseIto.theorem_5_2",
+    "WeakPathwiseIto.theorem_5_2_original",
+    "WeakPathwiseIto.corollary_5_3",
+    "WeakPathwiseIto.proposition_5_4",
+    "WeakPathwiseIto.proposition_5_5"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60J45",
+      "31C40",
+      "60J65",
+      "46E35",
+      "60H99"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T20:32:48Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a6e7a37feee26d0f2d563070c87689a11acff693",
+        "fork_repository": "PalomarArchive/catskillsresearch--ananova-cont-2026--a46ad9692232",
+        "source_repository": "catskillsresearch/ananova-cont-2026"
+      }
+    ]
+  },
+  "statement_hash": "sha256:afa990427cd3a241e84c311358516a62f51ede8340bf5e72c48e022fafa7d08e"
+}

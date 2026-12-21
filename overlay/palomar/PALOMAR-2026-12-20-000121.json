@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000121",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000121",
+  "version": 1,
+  "title": "Rigidity of the arithmetical degrees",
+  "abstract": "The order of the arithmetical degrees has exactly one automorphism, the identity. A set X is arithmetical in Y if a single finite iterate of the Turing jump of Y computes X. Identifying mutually reducible sets gives the partial order in question. We prove that this order exists and that every presentation of it has a trivial automorphism group. The proof constructs Borel representatives for arbitrary order automorphisms and tests binary prefixes by simultaneous 2-adic equations. This keeps the jump bound independent of the prefix length. No continuity, definability or fixed-cone hypothesis is imposed on the automorphism.",
+  "authors": [
+    "Bjørn Kjos-Hanssen"
+  ],
+  "repository": "https://github.com/bjoernkjoshanssen/arithmetical-degrees",
+  "commit": "168466aa4dbbffc167620188b51259e111555c45",
+  "project_path": null,
+  "declarations": [
+    "ArithDegrees.Palomar.exists_presentation",
+    "ArithDegrees.Palomar.rigidity"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.LO"
+    ],
+    "msc2020": [
+      "03D30",
+      "03D55",
+      "03E15",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T16:53:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "168466aa4dbbffc167620188b51259e111555c45",
+        "fork_repository": "PalomarArchive/bjoernkjoshanssen--arithmetical-degrees--2726697b5fbd",
+        "source_repository": "bjoernkjoshanssen/arithmetical-degrees"
+      }
+    ]
+  },
+  "statement_hash": "sha256:62e1e304a268e8d11d887263859b14fd359326b727c9eb422f84050df670348b"
+}

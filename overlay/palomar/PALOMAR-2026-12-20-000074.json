@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000074",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000074",
+  "version": 1,
+  "title": "Trifferent codes have exponential growth strictly below 3/2",
+  "abstract": "Let T(n) be the largest size of a ternary code of length n in which any three pairwise distinct words have a coordinate with three different symbols. This formalization proves limsup T(n)^(1/n) < 3/2 and the quantitative bound T(n) <= (3/2)^n exp(-10^(-10) n) for every n >= 10^12. In particular, the upper asymptotic binary logarithmic rate is at most log_2(3/2) - 10^(-10)/ln(2). The corresponding strict finite-code estimates and finite-length rate bound are also formalized. This repository adapts the substantive Lean development accompanying the preprint, including its supporting combinatorial and analytic lemmas.",
+  "authors": [
+    "Stefano Della Fiore"
+  ],
+  "repository": "https://github.com/stedellafiore/trifferent-codes-lean",
+  "commit": "fc02874791a527dfe3e17c6c1e5e7e106bcc41bc",
+  "project_path": null,
+  "declarations": [
+    "Trifferent.Palomar.main",
+    "Trifferent.Palomar.T_le_explicit",
+    "Trifferent.Palomar.rate_le",
+    "Trifferent.Palomar.card_lt",
+    "Trifferent.Palomar.card_lt_explicit",
+    "Trifferent.Palomar.T_lt",
+    "Trifferent.Palomar.logb_T_le"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cs.IT"
+    ],
+    "msc2020": [
+      "05D05",
+      "94B65",
+      "94A24"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T13:12:25Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fc02874791a527dfe3e17c6c1e5e7e106bcc41bc",
+        "fork_repository": "PalomarArchive/stedellafiore--trifferent-codes-lean--d468486fae80",
+        "source_repository": "stedellafiore/trifferent-codes-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b85fce568ca08c20f2cc443ff3edc3f6f9c907a4c70e0983c2ab5f0c28622549"
+}

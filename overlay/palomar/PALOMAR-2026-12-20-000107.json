@@ -1,0 +1,79 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000107",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000107",
+  "version": 1,
+  "title": "The worst-case optimality of tape merge beyond the golden ratio",
+  "abstract": "For sorted lists of distinct keys of lengths 1 ≤ m ≤ n, every deterministic adaptive comparison tree needs m+n−1 comparisons in the worst case when 19n ≤ 31m+5, or when m ≥ 15 and 19n ≤ 31m+8. Consequently the lower limit of the last optimal length divided by m is at least 31/19, strictly above the golden ratio. The proof gives bounds on savings, exact finite comparison counts, and a continuous concave limiting rate.",
+  "authors": [
+    "The-Anh Vu-Le"
+  ],
+  "repository": "https://github.com/vltanh/lean4-tape-merge",
+  "commit": "06c735e081d5c85b96462524fcf31a5224c6604f",
+  "project_path": null,
+  "declarations": [
+    "TapeMerge.Palomar.affine",
+    "TapeMerge.Palomar.affine_large",
+    "TapeMerge.Palomar.last_exists",
+    "TapeMerge.Palomar.golden",
+    "TapeMerge.Palomar.elementary",
+    "TapeMerge.Palomar.one_extra",
+    "TapeMerge.Palomar.exception",
+    "TapeMerge.Palomar.crossing",
+    "TapeMerge.Palomar.crossing_large",
+    "TapeMerge.Palomar.endpoint_eight",
+    "TapeMerge.Palomar.endpoint_nineteen",
+    "TapeMerge.Palomar.elementary_savings",
+    "TapeMerge.Palomar.linear_savings",
+    "TapeMerge.Palomar.certificate_savings",
+    "TapeMerge.Palomar.outer",
+    "TapeMerge.Palomar.twice",
+    "TapeMerge.Palomar.counting",
+    "TapeMerge.Palomar.gap",
+    "TapeMerge.Palomar.limit",
+    "TapeMerge.Palomar.shape",
+    "TapeMerge.Palomar.first_saving",
+    "TapeMerge.Palomar.threshold_chain",
+    "TapeMerge.Palomar.rounding",
+    "TapeMerge.Palomar.last_merge",
+    "TapeMerge.Palomar.examples",
+    "TapeMerge.Palomar.blocks",
+    "TapeMerge.Palomar.ray",
+    "TapeMerge.Palomar.seven",
+    "TapeMerge.Palomar.at_two",
+    "TapeMerge.Palomar.double_example"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.DS"
+    ],
+    "msc2020": [
+      "68P10",
+      "68Q25",
+      "68R05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T15:31:20Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "06c735e081d5c85b96462524fcf31a5224c6604f",
+        "fork_repository": "PalomarArchive/vltanh--lean4-tape-merge--352d27cdbad5",
+        "source_repository": "vltanh/lean4-tape-merge"
+      }
+    ]
+  },
+  "statement_hash": "sha256:de733ce78e3917ea5b8297627aeaecf5b53f6a070c5c48fa88a7e946354a6be5"
+}

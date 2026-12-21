@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000091",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000091",
+  "version": 1,
+  "title": "Induced subgraphs of the square-difference graph with large girth and chromatic number",
+  "abstract": "In the graph on the integers in which x and y are adjacent when |x - y| is the square of a nonzero integer, for all k and g some finite induced subgraph has chromatic number greater than k and girth greater than g. This proves Conjecture 6.4 of R. Alweiss. The proof samples r = 2ks numbers from an interval of length N = t^(4g), with s = t^(2g+1). A finite form of Sárközy's theorem and a count of square-difference-free sets through a small subset and its pool show that more than half of the samples have a square difference among any s of their elements. Encoding each short cycle from its largest vertex, with a divisor bound for the closing difference of two squares, shows that an average sample contains few short-cycle vertex sets. Deleting one vertex from each in a suitable sample gives the witness. This package contains the full Lean proof and its informal counterpart. The proof was found and formalized with AI assistance.",
+  "authors": [
+    "wispiANt"
+  ],
+  "repository": "https://github.com/wispiANt/lean-proofs",
+  "commit": "1b7bcf1223c379a85bb89a66b47feba7b0bd1ea6",
+  "project_path": "square-difference-graph",
+  "declarations": [
+    "Alweiss.conjecture_6_4"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C38",
+      "11B30",
+      "05D40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T14:35:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1b7bcf1223c379a85bb89a66b47feba7b0bd1ea6",
+        "fork_repository": "PalomarArchive/wispiANt--lean-proofs--76327c5eaa20",
+        "source_repository": "wispiANt/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:eff6a8d0cfc05ea07bc585f8cb314847cb2bc49b6794723b9124998e4e6b397c"
+}

@@ -1,0 +1,75 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000052",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000052",
+  "version": 1,
+  "title": "Global uniqueness for the weighted p-Calderón problem in Lean 4",
+  "abstract": "On a smooth bounded connected domain of dimension at least three, the full weak nonlinear Dirichlet-to-Neumann map determines a smooth positive scalar weight on the closure for any fixed known exponent p > 1 with p ≠ 2. In dimension at least two, for every p > 1, the proof constructs a smooth real solution with nonvanishing gradient near any compact subset of an open set where the weight is smooth and positive. Under the uniqueness hypotheses, the flux and full quadratic form at one smooth boundary datum suffice if the first solution has continuous nowhere-zero gradient on the closure. For a nonempty class of smooth positive weights compact in the big C^{1,α} topology, 0 < α < 1, finitely many full DN germs in the big C^{2,α} topology determine the weight.",
+  "authors": [
+    "Matthew J. Colbrook"
+  ],
+  "repository": "https://github.com/MColbrook/weighted-p-calderon-lean",
+  "commit": "78d7625e395485f83f9c39059b342c560f76a0f4",
+  "project_path": null,
+  "declarations": [
+    "PalomarPaper.palomar_nonlinear_DN_global_uniqueness",
+    "PalomarPaper.palomar_noncritical_solution",
+    "PalomarPaper.palomar_smooth_noncritical_Dirichlet_datum",
+    "PalomarPaper.palomar_second_variation",
+    "PalomarPaper.palomar_boundary_symbol_in_regular_collar",
+    "PalomarPaper.palomar_cell_periodic_kernel",
+    "PalomarPaper.palomar_cell_periodic_range",
+    "PalomarPaper.palomar_cell_transport_complex_equivalence",
+    "PalomarPaper.palomar_cell_transport_normalized_unique",
+    "PalomarPaper.palomar_cell_transport_local_triple",
+    "PalomarPaper.palomar_finite_approximation",
+    "PalomarPaper.palomar_conjugated_right_inverse",
+    "PalomarPaper.palomar_quadratic_composition",
+    "PalomarPaper.palomar_weighted_green_source",
+    "PalomarPaper.palomar_local_metric_continuation",
+    "PalomarPaper.palomar_local_green_singularity_and_dilation",
+    "PalomarPaper.palomar_local_green_second_jets",
+    "PalomarPaper.palomar_paired_green_hessians",
+    "PalomarPaper.palomar_paired_green_coordinates",
+    "PalomarPaper.palomar_flux_quadratic_global_uniqueness",
+    "PalomarPaper.palomar_boundary_gauge_identity",
+    "PalomarPaper.palomar_overlap_gauge_identity",
+    "PalomarPaper.palomar_finite_noncritical_backgrounds_and_full_C2_DN_germ_uniqueness",
+    "PalomarPaper.palomar_normal_jet_green_comparison",
+    "PalomarPaper.palomar_literal_conjugated_correction_ball_bounds",
+    "PalomarPaper.palomar_closed_finite_nonlinear_corrections"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AP"
+    ],
+    "msc2020": [
+      "35R30",
+      "35J92",
+      "35J70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T07:30:46Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "78d7625e395485f83f9c39059b342c560f76a0f4",
+        "fork_repository": "PalomarArchive/MColbrook--weighted-p-calderon-lean--5a6544eabc60",
+        "source_repository": "MColbrook/weighted-p-calderon-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a05679fff786e6879327e236041484c8a5dfedc873f7d9657e8e0c4e79951e1e"
+}

@@ -1,0 +1,92 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000050",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000050",
+  "version": 1,
+  "title": "Boxes with cyclic tiling groups have one layer or size 2 × 2 × 4",
+  "abstract": "Cyclicity, generator counts, weighted Smith factors and prime components of tiling groups of boxes. The formalization identifies the triangle presentation with the signed Carlitz quotient, proves the determinantal ideal formula over rational Laurent polynomials and establishes integral minor divisibility.",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/combinatorics-and-probability",
+  "commit": "7c68dae4501b9ec18800ba436a1261a062f05223",
+  "project_path": "boxed-plane-partitions/lean",
+  "declarations": [
+    "TilingBoxes.cyclic_classification",
+    "TilingBoxes.exceptional_iso",
+    "TilingBoxes.minimum_generators",
+    "TilingBoxes.rank_iff",
+    "TilingBoxes.macmahon",
+    "TilingBoxes.gaussian_factorial",
+    "TilingBoxes.common_monic",
+    "TilingBoxes.common_dvd_iff",
+    "TilingBoxes.interval_ideal",
+    "TilingBoxes.gaussian_one",
+    "TilingBoxes.interval_integer_ideal",
+    "TilingBoxes.carlitz_entry_ideal",
+    "TilingBoxes.weighted_gaussian",
+    "TilingBoxes.weighted_ideal_map",
+    "TilingBoxes.first_common",
+    "TilingBoxes.weighted_first_ideal",
+    "TilingBoxes.ordinary_first_ideal",
+    "TilingBoxes.smith_chain",
+    "TilingBoxes.smith_volume",
+    "TilingBoxes.carlitz_det",
+    "TilingBoxes.carlitz_clearing",
+    "TilingBoxes.polynomial_minors",
+    "TilingBoxes.prefix_product",
+    "TilingBoxes.weighted_smith",
+    "TilingBoxes.smith_nonunits",
+    "TilingBoxes.integer_minors",
+    "TilingBoxes.ordinary_det",
+    "TilingBoxes.exponent_bound",
+    "TilingBoxes.group_order",
+    "TilingBoxes.active_iff",
+    "TilingBoxes.order_valuation",
+    "TilingBoxes.exponent_valuation",
+    "TilingBoxes.peak_rank",
+    "TilingBoxes.primary_classification",
+    "TilingBoxes.two_active_of_cube",
+    "TilingBoxes.ordinary_rank",
+    "TilingBoxes.triangle_presentation",
+    "TilingBoxes.triangle_generators",
+    "TilingBoxes.triangle_cyclic",
+    "TilingBoxes.cyclic_order",
+    "TilingBoxes.cube_generators",
+    "TilingBoxes.ordinary_two_smith",
+    "TilingBoxes.local_smith_two"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05B45",
+      "05A17",
+      "15A21"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T07:18:05Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7c68dae4501b9ec18800ba436a1261a062f05223",
+        "fork_repository": "PalomarArchive/twinheterodox--combinatorics-and-probability--d4ef7281d1d0",
+        "source_repository": "twinheterodox/combinatorics-and-probability"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7a85b85a6f3c6f292935a940a3833a8d695db110eebc5e812bc0593b7c4b4bff"
+}

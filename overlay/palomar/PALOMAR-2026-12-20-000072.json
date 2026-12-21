@@ -1,0 +1,65 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000072",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000072",
+  "version": 1,
+  "title": "Improved bounds for the Erdős–Szemerédi sunflower problem",
+  "abstract": "This Lean formalization establishes two upper bounds on the maximum size s_k(n) of a k-sunflower-free family of subsets of an n-element ground set. If mu bounds the cap-set capacity over F_3, then s_3(n) is at most (n+1)((1+mu)/2)^n. For every integer k >= 3, the local polynomial separator method gives s_k(n) <= (n+1)c_k^n, where c_k = 1 + (1 - (2/k)(1-2/k)^((k-2)/2))^(1/k). Both bounds hold without the factor n+1 for antichains. The development also proves the parameterized bound, its optimization, the exact bases for k=3 and k=4, and explicit numerical and large-k estimates. In particular, 1.850449 < c_3 < 1.85045. The cap-set reduction is conditional on an explicit capacity hypothesis; the second bound is unconditional.",
+  "authors": [
+    "Stefano Della Fiore"
+  ],
+  "repository": "https://github.com/stedellafiore/sunflower-lean",
+  "commit": "d7abd36b21b9ba027e3d421a125535dccd6275b7",
+  "project_path": null,
+  "declarations": [
+    "Sunflower.Palomar.cap_antichain_bound_fin",
+    "Sunflower.Palomar.sp_three_le_cap",
+    "Sunflower.Palomar.antichain_bound_fin",
+    "Sunflower.Palomar.sp_le",
+    "Sunflower.Palomar.bk_formula",
+    "Sunflower.Palomar.antichain_bound_t",
+    "Sunflower.Palomar.rhoPow_min",
+    "Sunflower.Palomar.rhoT_opt",
+    "Sunflower.Palomar.limsup_sp_three_le_cap",
+    "Sunflower.Palomar.limsup_sp_le",
+    "Sunflower.Palomar.ck_three",
+    "Sunflower.Palomar.ck_four",
+    "Sunflower.Palomar.ck_three_bounds",
+    "Sunflower.Palomar.ck_four_bounds",
+    "Sunflower.Palomar.ck_three_lt",
+    "Sunflower.Palomar.ck_le",
+    "Sunflower.Palomar.ck_asymptotic"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D05",
+      "05D40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T13:05:53Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d7abd36b21b9ba027e3d421a125535dccd6275b7",
+        "fork_repository": "PalomarArchive/stedellafiore--sunflower-lean--3ceb65aa3015",
+        "source_repository": "stedellafiore/sunflower-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:92e588bab5cc63ff0d61885c4e135cbf846d1fd9e610179ba9b40cf53d3e8926"
+}

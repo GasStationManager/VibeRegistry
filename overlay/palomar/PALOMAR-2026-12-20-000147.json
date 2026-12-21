@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000147",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000147",
+  "version": 1,
+  "title": "Progression-free subsets of arbitrary sets of integers (Komlós, Sulyok and Szemerédi; Erdős Problem 201)",
+  "abstract": "Let R_k(N) be the largest size of a subset of {1, ..., N} without a k-term arithmetic progression, and let G_k(N) be the largest m such that every set of N integers contains a subset of size m without a k-term arithmetic progression. Proves that R_k(N) = O(G_k(N)) for every k >= 2. The statement is copied verbatim from Google DeepMind's formal-conjectures repository, where the result is recorded as solved without a formal proof. The proof gives R_k(N) <= 64 G_k(N) for every k and every N >= 1, so the constant does not depend on k. Let A be a set of N integers and S a subset of {1, ..., N} without a k-term progression. For a large prime p and a random affine map x -> tx + s modulo p, cut [0, p) into blocks of equal length and keep the elements of A that fall in the first quarter of a block whose index lies in S and are alone in their block. On the kept elements the block index maps progressions to progressions injectively, so the kept set has no k-term progression. A count over all pairs (t, s) shows that for some pair at least |S|/64 elements are kept.\nResearch context: Riddell asked in 1969 how G_k(N) compares with R_k(N). Trivially G_k(N) is at most R_k(N), and the two can differ: G_3(5) = 3 and R_3(5) = 4. Komlós, Sulyok and Szemerédi proved in 1975 that they have the same order of magnitude for each k. It is still open whether R_3(N)/G_3(N) tends to 1 (Erdős Problem 201). The theorem says that, up to a constant factor, an interval is the set of N integers with the smallest progression-free subsets, so lower bounds for R_k(N), such as Behrend's, pass to every finite set of integers. The audience is researchers in additive combinatorics. For them the formal proof gives a reusable lemma for a single set, `Erdos201KSS.extract`, and the bound with an explicit constant, `Erdos201KSS.R_le_G`.",
+  "authors": [
+    "Gonzalo Olivares Velázquez"
+  ],
+  "repository": "https://github.com/GurdjieffTrader/lean-aportes",
+  "commit": "a9f2a2503ddb76c0ebfaeca35fe0a73b2897704d",
+  "project_path": null,
+  "declarations": [
+    "Erdos201.erdos_201.variants.comparison"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B25",
+      "05D40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T20:40:55Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a9f2a2503ddb76c0ebfaeca35fe0a73b2897704d",
+        "fork_repository": "PalomarArchive/GurdjieffTrader--lean-aportes--9a53df8657fe",
+        "source_repository": "GurdjieffTrader/lean-aportes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:cf5adc96b7758e427213913117c3b6d7ffd37d66050393492231cbe82bb384be"
+}

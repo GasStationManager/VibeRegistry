@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000092",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000092",
+  "version": 1,
+  "title": "Halfway to Rota's basis conjecture (Bucić, Kwan, Pokrovskiy and Sudakov)",
+  "abstract": "Let B_1, ..., B_n be pairwise disjoint bases of a matroid of rank n. Proves that for every epsilon > 0 and every large enough n there are at least (1/2 - epsilon) n pairwise disjoint bases that each meet every B_j in exactly one element. The statement is copied verbatim from Google DeepMind's formal-conjectures repository, where the result is recorded as solved without a formal proof. The proof follows the strategy of the paper, cascades of simple swaps in a family of disjoint rainbow independent sets of maximal total size, with three changes. Cascades are described by the modified family and not by a sequence of elements. The number of reachable elements is bounded below by a linear function of the length of the cascade, which replaces the exponential recurrence of the paper. The step that creates a set missing many colours uses a potential, the sum of W^(number of missing colours), so that one star of transfers at a time is enough.\nResearch context: Rota conjectured in 1989 that n disjoint transversal bases always exist, and the conjecture is open for matroids of rank at least 4 in general. The theorem proved here is the result of Bucić, Kwan, Pokrovskiy and Sudakov that half of them, up to a lower-order term, can always be found in every matroid. The audience is researchers in matroid theory and extremal combinatorics who work on Rota's conjecture or on rainbow structures. For them the formal proof gives an explicit finite statement that is separate from the final theorem (`HalfwayRota.exists_many_full`), the injective basis exchange lemma (`HalfwayRota.exists_matching`), and the swap lemmas for finite independent sets of a matroid.",
+  "authors": [
+    "Gonzalo Olivares Velázquez"
+  ],
+  "repository": "https://github.com/GurdjieffTrader/lean-aportes",
+  "commit": "bbce9e39b011fdd70a40fc9e3cad025582da5dd3",
+  "project_path": null,
+  "declarations": [
+    "RotaBasisConjecture.rota_basis_conjecture.variants.halfway"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05B35",
+      "05D15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T14:38:58Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bbce9e39b011fdd70a40fc9e3cad025582da5dd3",
+        "fork_repository": "PalomarArchive/GurdjieffTrader--lean-aportes--9a53df8657fe",
+        "source_repository": "GurdjieffTrader/lean-aportes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1fb35fa8e8325d10eee17ffbcb20849020c8b0a1bee77120e087331a96d17e95"
+}

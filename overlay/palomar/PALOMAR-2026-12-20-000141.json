@@ -1,0 +1,65 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000141",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000141",
+  "version": 1,
+  "title": "Parametric rigidity and non-autonomous eight-face three-dimensional cube systems",
+  "abstract": "Pure-Mathlib Lean 4 formalization of parametric four-dimensional consistency, Schwarzian BKP rigidity, bilinear Miwa 2-cocycle laws, and non-autonomous eight-face three-dimensional cube systems (3D Boll systems) over arbitrary infinite and characteristic-zero fields, including the exact 142/256 pure-affine eight-face classification, two-orientation affine-edge coupling law (12 mixed + 4 pure-edge words), 11-coordinate MBBB mixed Miwa-binomial chart for arbitrary antipodal Miwa forms, complete 275-support / 18-orbit quartic binomial classification with K1=K2=K3=K4 over any commutative group, the unconditional arbitrary-parameter exact untwisted seven-label census (= 165 of 5,764,801 eight-face words and = 39 of 2,401 opposite-equal words over every field of characteristic zero, proved purely algebraically via antipodal duality, rational divisor charts with coincidence slices, abstract-support binomial transmission, Miwa and edge-group purity, and affine rank-five/mixed-label bridges), and the guarded-sector vertex-cap mechanism showing failure of class purity in the reducible sector. Contains 33 new Lean 4.36 modules under IntegrableSystems/Classification/O2Param/ (7) and O2Face/ (26) built atop 258 shared foundation modules from the companion autonomous four-cube formalization (kejace/c4-classification), using only standard foundational axioms across Lean 4.36, con-ron, and nanoda.",
+  "authors": [
+    "Kristoffer Josefsson"
+  ],
+  "repository": "https://github.com/kejace/boll3d-cube-systems",
+  "commit": "6b1b10161a4e3354da5d67c3df487a43ae51ea63",
+  "project_path": null,
+  "declarations": [
+    "Boll3DChallenge.thm_diag_specialization_bridge",
+    "Boll3DChallenge.thm_miwa8_cocycle",
+    "Boll3DChallenge.thm_djm_miwa",
+    "Boll3DChallenge.thm_smooth_diag_miwa",
+    "Boll3DChallenge.thm_deg2_reflNeg_dichotomy",
+    "Boll3DChallenge.thm_sbkp_support_poly_rigid",
+    "Boll3DChallenge.thm_signed_graph_rainbow_tree",
+    "Boll3DChallenge.thm_mixed_aff_edge",
+    "Boll3DChallenge.thm_mixed_sbkp_miwa_obstruction",
+    "Boll3DChallenge.thm_untwisted_eightFace_exact_census",
+    "Boll3DChallenge.thm_untwisted_oppositeEqual_exact_census",
+    "Boll3DChallenge.thm_vertex_caps_genericAgreeS"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "nlin.SI",
+      "math.AG",
+      "math.CO"
+    ],
+    "msc2020": [
+      "37K10",
+      "37K60",
+      "39A14",
+      "14M12",
+      "05C22"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T19:42:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6b1b10161a4e3354da5d67c3df487a43ae51ea63",
+        "fork_repository": "PalomarArchive/kejace--boll3d-cube-systems--fad0164b5a78",
+        "source_repository": "kejace/boll3d-cube-systems"
+      }
+    ]
+  },
+  "statement_hash": "sha256:44788911361f423547fb18ba3193bcd1814c6b4a71e77a10204be373f11205bc"
+}

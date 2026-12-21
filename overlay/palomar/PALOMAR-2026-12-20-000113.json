@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000113",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000113",
+  "version": 1,
+  "title": "Coherent information of platypus channels: exact additivity and the one-qutrit-environment bound",
+  "abstract": "Exact heterogeneous finite-product additivity of the original qubit-environment platypus channels, and a strict uniform one-shot excess below 0.002 bits for one M4 with any finite family of biased qubit platypus channels.",
+  "authors": [
+    "John Tripodo"
+  ],
+  "repository": "https://github.com/jjtripodo-lgtm/platypus-v2-lean",
+  "commit": "1d2f1981c2c08e043387622824f384065a5c944f",
+  "project_path": null,
+  "declarations": [
+    "AllParameterPlatypus.max_coherent_information_nats",
+    "PlatypusV2.M4LiteralIntegralHeadline.platypus_v2_nearadd_manuscript_withProduct",
+    "PlatypusV2.M4LiteralIntegralHeadline.platypus_v2_mixed_excess_lt_point002_bits",
+    "PlatypusV2.M4ScalarMaximum.exists_plastic_root",
+    "PlatypusV2.M4QutritProfile.qutritCoord_exists"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "cs.IT"
+    ],
+    "msc2020": [
+      "81P45",
+      "94A17",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T15:49:24Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1d2f1981c2c08e043387622824f384065a5c944f",
+        "fork_repository": "PalomarArchive/jjtripodo-lgtm--platypus-v2-lean--ac8cbc041ff1",
+        "source_repository": "jjtripodo-lgtm/platypus-v2-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:33227de270fb92abdbc44ab72dbc84678e027f1d97f6bb3ed9f40dc03eedfc9f"
+}

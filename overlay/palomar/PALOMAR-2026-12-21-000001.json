@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000001",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000001",
+  "version": 1,
+  "title": "Upper Bound C_89a <= 0.0301388301229196 for the Ramsey Multiplicity of K_4",
+  "abstract": "We formalize the bound C_89a <= 0.0301388301229196 using the unequal-weight 7,680-block (192 x 40) step graphon of [Du2026-89a] (D = 2^24, W = 503,316,504), improving [Iqb2026] and [Sta2026]. The proof derives the finite-coloring inequality and evaluates the witness by grouping the 64 edge subsets of K_4 into 11 isomorphism classes with Kronecker-packed integer arithmetic.",
+  "authors": [
+    "G. Du"
+  ],
+  "repository": "https://github.com/math-optimization-problems/c89a-ramsey-multiplicity-constant",
+  "commit": "583f0505f6d0a51d7e0d36b338c67beaa5120a72",
+  "project_path": "upper-bound-lean",
+  "declarations": [
+    "RamseyK4Certs.c89a_le_exact",
+    "RamseyK4Certs.c89a_le_decimal_ub",
+    "RamseyK4Certs.c89a_strictly_improves_iqb2026",
+    "RamseyK4Certs.c89a_strictly_improves_sta2026"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T00:02:31Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "583f0505f6d0a51d7e0d36b338c67beaa5120a72",
+        "fork_repository": "PalomarArchive/math-optimization-problems--c89a-ramsey-multiplicity-constant--222a84732dda",
+        "source_repository": "math-optimization-problems/c89a-ramsey-multiplicity-constant"
+      }
+    ]
+  },
+  "statement_hash": "sha256:37643f0998af2ea56ff9893cbb87390ebdd5134ad029520a4552516c1928ccaa"
+}

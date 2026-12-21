@@ -1,0 +1,83 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000114",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000114",
+  "version": 1,
+  "title": "Predator-prey dynamics on infinite trees: a branching random walk approach",
+  "abstract": "Lean 4 formalization of every numbered result of \"Predator-prey dynamics on infinite trees: a branching random walk approach\" by Igor Kortchemski. In the chase-escape process on a tree, infected vertices infect susceptible neighbours at rate λ and recovered vertices make infected neighbours recover at rate 1; Z is the total number of vertices ever infected, λ_c = 2d − 1 − 2√(d(d−1)), Δ = λ² − 2λ(2d−1) + 1 and ρ± = (1 − λ ± √Δ)/2. All 14 statements are compared with a Mathlib-only statement file. Theorem 1: on every tree, the process started from the root has the law of the process built from two branching random walks. Corollary 2: on a Galton-Watson tree, the number of infected vertices of each generation, and in total, has the law of the number of survivors of a branching random walk killed at 0 started from x ≥ 0. Proposition 3: for mean offspring d > 1 and λ = λ_c, the process gets extinct almost surely, for almost every tree. Theorem 4, on the d-ary tree with d ≥ 2: for λ = λ_c, P(Z > n) ∼ (1 + √(d/(d−1)))/(n ln(n)²), and for λ < λ_c, P(Z > n) ∼ C₁ n^{−(1−λ+√Δ)²/(4(d−1)λ)} with C₁ > 0. Theorem 5, on the d-ary tree with d ≥ 2, for a finite connected set A containing the root and the process started from A: for λ = λ_c, P(Z_A > n) is equivalent to the constant of Theorem 4 (i) times the sum over the vertices u at distance one from A of |u|/(d(d − √(d(d−1)))^{|u|−1}), over n ln(n)²; for λ < λ_c, to C₁ (λ/√Δ) times the sum of (ρ₋+λ)^{−|u|} − (ρ₊+λ)^{−|u|}, times n^{−(1−λ+√Δ)²/(4(d−1)λ)}, with the C₁ of Theorem 4 (ii). Theorem 6: for a timer law κ concentrated on (0,∞) and λ > 0, the birth-and-assassination process has the law of a process built from two branching random walks. Corollary 7: almost surely, that process becomes extinct if and only if a branching random walk killed at 0 has finitely many individuals. Theorem 8: if φ(s) = E[e^{sK}] is finite near 0 and min over u > 0 of λφ(u)/u equals 1 (attained, with λφ(u)/u ≥ 1 wherever φ(u) is finite), the process becomes extinct almost surely; the compared statement keeps these hypotheses, although its proof uses only a point θ > 0 with λφ(θ)/θ = 1 and φ(θ) < ∞. Theorem 9 (Aïdékon, Hu and Zindy), on the d-ary tree with d ≥ 2, for the branching random walk with point process Σ δ_{E − E_i} killed at 0 and started from x ≥ 0: for λ = λ_c, P_x(Z > n) ∼ (1/(d−1)) R(x) e^{ρ⋆x} (Q₀[e^{−ρ⋆S_{τ₀⁻}}] − 1)/(n ln(n)²), and for λ < λ_c, P_x(Z > n) ∼ C₁ R(x) e^{ρ₊x} n^{−ρ₊/ρ₋}. Proposition 10, on the d-ary tree with d ≥ 2: P_x(Z > n) ≤ C₂ (x+1) e^{ρ⋆x}/(n ln(n)²) for λ = λ_c and P_x(Z > n) ≤ C₂ e^{ρ₊x} n^{−ρ₊/ρ₋} for λ < λ_c, for x ≥ 0 and n ≥ 1. The conjecture of Section 2.4 and the remarks are not formalized.",
+  "authors": [
+    "Igor Kortchemski"
+  ],
+  "repository": "https://github.com/igor-kortchemski/predator-prey-trees",
+  "commit": "961f1542aa92e2513477d64f5eb2953a5a5ae6f5",
+  "project_path": null,
+  "declarations": [
+    "PredatorPreyTrees.theorem_1",
+    "PredatorPreyTrees.corollary_2",
+    "PredatorPreyTrees.proposition_3",
+    "PredatorPreyTrees.theorem_4_i",
+    "PredatorPreyTrees.theorem_4_ii",
+    "PredatorPreyTrees.theorem_5_i",
+    "PredatorPreyTrees.theorem_5_ii",
+    "PredatorPreyTrees.theorem_9_i",
+    "PredatorPreyTrees.theorem_9_ii",
+    "PredatorPreyTrees.proposition_10_i",
+    "PredatorPreyTrees.proposition_10_ii",
+    "PredatorPreyTrees.theorem_6",
+    "PredatorPreyTrees.corollary_7",
+    "PredatorPreyTrees.theorem_8",
+    "BGW.LocallyFinite.child._proof_1",
+    "BGW.LocallyFinite.canonical_pruneRaw",
+    "BGW.BranchingRandomWalk.tiltedStepLaw._proof_1",
+    "BGW.BranchingRandomWalk.chaseEscapeClockFieldLaw._proof_1",
+    "PredatorPreyTrees.ceTransitionMeasure._proof_1",
+    "PredatorPreyTrees.ceExitKernel._proof_1",
+    "PredatorPreyTrees.ceExitKernel._proof_2",
+    "PredatorPreyTrees.measurable_ceLastConfig",
+    "PredatorPreyTrees.ceStepKernel._proof_1",
+    "PredatorPreyTrees.ceStepKernel_isMarkov",
+    "PredatorPreyTrees.IsChaseEscapeLaw._proof_1",
+    "PredatorPreyTrees.criticalRate._proof_1",
+    "PredatorPreyTrees.subcriticalExponent._proof_1",
+    "PredatorPreyTrees.chaseEscapeReproductionLaw._proof_1",
+    "PredatorPreyTrees.instIsProbabilityMeasureReproductionChaseEscapeReproductionLaw",
+    "BGW.BranchingRandomWalk.position_nil",
+    "BGW.BranchingRandomWalk.position_cons",
+    "BGW.BranchingRandomWalk.ChaseEscapeStatus.enumList_nodup",
+    "BGW.BranchingRandomWalk.instFintypeChaseEscapeStatus._proof_1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60J80",
+      "60K35",
+      "60G50",
+      "05C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T15:53:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "961f1542aa92e2513477d64f5eb2953a5a5ae6f5",
+        "fork_repository": "PalomarArchive/igor-kortchemski--predator-prey-trees--f69f5ae1b732",
+        "source_repository": "igor-kortchemski/predator-prey-trees"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f107f7c8e88a67cd646729242bdec762388023ce12afd54b270da4ebeb7e6e38"
+}

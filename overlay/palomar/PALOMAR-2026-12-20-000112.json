@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000112",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000112",
+  "version": 1,
+  "title": "A sharp Turán bound for connected Sombor sums",
+  "abstract": "Let n ≥ 3 and 2 ≤ k,r ≤ n. In a simple graph G on n vertices with no clique of size r+1, sum the Euclidean norms of the full-graph degrees over unordered k-vertex sets inducing a connected graph. Call this F_k(G). The graph G itself may be disconnected. The balanced complete r-partite graph B = T_r(n) is admissible and uniquely maximizes F_k up to isomorphism. With t = e(B) − e(G), the loss F_k(B) − F_k(G) is at least √k binom(n,k) t / (2(n−1)). The coefficient 1/2 is best uniformly in n,r,k. If ε ≥ 0 and F_k(G) ≥ (1−ε) F_k(B), then t ≤ 2ε(n−1)². Deleting at most t edges gives an r-colourable spanning subgraph. At most 3t + n√(2t/r) edge edits give a copy of B, hence at most (6ε + 2√(ε/r)) n² edits suffice. For arbitrarily small positive ε, examples with k = r = 2 require at least √ε n² / 4 edits to every balanced copy. For 0 ≤ ε ≤ 1/10000 put R = √(2ε−ε²)/2. Under the same score hypothesis some copy of B differs from G on at most R(1−R)n² unordered pairs. At each such ε and for every C < R(1−R) and every order threshold M, there exists a triangle-free example with n ≥ max(3,M) and k = n meeting the score hypothesis for r = 2 and differing from every balanced copy on strictly more than Cn² pairs.",
+  "authors": [
+    "Volodymyr Osmuk"
+  ],
+  "repository": "https://github.com/volodimier/connected-sombor-turan",
+  "commit": "3c13c15bcb92b94d63bbbdac1577a802289aae2d",
+  "project_path": null,
+  "declarations": [
+    "CS.admissible",
+    "CS.gap_bound",
+    "CS.maximum",
+    "CS.optimal_constant",
+    "CS.stability",
+    "CS.optimal_stability_order",
+    "CS.exact_stability",
+    "CS.exact_stability_sharp"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C07",
+      "05C09"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T15:46:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3c13c15bcb92b94d63bbbdac1577a802289aae2d",
+        "fork_repository": "PalomarArchive/volodimier--connected-sombor-turan--c9b7170ff130",
+        "source_repository": "volodimier/connected-sombor-turan"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f1a2983d8e67b259c7c738841c1d49a9a9e1154538d4ac1e3bf8fe0e21d36e73"
+}

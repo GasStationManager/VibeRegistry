@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000083",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000083",
+  "version": 1,
+  "title": "Zero-sum regularity of homogeneous linear equations",
+  "abstract": "For k ≥ 3 positive integer variables and k nonzero integer coefficients, finiteness of the zero-sum Rado number modulo k is equivalent to finiteness of the two-color Rado number. The k-regular family is a proper subset. The predecessor-color family coincides at k = 3 and is a proper subset for k ≥ 4.",
+  "authors": [
+    "wispiANt"
+  ],
+  "repository": "https://github.com/wispiANt/lean-proofs",
+  "commit": "aa5d9c9edc738d66d935960a5584619fcf32fb82",
+  "project_path": "zero-sum-regularity",
+  "declarations": [
+    "ZeroSum.classification",
+    "ZeroSum.finite_iff",
+    "ZeroSum.problemOne",
+    "ZeroSum.problemTwo",
+    "ZeroSum.reverseStrict",
+    "ZeroSum.weak_iff",
+    "ZeroSum.preprintThree",
+    "ZeroSum.journalThree"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D10",
+      "11B75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T14:11:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "aa5d9c9edc738d66d935960a5584619fcf32fb82",
+        "fork_repository": "PalomarArchive/wispiANt--lean-proofs--76327c5eaa20",
+        "source_repository": "wispiANt/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:19fba46c69d92074481e736772e57594d59862988539eed36a8079966e25c310"
+}

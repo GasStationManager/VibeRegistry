@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000070",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000070",
+  "version": 1,
+  "title": "Global rigidity of two-dimensional bubbles",
+  "abstract": "A Lean 4 formalisation of Lukas Niebel, \"Global rigidity of two-dimensional bubbles\" (arXiv:2510.17557v3). Stationary bubbles are hollow vortices with surface tension, described by an overdetermined exterior free-boundary problem. For a bubble of area π every solution bounded by a C^{1,1} Jordan curve that is not a circle has Weber number greater than three, and this bound is sharp: the two-fold Crowdy–Wegmann branch attains every Weber number slightly above three with noncircular solutions. Among compact convex sets of area π the unit disc uniquely minimises perimeter plus We·π times the logarithmic energy, up to translation, exactly when 0 ≤ We ≤ 3. The development also derives the free-boundary problem from the stationary Euler equations and constructs noncircular solutions for every Weber number at least ten.",
+  "authors": [
+    "Lukas Niebel"
+  ],
+  "repository": "https://github.com/lukasniebel/2dbubbles_rigidity",
+  "commit": "8ae95585a797a0c72c7c9bc2754695a8625456a1",
+  "project_path": null,
+  "declarations": [
+    "RigidityBubblesChallenge.rigidity_bubbles_main"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AP"
+    ],
+    "msc2020": [
+      "76B45",
+      "49Q20",
+      "35Q35",
+      "35N25",
+      "35J65",
+      "76E17",
+      "76B47"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T12:24:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8ae95585a797a0c72c7c9bc2754695a8625456a1",
+        "fork_repository": "PalomarArchive/lukasniebel--2dbubbles_rigidity--3675373ad399",
+        "source_repository": "lukasniebel/2dbubbles_rigidity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:820de2dce3ff1780d9ee3fa608858284f200743b5abbaf6c38808f917b2c57b9"
+}

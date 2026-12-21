@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000014",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000014",
+  "version": 1,
+  "title": "Uniform continuous H¹ steering for 3D periodic Navier-Stokes in critical Besov spaces",
+  "abstract": "Formalizes in Lean 4 the unconditional uniform continuous H¹ steering theorem (Theorem 1.2 alone) from D. Goel, \"Tiny Critical Besov Changes Steer 3D Navier-Stokes Flows Anywhere and Trigger Prescribed Self-Similar Blow-Up\" (v2, Zenodo 25460043, Section 1, lines 106-120). On the three-dimensional unit torus 𝕋³ = ℝ³/ℤ³ at viscosity 1, for every Littlewood-Paley dyadic partition P, every 2 < q <= ∞ (including q = ∞), every base smooth mean-zero divergence-free field b in 𝒱, every compact metric space Λ, every target family V : Λ -> 𝒱 continuous in the smooth Fréchet topology (IsSmoothContinuous V), every ε, δ, τ > 0, and every finite set F of Fourier modes in ℤ³, the unforced periodic 3D incompressible Navier-Stokes flow admits both stated variants as a conjunction: (1) there exist a single common positive time 0 < s < τ across Λ, a single finite set S_supp disjoint from F containing the Fourier support of every perturbation u0 lam - b (individual supports may differ), and a smooth-Fréchet-continuous family u0 : Λ -> 𝒱 such that for every lam in Λ, s < T_*(u0 lam), u0 lam matches b on F, ‖u0 lam - b‖_{Ḃ^{-1}_{∞,q}} < ε, and the smooth Navier-Stokes solution u from u0 lam satisfies ‖u(s) - V lam‖_{H¹} < δ; and (2) alternatively, with its own common positive time 0 < s < τ and smooth-Fréchet-continuous family u0 : Λ -> 𝒱, the initial fields u0 lam themselves are all trigonometric polynomials satisfying the same lifespan, mode-preservation on F, critical Besov proximity, and uniform H¹ steering bounds. The proof is completely unconditional from Mathlib v4.35.0, using no external analytic packages and no Section 4 blow-up profile assumption. This standalone entry compares Theorem 1.2 alone and does not register the full paper: prescribed-lifespan results, finite-time blow-up, Section 4 profile hypotheses and numerical certificates, global smooth density corollaries, and separate symmetric-norm or nonzero-mean Galilean extensions in the repository are outside this comparison.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_critical-besov-steering-3d-navier-stokes",
+  "commit": "d84cc73a654c46a070063293ee653816f11bf8be",
+  "project_path": "lean",
+  "declarations": [
+    "CriticalBesovNS.Registry.thm_1_2_uniform_steering"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AP"
+    ],
+    "msc2020": [
+      "35Q30",
+      "76D05",
+      "42B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T02:46:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d84cc73a654c46a070063293ee653816f11bf8be",
+        "fork_repository": "PalomarArchive/david44hello--paper_critical-besov-steering-3d-navier-stokes--5454425997e4",
+        "source_repository": "david44hello/paper_critical-besov-steering-3d-navier-stokes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c1e58e49c96737dbf0515b627a2178b2e7482d1d3654e7fbbc66facbf0122e40"
+}

@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000069",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000069",
+  "version": 1,
+  "title": "Counting collision ratios and the gaps between successful indices",
+  "abstract": "For the ordinary derivative put H = 1/log 4. Count n > 1 up to X for which every target in [0,H] is approximated within a/n by both rates D(x)/(x log x) at a positive-output collision cn,c(n+1), with the multiplier c chosen per target. At a = H the count grows logarithmically. For a > H it is X^(1−H/a) times a positive nonconstant periodic function of log X, up to a lower order term. For consecutive successful indices in (X,2X], division of their gaps by any eventually positive scale gives convergence against all continuous tests valued in [0,1] exactly when the scale grows faster than X^(H/a). The limit then concentrates at zero.",
+  "authors": [
+    "Gakuto Furuya"
+  ],
+  "repository": "https://github.com/gaato/math",
+  "commit": "c28e37a53e1a164d906997ac03893abcd4c11786",
+  "project_path": "projects/collision-ratio-counts",
+  "declarations": [
+    "CollisionCounts.threshold",
+    "CollisionCounts.boundary",
+    "CollisionCounts.periodicCount",
+    "CollisionCounts.clusterInterval",
+    "CollisionCounts.spacing",
+    "CollisionCounts.gapLimit",
+    "CollisionCounts.meanGaps"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11A25",
+      "11N56"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T12:20:57Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c28e37a53e1a164d906997ac03893abcd4c11786",
+        "fork_repository": "PalomarArchive/gaato--math--0eb5636cdffa",
+        "source_repository": "gaato/math"
+      }
+    ]
+  },
+  "statement_hash": "sha256:909ddceafd2a44bf174ff025d0b7f5fa0b2831226f53a9393ca92d21050b8f89"
+}

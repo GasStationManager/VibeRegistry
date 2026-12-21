@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000019",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000019",
+  "version": 1,
+  "title": "Erdős Problem #64 (Power-of-Two Cycles): Bipartite Minimal-Counterexample Connectivity, L_2 Matching Injection, and Two-Attachment Gadget Equivalence",
+  "abstract": "Machine-checked Lean 4 proofs (Mathlib v4.37.0, zero sorry, zero native_decide) establishing seven structural theorems on Erdős Problem #64 (the Erdős–Gyárfás power-of-two cycle conjecture, asking whether every finite simple graph of minimum degree at least 3 contains a simple cycle of length 2^k for some k >= 2): (1) resolves in the affirmative the open conjecture of Ducoffe and Dumitru (arXiv:2609.28594, Section 6, September 2026) that every minimal finite bipartite counterexample to the Erdős–Gyárfás conjecture is 2-edge-connected (connected and bridgeless), requiring only order-minimality via a 1-clique-sum duplication argument that preserves 2-colorability and creates no new cycles; (2) proves the bipartite analog of Ducoffe and Dumitru's Corollary 2.4 (whose edge-contraction proof does not preserve bipartiteness): every minimal-order finite bipartite counterexample of even order is 2-vertex-connected (biconnected); (3) proves the L_2-internal matching injection bound for lexicographically (|V|, |E|)-minimal counterexamples: on the set L_2 of degree-3 vertices having two neighbors of degree at least 4, the induced subgraph G[L_2] has maximum degree at most 1 and at most #{z | deg(z) = 4} edges; (4) proves via cyclic m-ring gadget closure in dyadic intervals (2^t, 2^(t+1)) that if the cubic Erdős–Gyárfás conjecture holds, then every finite cubic two-attachment gadget (H, p, q) without internal power-of-two cycles satisfies the strict path-length bound max S_H(p, q) >= 2 * min S_H(p, q) + 1 (sharpening the conjecture of Garcia, arXiv:2609.04686, Section 6, September 2026); (5)–(6) establishes full logical equivalence between the unrestricted Erdős–Gyárfás conjecture (minDegree >= 3) and both the non-strict (max S >= 2 * min S) and strict (max S >= 2 * min S + 1) generalized two-attachment gadget conjectures (with attachment degrees 2 and internal degrees >= 3); and (7) proves unconditionally that every finite 2-vertex-connected two-attachment gadget with adjacent attachments (min S = 1) has a simple p-q path of length at least 3. The unrestricted Erdős–Gyárfás conjecture itself remains open.",
+  "authors": [
+    "Aleksei Voskresenskii"
+  ],
+  "repository": "https://github.com/patators-commits/erdos-64-structural",
+  "commit": "39496eadfada6c312bd3bee194bf90fa8820a912",
+  "project_path": null,
+  "declarations": [
+    "Erdos64.erdos_64.variants.bipartite_min_counterexample_connected_and_bridgeless",
+    "Erdos64.erdos_64.variants.bipartite_min_counterexample_even_biconnected",
+    "Erdos64.erdos_64.variants.min_counterexample_l2_internal_matching_injection",
+    "Erdos64.erdos_64.variants.garcia_cubic_two_attachment_strict_of_cubic_erdos_64",
+    "Erdos64.erdos_64.variants.iff_garcia_general_two_attachment",
+    "Erdos64.erdos_64.variants.iff_garcia_general_two_attachment_strict",
+    "Erdos64.erdos_64.variants.biconnected_two_attachment_adj_max_path_ge_three"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C38",
+      "05C40",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T03:10:39Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "39496eadfada6c312bd3bee194bf90fa8820a912",
+        "fork_repository": "PalomarArchive/patators-commits--erdos-64-structural--3ad55a01facd",
+        "source_repository": "patators-commits/erdos-64-structural"
+      }
+    ]
+  },
+  "statement_hash": "sha256:829f2e5780277f2748bee75a0daedbda2e5d2da96f1590d1b4dc7e579fb3aa1e"
+}

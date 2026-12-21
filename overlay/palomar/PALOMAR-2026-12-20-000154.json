@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000154",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000154",
+  "version": 1,
+  "title": "A counterexample to the Edmonds-Giles conjecture (Schrijver)",
+  "abstract": "A dicut of a digraph is the set of arcs leaving a proper nonempty vertex set that no arc enters, and a dijoin is a set of arcs meeting every dicut. Proves that there are a finite digraph and a set S of its arcs such that every dicut has at least two arcs in S, while S does not contain two disjoint dijoins. This refutes the conjecture of Edmonds and Giles for weights 0 and 1. The statement is copied verbatim from Google DeepMind's formal-conjectures repository, where it is recorded as solved without a formal proof. The witness is a digraph with 12 vertices and 21 arcs, with a symmetry of order three, in which S is the union of three paths with three arcs each. It was found by a computer search over digraphs of that form, and it is not claimed to be the digraph drawn in Schrijver's paper. Ten dicuts decide the argument: six of them force the two dijoins to alternate along each path, and the other four exclude the eight remaining cases.\nResearch context: Edmonds and Giles conjectured in 1977 that, for arcs with integer weights, the least weight of a dicut equals the largest size of a packing of dijoins. Schrijver refuted it in 1980, and the case where all weights are 1, Woodall's conjecture, is still open. A proof of Woodall's conjecture has to use a property that fails in the weighted case, and the counterexample shows which arguments cannot be enough. The audience is researchers in combinatorial optimisation who work on dijoins and ideal clutters, and Lean users who need the example as data: the digraph (`EdmondsGiles.G`), the set of arcs (`EdmondsGiles.S`) and its two properties (`EdmondsGiles.two_le` and `EdmondsGiles.not_two_dijoins`) are separate declarations.",
+  "authors": [
+    "Gonzalo Olivares Velázquez"
+  ],
+  "repository": "https://github.com/GurdjieffTrader/lean-aportes",
+  "commit": "a9f2a2503ddb76c0ebfaeca35fe0a73b2897704d",
+  "project_path": null,
+  "declarations": [
+    "WoodallConjecture.woodall_conjecture.variants.edmonds_giles_false"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C20",
+      "90C27"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T21:26:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a9f2a2503ddb76c0ebfaeca35fe0a73b2897704d",
+        "fork_repository": "PalomarArchive/GurdjieffTrader--lean-aportes--9a53df8657fe",
+        "source_repository": "GurdjieffTrader/lean-aportes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d5285a00703f614c6d1fc6d102a4f3727a700490d52f71689ce2b7c05a24a03a"
+}

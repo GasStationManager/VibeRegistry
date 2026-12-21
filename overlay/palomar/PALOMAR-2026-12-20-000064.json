@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000064",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000064",
+  "version": 1,
+  "title": "Reversible maps of composites of boxworld systems with any number of outcomes (towards Open Quantum Problem 42)",
+  "abstract": "A machine-checked proof of a theorem about composites of boxworld systems: system i has d i >= 1 measurements, each with K i >= 2 outcomes, and its state space is a product of d i simplices. Different systems may have different d i and K i. Take any set Omega of locally tomographic states that contains the pure product states and is contained in the maximal tensor product (the no-signalling polytope); no convexity, closedness or symmetry of Omega is assumed. Then every linear bijection g with g(Omega) = Omega preserves the standard inner product (in homogeneous coordinates built from the constant function 1 and a basis of mean-zero outcome functions orthonormal for the uniform probability measure on each outcome set), permutes the pure product states, permutes the product effects, and maps the maximal tensor product onto itself. The same holds for every linear bijection g such that g and its inverse send each pure product state into the maximal tensor product. So a reversible transformation of any composite of these systems is a reversible transformation of boxworld. With the known classification for boxworld (Gross, Mueller, Colbeck and Dahlsten 2010; Al-Safi and Short 2014), which is cited and not formalised, it follows that when every system has at least two measurements no composite has a reversible transformation other than a relabelling. This extends the author's two-outcome repository (boxworld-composites-lean) to any number of outcomes. For the maximal composite itself, the permutation of pure product states is already stated in Gross et al. 2010, Theorem 2; the composites strictly between the minimal and maximal ones, for boxworld systems with more than two outcomes, are listed as open on openquantumproblems.com (entry F12, catalogue data read 12 December 2026). The proof: the pure product states form a tight frame; the maximal tensor product lies in a ball that it touches only at the pure product states (a joint bound on each pattern of coordinates); a Frobenius-norm identity for g and its inverse then gives orthogonality; a support lemma for nonnegative functionals, by induction on the number of systems, shows that product effects go to product effects. Searches on 6 and 12 December 2026 found no earlier statement of the theorem for the intermediate composites; that is a search result, and no one working in the field has yet confirmed it. The proof adapts the author's proof of the two-outcome case (boxworld-composites-lean, Palomar PALOMAR-2026-12-07-000045); the extension to more than two outcomes is first presented in this repository.",
+  "authors": [
+    "Zayn Blore"
+  ],
+  "repository": "https://github.com/zblore/boxworld-k-outcomes-lean",
+  "commit": "94dd6a0166cb78cb90b654a3dce15ba71cbd2b4a",
+  "project_path": null,
+  "declarations": [
+    "BoxworldK.prodStates_permuted",
+    "BoxworldK.prodEffects_permuted",
+    "BoxworldK.maxTensor_preserved",
+    "BoxworldK.reversible_map_of_composite"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.MG"
+    ],
+    "msc2020": [
+      "81P16",
+      "52B15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T11:11:29Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "94dd6a0166cb78cb90b654a3dce15ba71cbd2b4a",
+        "fork_repository": "PalomarArchive/zblore--boxworld-k-outcomes-lean--9d8b40d2a47e",
+        "source_repository": "zblore/boxworld-k-outcomes-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fd6377ad12f708028f774d3c8f824e2d8dfa5e4ede5b05c0aadd42125bced164"
+}

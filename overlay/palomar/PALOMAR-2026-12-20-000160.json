@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000160",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000160",
+  "version": 1,
+  "title": "Scaling limits and influence of the seed graph in preferential attachment trees",
+  "abstract": "Lean 4 formalization of the paper of the same title by N. Curien, T. Duquesne, I. Kortchemski and I. Manolescu. Start from a finite tree S, the seed, and add vertices one by one, each joined to an existing vertex chosen with probability proportional to its degree. The compared result, Theorem 1, states that the seed keeps an influence: let d(S1, S2) be the limit, as n tends to infinity, of the total variation distance between the laws of the trees with n vertices started from S1 and S2, considered up to isomorphism; then d is a metric on trees with at least three vertices, considered up to isomorphism. In particular the laws started from two different seeds stay at a positive distance. The repository also proves the other 17 numbered results of the paper, among them the almost sure convergence of the rescaled looptrees of these trees to the Brownian looptree (Theorem 2 and Corollary 3), and the fact that its Hausdorff dimension is 2 (Proposition 4).",
+  "authors": [
+    "Igor Kortchemski"
+  ],
+  "repository": "https://github.com/igor-kortchemski/preferential-attachment-seed",
+  "commit": "c54d0919cca80ca7c7a4c5ac357eecabcfa4c376",
+  "project_path": null,
+  "declarations": [
+    "PreferentialAttachmentSeed.theorem1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "05C80",
+      "60J80",
+      "60F17",
+      "60J50",
+      "05C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T22:00:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c54d0919cca80ca7c7a4c5ac357eecabcfa4c376",
+        "fork_repository": "PalomarArchive/igor-kortchemski--preferential-attachment-seed--0ad4eefe7c0f",
+        "source_repository": "igor-kortchemski/preferential-attachment-seed"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9c99ef76996bc7444c550e915c0557820d776cb32b124c6326f930a067ec6220"
+}

@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000119",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000119",
+  "version": 1,
+  "title": "The greedy expansion of 1/m in base Q, the real root of x^4 = x + 1, is never eventually periodic",
+  "abstract": "Three compared statements. Let Q be the real root greater than 1 of x^4 = x + 1 (about 1.2207), and let T x = Q x - floor(Q x) be its beta-transformation (Renyi 1957, Parry 1960), the greedy algorithm with digits 0 and 1, written in Lean with Int.fract. Q is neither Pisot nor Salem: its complex conjugates have modulus about 1.0633 > 1. (1) For every integer m >= 2, the orbit of 1/m under T is not eventually periodic, that is, the greedy Q-expansion of 1/m is not eventually periodic. (2) For every rational r with 0 < r < 1/5000, the orbit of r under T is not eventually periodic. (3) Non-vacuity: a real Q > 1 with Q^4 = Q + 1 exists. The proof follows the orbit at the complex place: with sigma a non-real root of x^4 - x - 1, the same rational coordinates in the basis 1, Q, Q^2, Q^3 evaluated at sigma give y_0 = x, y_(k+1) = sigma y_k - d_k. Every digit 1 is followed by at least seven digits 0, so on an eventually periodic orbit of a rational start every |y_k| is at most 2.43; one value above 2.43 therefore rules out eventual periodicity. Escape past 2.43 is certified by a single interval checker on integers at scale 2^64, proved sound in Lean with every constant proved, and run by decide +kernel (no native_decide): once for each m = 2, ..., 5000, and once for all rationals in (0, 1/5000) together (such a rational has at least 42 leading digits 0; 126 leaves in the Python mirror sanity/run_mirror.py). The escape argument is Akiyama's (2016, Lemma 2.1, threshold about 15.79, applied there to the expansion of 1); the seven-zeros digit rule sharpens the threshold to 2.43. Schmidt (1980) implies that some rational has a non-eventually- periodic expansion in such a base; no quoting source attributes a named rational to him; Akiyama (1998, Proposition 3) covers every rational only when a conjugate has modulus at least the base, which is not the case here. The word greedy matters: over a suitable larger digit set every 1/m has an eventually periodic representation in base Q (Kala and Vavra 2019). The README's Scope section states the author's physical reading of the result, as an identification of the author's framework; no compared statement is a physical claim.",
+  "authors": [
+    "Stephanie Alexander"
+  ],
+  "repository": "https://github.com/stalex444/quartic-beta-expansion-never-periodic",
+  "commit": "50072006ef798cedb21c769e9a3df35af5e3f6cd",
+  "project_path": null,
+  "declarations": [
+    "QuarticTick.unit_fraction_not_eventually_periodic",
+    "QuarticTick.small_rational_not_eventually_periodic",
+    "QuarticTick.exists_quartic"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.DS"
+    ],
+    "msc2020": [
+      "11K16",
+      "11A63",
+      "11R06",
+      "37E05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T16:40:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "50072006ef798cedb21c769e9a3df35af5e3f6cd",
+        "fork_repository": "PalomarArchive/stalex444--quartic-beta-expansion-never-periodic--309323157bb1",
+        "source_repository": "stalex444/quartic-beta-expansion-never-periodic"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e348fa9c1959c4810bf89838b82d4931ca9508dbc6355347851bf2cb74a92f41"
+}

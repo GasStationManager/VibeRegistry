@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000003",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000003",
+  "version": 1,
+  "title": "Joint invariance of the stationary horizon under the KPZ fixed point",
+  "abstract": "For any finite strictly increasing list of real directions, a common independent KPZ fixed point evolution preserves the joint law of the stationary horizon profiles after recentering at zero. The law is constructed by applying nested Brownian queues to independent two-sided Brownian motions with variance rate two and twice the direction as drift. The proof constructs a continuous parabolic Airy sheet as a Brownian last-passage scaling limit, proves attainment of the variational maxima and establishes invariance on continuous path space at every positive time.",
+  "authors": [
+    "Evan Sorensen"
+  ],
+  "repository": "https://github.com/EvSorensen/stationary-horizon",
+  "commit": "7aab9e56b1ba9061ceef4a5240db4de1fa190d74",
+  "project_path": null,
+  "declarations": [
+    "HorizonRegistry.stationary_horizon_invariance"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60K35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T00:20:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7aab9e56b1ba9061ceef4a5240db4de1fa190d74",
+        "fork_repository": "PalomarArchive/EvSorensen--stationary-horizon--297a5d70dd5d",
+        "source_repository": "EvSorensen/stationary-horizon"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2ca2ae700cf9e886d9bcf7bf293783663f5ab113aad5f8e90539bbfe023763f7"
+}

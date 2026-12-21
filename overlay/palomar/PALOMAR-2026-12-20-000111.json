@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000111",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000111",
+  "version": 1,
+  "title": "Helly capacity of finite relations",
+  "abstract": "For a finite relation with nonempty rows, the exponential growth rate of the largest inclusion-minimal column cover under tensor powers equals the induced-matching and triangular-template rates after keeping one representative of each minimal row neighbourhood. The proof completes a type class to a minimal cover and gives a finite multinomial lower bound.",
+  "authors": [
+    "John Tripodo"
+  ],
+  "repository": "https://github.com/jjtripodo-lgtm/helly-capacity-lean",
+  "commit": "da3dc094e662173b9dabe38fb5b76e26d9efd648",
+  "project_path": null,
+  "declarations": [
+    "HellyCapacity.clutter_equivalence",
+    "HellyCapacity.lemma_1_1",
+    "HellyCapacity.theorem_1_quantitative"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C50",
+      "05C65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T15:43:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "da3dc094e662173b9dabe38fb5b76e26d9efd648",
+        "fork_repository": "PalomarArchive/jjtripodo-lgtm--helly-capacity-lean--87b966f5d081",
+        "source_repository": "jjtripodo-lgtm/helly-capacity-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:01eed3eb12029839fa55395196f81e2bc8b0896857670eabe3b9fcb8687e4eff"
+}

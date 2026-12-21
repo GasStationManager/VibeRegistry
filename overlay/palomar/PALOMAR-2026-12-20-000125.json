@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000125",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000125",
+  "version": 1,
+  "title": "A reflection bound for periodic selections in odd Pascal rows",
+  "abstract": "For a positive period q and a fixed real fraction ρ strictly between zero and one other than one half, put k=floor(q/2), r=q mod 2 and c=ceil(q/2). At most (2^r·3^k−2^k−1)(c−1) odd Pascal rows have a union of residue classes modulo q of weight ρ times the row total. The classes may vary from row to row. An integer formulation treats quarter weights.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/periodic-pascal-rows",
+  "commit": "3cb8823343b648320e395cba9ef03fa94d23b5e8",
+  "project_path": null,
+  "declarations": [
+    "A397501Periodic.reflected_ratio_rows_card_le",
+    "A397501Periodic.reflected_quarter_rows_card_le"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A10",
+      "11B65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T17:11:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3cb8823343b648320e395cba9ef03fa94d23b5e8",
+        "fork_repository": "PalomarArchive/Ranbaixin--periodic-pascal-rows--f949e6955ffd",
+        "source_repository": "Ranbaixin/periodic-pascal-rows"
+      }
+    ]
+  },
+  "statement_hash": "sha256:32992eae294c0808ebed11024f3e51381dcae09989a8185e8f0196c9110c68af"
+}

@@ -1,0 +1,63 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-03-000100",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-03-000100",
+  "version": 2,
+  "title": "The Smallest War Cycle Keeping k >= 2 Players Active Has k(3k-1)/2 Cards",
+  "abstract": "In deterministic k-player War with distinct ranks {1,...,n}, each turn every non-empty pile plays its top card, and the highest card's seat collects them under its pile in decreasing order. For every k >= 2, a cycle keeping all k players active needs n >= C(k) = k(3k-1)/2, a pentagonal number; Spivey settled k = 2, and Rolando independently k = 3 (n = 12, or n = 20 for round-robin deals). The bound is sharp: every state of an explicit rotating family R_k lies on an all-active cycle at n = C(k), its piles hold between k and 2k-1 cards at every turn, and its minimal labeled period is P(k) = lcm(1,...,2k-1). Conversely, at n = C(k) every all-active cycle state lies in R_k up to seat permutation, giving U(k) = k! (k+1)!...(2k-1)!/P(k) unlabeled and k! U(k) labeled cycles of period P(k). All 8 of 8 main results and 5 secondary results (13 compared theorems; Prop. 6 is tagged main in the pre-paper ledger) are proved in pure-core Lean 4 under standard axioms. https://mathdiscoveries.org/results/k-player-war-smallest-cycle-and-period",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/k-player-war-smallest-cycle-and-period",
+  "commit": "fe3dcd3585c513596ec78b8b4328914a68fcd05a",
+  "project_path": null,
+  "declarations": [
+    "KPlayerWarSmallestCycleAndPeriod.pentagonal_lower_bound",
+    "KPlayerWarSmallestCycleAndPeriod.rotating_on_all_active_cycle",
+    "KPlayerWarSmallestCycleAndPeriod.rotating_pile_lengths",
+    "KPlayerWarSmallestCycleAndPeriod.rotating_minimal_period",
+    "KPlayerWarSmallestCycleAndPeriod.lcm_upTo_eq_lcm_upper_half",
+    "KPlayerWarSmallestCycleAndPeriod.minimum_deck_size",
+    "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_is_rotating",
+    "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_minimal_period",
+    "KPlayerWarSmallestCycleAndPeriod.threshold_cycle_count",
+    "KPlayerWarSmallestCycleAndPeriod.pigeonhole_sorted_sizes",
+    "KPlayerWarSmallestCycleAndPeriod.pigeonhole_deck_size",
+    "KPlayerWarSmallestCycleAndPeriod.five_card_cycle_without_all_active",
+    "KPlayerWarSmallestCycleAndPeriod.three_player_five_card_example"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.DS"
+    ],
+    "msc2020": [
+      "05A05",
+      "37B15",
+      "91A46"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T04:55:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fe3dcd3585c513596ec78b8b4328914a68fcd05a",
+        "fork_repository": "PalomarArchive/mathdiscoveries--k-player-war-smallest-cycle-and-period--6074a1ffa8b9",
+        "source_repository": "mathdiscoveries/k-player-war-smallest-cycle-and-period"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d6dcc8c37dd92524d429654cde3f6e3c2b667d818f57309afdc165e3541a6905"
+}

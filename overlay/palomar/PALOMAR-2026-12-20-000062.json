@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000062",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000062",
+  "version": 1,
+  "title": "collusion-resistant-authorization",
+  "abstract": "Lean 4.36.0 + Mathlib4 formalization of Auditable Collusion-Resistant Delegated Authorization over finite discrete domains with three free parameters (eta, p, w), recovering baseline results of Collina-Goel-Roth-Sengupta (arXiv:2609.15803v2), Lin-Yu-Lai-Zhang (NeurIPS 2026, arXiv:2609.36667v2), and Sandomirskiy-Wincelberg (arXiv:2602.21470v1) in FoundationSpec and proving four new extension theorems plus five concrete witnesses: (1) exact bilateral transfer-matrix equivalence and pure algebraic Fourier-Motzkin condition-number conical cover IFF (eta*Lambda <= lambda_i <= Lambda) with endogenous stake duality, 1/eta reluctant-reviewer slashing amplification, and the 3-outcome Non-Monotonicity Paradox (eta*(N) = 2/M -> 0); (2) addressing Lin-Yu-Lai-Zhang Section 8 Open Problem 4 on imperfect transfers at three distinct levels—finite deviation criteria (Main Thm 1), the exact strict-deterrence total-stake infimum Y*(n, k, eta) (every strictly deterring profile satisfies sum y_i > Y*, approached arbitrarily closely by delta-tight r-core hostage profiles as delta -> 0+) with seamless 3-regime phase transition and universal S_n symmetrization failure across eta in [0, (n-k-1)/(n-1)) for homogeneous positive gains on (n-k)-of-n threshold rules, and constructive blocking-set upper bounds with strict minimal-vs-all-winning gap on veto1_1of3 and veto1_2of3 for general proper monotone rules (leaving exact stakes for asymmetric rules and heterogeneous signed gains open); (3) mediated equilibrium hierarchy NE <= CE <= CCE <= IRCP under Variant I/II accountable auditing, where unaudited safety against all IRCP distributions is equivalent to safety against all mixed Nash equilibria (both characterized by veto-set conical coverage), infinitesimal CCE jump and A3 Thm. 4.1 strategic enforcement on A1-sound harmful profiles, pure = mixed = correlated maximin collapse, division-free IRCP cartel ceiling with attainment, extortion floor, and sharp tau = x vs. (n/(n-k))-multiplier rotating-scapegoat separation with A3 Thm. 3.1 affine enforcement; (4) motivated by Lin-Yu-Lai-Zhang Section 7 on non-terminal persistence, a scalar re-entry Bellman zero-uniqueness criterion and strict 4-step geometric-sum threshold comparison fAct < fPass < fPV < fEnd and fPass < fNoRev with algebraic delta^w gap, conditional statewise all-winning discounted MDP eta-collusion lifting (for valid history-adaptive policies satisfying the history- and state-wise advantage or winning-coalition transfer condition), reward-space potential-shaping invariance, a 1-state 4-action MDP counterexample showing unanimity safety fails in the positive-transfer extension (eta > 0: nonnegative post-transfer reviewer gains at eta*M = 2 for M >= 2, strictly positive gains when eta*M > 2 for M > 2), and five concrete rational witnesses NV1-NV5 checking selected clauses.",
+  "authors": [
+    "Yoon-Jong Lee"
+  ],
+  "repository": "https://github.com/kpcpark/collusion-resistant-authorization",
+  "commit": "7f66cbd4d96e0df5be0829ac6775aad3d0e784e9",
+  "project_path": null,
+  "declarations": [
+    "CollusionAuth.foundationSpec",
+    "CollusionAuth.mainTheorem1",
+    "CollusionAuth.mainTheorem2",
+    "CollusionAuth.mainTheorem3",
+    "CollusionAuth.mainTheorem4",
+    "CollusionAuth.nvSuite",
+    "CollusionAuth.collusionAuthMaster",
+    "CollusionAuth.collusionAuth_universal_summary"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.GT",
+      "cs.CC",
+      "cs.AI",
+      "econ.TH"
+    ],
+    "msc2020": [
+      "91A12",
+      "91A40",
+      "91B03",
+      "90C40",
+      "68Q17"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T11:00:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7f66cbd4d96e0df5be0829ac6775aad3d0e784e9",
+        "fork_repository": "PalomarArchive/kpcpark--collusion-resistant-authorization--c63a97d3b4b7",
+        "source_repository": "kpcpark/collusion-resistant-authorization"
+      }
+    ]
+  },
+  "statement_hash": "sha256:32a83d4ccf364c5e25415cd9f4c85ac07fe9471284cd8c1544ee73b3c2d9468f"
+}

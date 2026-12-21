@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000126",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000126",
+  "version": 1,
+  "title": "Square-summable amplitudes and divergent mean squares for clustered frequencies",
+  "abstract": "An explicit continuous real cosine expansion has distinct positive frequencies with logarithmic local counts, square-summable coefficients and uniform approximation on [−T,T] by its frequency cutoff at exp(T). Yet for all sufficiently large T the mean square on [0,T] is at least T^(1/16)/128. Every bounded continuous approximant leaves a residual whose mean square tends to positive infinity.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/clustered-frequencies",
+  "commit": "6c9be8ae712313baf8051fceb6103fc7256066ce",
+  "project_path": null,
+  "declarations": [
+    "Clustered.mean_rate",
+    "Clustered.mean_divergence",
+    "Clustered.coefficient_square_sum",
+    "Clustered.frequency_order",
+    "Clustered.packet_convergence",
+    "Clustered.log_local_count",
+    "Clustered.cutoff_support",
+    "Clustered.exponential_cutoff",
+    "Clustered.bounded_perturbation"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.NT"
+    ],
+    "msc2020": [
+      "42A75",
+      "42A38",
+      "11M26"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T17:14:09Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6c9be8ae712313baf8051fceb6103fc7256066ce",
+        "fork_repository": "PalomarArchive/Ranbaixin--clustered-frequencies--b60a699f3da3",
+        "source_repository": "Ranbaixin/clustered-frequencies"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8fc6ef0ed36a3e8a6b027550823c221d7345f2a31fe1510059458d1e16dc5a93"
+}

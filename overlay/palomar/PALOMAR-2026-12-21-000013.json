@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000013",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000013",
+  "version": 1,
+  "title": "Small products of 1 - z^a on the unit circle (Belov and Konyagin)",
+  "abstract": "Erdős and Szekeres asked how small the maximum of |(1 - z^a_1)...(1 - z^a_n)| on the unit circle can be when the a_i are positive integers, with repetitions allowed. Let f(n) be the least possible maximum. Proves the bound log f(n) = O((log n)^4) of Belov and Konyagin, and the earlier bound log f(n) = O(n^(1/3) (log n)^(4/3)) of Odlyzko, which follows from it. Both statements are copied verbatim from Google DeepMind's formal-conjectures repository, where they are recorded as solved without a formal proof. The proof has two parts. Schwarz's lemma turns a lower bound -c for the sum of the cosines cos(a_i t) into the bound 1 + 2c log(a_1 + ... + a_n + 1) for the logarithm of the product. Exponents with c = O((log n)^3) are then found by a random choice of intervals [1, l] at the scales 1, 2, 4, 8 and so on, compared with the Fejér kernels that are their means.\nResearch context: Erdős problem 256 asks whether log f(n) grows at least like a power of n. The bound of Belov and Konyagin shows that it does not. The true size of f(n) is open, and the constants here are not optimized. The audience is researchers in harmonic analysis and number theory who work on cosine sums with integer coefficients. For them the file also states the passage from cosine sums to products (`BelovKonyagin.prod_norm_le`) and the existence of n positive integers whose cosine sum is at least -C (log n)^3 (`BelovKonyagin.free_term`).",
+  "authors": [
+    "Gonzalo Olivares Velázquez"
+  ],
+  "repository": "https://github.com/GurdjieffTrader/lean-aportes",
+  "commit": "30965e00292c68ae8c1d933a9c15b08b9f24d229",
+  "project_path": null,
+  "declarations": [
+    "Erdos256.erdos_256.variants.belov_konyagin",
+    "Erdos256.erdos_256.variants.odlyzko"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.NT"
+    ],
+    "msc2020": [
+      "42A05",
+      "11C08",
+      "30C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T02:40:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "30965e00292c68ae8c1d933a9c15b08b9f24d229",
+        "fork_repository": "PalomarArchive/GurdjieffTrader--lean-aportes--9a53df8657fe",
+        "source_repository": "GurdjieffTrader/lean-aportes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d7f343a25231c88b78f530726932f86ecf34f8068156c8beb06dee8aa4957404"
+}

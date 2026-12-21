@@ -1,0 +1,61 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000036",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000036",
+  "version": 1,
+  "title": "Shorter subexponential zero words for finite rational matrix monoids",
+  "abstract": "Every finite mortal monoid of d × d rational matrices contains a zero word in the supplied generators of length exp(O(√d · log²(2d))). The same bound holds for finite mortal entrywise nonnegative real matrix monoids and for tame rational actions (possibly generating an infinite monoid) whose word products have only zero or roots of unity as eigenvalues. On finite rational and tame rational actions, the shortest word attaining ordinary minimum rank s has log-length O(min(b + log(2d), √((s + 1) b) · log²(2d))) where b = d − s. For finite mortal complex matrix monoids with rational traces on all words and rational simple-component division degrees bounded by m_*, the shortest zero length satisfies log(1 + ℓ₀) = O(√(d · m_*) · log²(2d)), and without any trace-field assumption every finite mortal complex action satisfies log(1 + ℓ₀) = O(d^{2/3} · log^{4/3}(2d)). A two-generator rational semilinear clock family in dimension d = 2(p + q + r − 1) generates a finite mortal monoid and the full matrix algebra M_d(ℚ) with exact shortest zero length (r + 1)pq + 1.",
+  "authors": [
+    "egilburg"
+  ],
+  "repository": "https://github.com/egilburg/aimath",
+  "commit": "871ef83be16ef32026a84d8ce0e5f82767565f72",
+  "project_path": "shorter_subexponential_mortality",
+  "declarations": [
+    "ShorterSubexpMortalityPalomar.theorem_main_shorter",
+    "ShorterSubexpMortalityPalomar.corollary_nonnegative_shorter",
+    "ShorterSubexpMortalityPalomar.theorem_ordinary_minRank",
+    "ShorterSubexpMortalityPalomar.corollary_tame_ordinary",
+    "ShorterSubexpMortalityPalomar.corollary_tame_mortal",
+    "ShorterSubexpMortalityPalomar.theorem_rational_traces_bounded_deg",
+    "ShorterSubexpMortalityPalomar.theorem_irreducible_clock",
+    "ShorterSubexpMortalityPalomar.theorem_complex_mortal_trace_volume",
+    "ShorterSubexpMortalityPalomar.theorem_complex_irred_trace_volume"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.RA",
+      "math.CO",
+      "cs.FL"
+    ],
+    "msc2020": [
+      "20M20",
+      "15A30",
+      "11H06",
+      "68Q45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T05:24:12Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "871ef83be16ef32026a84d8ce0e5f82767565f72",
+        "fork_repository": "PalomarArchive/egilburg--aimath--eae5f6bfcc89",
+        "source_repository": "egilburg/aimath"
+      }
+    ]
+  },
+  "statement_hash": "sha256:822623d59c594244861c1fc5bf2cc3325424f4bb531dbfba8293ea4baae3b3bc"
+}

@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000023",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000023",
+  "version": 1,
+  "title": "Degree-monotone path saturation at order 6m+2",
+  "abstract": "For each integer m at least one, the minimum number of edges in a finite simple graph on 6m+2 vertices that is saturated with respect to a degree-monotone path on five vertices equals 7m+4.",
+  "authors": [
+    "Shin Young Jae"
+  ],
+  "repository": "https://github.com/young3325/Degree-Monotone-Path-Saturation",
+  "commit": "cdb9af1145a15e4769371fcbdb6fd40ee3658c51",
+  "project_path": null,
+  "declarations": [
+    "MathResearch.Research001.Verification.degree_monotone_path_saturation_residue_two"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C38"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T03:27:59Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cdb9af1145a15e4769371fcbdb6fd40ee3658c51",
+        "fork_repository": "PalomarArchive/young3325--Degree-Monotone-Path-Saturation--79e16d1b7ec4",
+        "source_repository": "young3325/Degree-Monotone-Path-Saturation"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b26fbb2ffd4e13f153cb62323b1d3b7c3041996fd18f650c260b8432dd21cc82"
+}

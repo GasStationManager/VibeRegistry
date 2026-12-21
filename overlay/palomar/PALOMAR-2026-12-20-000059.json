@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000059",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000059",
+  "version": 1,
+  "title": "low-depth-tfnp",
+  "abstract": "Source-based Lean 4.36.0 + Mathlib4 formalization adapting Liao, Sotiraki, and Zampetakis (arXiv:2612.13413v1, ITCS 2027) and Guruswami, Lyu, and Wang (APPROX/RANDOM 2022, doi:10.4230/LIPIcs.APPROX/RANDOM.2022.20) on syntactic locality and depth thresholds for low-depth TFNP problems. What Lean formally certifies: (1) for EXACT-EOL (PPAD) and LEAF (PPA), computable functional solvers solveEOL1 and solveLeaf1 on syntactic NC^0_1 inputs with formal Work.steps counter bounds O(n^4) and O(n^6), alongside explicit computable fixed-bit-width circuit-transformation constructions (lowDepthReduceExactEOL2, lowDepthReduceLeaf2, and XOR-conjugated lowDepthReduceLeaf2Zero fixing u* = 0^N) from arbitrary fan-in-2 circuits to syntactic NC^0_2 circuits certifying polynomial output-width bounds O(s^2) and O(L^2), syntactic locality-1 (NC^0_1) decoding (decode(encode x) = x), promise preservation, and exact solution correspondences (bypassing LOCAL-EOL/LOCAL-LEAF via shifted and active-gated 0-preserving pipelines plus a 3-bit locality-2 forbidden-predicate eliminator); (2) for LOCALOPT (PLS), computable greedy 2-SAT solver solveLocalOpt2 returning a global lexicographic maximizer of any NC^0_2 potential V under arbitrary unrestricted successor S with formal Work.steps counter bound O(M(N+1)(M+1)), alongside computable linear-width O(g) fixed-bit-width syntactic NC^0_3 construction lowDepthReduceLocalOpt3 certifying syntactic locality-1 decoding and unconditional exact solution IFF; (3) computable solvers solveCollision2, solvePigeon2, solveEmpty2 (adapting the Guruswami-Lyu-Wang RANDOM 2022 expanding NC^0_2-Avoid recursion in recAvoid and adding input-XOR conjugation conjLoc2 plus the square bijective-affine base case for EMPTY), and complete-basis {AND, OR, NAND, NOR} AC^0_1-ITER solver solveIter1 with formal Work.steps counter bounds O(n^3) and O(n(n + |C|)); and (4) adversarial non-vacuity kernel witnesses NV1-NV5 (with NV3 certifying two distinct rejected noncanonical states decoding to the same source optimum x10). External complexity arguments outside the Lean model: concluding asymptotic polynomial-time Karp-reduction hardness (PPAD/PPA/PLS-completeness) relies on an external Turing-machine uniformity and polynomial compilation-time argument over serialized circuit descriptions, and concluding polynomial unit-cost RAM running time from the formal Work.steps bounds relies on an external mutable-array RAM implementation and cost argument (since the Lean solvers represent assignments and matrices as pure functions).",
+  "authors": [
+    "Yoon-Jong Lee"
+  ],
+  "repository": "https://github.com/kpcpark/low-depth-tfnp",
+  "commit": "1dcf4d6854ff73c001709c1684519b1a822acfe8",
+  "project_path": null,
+  "declarations": [
+    "LowDepthTFNP.mainTheorem1_master",
+    "LowDepthTFNP.mainTheorem2_master",
+    "LowDepthTFNP.mainTheorem3_master",
+    "LowDepthTFNP.mainTheorem4_master",
+    "LowDepthTFNP.nvSuite_master",
+    "LowDepthTFNP.lowDepthTFNP_all_main_specs",
+    "LowDepthTFNP.lowDepthTFNP_asymptotic_sharp_dichotomies"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CC",
+      "cs.LO",
+      "cs.DS"
+    ],
+    "msc2020": [
+      "68Q15",
+      "68Q17",
+      "68Q06",
+      "68W05",
+      "03B05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T10:50:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1dcf4d6854ff73c001709c1684519b1a822acfe8",
+        "fork_repository": "PalomarArchive/kpcpark--low-depth-tfnp--52b3a6a42e27",
+        "source_repository": "kpcpark/low-depth-tfnp"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a01c15e6bb886c958f5cdd0dbfaa4cb64431d2490b8271cda8f0a87ffd3c7b5b"
+}

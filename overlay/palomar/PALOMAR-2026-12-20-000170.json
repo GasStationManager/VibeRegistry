@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000170",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000170",
+  "version": 1,
+  "title": "The carries of the greedy beta-transformation: exactly 43 for the plastic number, infinitely many when a conjugate lies outside the unit circle",
+  "abstract": "Five compared statements. For a real beta > 1 let T x = beta x - floor(beta x) be the greedy beta-transformation on [0, 1) (Rényi 1957, Parry 1960), written in Lean with Int.fract, and write x (+) y for x + y mod 1. The tick is additive up to a carry: the carry D_K after K ticks is T^K x + T^K y - T^K (x (+) y), and the carry set of beta is the set of all carries over every K >= 0 and every pair of real numbers x, y in [0, 1). (1) If beta > 1 is real and some complex root sigma != beta of the minimal polynomial of beta over the rationals has |sigma| > 1, the carry set of beta is infinite; no integrality, unit or degree hypothesis is made. (2) For the plastic number rho, the real root of x^3 = x + 1 and the smallest Pisot number, the carry set is exactly the set of the values a + b rho + c rho^2 of 43 explicit integer triples, and has exactly 43 elements. (3) For Q, the real root > 1 of x^4 = x + 1, whose complex conjugates have modulus about 1.0633 > 1, the carry set is infinite. (4), (5) Non-vacuity: rho and Q exist. Each carry lies in Z[beta] whatever the reals x, y: D_0 = floor(x + y) and D_(K+1) = beta D_K - e_K with e_K = (digit of x) + (digit of y) - (digit of x (+) y). Statement 2's upper bound is a finite automaton (for each of x, y and x (+) y the ticks since its last digit 1, capped at 4, since in base rho a digit 1 is followed by at least four digits 0; and the carry as an integer triple): 1,110 reachable states, of which the 280 with no infinite continuation are shown to die within six steps, and the 830 others carry 43 values; the lower bound is 43 certified witnesses. All certificates are checked by decide +kernel (no native_decide). Statement 1 is proved by a finite telescoping estimate at sigma on the pairs (fract(k/beta), 1/beta); statement 3 is also its instance beta = Q, and its compared proof uses x = y = 1/2, whose orbit under the quartic tick is not eventually periodic. Not compared and not proved here: the finiteness of the carry set for a Pisot base, a consequence of Frougny's zero automaton (Frougny 1992; Frougny and Steiner 2008, Lemma 3.6). With it, for an algebraic integer beta > 1 with no conjugate on the unit circle, the greedy carry set is finite exactly when beta is a Pisot number. The word greedy matters: over a redundant digit set, every base with no conjugate on the unit circle, Q included, admits parallel addition with bounded carry propagation (Frougny, Pelantová and Svobodová 2011). The README's Scope section states the author's physical reading of the result, as an identification of the author's framework; no compared statement is a physical claim.",
+  "authors": [
+    "Stephanie Alexander"
+  ],
+  "repository": "https://github.com/stalex444/plastic-beta-expansion-carry-set",
+  "commit": "fb80dbd77775292b5f37021c0496ae3ffc2ab82a",
+  "project_path": null,
+  "declarations": [
+    "PlasticCarry.pisot_converse",
+    "PlasticCarry.plastic_carry_set",
+    "PlasticCarry.quartic_carry_set_infinite",
+    "PlasticCarry.exists_plastic",
+    "PlasticCarry.exists_quartic"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.DS"
+    ],
+    "msc2020": [
+      "11K16",
+      "11A63",
+      "11R06",
+      "37E05",
+      "68Q45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T23:57:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fb80dbd77775292b5f37021c0496ae3ffc2ab82a",
+        "fork_repository": "PalomarArchive/stalex444--plastic-beta-expansion-carry-set--c2538d0b1b50",
+        "source_repository": "stalex444/plastic-beta-expansion-carry-set"
+      }
+    ]
+  },
+  "statement_hash": "sha256:332af921359422641a6aa042b20a2b52f4871216285ad9fdcc650a0c6a2301c4"
+}

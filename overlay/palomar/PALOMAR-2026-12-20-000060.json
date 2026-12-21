@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000060",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000060",
+  "version": 1,
+  "title": "Erdős Problem 332 Variant (Sufficient Progression Conditions for Syndetic D(A))",
+  "abstract": "Formal Lean 4 proof of the sufficient-condition variant `Erdos332.erdos_332.variants.sufficient_condition` for Erdős Problem 332 in google-deepmind/formal-conjectures. Defines `sufficientCondition` via regular two-progression approximations satisfying either bounded-contact positive hull overlap or a finite circular-gap hull test, and proves that every set A of natural numbers meeting this criterion has a syndetic (bounded-gaps) set of infinitely recurring differences D(A). The open-ended question `Erdos332.erdos_332` remains open.",
+  "authors": [
+    "Mira Leung"
+  ],
+  "repository": "https://github.com/miraleung/formal-conjectures-proofs",
+  "commit": "65c92878f0be81f2dfb859addf1aea3edc5174ed",
+  "project_path": "erdos-332",
+  "declarations": [
+    "Erdos332.erdos_332.variants.sufficient_condition"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B13",
+      "11B25",
+      "11J71"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T10:53:46Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "65c92878f0be81f2dfb859addf1aea3edc5174ed",
+        "fork_repository": "PalomarArchive/miraleung--formal-conjectures-proofs--afa4385c0b4e",
+        "source_repository": "miraleung/formal-conjectures-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b4d520ec454a378a17854e26535023c0d27e2b14fc725e6dba4312df9cbfa8c4"
+}

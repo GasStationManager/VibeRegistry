@@ -1,0 +1,69 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-04-000036",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-04-000036",
+  "version": 2,
+  "title": "For k >= 1, a deadline-bounded prefix-nested colouring of the gcd-Omega graph exists exactly for N < 35 * 2^k",
+  "abstract": "For k >= 0 and N >= 1, let G_N^(k) be the graph on {1, ..., N} where distinct x, y are adjacent iff Omega(gcd(x, y)) = k, with deadline lim_k(x) = pi(floor(x / 2^k)). A colouring is prefix-nested if it is proper and uses at most lim_k(n) + 1 = pi(floor(n / 2^k)) + 1 colours on every initial segment {1, ..., n}; satisfying c(x) <= lim_k(x) implies the prefix-nested bound for the same colouring, and existence is equivalent after relabeling colours. This Lean 4 + Mathlib formalization proves that for k = 0 the least-prime-factor rule is nested and optimal on every initial segment for all N, whereas for every k >= 1 a nested colouring exists iff N < 35 * 2^k, and consequently for k >= 1 no colouring of the positive integers is optimal on all initial segments (all proofs in the implementation library are sorry-free and use only standard Lean axioms; the standalone specification interface contains 21 intentional placeholder statements for comparison). https://mathdiscoveries.org/results/gcd-omega-graph-nested-colourings-threshold",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold",
+  "commit": "436148ef1b0c507afb35ea3a2cae56749eb08fa8",
+  "project_path": null,
+  "declarations": [
+    "GcdOmegaGraphNestedColouringsThreshold.isNestedPrefix_of_isNested",
+    "GcdOmegaGraphNestedColouringsThreshold.exists_isNested_iff_exists_isNestedPrefix",
+    "GcdOmegaGraphNestedColouringsThreshold.colourZero_isNested",
+    "GcdOmegaGraphNestedColouringsThreshold.exists_isNested_iff",
+    "GcdOmegaGraphNestedColouringsThreshold.exists_isNestedPrefix_iff",
+    "GcdOmegaGraphNestedColouringsThreshold.no_online_optimal_colouring",
+    "GcdOmegaGraphNestedColouringsThreshold.colourZero_online_optimal",
+    "GcdOmegaGraphNestedColouringsThreshold.scaledClique_spec",
+    "GcdOmegaGraphNestedColouringsThreshold.G_eq_bot",
+    "GcdOmegaGraphNestedColouringsThreshold.forced_clique",
+    "GcdOmegaGraphNestedColouringsThreshold.not_exists_isNested_70",
+    "GcdOmegaGraphNestedColouringsThreshold.cardFactors_gcd_two_pow_mul",
+    "GcdOmegaGraphNestedColouringsThreshold.deadline_add_two_pow_mul",
+    "GcdOmegaGraphNestedColouringsThreshold.isNested_dilate",
+    "GcdOmegaGraphNestedColouringsThreshold.isNested_mono",
+    "GcdOmegaGraphNestedColouringsThreshold.isNested_halfLift",
+    "GcdOmegaGraphNestedColouringsThreshold.isProperColouring_halfLift",
+    "GcdOmegaGraphNestedColouringsThreshold.threshold_cmp_three_pow",
+    "GcdOmegaGraphNestedColouringsThreshold.half_threshold",
+    "GcdOmegaGraphNestedColouringsThreshold.exists_isNested_8959",
+    "GcdOmegaGraphNestedColouringsThreshold.colorable_8960"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "11A05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T09:45:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "436148ef1b0c507afb35ea3a2cae56749eb08fa8",
+        "fork_repository": "PalomarArchive/mathdiscoveries--gcd-omega-graph-nested-colourings-threshold--80f04e639290",
+        "source_repository": "mathdiscoveries/gcd-omega-graph-nested-colourings-threshold"
+      }
+    ]
+  },
+  "statement_hash": "sha256:19d93668bc779955fdcdc924c57c76afb813912e69eddee243727e2259b5410b"
+}

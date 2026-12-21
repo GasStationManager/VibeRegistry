@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000100",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000100",
+  "version": 1,
+  "title": "Individual and uniform bounds for signed prefix minima",
+  "abstract": "For each positive integer K we construct a strictly increasing sequence of positive integers with divergent total distance to every real lattice of spacing greater than one and with term-to-preceding-sum ratio limsup 1/2. The least absolute signed sum of the first 1+3j terms is K for every nonnegative integer j. Hence no eventual bound is shared by all admissible sequences. For a sequence of nonnegative integers in any order, a natural number C bounds the minima at every prefix exactly when each term is at most the sum of all preceding terms plus C. In particular a positive first term and ratio limsup below one imply a bound depending on that sequence.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/mo-515847-lean",
+  "commit": "bb4f6a633b424741611e04fb8fbbcf4434a3a315",
+  "project_path": null,
+  "declarations": [
+    "MO515847Extensions.FixedK.source_fixed_K",
+    "MO515847Extensions.FixedK.no_uniform_final_bound",
+    "MO515847Extensions.signedSum_approx_of_excess_le",
+    "MO515847Extensions.signedMinimum_all_le_iff",
+    "MO515847Extensions.source_signedMinimum_bounded",
+    "MO515847Extensions.source_signedMinimum_limsup_lt_top"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B13",
+      "11B75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T15:06:16Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bb4f6a633b424741611e04fb8fbbcf4434a3a315",
+        "fork_repository": "PalomarArchive/Ranbaixin--mo-515847-lean--45c2709aff38",
+        "source_repository": "Ranbaixin/mo-515847-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5e5801a636a0cf8334aa38a2d98a4cddfcec4ba9899ce9b2c215343e46e7791b"
+}

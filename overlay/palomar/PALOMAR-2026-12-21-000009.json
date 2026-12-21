@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000009",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000009",
+  "version": 1,
+  "title": "Reciprocal Fourier Extremal Constant at A = 4 (C_97a >= 10^10 / 11750175505)",
+  "abstract": "Formalization in Lean 4.36.0 proving the Carneiro-Milinovich-Soundararajan dual Fourier integral inequality G(0) - 4 * int_{|t|>1} max(Re(F G(t)), 0) dt <= (11750175505 / 10^10) * int |G(x)| dx for all even continuous integrable functions G on R with integrable positive Fourier tail on {|t| > 1}. Passing to the supremum and reciprocal yields the informal corollary C^+(4) <= 11750175505 / 10^10 and C_97a = 1 / C^+(4) >= 10^10 / 11750175505 > 0.851051117980.",
+  "authors": [
+    "G. Du"
+  ],
+  "repository": "https://github.com/math-optimization-problems/c97a-reciprocal-fourier-extremal-constant",
+  "commit": "65ca7297933b04a25d3e11821a0282afc1a5790d",
+  "project_path": "lower-bound-lean",
+  "declarations": [
+    "ErdosC97a.cms_c97a_dual_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.NT",
+      "math.FA"
+    ],
+    "msc2020": [
+      "42A38",
+      "11N05",
+      "41A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T02:16:14Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "65ca7297933b04a25d3e11821a0282afc1a5790d",
+        "fork_repository": "PalomarArchive/math-optimization-problems--c97a-reciprocal-fourier-extremal-constant--7aa6a06e32fd",
+        "source_repository": "math-optimization-problems/c97a-reciprocal-fourier-extremal-constant"
+      }
+    ]
+  },
+  "statement_hash": "sha256:42d6dd1545a7ab32967109dc79218853ae98cb1128408f7cdd9c68d1537440c2"
+}

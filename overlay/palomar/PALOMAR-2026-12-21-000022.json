@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000022",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000022",
+  "version": 1,
+  "title": "A Counterexample to Pestov's Conjecture via the Automorphism Group of the Binary Canopy Tree",
+  "abstract": "Standalone Lean 4.35.0 formalization over Mathlib refuting Pestov's conjecture (Contemp. Math. 215, 1998, Conjecture 11.5; Bartošová and Zucker, Comment. Math. Univ. Carolin. 60, 2019, Conjecture 1.1) that for a Hausdorff topological group G, the canonical morphism of pointed right G-flows S(G) → E(M(G)) from the greatest ambit to the enveloping ambit of the universal minimal flow is an isomorphism if and only if G is precompact. Challenge.lean specifies the textbook definitions of left-uniformity precompactness (`Precompact`), continuous right G-flows (`Action`), equivariant continuous maps (`Action.Hom`), minimality (`Action.IsMinimal`), greatest G-ambits (`Action.Greatest`), universal minimal flows (`Action.UniversalMinimal`), enveloping ambits (`Action.Envelope`, `Action.embed`, `Action.envelopeAction`), canonical pointed ambit morphisms (`Canonical`), and the level-preserving automorphism group `Tree` of the binary canopy tree on `Vertex = ℕ × ℕ` with parent map `(n, k) ↦ (n + 1, k / 2)` under pointwise convergence, and states four compared theorems: (1) `PestovCounterexample.tree_topological_properties`, establishing that `Tree` is a Hausdorff, locally compact, second countable, non-discrete, non-precompact topological group; (2) `PestovCounterexample.tree_has_greatest_ambit_and_universal_minimal_flow`, establishing that `Tree` admits a compact Hausdorff greatest `Tree`-ambit and a compact Hausdorff universal minimal flow (universal over compact Hausdorff test flows in any universe `v`); (3) `PestovCounterexample.tree_canonical_iso`, establishing that for every compact Hausdorff greatest `Tree`-ambit `(X, s)` and every compact Hausdorff universal minimal flow `(Y, b)` (with `Action.UniversalMinimal.{0} b`), there exists a unique canonical morphism `e : X → b.Envelope`, which is a homeomorphism `X ≃ₜ b.Envelope` sending `a.act s g` to `b.embed g` for all `g : Tree`; and (4) `PestovCounterexample.counterexample_to_pestov_conjecture`, the existential formulation combining (1)–(3) for a topological group `G`. The companion mathematical paper is deposited at Hexagon (`hexagon:2612.03748v1`). Scope boundary: two expository remarks in the companion preprint (the graph-theoretic identification of `Tree` with the full automorphism group of the unrooted canopy tree, and the point-separation corollary via Pestov 1998, Corollary 11.3) and standard topological equivalences (such as completion-based precompactness or Polishness) are outside the compared Lean declarations. All four theorems in Solution.lean match Challenge.lean in Lean 4.35.0 under the MIT license with zero `sorry` outside Challenge.lean, zero `native_decide`, zero `_private` constants in Challenge.lean, and only the three standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/pestov-conjecture-counterexample",
+  "commit": "70dcbf23007b71f735c92a5e7470bae3faebb6b5",
+  "project_path": null,
+  "declarations": [
+    "PestovCounterexample.tree_topological_properties",
+    "PestovCounterexample.tree_has_greatest_ambit_and_universal_minimal_flow",
+    "PestovCounterexample.tree_canonical_iso",
+    "PestovCounterexample.counterexample_to_pestov_conjecture"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "math.GR",
+      "math.GN"
+    ],
+    "msc2020": [
+      "37B05",
+      "22F50",
+      "22D05",
+      "20E08"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T03:23:54Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "70dcbf23007b71f735c92a5e7470bae3faebb6b5",
+        "fork_repository": "PalomarArchive/truth-mines--pestov-conjecture-counterexample--c327b83a45da",
+        "source_repository": "truth-mines/pestov-conjecture-counterexample"
+      }
+    ]
+  },
+  "statement_hash": "sha256:95eaa7bb371f306034950dfbb4a3ea3178ed47e1c8b16a43273d34ada6c97897"
+}

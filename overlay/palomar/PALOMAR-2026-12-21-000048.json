@@ -1,0 +1,64 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000048",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000048",
+  "version": 1,
+  "title": "Prime Lambert sums at powers of one base",
+  "abstract": "A finite sum of prime Lambert series at powers of one integer base with uniformly bounded integer weights is rational exactly for finite support. The same criterion holds for periodic prime contributions, polynomial numerators and distinct cyclotomic denominators.",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/lambert-series-and-recurrences",
+  "commit": "c59132e66e927c7ff1f9212ff48e9878950023d9",
+  "project_path": "prime-lambert-sums-at-powers/lean",
+  "declarations": [
+    "PrimePowersLambert.power_converges",
+    "PrimePowersLambert.summable_case",
+    "PrimePowersLambert.rational_powers",
+    "PrimePowersLambert.independent_powers",
+    "PrimePowersLambert.tail_converges",
+    "PrimePowersLambert.configuration",
+    "PrimePowersLambert.integral_cost",
+    "PrimePowersLambert.rational_cost",
+    "PrimePowersLambert.integral_finite",
+    "PrimePowersLambert.finite_rational",
+    "PrimePowersLambert.periodic_criterion",
+    "PrimePowersLambert.numerator_converges",
+    "PrimePowersLambert.rational_numerators",
+    "PrimePowersLambert.cofactor_independent",
+    "PrimePowersLambert.cyc_converges",
+    "PrimePowersLambert.rational_cyclotomic",
+    "PrimePowersLambert.independent_cyclotomic"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T07:11:53Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c59132e66e927c7ff1f9212ff48e9878950023d9",
+        "fork_repository": "PalomarArchive/twinheterodox--lambert-series-and-recurrences--523780844e5d",
+        "source_repository": "twinheterodox/lambert-series-and-recurrences"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f6dba797f91f21a50561a8d45f2b7487779b217f62917e8ec8c090a9721e3042"
+}

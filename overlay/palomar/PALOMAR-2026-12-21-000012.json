@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000012",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000012",
+  "version": 1,
+  "title": "Two rational Ahmes series with doubly exponential denominators (Kovač and Tao)",
+  "abstract": "Erdős and Graham asked how fast an increasing sequence of positive integers a_n can grow if the sums of 1/a_n and of 1/(a_n - 1) are both rational. Proves a theorem of Kovač and Tao: there are a number b > 1 and such a sequence for which a_n^(1/b^n) tends to infinity. The statement is copied verbatim from Google DeepMind's formal-conjectures repository, where it is recorded as solved without a formal proof. The terms come in pairs close to m^2 and 2m^2, where m is a power of 2 that grows from one pair to the next. Small integer changes in a pair correct the error left in the two sums by the pairs before it, so the attainable pairs of sums fill a rectangle, which contains a rational point.\nResearch context: this is part of Erdős problem 265, whose general question on the attainable growth is open. The sequence of the proof satisfies the statement with b = 41/40; no attempt was made to find the largest b. The audience is researchers in number theory who work on the irrationality of series, and Lean users who need sequences with prescribed sums. For them the file states the correction of an error by one pair (`AhmesPair.step`) and the existence of a sequence for every pair of sums in a rectangle (`AhmesPair.exists_seq`).",
+  "authors": [
+    "Gonzalo Olivares Velázquez"
+  ],
+  "repository": "https://github.com/GurdjieffTrader/lean-aportes",
+  "commit": "30965e00292c68ae8c1d933a9c15b08b9f24d229",
+  "project_path": null,
+  "declarations": [
+    "Erdos265.erdos_265.variants.kovac_tao"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72",
+      "11D68"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T02:36:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "30965e00292c68ae8c1d933a9c15b08b9f24d229",
+        "fork_repository": "PalomarArchive/GurdjieffTrader--lean-aportes--9a53df8657fe",
+        "source_repository": "GurdjieffTrader/lean-aportes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fe41ee14901172cf0a26cba55e5eafee64af4e49fd082513e910e4596449a1b6"
+}

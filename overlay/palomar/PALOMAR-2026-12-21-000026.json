@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000026",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000026",
+  "version": 1,
+  "title": "Erdős Problem #169: a Lean 4 verified lower bound f(4) > 4.441121944348 for the length-four extremal reciprocal sum",
+  "abstract": "Erdős Problem #169 asks for the size of f(k), the supremum of the reciprocal sums of the sets of positive integers that contain no arithmetic progression of length k, and in particular whether f(k) / log W(k) tends to infinity. The general statement is open and is not addressed. This entry proves in Lean 4 a strict lower bound for the fixed value k = 4: f(4) > 4441121944348 / 10^12 = 4.441121944348. The statement uses the definitions of google-deepmind/formal-conjectures (Erdos169.f and the arithmetic-progression predicates), restated word for word in a Mathlib-only Challenge. The witness is an explicit finite edit of a base-55 Kempner set (960 additions and 1,231 deletions, giving 21^96 - 271 positive integers). Its freedom from four-term progressions is checked by a packed-bit certificate that the kernel evaluates, and its reciprocal sum is bounded below by a polynomial potential argument in exact integer arithmetic.",
+  "authors": [
+    "Nicolas Fernando Martini"
+  ],
+  "repository": "https://github.com/rolottr/erdos-169-four-ap-reciprocals",
+  "commit": "41f833c921e0e8ec32e70df6c26b22037ad98938",
+  "project_path": "project",
+  "declarations": [
+    "Record.precise",
+    "Record.strict_lower"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B25",
+      "11B30",
+      "11Y60"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T03:37:34Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "41f833c921e0e8ec32e70df6c26b22037ad98938",
+        "fork_repository": "PalomarArchive/rolottr--erdos-169-four-ap-reciprocals--afc0ebe5e483",
+        "source_repository": "rolottr/erdos-169-four-ap-reciprocals"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c0d66024130b299290e0433d0fe85f5120184b95a38921d7fceb8dcff56c8e04"
+}

@@ -1,0 +1,76 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000043",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000043",
+  "version": 1,
+  "title": "Bilinear recovery rates and separation of Gram extensions",
+  "abstract": "For rectangular matrix spaces over any field, minimum dimension expansion multiplies under tensor products. For bilinear recovery with equal input dimensions d > 0, a nonempty finite token alphabet and a common second map, zero expansion precludes recovery at every positive power. At positive expansion h the Nth root of the minimum label count tends to d/h. Over the integers h is the least expansion among prime reductions. Gram extensions with identical one-copy diagonal data and flattening ranks can have exponentially different costs. For the centered Gram interpolation at width 64, power 10 and t = 1/10, every exact real recovery using the minimum of 882 labels has an aggregate product of Euclidean site-map operator norms greater than 1,260,000,000.",
+  "authors": [
+    "Burc Gokden"
+  ],
+  "repository": "https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry",
+  "commit": "5d642fd76228b634e52e93e36284d6cfc87152ea",
+  "project_path": "PLDRGeometryExtensions/RecoveryRates",
+  "declarations": [
+    "PLGAInterpolation.triangular_entry",
+    "PLGASeparation.endpoint",
+    "PLGASeparation.endpoint64",
+    "PLGASeparation.three_ranks",
+    "PLGASeparation.same_diagonal",
+    "PLGASeparation.symmetry_iff",
+    "PLGASeparation.generic",
+    "PLGASeparation.simultaneous",
+    "PLGASeparation.instability",
+    "PLGASeparation.explicit",
+    "PLGASeparation.tenth_power",
+    "PLGASeparation.norm_example",
+    "PLGASeparation.approach",
+    "BilinearRates.expansion_minimum",
+    "BilinearRates.gamma_tensor",
+    "BilinearRates.gamma_power",
+    "BilinearRates.recovery_bound",
+    "BilinearRates.power_lower",
+    "BilinearRates.zero_impossible",
+    "BilinearRates.field_rate",
+    "BilinearRates.worst_prime",
+    "BilinearRates.integral_lower",
+    "BilinearRates.star_zero",
+    "BilinearRates.integral_system",
+    "BilinearRates.integer_rate",
+    "BilinearRates.polar_expansion",
+    "BilinearRates.triangular_expansion"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.RA"
+    ],
+    "msc2020": [
+      "15A69",
+      "15A18",
+      "15B36"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T06:28:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5d642fd76228b634e52e93e36284d6cfc87152ea",
+        "fork_repository": "PalomarArchive/burcgokden--PLDR-LLM-Tensor-Geometry--0f688afec171",
+        "source_repository": "burcgokden/PLDR-LLM-Tensor-Geometry"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2cd9ed82b5aeeec81ce5ca61d255b9b2c341dd9c06d128ecf6d21f8c23f1db0c"
+}

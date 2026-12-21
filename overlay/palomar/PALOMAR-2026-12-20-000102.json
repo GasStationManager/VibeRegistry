@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000102",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000102",
+  "version": 1,
+  "title": "Exceptional heights for every positive quadratic cutoff",
+  "abstract": "Let F count the distinct integers n at least ceil(λm²) for which τ(n²+m²) differs from twice the number of nonnegative integer solutions to n²−4y(y+m)=x². For every fixed λ>0 and all positive m with prime factors congruent to 1 modulo 4, the normalized count has a main term given by explicit local weights. Lean proves an effective O_λ(m^(2/3)) bound on the count error and convergence of the normalized error to zero. For 1/24 ≤ λ < 1/20 the limits along powers of 13 and 5 differ by sqrt(1−20λ)/10. The proof also gives a sharp discrepancy inequality for arbitrary sets of residue classes in a finite interval.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/mo-516332",
+  "commit": "8a22769d5a20848601680cbb9deb652fac4dc583",
+  "project_path": null,
+  "declarations": [
+    "Mo516332.General.residue_count",
+    "Mo516332.General.full_periods",
+    "Mo516332.General.interval_error",
+    "Mo516332.General.family_interval",
+    "Mo516332.General.family_exact",
+    "Mo516332.General.length_error",
+    "Mo516332.General.family_error",
+    "Mo516332.General.family_sum_error",
+    "Mo516332.General.distinct_error",
+    "Mo516332.General.distinct_cube",
+    "Mo516332.General.relative_error",
+    "Mo516332.General.two_limits"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11A25",
+      "11E25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T15:12:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8a22769d5a20848601680cbb9deb652fac4dc583",
+        "fork_repository": "PalomarArchive/Ranbaixin--mo-516332--6ffcdc476106",
+        "source_repository": "Ranbaixin/mo-516332"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1c5d1409cd3c4cc997efd7782163d9b676d751035777f06df24ce31ea804984d"
+}

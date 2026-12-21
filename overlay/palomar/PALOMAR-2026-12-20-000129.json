@@ -1,0 +1,97 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000129",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000129",
+  "version": 1,
+  "title": "Counterexamples to subgame-perfect equilibrium payoff existence in finite stochastic games",
+  "abstract": "We apply the five-player quitting-game example developed by Marcos Cardozo to resolve 20 explicitly posed all-start subgame-perfect existence questions in we-solve Econ-1(a)–(d), including the eight in Formal Conjectures #7960, and four additional discounted-only corollaries. One ordinary quitting game with a fixed perpetual payoff vector and a positive tolerance excludes unrestricted behavioral subgame incentives under six evaluations. These are uniform expected averages, uniform normalized discounting, joint Cesàro–discounted uniformity, expected pathwise liminf, liminf of expected averages, and convergent expected averages with upper-limit deviations. The refutations cover both all-start and prescribed-start existence for unrestricted, stationary, clocked Markov, finite-memory and periodic Markov witnesses. The original eight declarations use the precise game and payoff definitions in PR #7968. The periodic-exit-game question of Moustakas also has a negative answer, as Cardozo establishes. Further proved applications cover the terminal subgame-perfect question in we-solve Econ-10(d), ordinary stationary Nash nonexistence, zero-live-reward signed recursive games, and deterministic one-unit-prize games. The deterministic prize game refutes the same six subgame-perfect criteria. A further five-player public winner-set lottery gives counterexamples with binary stage rewards and eventual state constancy, and with Büchi, co-Büchi, two-priority parity, and mixed reachability–safety objectives. The latter five declarations rule out subgame-perfect existence even from a prescribed initial state. The same five qualitative classes are refuted under deterministic transitions with exactly seven players. Two independent strategic players enforce an approximate uniform modular draw at each exit history, and the full behavioral regret transfer preserves a positive tolerance.",
+  "authors": [
+    "Bo Cowgill"
+  ],
+  "repository": "https://github.com/bocowgill/subgame-perfect-equilibrium-counterexamples",
+  "commit": "a0604c055707bf006e1ced1245af3cb41e331533",
+  "project_path": null,
+  "declarations": [
+    "Cardozo.uniform_equilibrium_false",
+    "Cardozo.finite_memory_uniform_equilibrium_false",
+    "Cardozo.path_liminf_equilibrium_false",
+    "Cardozo.finite_memory_path_liminf_equilibrium_false",
+    "Cardozo.expected_liminf_equilibrium_false",
+    "Cardozo.finite_memory_expected_liminf_equilibrium_false",
+    "Cardozo.limiting_mean_equilibrium_false",
+    "Cardozo.finite_memory_limiting_mean_equilibrium_false",
+    "Cardozo.ordinary_quitting_counterexample",
+    "Cardozo.common_counterexample_all_criteria",
+    "Cardozo.all_start_criteria_false",
+    "Cardozo.prescribed_start_criteria_false",
+    "Cardozo.discounted_equilibrium_false",
+    "Cardozo.finite_memory_discounted_equilibrium_false",
+    "Cardozo.joint_equilibrium_false",
+    "Cardozo.finite_memory_joint_equilibrium_false",
+    "Cardozo.stationary_all_start_false",
+    "Cardozo.markov_all_start_false",
+    "Cardozo.stationary_prescribed_start_false",
+    "Cardozo.markov_prescribed_start_false",
+    "Cardozo.periodic_markov_prescribed_start_false",
+    "Cardozo.stationary_uniform_equilibrium_false",
+    "Cardozo.markov_uniform_equilibrium_false",
+    "Cardozo.stationary_path_liminf_equilibrium_false",
+    "Cardozo.markov_path_liminf_equilibrium_false",
+    "Cardozo.stationary_expected_liminf_equilibrium_false",
+    "Cardozo.markov_expected_liminf_equilibrium_false",
+    "Cardozo.stationary_limiting_mean_equilibrium_false",
+    "Cardozo.markov_limiting_mean_equilibrium_false",
+    "Cardozo.stationary_joint_equilibrium_false",
+    "Cardozo.markov_joint_equilibrium_false",
+    "Cardozo.stationary_discounted_equilibrium_false",
+    "Cardozo.markov_discounted_equilibrium_false",
+    "Cardozo.ordinary_stationary_counterexample",
+    "Cardozo.ordinary_stationary_existence_false",
+    "Cardozo.signed_recursive_counterexample",
+    "Cardozo.unit_prize_uniform_false",
+    "Cardozo.terminal_quitting_spe_false",
+    "Cardozo.unit_prize_all_criteria_false",
+    "Cardozo.binary_stage_prescribed_false",
+    "Cardozo.buchi_spe_prescribed_false",
+    "Cardozo.cobuchi_spe_prescribed_false",
+    "Cardozo.two_priority_parity_spe_prescribed_false",
+    "Cardozo.reachability_safety_spe_prescribed_false",
+    "Cardozo.det_binary_stage_prescribed_false",
+    "Cardozo.det_buchi_spe_prescribed_false",
+    "Cardozo.det_cobuchi_spe_prescribed_false",
+    "Cardozo.det_two_priority_parity_spe_prescribed_false",
+    "Cardozo.det_reachability_safety_spe_prescribed_false"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "econ.TH",
+      "math.OC"
+    ],
+    "msc2020": [
+      "91A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T17:49:00Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a0604c055707bf006e1ced1245af3cb41e331533",
+        "fork_repository": "PalomarArchive/bocowgill--subgame-perfect-equilibrium-counterexamples--d45f882f2e89",
+        "source_repository": "bocowgill/subgame-perfect-equilibrium-counterexamples"
+      }
+    ]
+  },
+  "statement_hash": "sha256:85f44dbf7e26c3d978142c465f0f234520df25526d6031d0c9ab234f45078ba9"
+}

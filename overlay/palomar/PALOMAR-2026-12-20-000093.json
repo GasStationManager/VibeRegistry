@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000093",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000093",
+  "version": 1,
+  "title": "Even-hole-free graphs always had bisimplicial vertices",
+  "abstract": "A new, self-contained proof and Lean 4 formalization of both assertions of Theorem 1.2 of Addario-Berry, Chudnovsky, Havet, Reed and Seymour (2008). The original proof of the hole assertion was acknowledged to be defective in a 2020 corrigendum. Chudnovsky and Seymour subsequently established the clique assertion in 2023 using decomposition machinery. We establish the hole assertion and reprove the clique assertion within a single simultaneous induction, without assuming the 2023 theorem or using its decomposition machinery. Specifically, in every finite simple even-hole-free graph, the antineighbourhood of any non-dominating hole or non-dominating clique of size at most two contains a vertex bisimplicial in the original graph. The empty-clique case gives Reed's conjecture for nonempty graphs. The proof develops local structural reductions, parity-certified graph constructions, neighbourhood restoration and extremal descent. All five principal formal statements are independently specified in the Challenge and verified against the production proof using Comparator.",
+  "authors": [
+    "D.S. McNeil"
+  ],
+  "repository": "https://github.com/dsm054/graphs_even_hole_free_bisimplicial",
+  "commit": "ce4a044eea4e12871d3c4be96945b729dca450ca",
+  "project_path": null,
+  "declarations": [
+    "EvenHoleFreeGraphs.hole_protection_induction",
+    "EvenHoleFreeGraphs.hole_protection",
+    "EvenHoleFreeGraphs.clique_protection",
+    "EvenHoleFreeGraphs.simultaneous_protection",
+    "EvenHoleFreeGraphs.exists_bisimplicial"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C75",
+      "05C69"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T14:42:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ce4a044eea4e12871d3c4be96945b729dca450ca",
+        "fork_repository": "PalomarArchive/dsm054--graphs_even_hole_free_bisimplicial--4b4cecc14de6",
+        "source_repository": "dsm054/graphs_even_hole_free_bisimplicial"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0fa666da872765c89a21529d664817ae6ba945cd11a997f8bf4731c6a2b8649a"
+}

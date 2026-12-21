@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-19-000267",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-19-000267",
+  "version": 2,
+  "title": "VacuumTransport",
+  "abstract": "For smooth vacuum Lorentz metrics on an open subset of real m-space, m ≥ 4, local uniform convergence to a smooth Lorentz metric and a locally uniform Lᵖ bound on first derivatives for p > 3 imply the Einstein–massless Vlasov identities along a subsequence. The measure is the physical trace of the quadratic gradient defect. Lean constructs it, proves positivity, null support, evenness, stress and Hamiltonian transport, and obtains compatible measures on countably many charts along one subsequence. Each chart may have its own exponent above three. The proof imposes no coordinate gauge, phase ansatz, second-derivative bound or separation of wavelengths. It gives the homogeneous forward Burnett conclusion for smooth limits. The selection also includes interpolation, singular integral, multiplier, square function, commutator and matrix defect measure theorems. An explicit vacuum wave sequence gives a nonzero physical trace. A flat sequence at p = 3 has uniformly integrable cubic derivative densities and a divergent Riesz maximal function in L∞. An order-four distribution separates the symbol constraints from the quantitative cap estimates.",
+  "authors": [
+    "Gilbert Alexandre"
+  ],
+  "repository": "https://github.com/gilbertalexandre/vacuum-transport-lean",
+  "commit": "5971f0e874c723db083a595bc65a599ef4817275",
+  "project_path": null,
+  "declarations": [
+    "VacuumTransport.Challenge.lorentzian_M5_ricci_ward_M21_and_covariance_ideal",
+    "VacuumTransport.Challenge.riesz_thorin_calderon_zygmund_mikhlin_littlewood_paley",
+    "VacuumTransport.Challenge.caploc_trilinear_M13_cap_sum_and_diagonal_vanishing",
+    "VacuumTransport.Challenge.maximal_majorant_hajlasz_vector_square_and_bony_M7",
+    "VacuumTransport.Challenge.gerard_defect_measure_gauge_free_traces_and_plane_wave",
+    "VacuumTransport.Challenge.einstein_hilbert_palatini_expansion_and_cubic_vertex"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AP",
+      "math-ph"
+    ],
+    "msc2020": [
+      "83C05",
+      "83C35",
+      "35L70",
+      "35B27"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T21:57:29Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5971f0e874c723db083a595bc65a599ef4817275",
+        "fork_repository": "PalomarArchive/gilbertalexandre--vacuum-transport-lean--912810847f4a",
+        "source_repository": "gilbertalexandre/vacuum-transport-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:04f64e785eb6b0f6ce39939f169294e500868a5e83207fd285dc6b8e2ffd4bee"
+}

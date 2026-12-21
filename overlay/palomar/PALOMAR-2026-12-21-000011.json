@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000011",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000011",
+  "version": 1,
+  "title": "A tight lower bound for Shellsort networks",
+  "abstract": "Lean formalization of matching size and depth bounds for complete-pass Shellsort networks, with a summed inversion bound and a lower bound on the number of distinct gaps for near-optimal size.",
+  "authors": [
+    "Obinna Okechukwu"
+  ],
+  "repository": "https://github.com/obinnaokechukwu/math-results",
+  "commit": "6177c9d13f0d480fb4fab353d31b1c09d9f44096",
+  "project_path": "results/shellsort-networks",
+  "declarations": [
+    "Shellsort.Network.optimality",
+    "Shellsort.inversion_bound",
+    "Shellsort.Network.sorting_distinct_gaps"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68P10",
+      "68Q17"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T02:31:06Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6177c9d13f0d480fb4fab353d31b1c09d9f44096",
+        "fork_repository": "PalomarArchive/obinnaokechukwu--math-results--b3279f979e88",
+        "source_repository": "obinnaokechukwu/math-results"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9a3b6fecb833d224dce63025326287b631a3b87b21e0c435226adb05e61698d8"
+}

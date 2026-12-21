@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000130",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000130",
+  "version": 1,
+  "title": "On Chebyshev's problem and the rigidity of Cartan's cubics",
+  "abstract": "How small can the peak of ‖T(x,x)‖² on the unit sphere be at fixed Frobenius norm? For a nonzero real symmetric cubic tensor T in dimension n ≥ 3, Theorem A gives the lower bound r = ‖T‖²/N, where N = n(n+2)/2. Equality holds exactly for Cartan’s cubics in dimensions 5, 8, 14 and 26, up to scale and orthogonal change of variables. Let C consist of zero and all equality cases. In other dimensions C = {0}. The deviation δ = max_{‖x‖=1} |‖T(x,x)‖²/r − 1| satisfies δ ≥ c dist(T,C)/‖T‖ with c = 1/100. Outside the four dimensions, δ has a minimum in each dimension. In dimension three it is 1/14, attained only by the ternary Chebyshev cubic up to scale and rotation. In every excluded dimension n ≥ 4 it exceeds 1/14.\n\nTheorem B assumes the rescaled one-loop Wess–Zumino equation. Its gradient potential A is bounded below by −N/(4(n+10)) on real symmetric couplings in n ≥ 3 dimensions, with equality exactly at Cartan cubics of squared norm 2N/(n+10). From nonzero symmetric initial data the forward solution exists uniquely and stays symmetric and nonzero. Write A₄ for the quartic part of A and T̂ = √N T/‖T‖. The quartic excess X = (4/3)(A₄(T̂) − N(n+10)/16) never increases. Initial X ≤ 1/196 forces one of the four dimensions and convergence to a single minimizer.\n\nFor a bilinear map μ from ℝᵈ × ℝᵈ to ℝᵈ, d ≥ 1, suppose |‖μ(x,y)‖² − ‖x‖²‖y‖²| ≤ ε‖x‖²‖y‖² for all x,y. Lean proves d ∈ {1,2,4,8} for ε ≤ 31/169 or ε < 1/d. The paper proves this dimension restriction for all ε < 1. For ε < 1/d or ε ≤ 1/16, one length-multiplying product satisfies both the Frobenius and operator bounds of Theorem 4.2.",
+  "authors": [
+    "Robert R. MacGregor"
+  ],
+  "repository": "https://github.com/macgregor-sudo/cartan-cubic-rigidity",
+  "commit": "1c921b988e92d1661df6d328449ff43a8aab879d",
+  "project_path": null,
+  "declarations": [
+    "Challenge.CartanRigidity.theorem_A",
+    "Challenge.CartanRigidity.theorem_B",
+    "Challenge.CartanRigidity.tolerant_hurwitz"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.RA",
+      "math-ph"
+    ],
+    "msc2020": [
+      "15A69",
+      "17A75",
+      "53C40",
+      "81T17"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T17:55:26Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1c921b988e92d1661df6d328449ff43a8aab879d",
+        "fork_repository": "PalomarArchive/macgregor-sudo--cartan-cubic-rigidity--3363a4923a0c",
+        "source_repository": "macgregor-sudo/cartan-cubic-rigidity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:adf7af5bc288e748223f061f1a25d398b94fbd12dbb3fb5fe52295497b744afb"
+}

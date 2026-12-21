@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000027",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000027",
+  "version": 1,
+  "title": "Sharp resource costs for approximating a reversible binary movie",
+  "abstract": "For the prescribed reversible binary process and fixed positive design parameters, the infima of stationary entropy production, mean jump rate and peak escape rate over finite stationary hidden models in the fixed-window total-variation ball have matching orders ε⁻¹, ε⁻¹ and ε⁻². A single finite witness realizes the three upper bounds and the stated exact observable constraints.",
+  "authors": [
+    "Mark Gladden"
+  ],
+  "repository": "https://github.com/VanGogh7777/c195-lean",
+  "commit": "2bbc6544bfd6ae559f1ff0953daef3696602b82f",
+  "project_path": null,
+  "declarations": [
+    "C195Palomar.frozenRateWithExactObservables"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60J27",
+      "82C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T03:42:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2bbc6544bfd6ae559f1ff0953daef3696602b82f",
+        "fork_repository": "PalomarArchive/VanGogh7777--c195-lean--8fea669e7887",
+        "source_repository": "VanGogh7777/c195-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ef6235703d7bc660a28ce4db6a6a3387e47ec38a6973c4cc23c8d13c9ab95eb9"
+}

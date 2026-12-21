@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000065",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000065",
+  "version": 1,
+  "title": "Spectral linear matrix inequalities for derivative cones",
+  "abstract": "Let A be a homogeneous linear pencil of real symmetric matrices of order d with A(e) positive definite. For every k from zero through d, the hyperbolicity cone of the kth directional derivative of det A along e is the positive semidefinite locus of one real symmetric linear pencil. Its order is the square of the binomial coefficient choose(d,k+1), bounded by d^(2k+2). The proof also establishes positivity in the direction e, homogeneity and real-rootedness.",
+  "authors": [
+    "Mario Kummer"
+  ],
+  "repository": "https://github.com/ExtremeRay/spectral-lmi",
+  "commit": "b27ed63b8b29861c5fbf965b382bc86baeb642d2",
+  "project_path": null,
+  "declarations": [
+    "SpectralLMI.spectral_linear_matrix_inequalities"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AG",
+      "math.OC"
+    ],
+    "msc2020": [
+      "15A39",
+      "90C22",
+      "20C30",
+      "14P10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T11:14:31Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b27ed63b8b29861c5fbf965b382bc86baeb642d2",
+        "fork_repository": "PalomarArchive/ExtremeRay--spectral-lmi--e586624d859d",
+        "source_repository": "ExtremeRay/spectral-lmi"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6ead6690d8670825de2ca4f70bcf75ddfb8771d0bea858d17591918ab11f6b66"
+}

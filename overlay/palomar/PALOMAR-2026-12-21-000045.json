@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000045",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000045",
+  "version": 1,
+  "title": "coloring-channel-capacity",
+  "abstract": "Source-based Lean 4.36.0 + Mathlib4 formalization adapting and extending Bariffi, Cohen, Wachter-Zeh, and Yaakobi (arXiv:2612.27023v1) on the extremal capacity of coloring channels over exact real arithmetic R. The seven individual headline theorems verified in comparator.json establish: (1) unconditional resolution of Conjecture VII.14 for t = 4 and all integer c >= 2 (conquering the entire previously open infinite family c >= 11 plus self-contained proofs for c in [2, 10] without invoking Gubarev 2018) together with exact strict uniqueness of optimal integer-core uniform sunflowers (Conjecture VII.14 for t >= 5, c >= 3 and continuous t = 4 real-core optimality remain open); (2) a sharpened (k - 1) single-coloring-deletion Coloring-Telescoping Split-Shearer lemma improving Lemma D.4 from (1 - zeta)^(-k) to (1 - zeta)^(-(k - 1)), resolving Section VIII Open Problem #2 (lim_{t -> infinity} Theta(t, c) / Theta_sun(t, c) = 1 for every fixed c >= 2 with explicit non-asymptotic rates) and tightening Theorem VII.9 from 1.695 to 1.461 (and the t >= 25 exponent from -(1 + ln t) to -ln t), plus uniform integer-core factors 1.473 (t >= 3, c >= 3) and self-contained 1.542 (t >= 3, c = 2); (3) derivative-free spectral theory of general uniform paths (Section VI / Table I open row, all t >= 3 and 0 < x <= c/2): unique secular angle in [pi/(t+3), pi/(t+1)), exact closed-form two-sided sandwich theta_path = Psi(pi/(t+1)) < theta_unip <= Psi(pi/(t+3)) <= theta_cyc = Psi(pi/(2t)) (with asymptotic Theta(1/t^3) gap width as an analytic Taylor corollary outside Lean), and exact limit (sqrt(x) + sqrt(c - x))^2; and (4) universal strict local optimality of real uniform sunflowers across the (2^t - t - 1)-coordinate shared-weight feasible polytope for all t >= 3 (proved algebraically without Lean HasDerivAt calculus) and a strict non-sunflower inequality upgrade of Theorem VII.12 under a 3-disjunct boundary criterion for all t >= 3, c >= 3 (preserving the degenerate boundary corner open). Outside comparator.json, the full repository (ColoringChannels/) also contains primary-source baseline recovery and root non-degeneracy checks (FoundationSpec), five constructive non-vacuity kernel witnesses NV1-NV5, and repository-wide summary bundles.",
+  "authors": [
+    "Yoon-Jong Lee"
+  ],
+  "repository": "https://github.com/kpcpark/coloring-channel-capacity",
+  "commit": "6453d591259405d5969fe5109fafd2cbdb42fd1e",
+  "project_path": null,
+  "declarations": [
+    "ColoringChannels.coloringChannels_mainTheorem1",
+    "ColoringChannels.coloringChannels_mainTheorem2A",
+    "ColoringChannels.coloringChannels_mainTheorem2B",
+    "ColoringChannels.coloringChannels_mainTheorem2C",
+    "ColoringChannels.coloringChannels_mainTheorem3",
+    "ColoringChannels.coloringChannels_mainTheorem4A",
+    "ColoringChannels.coloringChannels_mainTheorem4B"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO",
+      "cs.DM"
+    ],
+    "msc2020": [
+      "94A24",
+      "05C31",
+      "05C35",
+      "05D05",
+      "68Q45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T06:56:30Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6453d591259405d5969fe5109fafd2cbdb42fd1e",
+        "fork_repository": "PalomarArchive/kpcpark--coloring-channel-capacity--7db9873211db",
+        "source_repository": "kpcpark/coloring-channel-capacity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ae19064259cf1822b902c9d05083d9c308a4408274451b215402dafaeb270c82"
+}

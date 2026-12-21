@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000164",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000164",
+  "version": 1,
+  "title": "Dimension-free payment inequality and sharp nested-rounding polytope",
+  "abstract": "The sole compared statement, DimensionFreePayment.dimension_free_path_payment, imports only Mathlib.Analysis.InnerProductSpace.Basic with zero top-level custom definitions (six outer helper definitions with nested local bindings), zero custom interface structures, and zero custom axioms, and its proof in RegistrySolution uses zero open proofs and only Lean's three standard axioms (propext, Classical.choice, Quot.sound) by privately importing Kusner7D.Paper.Statements. Formalizing all three parts of Theorem 3.3 of the cited public v2 preprint (public v2 TeX lines 220-224 and 282-300; lines 226-247 context only), Lean proves: (a) on any finite family of vertex-disjoint paths in a real inner product space H (allowing empty and zero-edge paths) with nonnegative vertex weights, nonnegative edge commitments, self-adjoint idempotent projections, and mutually orthogonal ranges whenever an interior vertex is flagged separate, any direction word w_0 minimizing totalPayment satisfies totalPayment w_0 <= sum_r sum_v delta r v * ||Z r v||^2 simultaneously for every admissible vertex field Z chosen after w_0; (b) for possibly shared commitments a >= b > 0 and nonnegative table entries A, B, C >= 0, the nested expected-payment bound nestedExpPayment A B C u v <= (1/2) * max(a*u, b*v) holds for all u, v in [0, 1] iff A <= a/2, B <= b/2, C <= a/2, and (a - b)*B + b*C <= a*b/2, and for a > b > 0 the table (a/2, b/4, (a + b)/4) saturates the first and fourth constraints and admits no strict single-entry increase preserving the nested comparison; and (c) on a single unit-commitment edge in R with unit weights, identity projection, and values -1/2 and 1/2, projection and admissibility hold while every orientation charges 1/2 > 1/4 = ||Z||^2 at an endpoint yet attains exact equality in the weighted sum. Theorem 3.2 is context only; the seven-dimensional lower bound, the conditional upper-bound reduction (Theorem 1.1 and ExhaustiveRegimeClosure), chamber and discrete-bin lemmas, and all other paper results remain outside this comparison, and no claim of the exact seven-dimensional maximum e(l_1^7) = 14 is made here.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_kusner-7d-manhattan-14",
+  "commit": "5ebd35b4fc6b3d4a6c59798e935d6d2601b0a828",
+  "project_path": "lean",
+  "declarations": [
+    "DimensionFreePayment.dimension_free_path_payment"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.FA",
+      "math.CO"
+    ],
+    "msc2020": [
+      "52C10",
+      "46B20",
+      "52A21",
+      "68V05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T22:42:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5ebd35b4fc6b3d4a6c59798e935d6d2601b0a828",
+        "fork_repository": "PalomarArchive/david44hello--paper_kusner-7d-manhattan-14--79d4e362de03",
+        "source_repository": "david44hello/paper_kusner-7d-manhattan-14"
+      }
+    ]
+  },
+  "statement_hash": "sha256:38a68ae50308df435f9585a3b9d651072d249e7133a17ae231f83d0c7704143c"
+}

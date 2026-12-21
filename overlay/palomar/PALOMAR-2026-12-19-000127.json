@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-19-000127",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-19-000127",
+  "version": 2,
+  "title": "Graffiti.pc 356: total domination and mean distance to leaves",
+  "abstract": "For a finite tree of order at least three, the total domination number bounds the product of the center size and the mean positive distance to the leaf set.",
+  "authors": [
+    "Asad Shahab"
+  ],
+  "repository": "https://github.com/Asad-Shahab/math-results",
+  "commit": "464020a68e2db4a43fe3db094407096a888e7e17",
+  "project_path": null,
+  "declarations": [
+    "Graffiti356Palomar.conjecture356"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C05",
+      "05C12",
+      "05C69"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T03:14:20Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "464020a68e2db4a43fe3db094407096a888e7e17",
+        "fork_repository": "PalomarArchive/Asad-Shahab--math-results--6e5f923592fe",
+        "source_repository": "Asad-Shahab/math-results"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c93e0a77656ec5675aff39c6e382ba9986e151538b975e44dd666911ff14734e"
+}

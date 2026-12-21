@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000073",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000073",
+  "version": 1,
+  "title": "Berlekamp's lower bound for van der Waerden numbers",
+  "abstract": "W(k) is the least N such that every two-colouring of {1, ..., N} has a monochromatic arithmetic progression of k terms. This project proves the theorem of Berlekamp (1968) that W(p + 1) > p * 2^p for every prime p, and from it the form with >= stated in Formal Conjectures (Erdős problem 138). The proof gives the colouring: the colour of j is f(a^j), where a generates the multiplicative group of the field with 2^p elements and f is a linear functional to the field with two elements whose first p values are 1; then the first floor(p/2) and the last ceil(p/2) terms of the p * 2^p are recoloured. Since p is prime, a^d has degree p whenever a^d is not 1, so p consecutive zeros or p + 1 consecutive ones along a progression of difference d would make f zero. Van der Waerden's theorem, that W(k) exists, is also proved, from the Hales-Jewett theorem of Mathlib, because in Lean the infimum of the empty set is 0. The mathematics is classical and no mathematical priority is claimed.",
+  "authors": [
+    "Joel Cruz Cabrera"
+  ],
+  "repository": "https://github.com/joelcanary/berlekamp-vdw-lean",
+  "commit": "fb66213c0353511f5e6e60c939d3a230599fb0b8",
+  "project_path": null,
+  "declarations": [
+    "Erdos138.monoAP_guarantee_set_nonempty",
+    "Erdos138.mul_two_pow_lt_W",
+    "Erdos138.erdos_138.variants.prime"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D10",
+      "11B25",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T13:08:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fb66213c0353511f5e6e60c939d3a230599fb0b8",
+        "fork_repository": "PalomarArchive/joelcanary--berlekamp-vdw-lean--21cbd3d37945",
+        "source_repository": "joelcanary/berlekamp-vdw-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:784e76e9b8fe72e3e0c87074554f1ffb729d8986288a4619c7e45a1c89f6bb85"
+}

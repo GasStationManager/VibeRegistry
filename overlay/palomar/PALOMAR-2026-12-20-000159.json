@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000159",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000159",
+  "version": 1,
+  "title": "StationaryEnds",
+  "abstract": "Stationary vacuum spacetimes in four dimensions can have analytic ends with vanishing mass and nonzero higher multipoles. In Lean the marked germs are classified by their Geroch–Hansen mass and current tensors. The image consists of factorially bounded symmetric trace-free pairs with zero current monopole. The realization gives the signed ADM energy and zero momentum on a constant-time slice. The Kerr metric realizes the full Kerr list. At fixed nonzero mass the two canonical null data sequences classify centered marked ends. The completion theorem starts from the physical field equation and either of the two stated decay conditions. It includes conformal extension of orbit isometries. On a ball exterior with either orbit or rest completeness, the vacuum equations give positive cubic volume growth and a normalized analytic completion without a preliminary decay hypothesis. On a stationary product with smooth extensions at a compact boundary, vacuum in the exterior suffices for equivalence of orbit, rest and spacetime geodesic completeness toward infinity. The two-sided equivalence for the rescaled metrics v⁻ᵖγ holds for |p| < 2 and fails in general at and beyond either endpoint.",
+  "authors": [
+    "Gilbert Alexandre"
+  ],
+  "repository": "https://github.com/gilbertalexandre/stationary-ends-lean",
+  "commit": "3678fc5c60c77f75a50a502f1b2bf0ca61263b09",
+  "project_path": null,
+  "declarations": [
+    "StationaryEnds.Challenge.prescribed_moments_4d_vacuum",
+    "StationaryEnds.Challenge.prescribed_moments_nut_obstruction",
+    "StationaryEnds.Challenge.factorial_class_iff_analytic_radial_solution",
+    "StationaryEnds.Challenge.quasilinear_elliptic_real_analyticity",
+    "StationaryEnds.Challenge.harmonic_ernst_analyticity_and_jet_bounds",
+    "StationaryEnds.Challenge.origin_centering_and_chart_rigidity",
+    "StationaryEnds.Challenge.completion_straightening_and_nested_ball_analyticity"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DG",
+      "math-ph"
+    ],
+    "msc2020": [
+      "83C05",
+      "83C20",
+      "53C21",
+      "35J60"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T21:54:39Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3678fc5c60c77f75a50a502f1b2bf0ca61263b09",
+        "fork_repository": "PalomarArchive/gilbertalexandre--stationary-ends-lean--6c5f0027e5d7",
+        "source_repository": "gilbertalexandre/stationary-ends-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7a2f51e02c7cbfcd637cbb6731e09b2150c8e5fb276252f4abbebe85d3e90d70"
+}

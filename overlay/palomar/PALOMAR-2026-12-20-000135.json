@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000135",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000135",
+  "version": 1,
+  "title": "Hamilton cycles in vertex-transitive graphs of large degree",
+  "abstract": "We give a proof that there exists $D>0$ such that every finite connected vertex-transitive graph of degree at least $D$ has a Hamilton cycle.",
+  "authors": [
+    "Matija Bucic"
+  ],
+  "repository": "https://github.com/mbucic4/hamilton-cycles-lax",
+  "commit": "80ca8047a5cfa46c19e1e7a83cda65ac1e022aa5",
+  "project_path": null,
+  "declarations": [
+    "HamiltonCycles.hamilton_cycles_of_large_degree"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C45",
+      "05C25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T18:27:16Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "80ca8047a5cfa46c19e1e7a83cda65ac1e022aa5",
+        "fork_repository": "PalomarArchive/mbucic4--hamilton-cycles-lax--63fbe9204636",
+        "source_repository": "mbucic4/hamilton-cycles-lax"
+      }
+    ]
+  },
+  "statement_hash": "sha256:42dcc741bf954566014a2edd5e1e5f566a6988bc365dbaa7479ec71b8be6299b"
+}

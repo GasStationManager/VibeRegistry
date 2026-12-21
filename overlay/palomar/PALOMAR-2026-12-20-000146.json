@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000146",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000146",
+  "version": 1,
+  "title": "Cut times and cost profiles for fixed-round search on laminar tests",
+  "abstract": "A deterministic search policy buys a batch of binary tests before seeing any of its replies. For any family of nonempty laminar tests, any round bound and any budget preserved by deleting purchases, we prove an equivalence between adaptive identification and separation by assigning at most one round to each test with a specified decoding rule. In a separate rooted fragment model, we prove that a table storing outward charges, grouped internal maxima and open occupancy accepts a given natural-number budget exactly when an admissible labeling meets it on every target event. The geometric link between the two models and the running time are proved informally in the accompanying manuscript.",
+  "authors": [
+    "Amos Poznanski"
+  ],
+  "repository": "https://github.com/atp89/fixed-round-tree-search",
+  "commit": "dad96b3a3d2ca6b6d6bf091b1277156f8519af28",
+  "project_path": null,
+  "declarations": [
+    "Virtual.raw",
+    "Tables.feasible"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68P10",
+      "05C85"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T20:37:24Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "dad96b3a3d2ca6b6d6bf091b1277156f8519af28",
+        "fork_repository": "PalomarArchive/atp89--fixed-round-tree-search--fbf0c5e68cc9",
+        "source_repository": "atp89/fixed-round-tree-search"
+      }
+    ]
+  },
+  "statement_hash": "sha256:27d8b2458d0b311e02a9c96c155edbeb8644e2c1fc540f702d025f07ae3ca494"
+}

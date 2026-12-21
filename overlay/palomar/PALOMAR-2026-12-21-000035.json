@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000035",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000035",
+  "version": 1,
+  "title": "Improved logarithmic gain (2 + 10/69) for unrestricted prime coverings and Jacobsthal's function",
+  "abstract": "Let Y(x) be the longest interval covered by choosing one residue class for each prime up to x. We prove Y(x) = O(x²/(log x)^(2+10/69)). For positive integers with at most k distinct prime factors, the maximal Jacobsthal function satisfies h(k) = O(k²/(log k)^(10/69)). Both estimates hold unconditionally as their natural-number arguments tend to infinity, improving the exponent 1/8 of PALOMAR-2026-12-04-000091.",
+  "authors": [
+    "Aleksei Voskresenskii"
+  ],
+  "repository": "https://github.com/patators-commits/erdos-687-log-gain-10-69",
+  "commit": "de8c92c9fa41f922f257d6b8001cf3f09df9b1d4",
+  "project_path": null,
+  "declarations": [
+    "PrimeCovering.covering_bound",
+    "PrimeCovering.jacobsthal_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N35",
+      "11N36"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T05:20:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "de8c92c9fa41f922f257d6b8001cf3f09df9b1d4",
+        "fork_repository": "PalomarArchive/patators-commits--erdos-687-log-gain-10-69--144011a12d8b",
+        "source_repository": "patators-commits/erdos-687-log-gain-10-69"
+      }
+    ]
+  },
+  "statement_hash": "sha256:bb998720f3d38b85b890470c9e9587bfcceb7c1e4996657aaedfa3d74657176f"
+}

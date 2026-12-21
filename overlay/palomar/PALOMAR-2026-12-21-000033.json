@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000033",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000033",
+  "version": 1,
+  "title": "NullPenrose",
+  "abstract": "An expanding null sheet joins two spherical cuts. The energy and dipole observed at the last cut bound the area at the first cut, with a cosmological correction and a common rest frame in the equality case. Lean derives the inequality for arbitrary shear from the level metric, the normal connection and the two scalar fields on the sheet. The proof constructs the angular fit and includes the kernel and degree arguments. The charged theorem includes arbitrary shear, radiative Maxwell fields, extremality, the two-charge equality case and smooth examples approaching the threshold at fixed affine duration. Supporting results cover uniformization, the finite-resolution supremum, asymptotic limits and coefficient sharpness. The null-infinity bound uses a regular expanding luminosity foliation, either smooth radial profiles or weighted flux control with angular convergence, and the stated Bondi–Sachs identification of the limiting charge.",
+  "authors": [
+    "Gilbert Alexandre"
+  ],
+  "repository": "https://github.com/gilbertalexandre/null-penrose-lean",
+  "commit": "37a78746304235a9dbe907bbd8ff81ed4e034924",
+  "project_path": null,
+  "declarations": [
+    "NullPenrose.Challenge.comparison_rays_and_photon_sphere_delay",
+    "NullPenrose.Challenge.comparison_identity_at_nonzero_impact",
+    "NullPenrose.Challenge.sky_fit_apriori_and_degree_one",
+    "NullPenrose.Challenge.leraySchauder_continuation",
+    "NullPenrose.Challenge.round_generator_penrose",
+    "NullPenrose.Challenge.sheared_cone_penrose",
+    "NullPenrose.Challenge.tau_one_third_sharpness",
+    "NullPenrose.Challenge.charged_threshold_and_resolution"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DG",
+      "math-ph"
+    ],
+    "msc2020": [
+      "83C57",
+      "83C05",
+      "53C50",
+      "53C21"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T04:23:39Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "37a78746304235a9dbe907bbd8ff81ed4e034924",
+        "fork_repository": "PalomarArchive/gilbertalexandre--null-penrose-lean--98dc70e1509b",
+        "source_repository": "gilbertalexandre/null-penrose-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:167686937d207365db1bad49fb99bf57d713f29c9f7e9f591482bb2273bfb5d5"
+}

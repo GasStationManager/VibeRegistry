@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000110",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000110",
+  "version": 1,
+  "title": "Universal zero-field disorder chaos for weighted Gaussian Ising spin glasses",
+  "abstract": "The sole compared statement, SpinGlassDisorderChaos.universal_zero_field_disorder_chaos, imports only Mathlib with zero top-level custom definitions (using nine explicit theorem-local let bindings), zero custom interface structures, and zero custom axioms, and its proof in RegistrySolution uses zero open proofs and only Lean's three standard axioms (propext, Classical.choice, Quot.sound) by privately importing the unconditional disorder-chaos proof chain in SpinGlassHighDim.Proofs.LocalLimit. At zero external field (h = 0), fixed inverse temperature beta > 0, and disorder correlation rho in (-1, 1), Lean proves three coupled assertions formalizing Theorem 1.3(a) and Theorem 6.1, equations (6.1)-(6.2) of the cited v2 preprint: (1) uniform pairwise disorder chaos: for every epsilon > 0 there exists a single positive threshold b > 0 such that |E[<sigma_x sigma_y>_{g^(1)} <sigma_x sigma_y>_{g^(2)}]| <= epsilon across all system sizes n, all symmetric nonnegative row-stochastic variance matrices K with entries <= b, and all distinct sites x != y (including immediate neighbors); (2) the finite-volume sitewise local overlap bound E<((T q^(12))_x)^2> <= b_T + c for arbitrary K, beta, rho, any nonnegative row-stochastic averaging matrix T with entries <= b_T (including symmetric T), and any c >= 0 bounding all distinct-site absolute pairwise cross-disorder expectations, with replicas independent given the two disorders; and (3) the uniform local cross-disorder overlap limit |E<((T q^(12))_x)^2>| <= epsilon under one positive entry threshold b bounding both K and T. The Lean proof uses a finite Walsh sign expansion on averaged Gaussian bond copies rather than the paper's Hermite expansion. Theorem 2.1 (Parisi pressure), replica symmetry breaking, synchronization and spectral collapse (Section 3), Ruelle probability cascades (Sections 4-5), zero-field temperature chaos (Theorem 1.3(b), Proposition 6.3, and Theorem 6.4), the quantitative decay rate and two-temperature disorder-chaos remark (Remark 6.2), and separate formal specializations to specific graph families remain outside this comparison.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_high-dimensional-spin-glass-frsb",
+  "commit": "081fd48503a24089a9d2862611272fbb6536c6f3",
+  "project_path": "lean",
+  "declarations": [
+    "SpinGlassDisorderChaos.universal_zero_field_disorder_chaos"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020": [
+      "82B44",
+      "60K35",
+      "82D30",
+      "60G15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T15:40:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "081fd48503a24089a9d2862611272fbb6536c6f3",
+        "fork_repository": "PalomarArchive/david44hello--paper_high-dimensional-spin-glass-frsb--fed15b40ed3f",
+        "source_repository": "david44hello/paper_high-dimensional-spin-glass-frsb"
+      }
+    ]
+  },
+  "statement_hash": "sha256:eb8e2736518c493826c98ec4e9a3c6842c39d23506091f416078375ec6355e83"
+}

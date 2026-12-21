@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000151",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000151",
+  "version": 1,
+  "title": "The tails of the Flint Hills and Cookson Hills series decay with exponent one",
+  "abstract": "For irrational α of irrationality exponent two and every rational β, the tail from N of n^(-s) |sin(π(nα − β))|^(-t) has exponent max(1,t) − s whenever t > 0 and s > max(1,t). Taking α = 1/π, s = 3 and t = 2 gives exponent −1 for Flint Hills at β = 0 and Cookson Hills at β = 1/2. Each bound includes the cutoff N ≥ 1.",
+  "authors": [
+    "Ryan Matthew Casper"
+  ],
+  "repository": "https://github.com/Mattie/math",
+  "commit": "2d8ee5b1ae3575d900721c6b472e0fb4443fe46c",
+  "project_path": "preprints/The-tails-of-the-Flint-Hills-and-Cookson-Hills-series-decay-with-exponent-one-November-25-2026/lean",
+  "declarations": [
+    "SmallDivisors.sine_hasTwoSidedTail_of_irrationalityExponent_eq_two",
+    "SmallDivisors.flint_hills_tail",
+    "SmallDivisors.cookson_hills_tail"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J82"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T21:05:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2d8ee5b1ae3575d900721c6b472e0fb4443fe46c",
+        "fork_repository": "PalomarArchive/Mattie--math--60debc023def",
+        "source_repository": "Mattie/math"
+      }
+    ]
+  },
+  "statement_hash": "sha256:45c87faebbf2da46ff098b8cc4494ae71829ea5106b89755c95b63ca9e231456"
+}

@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000079",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000079",
+  "version": 1,
+  "title": "The exact optimum for 2-coloring cycles in one round",
+  "abstract": "Lean 4 proof that the least expected fraction of monochromatic edges of a one-round 2-coloring rule on directed cycles is 1/4 - u(1-u)^2/16.",
+  "authors": [
+    "Paris Moschovakos"
+  ],
+  "repository": "https://github.com/parasxos/2-coloring-1-round-optimum",
+  "commit": "23d8240bf37b688e84f40ece906558445b2c0484",
+  "project_path": "Formal",
+  "declarations": [
+    "Colouring.Challenge.exact_optimum",
+    "Colouring.Challenge.parameters_exist",
+    "Colouring.Challenge.attained"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.DC",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68W15",
+      "05C15",
+      "05C20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T13:29:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "23d8240bf37b688e84f40ece906558445b2c0484",
+        "fork_repository": "PalomarArchive/parasxos--2-coloring-1-round-optimum--b9960521d83e",
+        "source_repository": "parasxos/2-coloring-1-round-optimum"
+      }
+    ]
+  },
+  "statement_hash": "sha256:80ef4cbbb6e9c635e1617eb3e7e0721813b7089417408dc146d7c07f736dded9"
+}

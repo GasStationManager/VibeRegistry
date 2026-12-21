@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000040",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000040",
+  "version": 1,
+  "title": "Hickerson's conjecture and uniform finiteness for powers of factorials (Erdős 373)",
+  "abstract": "Which factorials can be written as products of factorials with arguments between 2 and n−2? For n! we prove the complete list conjectured by Hickerson. Up to permutation the four identities have argument lists (7,3,3,2) at 9, (7,6) and (7,5,3) at 10, and (14,5,2) at 16. In particular, 16 is the largest index and 10! = 7! · 6! is the only two-factor identity. We then allow (n!)^e on the left for any positive integer e. Only finitely many indices n ≥ 2 work for even one e, with no condition on the multiplicity of the largest factor. A single cutoff log log n ≥ 10^100 excludes every exponent. At 9, 10 and 16 every solution factors uniquely, up to permutation, into the four identities above and one further primitive identity, (9!)² = (7!)² · (3!)³ · 4!, with multiplication at a fixed index. We also exclude every other index through 128 for every power. The Lean results leave a finite intermediate range for e ≥ 2. Xiao previously released the exponent-one list and a theorem for powers of a single block of consecutive composites.",
+  "authors": [
+    "Rahil Banthia"
+  ],
+  "repository": "https://github.com/anotb/power-factorials",
+  "commit": "0c18f3fc71e73e2b027c76bc0ba819a902fa8b38",
+  "project_path": null,
+  "declarations": [
+    "Erdos373.mem_S_iff",
+    "Erdos373.hickerson",
+    "Erdos373.erdos_373",
+    "Erdos373.erdos_373.variants.maximal_solution",
+    "Erdos373.erdos_373.variants.suranyi",
+    "Power373.exclude",
+    "Power373.eventually_exclude",
+    "Power373.finite_indices",
+    "AllPowers.classification",
+    "AllPowers.generators",
+    "AllPowers.nine_square_primitive"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D61",
+      "11A25",
+      "11N25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T05:40:28Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0c18f3fc71e73e2b027c76bc0ba819a902fa8b38",
+        "fork_repository": "PalomarArchive/anotb--power-factorials--7e4bb324146a",
+        "source_repository": "anotb/power-factorials"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2144c258660755c66b2313b4437bcdc8d209c129f584bcac46fbe203e9fcf8e9"
+}

@@ -1,0 +1,83 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-20-000005",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-20-000005",
+  "version": 3,
+  "title": "The Heine–Shephard problem",
+  "abstract": "This formalization gives a characterization of the volume polynomials of n compact convex sets in dimension d. The realization locus is semialgebraic exactly when n ≤ 2 or d ≤ 2. In the plane, an ordered Gram factorization constructs realizing polygons with at most (r+2 choose 2) common oriented edge directions, where r > 0 is the rank of the mixed-area matrix. In arbitrary dimension, coefficient nonnegativity and a recursively enumerable family of rational quadratic inequalities characterize the locus. For fixed n ≥ 17 and d ≥ 3, membership on rational coefficient inputs is co-recursively enumerable complete under computable many-one reductions.",
+  "authors": [
+    "Caius Folkerts"
+  ],
+  "repository": "https://github.com/caiusdfolkerts/research",
+  "commit": "a700e0ff2d2c1c460a3ef5c156a1a26a93d28f86",
+  "project_path": "volume_polynomials_status",
+  "declarations": [
+    "HeineShephard.Entry.Results.minkowski",
+    "HeineShephard.Entry.Results.elementary",
+    "HeineShephard.Entry.Results.binary",
+    "HeineShephard.Entry.Results.simplex_witness",
+    "HeineShephard.Entry.Results.planar",
+    "HeineShephard.Entry.Results.planar_array",
+    "HeineShephard.Entry.Results.fifteen",
+    "HeineShephard.Entry.Results.semialgebraic",
+    "HeineShephard.Entry.Results.ordered_field",
+    "HeineShephard.Entry.Results.predicate_alone",
+    "HeineShephard.Entry.Results.analytic_threshold",
+    "HeineShephard.Entry.Results.one_function",
+    "HeineShephard.Entry.Results.obstruction",
+    "HeineShephard.Entry.Results.convolution_and_exp",
+    "HeineShephard.Entry.Results.leading_root",
+    "HeineShephard.Entry.Results.oscillatory_term",
+    "HeineShephard.Entry.Results.quadratics",
+    "HeineShephard.Entry.Results.uniform_enumeration",
+    "HeineShephard.Entry.Results.covers_all_balls",
+    "HeineShephard.Entry.Results.covers_all_arrays",
+    "HeineShephard.Entry.Results.small_decision",
+    "HeineShephard.Entry.Results.membership",
+    "HeineShephard.Entry.Results.cubic_threshold",
+    "HeineShephard.Entry.Results.covers_all_polynomials",
+    "HeineShephard.Entry.Results.hilbert",
+    "HeineShephard.Entry.Results.hierarchy",
+    "HeineShephard.Entry.Results.linear_positivity",
+    "HeineShephard.Entry.Results.linear_ball",
+    "HeineShephard.Entry.Results.linear_rejection"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.LO",
+      "math.CA"
+    ],
+    "msc2020": [
+      "52A39",
+      "52A38",
+      "03C64",
+      "14P10",
+      "03D25",
+      "44A35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T09:15:06Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a700e0ff2d2c1c460a3ef5c156a1a26a93d28f86",
+        "fork_repository": "PalomarArchive/caiusdfolkerts--research--cbb88952250b",
+        "source_repository": "caiusdfolkerts/research"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b0c2c6034d393cfe2761212b886a5934731602337cbe9b7a5d4e2db6b2cb81be"
+}

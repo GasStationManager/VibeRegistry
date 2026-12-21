@@ -1,0 +1,73 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000116",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000116",
+  "version": 1,
+  "title": "Finite decisions in the coin-line ReLU model",
+  "abstract": "The finite-time laws, strict decision tests and probability certificates, and the named positive-diversity results for the original coin-line ReLU model.",
+  "authors": [
+    "Minrui Xu"
+  ],
+  "repository": "https://github.com/nuodeng33/open-math-lean-studies",
+  "commit": "57165377394d9a8f5fbacf6585f2135eea39596b",
+  "project_path": null,
+  "declarations": [
+    "MAIS.CoinLine.finite_laws",
+    "MAIS.CoinLine.finite_no_ties",
+    "MAIS.CoinLine.theorem_one",
+    "MAIS.CoinLine.strict_finite_test",
+    "MAIS.CoinLine.selection_limit",
+    "MAIS.CoinLine.proposition_two",
+    "MAIS.CoinLine.Cert.certify_sound",
+    "MAIS.CoinLine.Cert.certify_eventual",
+    "MAIS.CoinLine.Cert.compute_spec",
+    "MAIS.CoinLine.Cert.computeFast_spec",
+    "MAIS.CoinLine.Cert.target_zero",
+    "MAIS.CoinLine.Mixed.Tracks.propagates",
+    "MAIS.CoinLine.Mixed.Tracks.probe_noninc",
+    "MAIS.CoinLine.Mixed.Geometry.pure_persistent",
+    "MAIS.CoinLine.Mixed.Geometry.pure_finite",
+    "MAIS.CoinLine.Mixed.Basin.finite_freezing",
+    "MAIS.CoinLine.Mixed.gaussian_freezing",
+    "MAIS.CoinLine.Mixed.probe_error",
+    "MAIS.CoinLine.Mixed.Geometry.ratio_law",
+    "MAIS.CoinLine.Mixed.Geometry.classified_width_two",
+    "MAIS.CoinLine.Mixed.Ray.four_exact",
+    "MAIS.CoinLine.Mixed.Geometry.generic_single_live",
+    "MAIS.CoinLine.Mixed.Geometry.gaussian_single_live",
+    "MAIS.CoinLine.Cert.found",
+    "MAIS.CoinLine.Cert.fast_found"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.LG",
+      "math.ST"
+    ],
+    "msc2020": [
+      "68T05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T16:19:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "57165377394d9a8f5fbacf6585f2135eea39596b",
+        "fork_repository": "PalomarArchive/nuodeng33--open-math-lean-studies--8d0cd933b7de",
+        "source_repository": "nuodeng33/open-math-lean-studies"
+      }
+    ]
+  },
+  "statement_hash": "sha256:35dc897465a7e28e487d2f3d650ed63d9acb947fbc1639141f02ef16d9b6679f"
+}

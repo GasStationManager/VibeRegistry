@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000088",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000088",
+  "version": 1,
+  "title": "The minimum normalized Krivine parameter",
+  "abstract": "The unique nonnegative unit level of the absolute inverse series is at least arsinh(1) on the closed square, with equality precisely at the origin.",
+  "authors": [
+    "wispiANt"
+  ],
+  "repository": "https://github.com/wispiANt/lean-proofs",
+  "commit": "b86529f737015d7427401bc59ea5da19c9bd90f3",
+  "project_path": "krivine",
+  "declarations": [
+    "Krivine.minimum"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CV",
+      "cs.DS"
+    ],
+    "msc2020": [
+      "30B10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T14:27:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b86529f737015d7427401bc59ea5da19c9bd90f3",
+        "fork_repository": "PalomarArchive/wispiANt--lean-proofs--76327c5eaa20",
+        "source_repository": "wispiANt/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1f9314ebe43b60f631c08877a8bba36c506a8f5614c3f474b5399429a0bca87d"
+}

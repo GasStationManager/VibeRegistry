@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000137",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000137",
+  "version": 1,
+  "title": "Sums of two powerful numbers (Erdős Problem 943): the conjecture under the truncated Vojta inequality, Wigert's divisor bound, and a lower bound",
+  "abstract": "Let r(n) be the number of ordered pairs (a, b) of powerful numbers with a + b = n. Erdős Problem 943 asks whether r(n) = n^(o(1)); it is open. This Lean 4 development proves five related results. (1) Assuming the truncated Vojta inequality for rational points of (P^1)^k marked at 0, 1 and infinity, a special case of Vojta's Conjecture 2.3 (1998), r(n) is at most n^(o(1)). This formalizes Theorem A of the AI-generated preprint hexagon:2612.01710. (2) Under a quantitative form of that inequality, assuming that the constant C(l) and the logarithm of the exceptional degree, log b(l), both stay below exp(A l) for one fixed A > 0, which is our own assumption, r(n) <= n^((A + (1/2) log 5 + delta) / log log n) for all large n. (3) When in addition the constant and the logarithm of the exceptional degree grow subexponentially in the number of marks, the term A disappears: r(n) <= n^(((1/2) log 5 + o(1)) / log log n). (4) Wigert's divisor bound d(n) <= n^((log 2 + delta) / log log n) for all large n, without hypotheses. (5) Without hypotheses, r(n) >= n^((log 2 - delta) / log log n) for infinitely many n, from products of primes congruent to 1 modulo 4 and Thue's lemma. None of these results proves Erdős Problem 943.",
+  "authors": [
+    "Adam Haytoumi"
+  ],
+  "repository": "https://github.com/ahaytoumi97/erdos-943-seven-eighteenths",
+  "commit": "9d2f1b475781e35c329af7263de99b16e992809e",
+  "project_path": null,
+  "declarations": [
+    "Nat.card_divisors_le_rpow_div_log_log",
+    "Erdos943.erdos_943.variants.of_truncatedVojta",
+    "Erdos943.erdos_943.variants.rate_of_truncatedVojtaWith",
+    "Erdos943.erdos_943.variants.rate_of_isSubexponential",
+    "Erdos943.erdos_943.variants.frequently_lower_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N25",
+      "11J97",
+      "11N56",
+      "11D45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T19:20:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9d2f1b475781e35c329af7263de99b16e992809e",
+        "fork_repository": "PalomarArchive/ahaytoumi97--erdos-943-seven-eighteenths--6888f1011b68",
+        "source_repository": "ahaytoumi97/erdos-943-seven-eighteenths"
+      }
+    ]
+  },
+  "statement_hash": "sha256:801a9da234472fcc13c8cc74ae02b6b20e554fa9f12c5b33336258244e87499a"
+}

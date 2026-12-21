@@ -1,0 +1,66 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000057",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000057",
+  "version": 1,
+  "title": "A proof of the strong Clar-Fries conjecture and its converse for aromatic hydrocarbons and carbon nanotori, with exact algorithms for the hypothesis, in Lean 4",
+  "abstract": "A Lean 4 and Mathlib proof that the Clar and Fries rules of benzenoid aromaticity agree. For the carbon skeleton of a polycyclic aromatic hydrocarbon in which no conjugated circuit (an alternating cycle of a Kekule structure) encloses a cavity or a non-hexagonal face, and for every carbon nanotorus in which any two distinct faces share at most one bond (with no enclosure hypothesis in that class), Lean proves: (A) every maximum Clar set is shown by a Fries structure, reached from any Kekule structure showing the set by flipping some of its sextets; (B) the benzene-like hexagonal faces of every Fries structure include a maximum Clar set. Statement B is the strong Clar-Fries conjecture (for fusenes, Conjecture 2 of Fowler, Myrvold and Bird, 2012) and implies the weak one (their Conjecture 1). On these nanotori the Fries number is twice the Clar number. The hypothesis holds exactly when every Kekule structure is reached from every other by flipping benzene-like hexagonal faces (pairwise reachability, which holds when there is no Kekule structure), and whether a skeleton has a Kekule structure and satisfies the hypothesis is decided exactly by single programs on an explicit word RAM, each reading the encoded molecular graph (its drawing, with the outer face and the defect faces) and printing [1] iff a Kekule structure exists and no conjugated circuit encloses a defect: for every skeleton in O((d + 1) n^4) steps (n atoms, d defects), by Pfaffians modulo the first 2|E| + 3 primes, and for every skeleton with a bipartite graph in O(n^(3/2)) steps, by computing a 2-colouring, Hopcroft-Karp and two searches on the faces and defects, and in O(n log^3 n) steps, with the Kekule structure found by the maximum-flow algorithm of Borradaile, Klein, Mozes, Nussbaum and Wulff-Nilsen. Each program does all the work itself, with words of O(log n) bits, and every step is charged: its component programs run inside it through an interpreter proved correct on the word RAM, and the inputs between them are computed by the program. Skeletons are finite graphs with a rotation system satisfying Euler's formula; Kekule structures are Mathlib perfect matchings. The proofs use only the axioms propext, Classical.choice and Quot.sound.",
+  "authors": [
+    "Robert D. Barish",
+    "Tetsuo Shibuya"
+  ],
+  "repository": "https://github.com/RBarish-UTokyo/StrongClarFries-ConjugatedCircuits-WordRAM-Lean4",
+  "commit": "67fe3333aa7d8b9eef3915b94b9bd800abda7f61",
+  "project_path": null,
+  "declarations": [
+    "ClarFries.theorem_A",
+    "ClarFries.theorem_B",
+    "ClarFries.nanotorus_A",
+    "ClarFries.nanotorus_B",
+    "ClarFries.nanotorus_fries_eq_two_clar",
+    "ClarFries.Spec.Skeleton.unenclosed_iff",
+    "ClarFries.Spec.Skeleton.flipConnected_iff",
+    "ClarFries.flipConnected_decision",
+    "ClarFries.bipartite_flipConnected_decision",
+    "ClarFries.bipartite_flipConnected_flow_decision"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cs.DS",
+      "physics.chem-ph"
+    ],
+    "msc2020": [
+      "05C70",
+      "05C10",
+      "05C85",
+      "05C92",
+      "92E10",
+      "68Q25",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T09:25:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "67fe3333aa7d8b9eef3915b94b9bd800abda7f61",
+        "fork_repository": "PalomarArchive/RBarish-UTokyo--StrongClarFries-ConjugatedCircuits-WordRAM-Lean4--bfc38a67f609",
+        "source_repository": "RBarish-UTokyo/StrongClarFries-ConjugatedCircuits-WordRAM-Lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:46c9141bfa2a08e3122f23dbbffc8a6090d8ec4a94bfa21c60baf62591b6e29a"
+}

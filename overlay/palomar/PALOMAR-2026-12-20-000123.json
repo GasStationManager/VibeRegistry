@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000123",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000123",
+  "version": 1,
+  "title": "Lean 4 proof of optimization constant C_3c_v2",
+  "abstract": "Lean 4.36.0 + Mathlib formalization certifying C_3c_v2 for Terence Tao optimizationproblems constant 3c.",
+  "authors": [
+    "Nakul Tiruviluamala"
+  ],
+  "repository": "https://github.com/theslyprofessor/palomar-c-3c-v2",
+  "commit": "20d98f8da59a62be1946893f517d2b81dfd91f8e",
+  "project_path": null,
+  "declarations": [
+    "PalomarBase.C_3c_v2.c3c_v2_entropy_ratio_gt"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA"
+    ],
+    "msc2020": [
+      "26D15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T17:01:37Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "20d98f8da59a62be1946893f517d2b81dfd91f8e",
+        "fork_repository": "PalomarArchive/theslyprofessor--palomar-c-3c-v2--482526afe011",
+        "source_repository": "theslyprofessor/palomar-c-3c-v2"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c6db35371eb8ea589d7016c0764724aeebc3167679c8134bbe4452b6011c1e52"
+}

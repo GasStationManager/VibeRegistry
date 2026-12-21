@@ -1,0 +1,88 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000124",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000124",
+  "version": 1,
+  "title": "Exact integer recovery and fixed-grid distortion of polarized Gram tensors",
+  "abstract": "Integer recovery reaches the sharp label count with input two unchanged. The feature maps can be chosen before the token type, even at power zero. For width w ≥ 3, N ≥ 1 and a finite nonempty token set, the minimum for recovering XᵀY from ordinary or right-centered polarization is ⌈(w²/r)^N⌉, where r = w(w+1)/2 minus one for centering. The label acts on input one and the output. One splitting on extracted slices works over every commutative ring with identity. Relative squared loss attains a minimum on each fixed dyadic grid. For a > 0 the fixed grid forces a positive loss below threshold. For N ≥ 1 and a > 0 the minimum is zero exactly at or above the threshold. The uniform asymptotic law assumes a_N > 0 and b_N/a_N → 0.",
+  "authors": [
+    "Burc Gokden"
+  ],
+  "repository": "https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry",
+  "commit": "b1571b6bf7953f965a719fb547c5e26d37894237",
+  "project_path": "PLDRGeometryExtensions/IntegralRecovery",
+  "declarations": [
+    "IntegralSlices.centeredExtraction",
+    "IntegralSlices.everyPower",
+    "IntegralSlices.capacity",
+    "IntegralSlices.optimalWhenRounded",
+    "IntegralSlices.fourCopies",
+    "IntegralSlices.allSitesBound",
+    "IntegralSlices.uniformOneExtra",
+    "IntegralSlices.ordinaryOddAllPowers",
+    "IntegralSlices.exactByGrowth",
+    "IntegralSlices.exactWidth64",
+    "IntegralSlices.primeCriterion",
+    "IntegralSlices.exactThreeCarry",
+    "IntegralSlices.exactThreeCentered",
+    "IntegralSlices.exactSixOrdinary",
+    "IntegralSlices.exactFourCentered",
+    "IntegralSlices.firstTwoPowers",
+    "IntegralSlices.cubeThreshold",
+    "IntegralSlices.wideThreshold",
+    "IntegralSlices.exactByTransfer",
+    "IntegralSlices.exactThreshold",
+    "IntegralSlices.finitePrimeTest",
+    "IntegralSlices.pencilThreshold",
+    "IntegralSlices.restrictedImage",
+    "IntegralSlices.uniformLocalRank",
+    "IntegralSlices.finiteFieldRectangle",
+    "IntegralSlices.finitePrimeRectangle",
+    "IntegralSlices.integralRectangle",
+    "IntegralSlices.blockThreshold",
+    "IntegralSlices.windowThreshold",
+    "IntegralSlices.exactExceptFourth",
+    "IntegralSlices.allPowersIffFourth",
+    "IntegralSlices.centeredFourTen",
+    "IntegralSlices.integerAllPowers",
+    "PLGADistortion.finite_bounds",
+    "PLGADistortion.uniform",
+    "PLGADistortion.half",
+    "PLGADistortion.grid_lower",
+    "PLGADistortion.zero_loss_iff",
+    "PLGADistortion.distortion_mem_lossSet",
+    "IntegralSlices.fixedSecond"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.RA"
+    ],
+    "msc2020": [
+      "15A69",
+      "15B36"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T17:05:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b1571b6bf7953f965a719fb547c5e26d37894237",
+        "fork_repository": "PalomarArchive/burcgokden--PLDR-LLM-Tensor-Geometry--0f688afec171",
+        "source_repository": "burcgokden/PLDR-LLM-Tensor-Geometry"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f8f1687a3175a011298533ec4717056f19fcafb39360997978c0014954010b39"
+}

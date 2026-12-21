@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000076",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000076",
+  "version": 1,
+  "title": "Exact Waring ranks of even elementary symmetric polynomials and complex quartic border rank",
+  "abstract": "Complete pure-Mathlib Lean 4 formalization proving two main results: (1) over every field K of characteristic zero (including Q and C), for all integers k >= 2 and n >= 2k, the exact weighted Waring rank of the even-degree elementary symmetric polynomial sigma_{2k,n} equals evenEsymmRank n k = C(n, k) + 2 * sum_{i=0}^{k-2} C(n - 1, i) = sum_{r=0}^k C(n, r) - C(n - 1, k - 1), and the same formula gives the unweighted Waring rank over C and any algebraically closed characteristic-zero field (specialising to C(n, 2) + 2 for quartics n >= 4 and C(n, 3) + 2n for sextics n >= 6); (2) over C and every n >= 4, the exact complex border Waring rank of sigma_{4,n} equals C(n, 2) + 2. The upper-bound decomposition adapts Theorem 1 of open-math-results (reproved via a Pascal pushforward recurrence without formal power series); the sharp lower bound uses a middle-catalecticant radical inequality and avoiding-squares evaluation recursion (crediting Yilin Liu, 2611.01113v1, as methodological precedent); and the complex quartic border rank uses an elementary two-sided bordered flattening and unit-sphere compactness argument. Verified across Lean 4.36 module files using only standard foundational axioms and independently rechecked with con-ron and nanoda_bin.",
+  "authors": [
+    "Kristoffer Josefsson"
+  ],
+  "repository": "https://github.com/kejace/waring-rank-esymm4",
+  "commit": "b859511c072202766d83e7d227b7face7397f71f",
+  "project_path": null,
+  "declarations": [
+    "WaringEsymm4Challenge.exactWaringRank_esymm_even",
+    "WaringEsymm4Challenge.exactWaringRank_esymm_even_complex",
+    "WaringEsymm4Challenge.exactWaringRank_esymm_four",
+    "WaringEsymm4Challenge.exactWaringRank_esymm_four_complex",
+    "WaringEsymm4Challenge.exactWaringRank_esymm_six",
+    "WaringEsymm4Challenge.exactBorderWaringRank_esymm_four_complex"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AG",
+      "math.AC",
+      "math.CO"
+    ],
+    "msc2020": [
+      "14N07",
+      "15A69",
+      "05E05",
+      "13F20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T13:18:58Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b859511c072202766d83e7d227b7face7397f71f",
+        "fork_repository": "PalomarArchive/kejace--waring-rank-esymm4--984e1b9d0869",
+        "source_repository": "kejace/waring-rank-esymm4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7f827f57f509580e06bba7e442b78695a73ba51098d2023a27858753adca1272"
+}

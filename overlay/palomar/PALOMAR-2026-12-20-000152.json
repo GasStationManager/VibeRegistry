@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000152",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000152",
+  "version": 1,
+  "title": "Wilf’s inequality through embedding dimension six",
+  "abstract": "Let S be a numerical semigroup of embedding dimension e and conductor c. Let L be the set of its elements strictly below c. This project proves Wilf’s inequality c ≤ e |L| for e ≤ 6. The proof in dimension six uses canonical Apéry factorizations, a bound on triple sums and a finite family of integer inequalities verified in the Lean kernel. The comparison statement uses only Lean and Mathlib definitions. It covers every generating set A of at most six natural numbers and uses the actual cardinality of A.",
+  "authors": [
+    "Luke Friedrichs"
+  ],
+  "repository": "https://github.com/LckyLke/wilf-six",
+  "commit": "97a0ca8f59c7b60a6b00821dc75db5d8e80b63f8",
+  "project_path": null,
+  "declarations": [
+    "Wilf.wilf_six_plain"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "20M14",
+      "11D07"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T21:12:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "97a0ca8f59c7b60a6b00821dc75db5d8e80b63f8",
+        "fork_repository": "PalomarArchive/LckyLke--wilf-six--41fbac6031f7",
+        "source_repository": "LckyLke/wilf-six"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5b1cb0feec3e17f044a0b9ca3e63b696d34360301c537c1fdd92c7117e33da27"
+}

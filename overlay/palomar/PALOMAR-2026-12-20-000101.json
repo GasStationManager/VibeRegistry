@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000101",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000101",
+  "version": 1,
+  "title": "An elementary parity obstruction for bounded divisor weights",
+  "abstract": "Suppose a divisor sum with coefficients of absolute value at most one is nonpositive on all sufficiently large primes and all sufficiently large integers having a prime divisor at most z. For each fixed positive kappa below three, if the level is at most z to the power three minus kappa, the signed main term is bounded above by a constant times any prescribed negative power of log z. An elementary argument also gives an explicit necessary level near z cubed when the main term is at least a fixed reciprocal power of log z.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/erdos-681-lean",
+  "commit": "628b1b3c25e27a22e2972f3b0a0e3c2bcca9173d",
+  "project_path": null,
+  "declarations": [
+    "RoughParity.smoothed_liouville",
+    "RoughParity.finite_obstruction",
+    "RoughParity.explicit_obstruction",
+    "RoughParity.necessary_level",
+    "RoughParity.parity_obstruction"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11N35",
+      "11N37"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T15:09:25Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "628b1b3c25e27a22e2972f3b0a0e3c2bcca9173d",
+        "fork_repository": "PalomarArchive/Ranbaixin--erdos-681-lean--13240705373a",
+        "source_repository": "Ranbaixin/erdos-681-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5245b701e2adae9e8a25f686571a569f591760c32609a2c4ec0507662fc39ba3"
+}

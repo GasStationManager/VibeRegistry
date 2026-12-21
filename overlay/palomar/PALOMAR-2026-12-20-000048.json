@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000048",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000048",
+  "version": 1,
+  "title": "Convex polygon with at least three unit distances per vertex (Erdős Problem 97, three_unit_distance)",
+  "abstract": "A formal proof in Lean 4 + Mathlib of the three-unit-distance variant of Erdős Problem 97 in the form stated as Erdos97.erdos_97.variants.three_unit_distance in google-deepmind/formal-conjectures: there exists a nonempty finite convex-independent set A ⊂ R^2 (cardinality unspecified) such that every vertex p ∈ A has at least 3 other vertices in A at Euclidean distance 1 from p. Separately, the proof constructs a 20-point y-axis reflection-symmetric witness and certifies a 30-edge spanning subgraph isomorphic to the 3-regular bipartite double cover of the Petersen graph (without checking or excluding unit distances among the remaining pairs).",
+  "authors": [
+    "nyapicom"
+  ],
+  "repository": "https://github.com/nyapicom/erdos97-three-unit-distance",
+  "commit": "7b0c16fc77e5dc6f409f1c1442d58d9484a8028f",
+  "project_path": null,
+  "declarations": [
+    "Erdos97ThreeUnitDistance.erdos_97_three_unit_distance"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T07:20:59Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7b0c16fc77e5dc6f409f1c1442d58d9484a8028f",
+        "fork_repository": "PalomarArchive/nyapicom--erdos97-three-unit-distance--f1ff79791807",
+        "source_repository": "nyapicom/erdos97-three-unit-distance"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3f261852585e83b4fd16a20ed91125902575cb43c3d0da9b06e3ad5b95f3ca4e"
+}

@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000167",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000167",
+  "version": 1,
+  "title": "The exact exponential rate of witness density in a strip",
+  "abstract": "A finite walk with steps of size one stays in an integer strip of width at most k + 3. The least exponential base in the bound U ≤ C rᵏ E is 5/3, where U counts rises and E counts unwitnessed rises. The same sharp base holds for closed walks and for any prescribed minimum length depending on k. Equivalently, the optimal unwitnessed fraction decays with exponential base 3/5.",
+  "authors": [
+    "Sarvesh Kapre"
+  ],
+  "repository": "https://github.com/sarveshkapre/discoveries",
+  "commit": "5aad820b0739930514beccf33e9d8fbce44f1ae1",
+  "project_path": "witness-density",
+  "declarations": [
+    "Strip.strip_upper",
+    "Strip.Build.realize",
+    "Strip.sharp"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": []
+  },
+  "license": "",
+  "published_at": "2026-12-20T23:17:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5aad820b0739930514beccf33e9d8fbce44f1ae1",
+        "fork_repository": "PalomarArchive/sarveshkapre--discoveries--d8f4e19619ec",
+        "source_repository": "sarveshkapre/discoveries"
+      }
+    ]
+  },
+  "statement_hash": "sha256:dee49151338f50e29d585798ff5f76de2ec59158bfc9bb55e05f3a4ddcdf270e"
+}

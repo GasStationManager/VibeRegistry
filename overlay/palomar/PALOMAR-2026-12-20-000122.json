@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000122",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000122",
+  "version": 1,
+  "title": "The size threshold for orientations of diameter three: m(n,3) = C(n-2,2)+4 for n >= 10000 (Boriboon–Kittipassorn Conjecture 4 fails at d = 3)",
+  "abstract": "Let m(n,3) be the least m such that every bridgeless (connected, no bridge) graph of order n and size at least m has an orientation of diameter at most three. For every n >= 10000, m(n,3) = C(n-2,2) + 4 = C(n-3,2) + n + 1; for every n >= 5 there is a bridgeless graph of order n and size C(n-2,2) + 3 (a clique on n - 2 vertices plus a path a - x - y - b with distinct clique ends) with no orientation of diameter at most three. So Conjecture 4 of Boriboon and Kittipassorn (arXiv:2508.17569v1), m(n,d) = C(n-d,2) + n + 2, fails at d = 3 for every n >= 10000; their Problem 8 holds at d = 3 for these n with an edge to spare; and the graph their Problem 7 asks for does not exist at d = 3 for these n if it must be bridgeless (the literal wording omits \"bridgeless\"). The cutoff 10000 is sufficient, not optimal. For n >= 10000, minimum degree at least two and at most 2n - 7 missing edges suffice. Selected edges have prescribed directions, the other edges are oriented by coins, and a counting argument over Boolean assignments (t = ceil(n/64) disjoint trials per unresolved ordered pair, each succeeding on at least 1/8 of assignments, and a union bound n^2 7^t < 8^t) meets all demands at once; the cases are all degrees at least n/16, one vertex of degree below n/16, and a second vertex of degree below n/5, with a split into two dominating classes when either low-degree vertex has just one neighbour outside the pair. AI: GPT-6.3 Astra and Claude Opus 5.5.",
+  "authors": [
+    "wispiANt"
+  ],
+  "repository": "https://github.com/wispiANt/lean-proofs",
+  "commit": "1b7bcf1223c379a85bb89a66b47feba7b0bd1ea6",
+  "project_path": "diameter-three-orientation-threshold",
+  "declarations": [
+    "BK.diameter_three",
+    "BK.sharpness"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C20",
+      "05C12",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T16:57:09Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1b7bcf1223c379a85bb89a66b47feba7b0bd1ea6",
+        "fork_repository": "PalomarArchive/wispiANt--lean-proofs--76327c5eaa20",
+        "source_repository": "wispiANt/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9bc8bff86e3a6b836b013137ee4dd8b45cb3edba7299372fd63e33bf402bd889"
+}

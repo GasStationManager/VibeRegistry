@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-21-000061",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-21-000061",
+  "version": 1,
+  "title": "A Rectangle-Free Five-Colouring of the 18 × 31 Grid",
+  "abstract": "The maximum number of columns in a rectangle-free five-colouring of a grid with 18 rows is 31. Lean checks a specific 18 × 31 grid and proves the upper bound for any width by counting pairs of rows that agree in a column.",
+  "authors": [
+    "Jason Davies"
+  ],
+  "repository": "https://github.com/jasondavies/rectangle-free-18x31",
+  "commit": "773cd36cb95c9508cec22a0ab594a891355a2d4d",
+  "project_path": null,
+  "declarations": [
+    "Colouring18.exists_five_colouring",
+    "Colouring18.width_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C55",
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-21T09:50:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "773cd36cb95c9508cec22a0ab594a891355a2d4d",
+        "fork_repository": "PalomarArchive/jasondavies--rectangle-free-18x31--11ba937f38a8",
+        "source_repository": "jasondavies/rectangle-free-18x31"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9142773e59c4860d12f561fc8c1824b23e26256ed6aaa91176cc6fbdb670692b"
+}

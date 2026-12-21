@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-20-000156",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000156",
+  "version": 1,
+  "title": "Rigid-Motion Upper Bound C_13a < 0.25640057 for Moser's Convex Worm Cover Constant",
+  "abstract": "Self-contained Lean 4.36.0 + Mathlib v4.36.0 formalization using only the three standard Lean axioms (propext, Classical.choice, Quot.sound), proving the rigid-motion upper bound C_13a <= 4733430100319458357685626852676289 / 18461075226566868189140000000000000 (= 0.256400564009... < 0.25640057) for Moser's convex worm cover constant (teorth/optimizationproblems constants/13a.md, strict orientation-preserving rigid motions without reflections). Proved via an exact rational convex quadrilateral K_4^*, a rigid-motion continuous-arc compactness reduction to finite normalized extreme-contact witnesses (using path reversal in place of reflection), non-recursive paged lookup tables for 155 rational fan normals, 356 proper-rotation placement matrices (det = +1), and 712 escape rows, together with a flat 16,992-leaf linear refutation agenda verified directly in the Lean 4.36.0 kernel.",
+  "authors": [
+    "G. Du"
+  ],
+  "repository": "https://github.com/math-optimization-problems/c13a-moser-convex-worm-cover",
+  "commit": "046dd6ffb9ffd3a43f0d44a06d975ad72c98bb6b",
+  "project_path": "upper-bound-lean",
+  "declarations": [
+    "solution"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.CO"
+    ],
+    "msc2020": [
+      "52A38",
+      "52A10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-20T21:39:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "046dd6ffb9ffd3a43f0d44a06d975ad72c98bb6b",
+        "fork_repository": "PalomarArchive/math-optimization-problems--c13a-moser-convex-worm-cover--28e7f322d5b1",
+        "source_repository": "math-optimization-problems/c13a-moser-convex-worm-cover"
+      }
+    ]
+  },
+  "statement_hash": "sha256:844056fb8c3b989c0450f03045a1df9ea63373d9fa58c5580b663a7480a4f0e0"
+}
