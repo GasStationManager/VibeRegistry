@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000077",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000077",
+  "version": 1,
+  "title": "The Kolmogorov–Arnold representation theorem (Lorentz single-outer-function form)",
+  "abstract": "A complete Lean 4 and Mathlib formalization of the Kolmogorov–Arnold superposition theorem in G. G. Lorentz's strengthened form with a single continuous outer function, following J.-P. Kahane's 1975 Baire-category proof. For every n ≥ 1 there are universal positive weights λ_1, …, λ_n summing to 1 and 2n + 1 universal continuous strictly increasing inner functions φ_q : [0, 1] → [0, 1] such that every continuous f : [0, 1]^n → ℝ can be written f(x) = Σ_q g(Σ_p λ_p φ_q(x_p)) with one continuous g : ℝ → ℝ. Corollaries cover functions on ℝ^n continuous on the unit cube (with inner and outer functions continuous on all of ℝ), Kolmogorov's 1957 form for every n (including n = 0), and arbitrary nondegenerate compact boxes. The proof builds the complete metric space of (2n + 1)-tuples of nondecreasing continuous maps of [0, 1], shows that the tuples admitting the required approximation of a given f form a dense open set, and applies the Baire category theorem over a countable dense set of functions; weights are taken rationally independent, and a pigeonhole covering lemma places each point in good grid cubes for at least n + 1 of the 2n + 1 shifted grids.",
+  "authors": [
+    "Ara Aslyan"
+  ],
+  "repository": "https://github.com/aaslyan/kolmogorov-arnold",
+  "commit": "199dc2e5c15c759635b13c6422e446f94ac4d02c",
+  "project_path": null,
+  "declarations": [
+    "KolmogorovArnoldRepresentation.lorentz",
+    "KolmogorovArnoldRepresentation.unit_cube",
+    "KolmogorovArnoldRepresentation.classical",
+    "KolmogorovArnoldRepresentation.box"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.GN"
+    ],
+    "msc2020": [
+      "26B40",
+      "41A30",
+      "54E52"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T05:50:26Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "199dc2e5c15c759635b13c6422e446f94ac4d02c",
+        "fork_repository": "PalomarArchive/aaslyan--kolmogorov-arnold--1342a4b8ee41",
+        "source_repository": "aaslyan/kolmogorov-arnold"
+      }
+    ]
+  },
+  "statement_hash": "sha256:525cf90c94229fe63f76647c248bc0cf96cf76ec66571d4c4573f464a47ee2f2"
+}

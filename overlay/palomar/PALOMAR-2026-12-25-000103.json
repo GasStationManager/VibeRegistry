@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000103",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000103",
+  "version": 1,
+  "title": "The squared negativity is monogamous on pure states of three parties (He-Vidal conjecture, Theorem 1 of Lyu)",
+  "abstract": "For every pure state ψ of three parties A, B, C of arbitrary finite dimensions, the negativities N(ρ) = (‖ρ^{T_A}‖₁ − 1)/2 of the reduced states ρ_AB and ρ_AC and of |ψ⟩⟨ψ| across the cut A|BC satisfy N(A|B)² + N(A|C)² ≤ N(A|BC)², where ‖·‖₁ is the trace norm and T_A the partial transpose on A. This is the monogamy of the squared negativity that He and Vidal conjectured for systems of arbitrary dimension (2015), catalogued as Open Quantum Problems entry E32, and claimed as Theorem 1 of Lyu, \"Quantum Negativity Is Monogamous\" (arXiv:2611.40361v2, 2026). According to Lyu, the inequality was known before only in special cases (three qubits, 2 ⊗ 2 ⊗ 2ⁿ, 2 ⊗ 2 ⊗ 3, and a qubit A with d_B = d_C); in all dimensions it gives a computable entanglement measure with a monogamy relation, where the squared concurrence fails beyond qubits. The Lean proof follows Lyu's argument. A unitary on A, which changes none of the three negativities, makes the rows of ψ orthogonal; an explicit contraction and the duality between the trace norm and contractions then give N(A|BC) ≥ ((Σ s_i)² − Σ s_i²)/2 for the row norms s_i. The negativities of ρ_AB and ρ_AC are attained by effects 0 ≤ P, Q ≤ 1, and block bounds for effects give a row-dominance (copositivity) inequality showing p N(A|B) + q N(A|C) ≤ N(A|BC) whenever p, q ≥ 0 and p² + q² ≤ 1. The trace norm, its duality with contractions and the variational formula for the negative part of a Hermitian matrix are developed from Mathlib's spectral theorem. Only the inequality is formalized: Lyu's characterization of the equality cases, the sharpness of the constant and of the exponent, the corollaries on the three-tangle and the extension to mixed states are not.",
+  "authors": [
+    "Brett Kuprel"
+  ],
+  "repository": "https://github.com/Kuprel/oqm-e32",
+  "commit": "b09b19ee2ee9e92e6eed348c3e5c3f68523c437a",
+  "project_path": "lean",
+  "declarations": [
+    "E32.negativityMonogamy"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math-ph"
+    ],
+    "msc2020": [
+      "81P42",
+      "81P40",
+      "15A60",
+      "15A45",
+      "15B48"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:11:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b09b19ee2ee9e92e6eed348c3e5c3f68523c437a",
+        "fork_repository": "PalomarArchive/Kuprel--oqm-e32--87d1cabfd959",
+        "source_repository": "Kuprel/oqm-e32"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2efeb9386d58534019141c47ffef4eb628ea402f62ee9c5edc56d774dfdd4c01"
+}

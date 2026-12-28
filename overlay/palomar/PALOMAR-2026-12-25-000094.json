@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000094",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000094",
+  "version": 1,
+  "title": "Geometric-Chain Lower Bound C_3e > 1.272558363897332140",
+  "abstract": "Lean 4.36.0 and Mathlib v4.36.0 formalization proving existence of a finite nonempty integer set A with |A + A| >= 2 and |A - A| ^ 10^18 > |A + A| ^ 1272558363897332140, yielding the lower bound C_3e > 1.272558363897332140 on the unnormalized single-set sum-difference exponent (teorth/optimizationproblems constant 3e). Uses a 64-variable resonant geometric-chain projection on the truncated two-variable numerical semigroup {71 s + 72 t : s, t in <4, 5> cap [0, 250]}, two-temperature partition-function counting, sharded strip bounds, and a Poincaré tail bound over kernel lattice vectors.",
+  "authors": [
+    "G. Du"
+  ],
+  "repository": "https://github.com/math-optimization-problems/c3e-sum-difference-constant",
+  "commit": "8357ec0f21837d31eb3036271195978b1a5696cd",
+  "project_path": "lower-bound-lean",
+  "declarations": [
+    "PalomarC3e.c3e_world_record"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B30",
+      "11P70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T08:33:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8357ec0f21837d31eb3036271195978b1a5696cd",
+        "fork_repository": "PalomarArchive/math-optimization-problems--c3e-sum-difference-constant--f6c699ff4e93",
+        "source_repository": "math-optimization-problems/c3e-sum-difference-constant"
+      }
+    ]
+  },
+  "statement_hash": "sha256:cb803e81cbf6fce0c5bb643ac784985c5e12a20270416e6a64735ffee09222a0"
+}

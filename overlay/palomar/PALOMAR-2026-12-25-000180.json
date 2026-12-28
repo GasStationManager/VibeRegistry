@@ -1,0 +1,91 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000180",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000180",
+  "version": 1,
+  "title": "A self-similar ternary kernel: the laws of three letters under one ternary product",
+  "abstract": "Let X be an involutory quandle, a set with an involution t_a for each element a such that t_a(a) = a and t_{t_a(b)} = t_a t_b t_a; the reflections of a Coxeter group are one. For k odd let M_k(X) = <X | b a^k = a^k t_a(b), a^(2k) = b^(2k)>+. The first relations are those of the k-th associated group of X, from which the generalized knot groups of Wada and Kelly come; at k = 1 they present the structure monoid of X. The article asks what a positive Horn theory derives from all the relations of M_k(X): one ternary operation, associative and cancellative, with no unit, inverse, negation or induction. For the transpositions x, y, z of S_3 and k = 3 it has eleven rules, the equality of the sixth powers being derived, and M_3({x, y, z}) is called Q_6.\nThe main results that are formalized, with no axiom:\n(1) For every X and every odd k, two terms are derived congruent exactly when their strings have one length and one image in the semidirect product H x| G, where H is the free product of cyclic groups of order k, one for each element of X, and G = <t_a | t_a^2 = 1, t_a t_b t_a = t_{t_a(b)}>. The eleven rules derive exactly the equalities of Q_6, a cancellative monoid, and with finitely many premises those of a quotient of its group. The dual braid monoid of three strands embeds in Q_6 by x -> xxz, y -> yyx, z -> zzy.\n(2) The group of Q_6 modulo its central sixth power is the amalgam of S_3 and Z/6 over Z/2. Up to conjugation its endomorphisms are the identity, the cube, the fifth power and the maps constant on the generators. Where some t_a is not the identity, the maps a -> a^m that keep the relations of M_k(X) are the odd powers and the multiples of 2k. Below 2k the odd ones other than k form (k-1)/2 pairs m, 2k - m, so one pair at k = 3 alone.\n(3) Let u, v be strings of one length whose images in S_3 differ. A group in which the six relations of x, y, z and u = v hold with the generators distinct is not residually solvable. At length three the premise u ~ v makes generators congruent at 240 of the 243 such unordered pairs, and models keep them apart at the other three. A premise read backwards need not follow, and the Coxeter relations of the trees A_4 and D_4 can be imposed with the generators distinct.\n(4) From the rules alone, at elements of any type: eight of the eleven suffice; the eleven hold again at each odd power of the generators up to the 21st, the self-similarity of the title; the relations of the dual braid monoid hold at xxz, yyx, zzy; and each of the 240 premises gives its congruences.\nThree more main claims are proved or computed in the article alone: that the Bass-Serre tree of the amalgam is the geometry of the theory, the count of (3) at length five, and that A_1 to A_4 and D_4 are the only trees whose Coxeter relations hold, on reflections laid out along the tree, with the generators distinct.\nWhat is known: quandles, their structure monoids and associated groups, dual braid monoids and amalgams are standard, and so are the methods. The group of M_k(X) is the k-th associated group (Lin and Nelson) with all 2k-th powers made equal, and that of Q_6 is itself the third associated group of the dihedral quandle of order three. The article claims neither Q_6 nor the eleven rules as new. A search of the literature found no source for the monoids M_k(X) at k > 1, for the complete Horn theory, for the embedding in (1) or for the statement on residual solvability in (3); whether they are new is not established. The results are for readers of structure monoids of quandles and of set-theoretic solutions of the Yang-Baxter equation, of generalized knot groups, and of dual braid monoids.",
+  "authors": [
+    "Agostino Russo"
+  ],
+  "repository": "https://github.com/agoru/kernel",
+  "commit": "53cdf800bdb3be917e107b9f56477edf54e3fd0a",
+  "project_path": "lean",
+  "declarations": [
+    "TernaryKernel.quandle_invariant",
+    "TernaryKernel.word_problem",
+    "TernaryKernel.letters_apart",
+    "TernaryKernel.q6_cancel",
+    "TernaryKernel.q6_number",
+    "TernaryKernel.premises",
+    "TernaryKernel.models",
+    "TernaryKernel.merge_embeds",
+    "TernaryKernel.amalgam_factors",
+    "TernaryKernel.amalgam",
+    "TernaryKernel.endomorphisms",
+    "TernaryKernel.endomorphisms_apart",
+    "TernaryKernel.power_level",
+    "TernaryKernel.keeps_iff",
+    "TernaryKernel.one_pair",
+    "TernaryKernel.power_injective",
+    "TernaryKernel.power_three",
+    "TernaryKernel.not_residually_solvable",
+    "TernaryKernel.residually_solvable_iff",
+    "TernaryKernel.collapse_two",
+    "TernaryKernel.collapse_three",
+    "TernaryKernel.collapse_count",
+    "TernaryKernel.exceptions",
+    "TernaryKernel.reversal_fails",
+    "TernaryKernel.coxeter_D4",
+    "TernaryKernel.coxeter_A4",
+    "TernaryKernel.derives_at",
+    "TernaryKernel.congruence",
+    "TernaryKernel.three_clauses",
+    "TernaryKernel.every_word",
+    "TernaryKernel.power_levels",
+    "TernaryKernel.cubes_S3",
+    "TernaryKernel.merge_relations",
+    "TernaryKernel.collapse_words",
+    "TernaryKernel.rotation_alone",
+    "TernaryKernel.two_clauses"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.GR",
+      "math.RA",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "20M05",
+      "20N10",
+      "20N15",
+      "20F36",
+      "20F05",
+      "57K10",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T15:57:26Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "53cdf800bdb3be917e107b9f56477edf54e3fd0a",
+        "fork_repository": "PalomarArchive/agoru--kernel--ddca30e85fb1",
+        "source_repository": "agoru/kernel"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2ec165d5bbb4d590ebf4898b0e16533e6429a99c0d275d6048f00eca95d9befc"
+}

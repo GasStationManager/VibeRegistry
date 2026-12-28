@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000203",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000203",
+  "version": 1,
+  "title": "Gallai's path decomposition for block graphs (Chen and Wu)",
+  "abstract": "Proves Theorem 2.4 of Chen and Wu: a connected block graph on n vertices that is not complete can be partitioned into at most floor(n/2) edge-disjoint paths. A complete graph on n vertices can be partitioned into at most ceil(n/2) paths, so Gallai's conjecture (Erdős problem 583, `erdos_583` in Google DeepMind's formal-conjectures) holds for every connected block graph. The statements use the definitions `SimpleGraph.IsDecomposition` and `Erdos583.IsPathSubgraph`, copied verbatim from formal-conjectures, and a new definition `Erdos583.IsBlockGraph`: any two vertices of a cycle are adjacent. For a connected graph this is the usual notion (every block is a clique): a cycle lies inside one block, and by Whitney's theorem any two vertices of a block with at least three vertices lie on a common cycle. The two statements are not in formal-conjectures.\nThe proof works with finite sets of edges and lists of vertices for paths, and reuses the modules Paths, Extend and Tools of `LeanAportes/GallaiTwoDegenerate`. The cliques are decomposed as in Lemma 2.1 and Remark 1 of the paper: K_{2h} into h paths with every vertex an end once (Walecki's zigzags), and K_{2h+1} into h + 1 paths whose ends are any prescribed h + 1 vertices, each twice (the zigzags with their last vertex moved through an extra vertex, the dropped edges forming one more path). The induction is not the paper's induction on the number of blocks. For a connected vertex set U with a root y, by strong induction on |U|, there is a decomposition into d paths with 2d < |U|, or 2d ≤ |U| with y an end of some path, or 2d ≤ |U| + 1 with y an end of two paths and U a clique. If y is a cut vertex, the two sides are glued at y, merging pairs of paths that end at y or first cutting a path that passes through y. Otherwise y and its neighbours form a clique K, and the rest hangs from the vertices of K in pieces meeting K in one vertex each; the pieces are glued on one at a time, and for odd K the ends of the clique decomposition are placed at y or at the pieces that need them. The result is then transferred to `SimpleGraph`, with a walk with no repeated vertices for each path.\nResearch context: Gallai conjectured that every connected graph on n vertices decomposes into at most ceil(n/2) paths. Lovász proved the bound for graphs whose vertices all have odd degree; Pyber, Fan, Bonamy and Perrett (maximum degree at most 5), Botler, Jiménez and Sambinelli, and Anto and Basavaraju (2-degenerate graphs, formalized in `LeanAportes/GallaiTwoDegenerate`) proved it for further classes. Chen and Wu settled block graphs, which include trees and complete graphs and are not 2-degenerate in general (K_4 is a block graph). A non-exhaustive search found no earlier Lean formalization of their result. The audience is researchers on path decompositions and Gallai's conjecture.",
+  "authors": [
+    "Gonzalo Olivares Velázquez"
+  ],
+  "repository": "https://github.com/GurdjieffTrader/lean-aportes",
+  "commit": "96dd03d1d68c3cef8e66c02ac49c7ff6259a8838",
+  "project_path": null,
+  "declarations": [
+    "Erdos583.erdos_583.variants.block_graph",
+    "Erdos583.erdos_583.variants.block_graph_noncomplete"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C38",
+      "05C70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:27:28Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "96dd03d1d68c3cef8e66c02ac49c7ff6259a8838",
+        "fork_repository": "PalomarArchive/GurdjieffTrader--lean-aportes--9a53df8657fe",
+        "source_repository": "GurdjieffTrader/lean-aportes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:590da792c0f46712668adc09a2df1472f906a10dc5df8ea9ea95d77b5a3b4348"
+}

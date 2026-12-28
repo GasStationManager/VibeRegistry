@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000130",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000130",
+  "version": 1,
+  "title": "Erdős #931: uniform conditional finiteness under a Cramér-type gap bound",
+  "abstract": "A uniform finite box for the earlier start, separation, and both lengths of two nonoverlapping equal-prime-support blocks, given a specialized Stewart-Yu estimate and a logarithmic separation bound. Neither the full exists_prime conjecture nor the Cramér-type gap bound is proved.",
+  "authors": [
+    "Sumit Kumar Jha"
+  ],
+  "repository": "https://github.com/plox-sumit/erdos-931-conditional-finiteness",
+  "commit": "d601cd156d4aa81f1f08b2ab5fc3cd6ca519362f",
+  "project_path": null,
+  "declarations": [
+    "Dot931SY.finite_box"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D75",
+      "11N05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:12:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d601cd156d4aa81f1f08b2ab5fc3cd6ca519362f",
+        "fork_repository": "PalomarArchive/plox-sumit--erdos-931-conditional-finiteness--ce1c72eee2c2",
+        "source_repository": "plox-sumit/erdos-931-conditional-finiteness"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7d448260d6a2b3d3a9709dfdb1c1819aaf2d9fb3b47fe1dd974797f5e04e3aef"
+}

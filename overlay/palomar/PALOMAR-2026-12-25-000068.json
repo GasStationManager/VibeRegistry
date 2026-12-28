@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000068",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000068",
+  "version": 1,
+  "title": "Strong stability for three-wise intersection through the tie",
+  "abstract": "For t ≥ 4 and 0 < p ≤ p₀ = 2/(√(4t+9)−1), there is δ > 0 such that for every n ≥ t, arbitrary cross t-intersecting triples with product of Bernoulli masses above (p^t)^3−δ lie in one common t-star or, only at p = p₀, one common family missing at most one of t+3 fixed points. For each such t and p there is ε > 0 working for every n ≥ t and every three-wise t-intersecting family of mass above p^t−ε, with the same containment and only the star conclusion for strict bias p < p₀. Transversal choices allow repetitions.",
+  "authors": [
+    "wispiANt"
+  ],
+  "repository": "https://github.com/wispiANt/lean-proofs",
+  "commit": "52c464d724b3a280b8df9ef1b246b602466b0471",
+  "project_path": "tokushige-strong",
+  "declarations": [
+    "Tokushige.triple",
+    "Tokushige.stability",
+    "Tokushige.strict"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T04:59:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "52c464d724b3a280b8df9ef1b246b602466b0471",
+        "fork_repository": "PalomarArchive/wispiANt--lean-proofs--76327c5eaa20",
+        "source_repository": "wispiANt/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b63f78b6141fd5ab3ef12d47f9f3d750ff61c13630466a281a01dd8063282d9d"
+}

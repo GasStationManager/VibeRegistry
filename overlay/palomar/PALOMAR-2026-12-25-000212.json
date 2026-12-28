@@ -1,0 +1,89 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000212",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000212",
+  "version": 1,
+  "title": "How stiff matter made of electrons and nuclei can be: a concavity law and its limits for bulk, shear and stars",
+  "abstract": "The numbered results of the paper, those on matter for N point charges with spin and statistics in a bounded open region with Dirichlet walls. States are density matrices, and E(S, V) is the infimum of the energy over all states with finite mean kinetic and Coulomb energy and entropy at least S in the region of volume V and a fixed shape, counted from separated charges at rest. (NR) means kinetic energy p^2/2m, (R) means sqrt(p^2c^2 + m^2c^4) - mc^2; in case (R) the Hamiltonian is assumed to be bounded below in all regions that occur (and for the free energy and matter in bulk, the free energies of the finite systems are assumed to be finite), in case (NR) lower boundedness and finiteness of the Coulomb energy from finite kinetic energy are proved (nonrelativistic_bounded_below, nonrelativistic_coulomb_finite; in case (R) finiteness of the Coulomb energy is not proved here). For N > 0 and every S there are states with finite energies and entropy at least S (states_of_every_entropy_exist). (thm_concave) Theorem 2.1: E(S, a^-3)/a is a concave function of a. (matter_obeys_law, matter_with_radiation_obeys_law, matter_with_addition_obeys_law) It does not decrease, and the same holds with black-body radiation and with further energies that scale like 1/length, if the total energy with the addition is bounded below at every volume. (free_energy_jointly_concave, bulk_obeys_law, bulk_with_radiation_obeys_law) The law for matter in bulk, where the free energy per particle has a limit for large systems (a hypothesis) and the energy per particle is finite at every volume. (cor_stiff, cor_stiff_matter, cor_stiff_one_sided, cor_stiff_isothermal, law_iff_stiffness_limit) Corollary 2.2: the adiabatic bulk modulus is at most 2P - (2/9)E/V where it exists, (3PV - E)V^(2/3) never decreases when matter expands at constant entropy, 3P >= E/V, and the isothermal modulus in bulk obeys the same limit where the energy e(s, v) = sup_T [f + Ts] is finite at every volume and reached at a positive temperature and both curves are twice differentiable in the volume. (cor_coulomb, cor_coulomb_radiation) B_S <= (5/3)P - (1/9)U/V with the mean Coulomb energy U of a state that reaches the least energy; with radiation its energy density is added to U/V. (prop_best, ideal_gas_curve, radiation_and_crystal_reach_limit) Proposition 2.3: best constants, from the equations of state of ideal gas, radiation and a classical crystal. (one_ninth_is_best, one_ninth_electron_proton) In case (NR) at S = 0 this constant 1/9 cannot be replaced by a smaller one, shown for one electron and one proton in a cube and in general if a state with the lowest kinetic energy has a negative Coulomb energy; here U stands for 2E - 3PV and P is a one-sided derivative. (cor_band_upper, cor_band_lower) Corollary 2.4: bounds of the pressure P at a volume V <= V_1 from one known state of the same entropy at the volume V_1, with the pressure P_1 and u_1 = E_1/V_1, and y = V_1/V: P <= (2 P_1 - (2/3) u_1) y^(5/3) + ((2/3) u_1 - P_1) y^(4/3), and in case (NR) for N particles P >= (2/3) k_1 y^(5/3) + (1/3)(u_1 - k_1) y^(4/3), where k_1 is at most the kinetic energy per volume of the ideal gas of the same particles at V_1 and the same entropy. (cor_two, cor_two_sharp) Corollary 2.5: bounds of the pressure between two known states of equal entropy. With a = V^(-1/3) and G = E/a, let G_1 and G_2 be the values of G at a_1 < a_2, G_1' its slope to the right of a_1 and G_2' its slope to the left of a_2. For a_1 < a < a_2 put g = min(G_1 + G_1' (a - a_1), G_2 - G_2' (a_2 - a)), sigma = (G_2 - G_1)/(a_2 - a_1) and g_0 = G_1 + sigma (a - a_1). Then min(g_0 + a sigma, g + a (G_2 - g)/(a_2 - a)) <= 3PV/a <= g + a (g - G_1)/(a - a_1), and these bounds cannot be improved if only these data and the concavity are used. (cor_pair, equilibrium_virial) Corollary 2.6: in case (NR), for any two equilibrium states of the same N particles at temperatures T_1, T_2 > 0 in regions of the same shape with the volumes V_1, V_2, with a_j = V_j^(-1/3), the mean kinetic energies K_j and the mean Coulomb energies U_j, (a_1^2/T_1 - a_2^2/T_2)(K_1/a_1^2 - K_2/a_2^2) + (a_1/T_1 - a_2/T_2)(U_1/a_1 - U_2/a_2) <= 0. In words: the sum of two products of differences between the states, that of a^2/T with that of K/a^2 and that of a/T with that of U/a, is never positive. (thm_shear, thm_shear_nonrelativistic, shear_equality, all_states_strain_class) Theorem 2.7: limits for the bulk modulus, B_S <= (5/3)P - (1/9)U/V, and, averaged over directions, for the shear modulus, mu <= P - (7/15)U/V, and the modulus of longitudinal sound, M <= 3P - (11/15)U/V, in case (NR) also mu <= (12/5)P - (14/15)E/V and M <= (26/5)P - (22/15)E/V, for an admitted class of states with entropy at least S that contains, for F near 1, the strained images of all states admitted at F = 1, where the infimum of the energies of the strained piece is twice differentiable at F = 1 and is reached there, and in case (NR) equality in the limits for the shear modulus and the modulus of longitudinal sound when the only admitted state is the strained image of the original one. (thm_star, star_virial, star_frequency_exists, star_mode, star_uniform) Theorem 3.1: for a spherical star or planet in hydrostatic equilibrium in Newtonian gravity, without surface pressure, with bounded, positive, piecewise continuous density rho and bulk modulus, whose matter has an energy density u with B_S <= 2P - (2/9)u and u <= 3P at each place, the infimum of the Rayleigh quotient of the radial oscillations, a variational bound that stands for the lowest squared frequency, is at most 2 abs(E_tot)/I, where E_tot is the internal plus the gravitational energy and I the integral of rho r^2 over the volume, with equality for a sphere of uniform density made of a nonrelativistic monatomic ideal gas.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_stiffness_limit_of_matter",
+  "commit": "e4f0303e4d34b1840d5bb7d982905eb0135ea9aa",
+  "project_path": "lean",
+  "declarations": [
+    "StiffnessLimit.nonrelativistic_bounded_below",
+    "StiffnessLimit.nonrelativistic_coulomb_finite",
+    "StiffnessLimit.states_of_every_entropy_exist",
+    "StiffnessLimit.thm_concave",
+    "StiffnessLimit.matter_obeys_law",
+    "StiffnessLimit.matter_with_radiation_obeys_law",
+    "StiffnessLimit.free_energy_jointly_concave",
+    "StiffnessLimit.bulk_obeys_law",
+    "StiffnessLimit.bulk_with_radiation_obeys_law",
+    "StiffnessLimit.matter_with_addition_obeys_law",
+    "StiffnessLimit.cor_stiff",
+    "StiffnessLimit.law_iff_stiffness_limit",
+    "StiffnessLimit.cor_stiff_isothermal",
+    "StiffnessLimit.cor_stiff_matter",
+    "StiffnessLimit.cor_stiff_one_sided",
+    "StiffnessLimit.cor_coulomb_radiation",
+    "StiffnessLimit.cor_coulomb",
+    "StiffnessLimit.prop_best",
+    "StiffnessLimit.radiation_and_crystal_reach_limit",
+    "StiffnessLimit.ideal_gas_curve",
+    "StiffnessLimit.one_ninth_is_best",
+    "StiffnessLimit.one_ninth_electron_proton",
+    "StiffnessLimit.cor_band_upper",
+    "StiffnessLimit.cor_band_lower",
+    "StiffnessLimit.cor_two",
+    "StiffnessLimit.cor_two_sharp",
+    "StiffnessLimit.cor_pair",
+    "StiffnessLimit.equilibrium_virial",
+    "StiffnessLimit.all_states_strain_class",
+    "StiffnessLimit.thm_shear",
+    "StiffnessLimit.thm_shear_nonrelativistic",
+    "StiffnessLimit.shear_equality",
+    "StiffnessLimit.thm_star",
+    "StiffnessLimit.star_virial",
+    "StiffnessLimit.star_frequency_exists",
+    "StiffnessLimit.star_mode",
+    "StiffnessLimit.star_uniform"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech",
+      "astro-ph.SR"
+    ],
+    "msc2020": [
+      "82B10",
+      "81V70",
+      "80A10",
+      "85A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T18:05:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e4f0303e4d34b1840d5bb7d982905eb0135ea9aa",
+        "fork_repository": "PalomarArchive/david44hello--paper_stiffness_limit_of_matter--6525cf684cd3",
+        "source_repository": "david44hello/paper_stiffness_limit_of_matter"
+      }
+    ]
+  },
+  "statement_hash": "sha256:287998aa8efef79f724cda2b4d7cf2df4d67bd97e6ae703186a3b308162fb79d"
+}

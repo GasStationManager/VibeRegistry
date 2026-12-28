@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000204",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000204",
+  "version": 1,
+  "title": "Repeated relations and permutation periods of uniform substitutions",
+  "abstract": "For a uniform substitution on n letters followed by a letter coding, count the distinct labelled equality relations of the coded blocks across all iteration levels. We classify every repetition, prove that the least onset is at most max(1,n-2) times binom(n,2), and show that the least positive eventual period divides lcm(1,...,binom(n,2)). For n and substitution length k both at least two, every permutation order on n-1 symbols occurs as the exact eventual period, even with all letters reachable from a prolongable start and both binary output values used. The maximum such order therefore bounds the maximum relation count from below.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/tribonacci-shift-complexity",
+  "commit": "9d36bdc1b813ad7b08b1f2df49d51a4378a655d6",
+  "project_path": "results/layer-cycles",
+  "declarations": [
+    "NP13.classify",
+    "NP13.exact_permutation",
+    "NP13.Paper.original"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.FL",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68R15",
+      "68Q45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:31:36Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9d36bdc1b813ad7b08b1f2df49d51a4378a655d6",
+        "fork_repository": "PalomarArchive/Ranbaixin--tribonacci-shift-complexity--25a7ecaaec0f",
+        "source_repository": "Ranbaixin/tribonacci-shift-complexity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:88d344d6c1687ed82e2aa0fe069cb77f348b7921e51c7b90fe8bb2f874b392e8"
+}

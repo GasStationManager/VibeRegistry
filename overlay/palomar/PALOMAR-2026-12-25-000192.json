@@ -1,0 +1,68 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000192",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000192",
+  "version": 1,
+  "title": "Sparse changes of denominator in reciprocal Mersenne sums",
+  "abstract": "Every positive target up to the ordinary tail after 3, and also 1/2, has an infinite expansion with shifts 1 and 4. Allowing the next change at 2a−2 after a change at a gives a uniform O(log X / log log X) count. Waiting until 2a−1 can force exact doubling. The proofs also establish both sharp shift thresholds and classify the sums after restoration.",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/lambert-series-and-recurrences",
+  "commit": "8325e9fe93c86865a27f9044797193641685acb6",
+  "project_path": "sparse-mersenne-shifts/lean",
+  "declarations": [
+    "MersenneShifts.doubling",
+    "MersenneShifts.unique_doubling",
+    "MersenneShifts.endpoint",
+    "MersenneShifts.force_block",
+    "MersenneShifts.logarithmic",
+    "MersenneShifts.sparse_threshold",
+    "MersenneShifts.forbidden",
+    "MersenneShifts.doubling_threshold",
+    "MersenneShifts.spaced_correction",
+    "MersenneShifts.restore_spaced",
+    "MersenneShifts.restore_sparse",
+    "MersenneShifts.forced_interval",
+    "MersenneShifts.rational_subseries_iff",
+    "MersenneShifts.sparse_changes",
+    "MersenneShifts.doubling_count",
+    "MersenneShifts.below_log",
+    "MersenneShifts.restore_half",
+    "MersenneShifts.comparison_table",
+    "MersenneShifts.forced_prefix"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D68",
+      "11J72",
+      "11A63"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:45:43Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8325e9fe93c86865a27f9044797193641685acb6",
+        "fork_repository": "PalomarArchive/twinheterodox--lambert-series-and-recurrences--523780844e5d",
+        "source_repository": "twinheterodox/lambert-series-and-recurrences"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1bd6e33d441b812f873d1b2b3f59221ff21fbb45834758f6efdca09aece6ac0e"
+}

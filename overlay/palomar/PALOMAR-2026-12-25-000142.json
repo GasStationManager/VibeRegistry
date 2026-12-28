@@ -1,0 +1,67 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000142",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000142",
+  "version": 1,
+  "title": "Sharp stabilization and integer realization for two probes",
+  "abstract": "On finitely many probes a word has nonnegative integer counts of positive sum (its cost). Each row scores by dot product. A candidate wins if it strictly beats all rivals. Rivals block it through N if on every word of cost at most N some rival ties or beats it. For a nonempty finite family of real rival rows and a real candidate, permanent blockage at all costs is equivalent to one convex combination of rival rows dominating the candidate coordinatewise. Equivalently, a convex combination of the candidate-minus-rival gains is nonpositive in every coordinate. Each fixed finite real table has a cutoff B such that at every budget m ≥ B testing decides permanent blockage for every candidate and rival subset, even the empty set.\nFor two probes every least-cost strict win with nonnegative integer scores has coprime counts (x,y). If both counts are positive, two distinct actual rivals certify the minimum. Beating just those two requires at least x and y copies respectively. With rivals in [0,U] × [0,V], this forces x ≤ V and y ≤ U. Every such positive coprime pair occurs against (0,x) and (y,0) with a candidate in the box scoring xy+1. A first win at (V,U) for positive U,V forces rivals (0,V) and (U,0) and candidate score UV+1.\nFor all finite integer tables in that box the least uniform cutoff is the maximum of 1 and all such sums x+y. It is U+V for positive coprime U,V and 2H−1 for U=V=H≥2. In the latter square, for every N ≥ 2H−1 and nonempty rival subset, blockage through N is equivalent to coordinatewise domination by a convex combination of those rivals.\nFor any finite family of real gains on finitely many probes, nonnegative integer rows with one shared candidate preserve all strict comparisons with it through N and turn ties into strict losses for it. Suppose rivals block through N and for each rival there is a word through N where the candidate strictly beats all the others. Then one integer table ensures that on every word through N some rival strictly beats the candidate. Each rival also has a word through N where it strictly beats the candidate and the candidate strictly beats all others. The same table preserves every original win against all rivals at cost exactly N+1.\nFor two probes put K = max(N,2N−3). The candidate (K,K) realizes the comparison rule through N for any family of real gains with integer rivals in [0,2K]². The least universal upper bound on all scores for finite families is 2K, even with a freely chosen candidate. Two opposite gains without ties on the tested words already require that bound.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "b38a29f749d68b5e79d07d9095aeb99fd3d9d257",
+  "project_path": "04-natural",
+  "declarations": [
+    "Graviterra.Scores.natural",
+    "Graviterra.Scores.realize",
+    "Graviterra.Scores.permanent",
+    "Graviterra.Scores.domination",
+    "Graviterra.Scores.stabilize",
+    "Graviterra.Scores.Binary.primitive",
+    "Graviterra.Scores.Binary.certificate",
+    "Graviterra.Scores.Binary.mixed_bounds",
+    "Graviterra.Scores.Binary.least_counts",
+    "Graviterra.Scores.Binary.forced_corners",
+    "Graviterra.Scores.Binary.axial_model",
+    "Graviterra.Scores.Binary.spectrum",
+    "Graviterra.Scores.Binary.stable_iff",
+    "Graviterra.Scores.Binary.square",
+    "Graviterra.Scores.Binary.coprime_box",
+    "Graviterra.Scores.Binary.finite_domination",
+    "Graviterra.Scores.Binary.shared_root",
+    "Graviterra.Scores.Binary.sharp_palette",
+    "Graviterra.Scores.Binary.palette_iff"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T12:11:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b38a29f749d68b5e79d07d9095aeb99fd3d9d257",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9d794afcf301a43f1314fd99d7c6f6064098c8281ea6507207d64139b43ba2e5"
+}

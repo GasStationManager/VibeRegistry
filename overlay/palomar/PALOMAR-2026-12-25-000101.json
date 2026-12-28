@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000101",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000101",
+  "version": 1,
+  "title": "An upper bound for the doubled divisibility condition in Erdős problem 327",
+  "abstract": "Let f₂(N) be the maximum cardinality of a subset of {1,…,N} in which a+b does not divide 2ab for any distinct members a,b. For all sufficiently large N we prove 10¹² f₂(N) < 714953479244 N. Thus the limit superior of f₂(N)/N is at most 0.714953479244. The proof combines integral and fractional clique certificates on smooth numbers with disjoint classes of multipliers. It does not determine the extremal density.",
+  "authors": [
+    "supercowmoo"
+  ],
+  "repository": "https://github.com/supercowmoo/erdos-327-upper-bound",
+  "commit": "db22763c30766470058d7cfb1ef981089831c8df",
+  "project_path": null,
+  "declarations": [
+    "Doubled327.upperBound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B75",
+      "05C69"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:02:33Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "db22763c30766470058d7cfb1ef981089831c8df",
+        "fork_repository": "PalomarArchive/supercowmoo--erdos-327-upper-bound--36df77e9698c",
+        "source_repository": "supercowmoo/erdos-327-upper-bound"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2bd547516f8d8f1e7d0cdc1fbb8821fcdb2d1e492972f02e1bb3914f6352ce0d"
+}

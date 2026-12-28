@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000219",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000219",
+  "version": 1,
+  "title": "Bipartite bound information exists (Pauwels, Gisin and Renner)",
+  "abstract": "There is a joint distribution of three finite random variables X, Y, Z (Alice's, Bob's and Eve's symbols) with zero secret-key rate S(X;Y||Z) under two-way public discussion but positive intrinsic information I(X;Y↓Z), so that making it costs secret key. This answers the question of Gisin and Wolf (2000), the classical analogue of bound entanglement, catalogued as Vienna problem 47 and as Open Quantum Problems entry E18. The Lean proof formalizes the claim S(X;Y||Z) = 0 < I(X;Y↓Z) of Theorem 1 of Pauwels, Gisin and Renner (2026) for the distribution of their Table I, without the general inequality I(X;Y↓Z) <= I_form(X;Y|Z) of Renner and Wolf that the paper cites, with protocols that may use any private randomness, the secret-key rate under distance-based, strong and weak secrecy, and the intrinsic information over channels to finite alphabets and to arbitrary measurable spaces. For the key rate: secrecy is converted to conditional entropy (by a continuity bound for distance-based secrecy, directly for mutual-information secrecy), Eve's erasure channel is shown to be less noisy than an auxiliary binary symmetric channel through its strong data-processing constant 9/25 < 1/2 and a hybrid argument, public discussion keeps the keys independent given the auxiliary symbols and the public record, and Fano's inequality bounds the key length; general private randomness reduces to finite coins because a party's behaviour is fixed by a finite profile. For the intrinsic information, a Pinsker-type bound shows that every channel of Eve leaves at least 10^-9 nats of conditional mutual information, by a quantitative form of the determinant argument of the paper, pointwise in the Radon-Nikodym densities for channels to arbitrary measurable spaces.",
+  "authors": [
+    "Brett Kuprel"
+  ],
+  "repository": "https://github.com/Kuprel/oqm-e18",
+  "commit": "614b0ab2af52c7aacc80dcfaeb27be8975034224",
+  "project_path": "lean",
+  "declarations": [
+    "E18.tableI_isBoundInformation",
+    "E18.boundInformation_holds"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "cs.IT",
+      "cs.CR"
+    ],
+    "msc2020": [
+      "94A60",
+      "94A15",
+      "94A17"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T18:35:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "614b0ab2af52c7aacc80dcfaeb27be8975034224",
+        "fork_repository": "PalomarArchive/Kuprel--oqm-e18--1b20668f83b4",
+        "source_repository": "Kuprel/oqm-e18"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3469fed47eb0dcd8b02a9b0425182f0d0f52b3c870f07b49da288f3c6f24b949"
+}

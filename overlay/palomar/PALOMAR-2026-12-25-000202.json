@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000202",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000202",
+  "version": 1,
+  "title": "A four-level counterexample to the triplet conjecture for the Markovian Mpemba effect",
+  "abstract": "Avitan, Factor and Gelbwaser-Klimovsky (arXiv:2603.04567, 2026) conjectured that an N-level system relaxing under a Pauli master equation whose rates obey detailed balance shows no Markovian Mpemba effect if every triplet of its levels violates their three-level necessary conditions (their Eq. (3)). The effect is taken in the sense of Lu and Raz: the coefficient b2 of the thermal initial state on the slowest relaxation mode has, in absolute value and as a function of the initial inverse temperature, a maximum away from the bath's. The conjecture is entry O12 of the Open Quantum Problems catalogue. The paper offers it as a test that excludes the effect from three-level conditions alone, and uses it to rule out the effect for Ohmic and sub-Ohmic bosonic baths; the counterexample shows that the test is not valid in general, though it does not show that those baths exhibit the effect. The Lean development proves the conjecture false with the four-level counterexample claimed by The Omega Institute in a GitHub pull request (2026): energies (0, 1, 2, 64) log 16, bath inverse temperature 1 and explicit rates. All four triplets violate Eq. (3). The generator has the simple slowest nonzero eigenvalue -1, with left eigenvector g - μ for g = (0, 1, 2/3, 8/15), and its other two eigenvalues lie below -2. A mode expansion of the thermal states exists. In every mode expansion |b2| has a local maximum at an initial inverse temperature strictly between 0 and the bath's, and there are two initial states hotter than the bath of which the hotter one has the strictly smaller |b2|. The proof uses exact rational bounds, a quadratic-form estimate on the plane where both left eigenvectors vanish, Mathlib's spectral theorem for the generator symmetrized by detailed balance, and a closed form of the slow overlap in x = 16^(-β) compared at three exact points. The witness uses an extreme energy scale (the top level has Boltzmann weight 16^-64 at the bath temperature) and the effect is small.",
+  "authors": [
+    "Brett Kuprel"
+  ],
+  "repository": "https://github.com/Kuprel/oqm-o12",
+  "commit": "414d09f187153ad05d614e175b6dfadb1a834570",
+  "project_path": "lean",
+  "declarations": [
+    "O12.counterexample",
+    "O12.tripletConjecture_false"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cond-mat.stat-mech",
+      "math.PR"
+    ],
+    "msc2020": [
+      "82C31",
+      "60J27",
+      "81S22",
+      "15A18"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:23:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "414d09f187153ad05d614e175b6dfadb1a834570",
+        "fork_repository": "PalomarArchive/Kuprel--oqm-o12--8d32682cfc0f",
+        "source_repository": "Kuprel/oqm-o12"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3c9363075250d98c5f49da265aa2fa982a45d6205b1bcf3e5192691b7dc89125"
+}

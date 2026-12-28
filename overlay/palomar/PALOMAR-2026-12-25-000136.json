@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000136",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000136",
+  "version": 1,
+  "title": "Erdős Problem 256: f(n) > √(2n) (Erdős and Szekeres 1959)",
+  "abstract": "Erdős Problem 256 concerns f(n), the least possible maximum on the unit circle of |∏ (1 - z^{a_i})| over positive integers a_1 ≤ ... ≤ a_n. This formalization proves the lower bound f(n) > √(2n) of Erdős and Szekeres (1959). The statement is a verbatim copy of erdos_256.variants.sqrt_two_mul_lt_f in formal-conjectures.",
+  "authors": [
+    "Jingze Liu"
+  ],
+  "repository": "https://github.com/Theodore-Liu/erdos-256-sqrt-two-lean",
+  "commit": "5c7d1cdff6ef70b1c5ed1b051edae251406f2046",
+  "project_path": null,
+  "declarations": [
+    "Erdos256.erdos_256.variants.sqrt_two_mul_lt_f"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CV"
+    ],
+    "msc2020": [
+      "11C08",
+      "30C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:37:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5c7d1cdff6ef70b1c5ed1b051edae251406f2046",
+        "fork_repository": "PalomarArchive/Theodore-Liu--erdos-256-sqrt-two-lean--e511e413a390",
+        "source_repository": "Theodore-Liu/erdos-256-sqrt-two-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a5072fa203c946da9f7fbe19c219b7dcb0d7fe46d9aaf8eab6d4d2717b7b80c1"
+}

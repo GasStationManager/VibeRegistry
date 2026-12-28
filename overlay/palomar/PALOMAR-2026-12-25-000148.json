@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000148",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000148",
+  "version": 1,
+  "title": "Total unimodularity characterizes exactness of the linear relaxation for group repair traffic",
+  "abstract": "A distributed storage system with n ≥ 2 nodes must rebuild any one failed node exactly from the other n − 1, and any n − 1 nodes must determine the file. Each node has a storage budget, and each group in a chosen family of node groups has a budget for the repair traffic inside it. The family contains the group of all nodes. Lean proves that a list of explicit linear inequalities describes the achievable budgets, for all alphabet sizes q ≥ 2 and all nonnegative real budgets, exactly when the incidence matrix of the family is totally unimodular. In that case superpositions of single-parity layers realize all nonnegative integral data that satisfy the inequalities. Otherwise some nonnegative rational budgets satisfy the inequalities but no code attains them, even in the limit. Lean proves 7 of 7 compared statements with no outside result as a hypothesis. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/unimodular-traffic-budgets-for-exact-repair",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/unimodular-traffic-budgets-for-exact-repair",
+  "commit": "88dfec2e66d4941b821b479c33ecbec921f23c15",
+  "project_path": null,
+  "declarations": [
+    "Arxiv190100911CascadeCodDeepen.group_budget_iff_totallyUnimodular",
+    "Arxiv190100911CascadeCodDeepen.totallyUnimodular_iff_achievable_iff_conditions",
+    "Arxiv190100911CascadeCodDeepen.integral_data_layers",
+    "Arxiv190100911CascadeCodDeepen.rational_data_layers",
+    "Arxiv190100911CascadeCodDeepen.exists_rational_not_achievable",
+    "Arxiv190100911CascadeCodDeepen.conditions_of_achievable",
+    "Arxiv190100911CascadeCodDeepen.layerSuperposition_exists_and_measures"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94A15",
+      "94B60",
+      "68P30",
+      "90C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T12:34:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "88dfec2e66d4941b821b479c33ecbec921f23c15",
+        "fork_repository": "PalomarArchive/mathdiscoveries--unimodular-traffic-budgets-for-exact-repair--ef94bb4f141e",
+        "source_repository": "mathdiscoveries/unimodular-traffic-budgets-for-exact-repair"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f9f73e83d0b08bde70fe65dd2e5f798da25227ea47304a9b344c476d1e41bdef"
+}

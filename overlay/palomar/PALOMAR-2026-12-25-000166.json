@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000166",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000166",
+  "version": 1,
+  "title": "Dynamic Planar Convex Hull",
+  "abstract": "A single geometric pointer machine maintains the convex hull of a finite set of planar points under insertions and deletions for every choice of fresh addresses, including immediate reuse. With n points just before an operation, it uses O(n+1) live records, including temporary allocations. Updates take amortized O(log(n+2)) time. Extreme-point, tangent and neighboring-vertex queries take worst-case O(log(n+2)) time. The machine charges one step for exact real addition, subtraction or multiplication. The repository also develops a semidynamic lower bound and a merger construction. This submission compares Theorem 1 alone.",
+  "authors": [
+    "Yu Cong"
+  ],
+  "repository": "https://github.com/sxlxc/dch",
+  "commit": "5d76302261dd6f31db6a94add45b697c32ca15a0",
+  "project_path": null,
+  "declarations": [
+    "DCH.Palomar.fullyDynamicHull"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CG",
+      "cs.DS"
+    ],
+    "msc2020": [
+      "68U05",
+      "68P05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:47:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5d76302261dd6f31db6a94add45b697c32ca15a0",
+        "fork_repository": "PalomarArchive/sxlxc--dch--432dee9b46b6",
+        "source_repository": "sxlxc/dch"
+      }
+    ]
+  },
+  "statement_hash": "sha256:29fae51995b04cfce37a17bea4bd49e56eafcb0f3a8e91568108b44bc32b3a0b"
+}

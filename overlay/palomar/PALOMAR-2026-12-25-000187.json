@@ -1,0 +1,81 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000187",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000187",
+  "version": 1,
+  "title": "Rectangular Laguerre Wronskians and generalized Umemura polynomials",
+  "abstract": "This formalization of Ryan Kielhorn's 13 August 2026 paper (Zenodo DOI 10.5281/zenodo.21910480) proves both exact discriminant formulas of the rectangular Laguerre Hankel determinant T_(m,n)(z;mu), including their signs, numerical prefactors and exceptional factors. For m >= 0, n > 0 and the exceptional parameter mu = -j-n, 0 <= j <= m+n+1, the multiplicity of zero is min(j*n, (m+1)*(m+n+1-j)). The two Newton-boundary regimes are j <= m+1 and m+1 < j <= m+n+1. Put (J,N) = (j,n) in the first regime and (m+n+1-j,m+1) in the second. Their edge widths are h_r = J+N+1-2r, 1 <= r <= min(J,N). Along each fixed nonzero complex direction sigma, as real epsilon tends to zero from above, roots of T at mu = sigma*epsilon-j-n have the expansion rho_r*epsilon^(1/h_r)*w + O(epsilon^(2/h_r)), with rho_r > 0 and w^h_r = sigma*(-1)^(n+r) in the first regime or sigma*(-1)^(n+j-m+r-1) in the second. In the branch statements, a common positive integer L divisible by every edge width makes the substitution mu = t^L-j-n. For sufficiently small nonzero complex t the origin branches t^(L/h_r)*v(t), with continuous v at zero and nonzero limiting coefficient, are distinct and exhaust exactly the roots in a fixed disk about zero. The full branch theorem adds differentiable branches through all original nonzero roots and exhausts every root, without repetitions. Every nonzero root of T for every complex mu is simple. For probabilists' Hermite polynomials the Wronskian of the consecutive same-parity degree ladder N,N+2,...,N+2(r-1), r > 0, has origin multiplicity r(r-1)/2 for even N and r(r+1)/2 for odd N, and simple nonzero roots. In the one-sided rectangular case m,q >= 0, n > 0, the direct degree list is the sorted union of 1,3,...,2(n+q)-1 and 2(m+1),2(m+2),...,2(m+n). In a finite full interval {0,...,k+2n+q-1} containing those 2n+q degrees, its conjugate degree list is the reflected complement: replace each omitted d by k+2n+q-1-d. The direct Wronskian has origin multiplicity q(q+1)/2; both it and the reflected-complement Wronskian have simple nonzero roots. The actual monic generalized Umemura determinant U_(m,n)(a) has degree (m(m+1)+n(n+1))/2, reflection U_(m,n)(a)=U_(n,m)(-a-2(m+n)), and simple nonzero roots for all complex a. The diagonal mixed Toda identity uses U_(m+1,n+1)(a) paired with U_(m,n)(a+2), with bilinear coefficient m+n+2. The antidiagonal identity uses U_(m+1,n)(a) paired with U_(m,n+1)(a), coefficient m-n, with no parameter shift. In the rational-function setting, write sigma = z*(U'/U)+z^2/16-(A+B+C)*z/4+A*B. The diagonal representation takes U = U_(m+1,n+1)(2*kappa) and (A,B,C) = (n+1+kappa,kappa-1/2,-m-3/2). The antidiagonal representation takes U = U_(m+1,n)(2*kappa) and (A,B,C) = (kappa-1/2,kappa+n,-m-3/2). Both satisfy the fifth Painleve sigma equation (z*sigma'')^2 = (2*(sigma')^2+(A+B+C-z)*sigma'+sigma)^2 - 4*sigma'*(sigma'+A)*(sigma'+B)*(sigma'+C) as rational-function identities. Finally, a formal Laurent-series solution of this sigma equation with a pole at a nonzero center z0 has a simple pole with residue z0: its leading order is -1 and leading coefficient equals z0. All claims compare the actual definitions and statements.",
+  "authors": [
+    "Ryan Kielhorn"
+  ],
+  "repository": "https://github.com/rkielgpt-creator/laguerre-umemura-lean",
+  "commit": "b8d3c3da8ee199b63fae65f2996665fcb4ad6172",
+  "project_path": null,
+  "declarations": [
+    "LaguerrePalomar.laguerreT_eq_rectangular",
+    "LaguerrePalomar.laguerreT_degree",
+    "LaguerrePalomar.laguerreT_leadingCoeff",
+    "LaguerrePalomar.laguerre_discriminant_formula_ge",
+    "LaguerrePalomar.laguerre_discriminant_formula_le",
+    "LaguerrePalomar.deformedWronskian_vertex_nonzero",
+    "LaguerrePalomar.deformedWronskian_left_zero",
+    "LaguerrePalomar.deformedWronskian_edge_support",
+    "LaguerrePalomar.secondRegime_vertex_nonzero",
+    "LaguerrePalomar.secondRegime_left_zero",
+    "LaguerrePalomar.secondRegime_edge_support",
+    "LaguerrePalomar.laguerreT_origin_multiplicity_all",
+    "LaguerrePalomar.firstRegime_real_ray_error",
+    "LaguerrePalomar.secondRegime_real_ray_error",
+    "LaguerrePalomar.firstRegime_all_branches",
+    "LaguerrePalomar.secondRegime_all_branches",
+    "LaguerrePalomar.firstRegime_complete_groups",
+    "LaguerrePalomar.secondRegime_complete_groups",
+    "LaguerrePalomar.laguerre_nonzero_roots_simple",
+    "LaguerrePalomar.same_parity_Hermite_ladder",
+    "LaguerrePalomar.rectangular_one_sided_Hermite_and_conjugate_sorted",
+    "LaguerrePalomar.umemura_degree",
+    "LaguerrePalomar.umemura_monic",
+    "LaguerrePalomar.umemura_reflect",
+    "LaguerrePalomar.umemuraMixedToda_diagonal",
+    "LaguerrePalomar.umemuraMixedToda_anti",
+    "LaguerrePalomar.umemura_sigma_diagonal",
+    "LaguerrePalomar.umemura_sigma_anti",
+    "LaguerrePalomar.umemura_nonzero_roots_simple",
+    "LaguerrePalomar.residue_rigidity"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math-ph"
+    ],
+    "msc2020": [
+      "33E17",
+      "34M55",
+      "12E10",
+      "33C45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:24:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b8d3c3da8ee199b63fae65f2996665fcb4ad6172",
+        "fork_repository": "PalomarArchive/rkielgpt-creator--laguerre-umemura-lean--526624a00a13",
+        "source_repository": "rkielgpt-creator/laguerre-umemura-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a3fc3231f768cc295a8492ca26286ba120fdfbcc591e65b5fa590fec16cf20c8"
+}

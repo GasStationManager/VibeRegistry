@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000144",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000144",
+  "version": 1,
+  "title": "The exact four-probe maximum at seven copies",
+  "abstract": "At seven copies, the largest minimal premise for four probes has exactly 13 rivals. This value is still attained if a win must occur at the very next copy.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "654c1c689c39da5369dfa3bb295b27db235e8499",
+  "project_path": "04-seven",
+  "declarations": [
+    "Graviterra.Four.at_seven"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T12:19:12Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "654c1c689c39da5369dfa3bb295b27db235e8499",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9113b6d0d342b4de4c6ac4fc990f0fa7375f3d67e7c511673286fdffe8f3b10b"
+}

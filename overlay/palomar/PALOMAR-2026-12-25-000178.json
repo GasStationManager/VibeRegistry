@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000178",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000178",
+  "version": 1,
+  "title": "A lower bound of 1.44001634 for autocorrelation constant 1a",
+  "abstract": "The target is (144001634 / 100000000 : ℝ) ≤ Constant1a.C1a, with C1a defined in C1aLowerBound.Defs by the nonnegative L² autoconvolution inequality. A perturbation of Pavel Akhtyamov’s 52-leaf certificate improves its lower bound of 1.44 by 817/50000000. This is a lower bound related to Erdős Problem 840, not an evaluation of the optimum.",
+  "authors": [
+    "entropy"
+  ],
+  "repository": "https://github.com/maradona20200204/1.44001634",
+  "commit": "29ca16824ac600a070e1b84e9dfc199d2bb2824a",
+  "project_path": null,
+  "declarations": [
+    "Constant1a.erdos840_lower_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.NT",
+      "math.OC"
+    ],
+    "msc2020": [
+      "42A16",
+      "11B75",
+      "90C22"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T14:45:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "29ca16824ac600a070e1b84e9dfc199d2bb2824a",
+        "fork_repository": "PalomarArchive/maradona20200204--1.44001634--7ff2bd17e144",
+        "source_repository": "maradona20200204/1.44001634"
+      }
+    ]
+  },
+  "statement_hash": "sha256:bd4d3dfde54ba8ba909292eaef8f1bb5d2a59951ddea6b152738383f5a9240c4"
+}

@@ -1,0 +1,75 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000158",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000158",
+  "version": 1,
+  "title": "Limits on van der Waals and Casimir forces between passive bodies, from the scattering formula",
+  "abstract": "The numbered results of the paper, those of Section 4 for bounded response operators and given a published formula. Two bodies lie on either side of a flat gap of width d and are periodic along the gap with a common period. The interaction free energy F(d) per area is defined by the scattering formula, k_B T times the sum over the frequencies xi_n, with weight 1/2 for n = 0 (an integral at T = 0), of the integral over one fixed fundamental domain of the reciprocal lattice, for example the Brillouin zone, with d^2q/(2 pi)^2 of Re ln det(1 - P R_1 P R_2). R_1 and R_2 are the reflection operators, P is the decay of the waves across the gap, the determinant is the Fredholm determinant, and the pressure is dF/dd. The bodies supply no energy, and their reflection operators have matrix elements that are measurable functions of the frequency and the Bloch vector q. It is not asked that the operators at q and at q + G agree after the change of labels of the waves, as they do for real bodies. Without this the free energy and the pressure can depend on the chosen domain. The theorems hold for each fixed choice, the same for all bodies that are compared. A fluid has epsilon, mu > 0 at every xi > 0, epsilon mu measurable and above a positive constant at high frequency, and epsilon mu xi^2 -> 0 for xi -> 0. For T > 0 the term n = 0 is the limit of the integral over the zone for the frequency going to zero, and its existence at every distance is a hypothesis. (lemma_2_1, lemma_2_1_maxwell) Lemma 2.1: at imaginary frequencies i xi, xi > 0, the reflection operator of a body that supplies no energy is a contraction of the amplitudes a_j = sqrt(Y_j) e_j, weighted with the admittances Y_j of the waves. For body 1 a second statement starts from Maxwell's equations: for each single solution with continuously differentiable fields the norm of the reflected amplitudes is at most that of the incoming ones. That there is a solution for every incoming amplitude is not proved, so the second statement does not give the property of the reflection operator. (scattering_formula_converges, determinant_converges, ideal_values_converge) The determinants, for almost every Bloch vector, and all sums and integrals at frequencies above zero converge absolutely, those for ideal mirrors also at zero. (theorem_3_1, theorem_3_1_mirrors) Theorem 3.1: at every distance and temperature F lies between the free energy of two ideal mirrors and that of an ideal electric and an ideal magnetic mirror. (theorem_3_2, theorem_3_2_mirrors) Theorem 3.2: F is differentiable, and the attractive pressure is at most that of two ideal mirrors at the same temperature. (proposition_3_3) Proposition 3.3: for finitely many waves with positive decay constants and contractions R_1, R_2, at one frequency and one Bloch vector, equality holds if and only if R_1 is unitary, R_2 is its inverse, and R_1 commutes with P. (theorem_3_4, theorem_3_4_mirrors, theorem_3_4_vacuum) Theorem 3.4: the repulsive pressure is at most that of an electric and a magnetic mirror at the distance d/2, in vacuum at T = 0 this is 14 times pi^2 hbar c/(240 d^4). (proposition_3_5, proposition_3_5_vacuum) Proposition 3.5: for bodies uniform along the gap the same holds at the distance d, with 7/8 in place of 14. (corollary_3_6) Corollary 3.6: in a fluid with epsilon mu >= epsilon_0 mu_0 at all imaginary frequencies the values of vacuum are limits too, for uniform bodies also that of Proposition 3.5. (corollary_3_7, corollary_3_7_number, corollary_3_7_large_distance) Corollary 3.7: the values in vacuum at T = 0, 13.0 Pa at 100 nm, and the limits for the attraction in vacuum at large distance with explicit bounds of the exponentially small terms. (theorem_4_1, theorem_4_1_scattering) Theorem 4.1: in vacuum, for bounded Hermitian response operators K_1 <= D_1 and 0 <= K_2 <= D_2, where D_i is the multiplication by the sum of n_s q_s^2/m_s over the charges and curl curl + xi^2/c^2 + mu_0 K_i is bounded below by a positive number and has a bounded inverse, F is not below the free energy of two loss-free plasmas with these densities, nor below that of two half-spaces with any upper bounds of the densities, in each case if the scattering formula converges for the responses that are compared, for T > 0 with the limit of frequency zero. (corollary_4_2, corollary_4_2_scattering) Corollary 4.2: for local nonmagnetic bodies in vacuum with bounded, real symmetric relative permittivity tensors at least 1, larger permittivities do not give a higher free energy, under the same condition. Theorem 4.1 and Corollary 4.2 have a published formula of Lifshitz and Pitaevskii for the change of the free energy as a hypothesis (ChangeFormula), in the wider form for bounded response operators that the paper uses. The two forms for the scattering formula of passive bodies (theorem_4_1_scattering, corollary_4_2_scattering) also have the hypothesis Represents: for each pair of bodies that is compared, the logarithm in the scattering formula equals the value of the same function Lambda of the two responses whose change is given by ChangeFormula. The paper writes Lambda with four determinants of the responses (step 1 of its proof). These determinants do not occur in Lean, and that they give Lambda is the reading of the paper.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_casimir-attraction-limit",
+  "commit": "df1aa27348832bb22bbe0870e6ecd2d40b659def",
+  "project_path": "lean",
+  "declarations": [
+    "CasimirCeiling.lemma_2_1",
+    "CasimirCeiling.lemma_2_1_maxwell",
+    "CasimirCeiling.scattering_formula_converges",
+    "CasimirCeiling.determinant_converges",
+    "CasimirCeiling.ideal_values_converge",
+    "CasimirCeiling.theorem_3_1",
+    "CasimirCeiling.theorem_3_1_mirrors",
+    "CasimirCeiling.theorem_3_2",
+    "CasimirCeiling.theorem_3_2_mirrors",
+    "CasimirCeiling.proposition_3_3",
+    "CasimirCeiling.theorem_3_4",
+    "CasimirCeiling.theorem_3_4_mirrors",
+    "CasimirCeiling.theorem_3_4_vacuum",
+    "CasimirCeiling.proposition_3_5",
+    "CasimirCeiling.proposition_3_5_vacuum",
+    "CasimirCeiling.corollary_3_6",
+    "CasimirCeiling.corollary_3_7",
+    "CasimirCeiling.corollary_3_7_number",
+    "CasimirCeiling.corollary_3_7_large_distance",
+    "CasimirCeiling.theorem_4_1",
+    "CasimirCeiling.theorem_4_1_scattering",
+    "CasimirCeiling.corollary_4_2",
+    "CasimirCeiling.corollary_4_2_scattering"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "quant-ph",
+      "cond-mat.other"
+    ],
+    "msc2020": [
+      "81T55",
+      "78A45",
+      "82B10",
+      "15A45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:15:00Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "df1aa27348832bb22bbe0870e6ecd2d40b659def",
+        "fork_repository": "PalomarArchive/david44hello--paper_casimir-attraction-limit--ac9cd1d8f4d9",
+        "source_repository": "david44hello/paper_casimir-attraction-limit"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4298c5458c53ff819ca98f141e51eae30dafd271f3e439a76e2ddc13ad137617"
+}

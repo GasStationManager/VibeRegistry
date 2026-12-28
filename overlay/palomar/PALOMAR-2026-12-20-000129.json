@@ -2,14 +2,14 @@
   "source": "palomar",
   "upstream_id": "PALOMAR-2026-12-20-000129",
   "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000129",
-  "version": 1,
+  "version": 2,
   "title": "Counterexamples to subgame-perfect equilibrium payoff existence in finite stochastic games",
   "abstract": "We apply the five-player quitting-game example developed by Marcos Cardozo to resolve 20 explicitly posed all-start subgame-perfect existence questions in we-solve Econ-1(a)–(d), including the eight in Formal Conjectures #7960, and four additional discounted-only corollaries. One ordinary quitting game with a fixed perpetual payoff vector and a positive tolerance excludes unrestricted behavioral subgame incentives under six evaluations. These are uniform expected averages, uniform normalized discounting, joint Cesàro–discounted uniformity, expected pathwise liminf, liminf of expected averages, and convergent expected averages with upper-limit deviations. The refutations cover both all-start and prescribed-start existence for unrestricted, stationary, clocked Markov, finite-memory and periodic Markov witnesses. The original eight declarations use the precise game and payoff definitions in PR #7968. The periodic-exit-game question of Moustakas also has a negative answer, as Cardozo establishes. Further proved applications cover the terminal subgame-perfect question in we-solve Econ-10(d), ordinary stationary Nash nonexistence, zero-live-reward signed recursive games, and deterministic one-unit-prize games. The deterministic prize game refutes the same six subgame-perfect criteria. A further five-player public winner-set lottery gives counterexamples with binary stage rewards and eventual state constancy, and with Büchi, co-Büchi, two-priority parity, and mixed reachability–safety objectives. The latter five declarations rule out subgame-perfect existence even from a prescribed initial state. The same five qualitative classes are refuted under deterministic transitions with exactly seven players. Two independent strategic players enforce an approximate uniform modular draw at each exit history, and the full behavioral regret transfer preserves a positive tolerance.",
   "authors": [
     "Bo Cowgill"
   ],
   "repository": "https://github.com/bocowgill/subgame-perfect-equilibrium-counterexamples",
-  "commit": "a0604c055707bf006e1ced1245af3cb41e331533",
+  "commit": "0541ba61788224675380608b2ea1e8238d2cec02",
   "project_path": null,
   "declarations": [
     "Cardozo.uniform_equilibrium_false",
@@ -73,7 +73,7 @@
     ]
   },
   "license": "",
-  "published_at": "2026-12-20T17:49:00Z",
+  "published_at": "2026-12-25T04:51:48Z",
   "status": "registered",
   "upstream_checks": {
     "comparator": true,
@@ -87,11 +87,11 @@
   "preservation": {
     "repositories": [
       {
-        "commit": "a0604c055707bf006e1ced1245af3cb41e331533",
+        "commit": "0541ba61788224675380608b2ea1e8238d2cec02",
         "fork_repository": "PalomarArchive/bocowgill--subgame-perfect-equilibrium-counterexamples--d45f882f2e89",
         "source_repository": "bocowgill/subgame-perfect-equilibrium-counterexamples"
       }
     ]
   },
-  "statement_hash": "sha256:85f44dbf7e26c3d978142c465f0f234520df25526d6031d0c9ab234f45078ba9"
+  "statement_hash": "sha256:81c122ddba092363df48d997185542c26315334e8f7f787e908d7cddff73ca77"
 }

@@ -1,0 +1,68 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000169",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000169",
+  "version": 1,
+  "title": "The doping energy and the phase separation of the Hubbard model in three dimensions at strong repulsion",
+  "abstract": "Sixteen compared theorems on the repulsive Hubbard model and the projected t-J model on the simple cubic lattice at strong repulsion U > 0 and small hole density, on Schroedinger operators in a turning background, and on a quadratic form on projections. The Hamiltonians, ground energies and ground states are defined concretely on the fermionic Fock space of the even torus of side L >= 4 with N = L^3 sites. The hopping amplitude is 1, and the interaction of the Hubbard model is (U/2) times the sum of (n_x - 1)^2. Put R = (U/4)^(1/5) and K_3 = (3/5)(6 pi^2)^(2/3). (1) At infinite repulsion let e(rho) be the lower limit, along even tori, as L tends to infinity and the hole density to rho, of the lowest kinetic energy per site over all states with h holes and no doubly occupied site, measured from the bottom of the band: 6 is added to the hopping energy for each hole. Then e(rho)/rho^(5/3) tends to K_3 as rho > 0 tends to zero. The same holds with the upper limit. (2) With h holes let E_h and F_h be the ground energies of the Hubbard model and of the projected t-J model with J = 4/U. The doping energies are E_h - E_0 - h(U/2 - 6) and F_h - F_0 + 6h. The exchange density a is the limit of -F_0/(JN). Let R and L/R tend to infinity, and let the hole density times R^3 tend to c, 0 < c < rho_* = (3a/(2 K_3))^(3/5). Then the doping energy per hole times R^2 tends to kappa_3 = (5/3) K_3 rho_*^(2/3), in both models. (3) In the same limit, with the same c, every translation-averaged local spin limit of ground states of either model, pure or mixed, is the mixture of a saturated state with the weight c/rho_* and an antiferromagnetic energy minimizer with the weight 1 - c/rho_*. Both are translation invariant. Saturated means that the spins of every finite window are in totally symmetric states, and the minimizer has the lowest Heisenberg energy density. Parts (2) and (3) also hold with the thermodynamic limit first, without the claim that the inner limit of the energies exists. (4) Let chi be a smooth map from an open set Omega in R^3 of finite volume to the unit vectors of C^m, with the Berry connection A and W = |grad chi|^2 - |<chi, grad chi>|^2. For alpha >= 0.653 and mu > 0 the values lambda_j of the variational principle for -(grad + iA)^2 + alpha W with Dirichlet conditions satisfy sum_j (mu - lambda_j)_+ <= mu^(5/2) |Omega|/(15 pi^2). (5) On X = R^d or Z^d let P(x) be orthogonal projections of C^m whose traces have a finite integral vol(P), let Gamma <= P be a projection of finite rank, let w(p - p') = |q(p) - q(p')|^2 for a continuous map q of the momenta with q(0) = 0, let mu > 0, 0 <= theta < 1 and e = w - mu. Put Q_theta(Gamma) = (1/2) int int (w(p) + w(p') - theta w(p - p')) Re tr Gamma(p,p') P^(p' - p) dp dp'. Let Phi be a map of the momenta to a separable real Hilbert space with U = |e(p)| + |e(p')| - |Phi(p) - Phi(p')|^2 >= 0. Then, under the regularity and growth conditions of the paper, Q_theta(Gamma) - mu tr Gamma + vol(P) int e_- is at least the integral of tr |P^(K)|^2 Xi(K) over K. Here 2 Xi(K) is the integral over p of e_-(p) + e_-(p') - (U - V)^2/(4U) with p' = p + K and V = e(p) + e(p') - theta w(p - p'), where the last term is 0 for U = V = 0 and infinite for U = 0 and V not 0. The Fourier transform of f is the integral of exp(-i p.x) f(x) over x, and the integrals over momenta are taken with dp/(2 pi)^d. (6) For M_0 >= 1 and 0 < zeta < 1 there are eps_0, C_1, Q_0 > 0 such that every state with 1 <= h <= N holes and no doubly occupied site satisfies <K> + Q_0 eps^2 sum_(x not in Omega) <p_x> >= (mu - zeta eps^2) h - (1 + zeta) mu^(5/2) |Omega|/(15 pi^2), for 0 < eps <= eps_0, L >= C_1/eps, 0 < mu <= M_0 eps^2 and every set Omega of sites. Here K is the hopping energy with 6 added for each hole, and p_x is the projection onto a hole at x. This bound is the main step for (1) to (3). Everything is proved from Lean's three axioms alone. No theorem assumes an outside result. A numerical inequality that (1) to (4) and (6) need is proved with a certificate that Lean's kernel evaluates.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_phase-separated-state-hubbard-doping-energy-three-dimensions",
+  "commit": "58b31fd246079e23f46824a66f330c2b96a68ae9",
+  "project_path": "lean",
+  "declarations": [
+    "HubbardTexture.theorem_1_1",
+    "HubbardTexture.theorem_1_2_energy",
+    "HubbardTexture.theorem_1_2_states",
+    "HubbardTexture.theorem_1_2_energy_iterated",
+    "HubbardTexture.theorem_1_2_states_iterated",
+    "HubbardTexture.theorem_1_3",
+    "HubbardTexture.theorem_5_3_continuum",
+    "HubbardTexture.theorem_5_3_lattice",
+    "HubbardTexture.theorem_2_1",
+    "HubbardDoping.eInfty_genuine",
+    "HubbardDoping.scalingSequence_exists",
+    "HubbardDoping.section_1_3_undoped_energy",
+    "HubbardDoping.section_1_3_minimal_energy",
+    "HubbardCoexistence.section_1_1_exchange_density",
+    "HubbardCoexistence.joint_limits_exist",
+    "HubbardCoexistence.iterated_limits_exist"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.str-el",
+      "math.SP"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20",
+      "81V74",
+      "35P15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T14:02:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "58b31fd246079e23f46824a66f330c2b96a68ae9",
+        "fork_repository": "PalomarArchive/david44hello--paper_phase-separated-state-hubbard-doping-energy-three-dimensions--86c436d2cb5c",
+        "source_repository": "david44hello/paper_phase-separated-state-hubbard-doping-energy-three-dimensions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:eb88afd752e9538252626fed6546e88d02409797f53b7242baf122410336260c"
+}

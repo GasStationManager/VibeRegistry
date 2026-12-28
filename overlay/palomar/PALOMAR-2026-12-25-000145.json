@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000145",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000145",
+  "version": 2,
+  "title": "The rational function of the universal mock theta function g₃ at roots of unity, and the corrected conjecture of Jang and Löbrich",
+  "abstract": "Jang and Löbrich (Proc. AMS 2017) computed radial limits of the universal mock theta function g₃ at roots of unity and stated an identity between two finite sums as Conjecture 2.8. For a primitive m-th root of unity q, the finite expressions for g₃ at q that occur in the literature are one rational function G_m(x; q) = N_m(x; q)/(1 + x^{3m}). This entry formalises Theorem 3.2, Lemma 2.1 (b) and Corollary 4.1 of the paper \"Radial limits of the universal mock theta function g₃ at every root of unity, and a conjecture of Jang and Löbrich\" (hexagon:2612.05061v1): G_m equals the three expressions F_m^tail (Jang–Löbrich), F_m^Sch (Schneider) and F_m^fwd (the block-resummed formula of Jang–Löbrich) in K(x); (1 + x^m) divides N_m, so the poles of G_m lie on 1 − x^m + x^{2m} = 0; G_m is the unique rational solution of f(xq) + x³f(x) + x² + x = 0; and the conjecture of Jang and Löbrich holds with q^j in place of the printed q (with the printed q it holds for k = 1 and fails for k = 2 at q = x = ζ₆). Everything is stated over an arbitrary field K. This repository is a thin wrapper: the statement is self-contained over Mathlib, and the proof comes from the formalisation in the mock-theta-census repository (Lake package MockTheta, folder lean/; pinned commit 3774340ec8e2c9c3d7fcede9370ea1c94803c0ec is that folder at e866d958 as a standalone package root).",
+  "authors": [
+    "Mario Klingemann"
+  ],
+  "repository": "https://github.com/Quasimondo/Quasimondo-Lean",
+  "commit": "796d7946136fe2da032e991ac284db737015f176",
+  "project_path": "G3JangLoebrich",
+  "declarations": [
+    "G3JangLoebrich.theorem_3_2",
+    "G3JangLoebrich.corollary_4_1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CA"
+    ],
+    "msc2020": [
+      "11F37",
+      "33D15",
+      "11F27",
+      "11B65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T15:19:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "796d7946136fe2da032e991ac284db737015f176",
+        "fork_repository": "PalomarArchive/Quasimondo--Quasimondo-Lean--233ad32049ed",
+        "source_repository": "Quasimondo/Quasimondo-Lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b0c717c374f6ccf0dd1360fd10f32a5f582dcd673395eec9b6eb6db158c9b5e1"
+}

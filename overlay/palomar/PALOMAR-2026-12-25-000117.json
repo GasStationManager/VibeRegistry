@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000117",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000117",
+  "version": 1,
+  "title": "When does a torus canard lie on an invariant torus?",
+  "abstract": "Complete Lean formalization of Theorems 1.1, 2.4 and 3.2 of the public 49-page manuscript. Theorem 1.1 constructs five-dimensional smooth families with identical local canard passage, all parameter jets and shrinking tori but different compact global containment. Theorem 2.4 establishes a strong local torus-canard passage at a simple fold in arbitrary finite fast dimension with two slow variables. Theorem 3.2 establishes a unique invariant return graph, its suspended torus, complete itinerary orbits and a certified test at a prescribed phase.",
+  "authors": [
+    "Haibo Lu"
+  ],
+  "repository": "https://github.com/h-lu/high-dimensional-torus-canards-public",
+  "commit": "4a1844e11d1ed2ac11efb76cd4ba9b5264a6dd2e",
+  "project_path": null,
+  "declarations": [
+    "Canard11.theorem_1_1",
+    "Passage24.theorem_2_4",
+    "Circuit32.theorem_3_2"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS"
+    ],
+    "msc2020": [
+      "34C45",
+      "34E17",
+      "37G15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:09:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4a1844e11d1ed2ac11efb76cd4ba9b5264a6dd2e",
+        "fork_repository": "PalomarArchive/h-lu--high-dimensional-torus-canards-public--6d2f631b1aa7",
+        "source_repository": "h-lu/high-dimensional-torus-canards-public"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c013d5d8367f13481aa789ccd713e5dce8177daca01bc28613486fceb6d4a482"
+}

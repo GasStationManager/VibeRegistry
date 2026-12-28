@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000196",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000196",
+  "version": 1,
+  "title": "Linear independence of Lambert sums over power classes",
+  "abstract": "Lean proves the two explicit relations directly. Assuming the multiplicative large sieve, it proves color independence, the criteria for both signs and sparse changes, the polynomial search and the power saving in the abstract. The power saving uses a longer search than Theorem 3(ii).",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/lambert-series-and-recurrences",
+  "commit": "c3cce3de7ada839b8d48dcb43e2a7a24dfda5ab0",
+  "project_path": "lambert-sums-over-power-classes/lean",
+  "declarations": [
+    "PowerClasses.odd_free",
+    "PowerClasses.relation",
+    "PowerClasses.polynomial_search",
+    "PowerClasses.long_search",
+    "PowerClasses.color_independence",
+    "PowerClasses.edit_independence",
+    "PowerClasses.sign_criterion",
+    "PowerClasses.edited_powers",
+    "PowerClasses.ray_deletion"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:00:06Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c3cce3de7ada839b8d48dcb43e2a7a24dfda5ab0",
+        "fork_repository": "PalomarArchive/twinheterodox--lambert-series-and-recurrences--523780844e5d",
+        "source_repository": "twinheterodox/lambert-series-and-recurrences"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0136dc16d38f7c0a98d6eec57ef1f6e03e114adb809d46b9ded3a87581aac40f"
+}

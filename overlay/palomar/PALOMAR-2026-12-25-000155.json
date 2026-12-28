@@ -1,0 +1,70 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000155",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000155",
+  "version": 1,
+  "title": "A limit on the energy that electric and magnetic fields can give to a particle in a region of given size",
+  "abstract": "All numbered results of the paper. A particle with a charge of the size q > 0 and the rest mass m >= 0 moves under the Lorentz force and any drag against its motion. It has the position x, the momentum p, the velocity v and the kinetic energy W, which is (gamma - 1) m c^2 for m > 0 and |p| c for m = 0. From t_0 to t_1 it stays in a set of points no two of which are farther apart than 2 R (H1), at almost every time the magnetic field at its place is at most B > 0 and the electric field at most E > 0 in size (H2), and x and p are absolutely continuous and obey the equation of motion at almost every time (H3). Theorems 2.2 and 2.8 and Corollaries 2.3 and 2.6 ask for nothing else from the fields. Put beta = E/(c B). The constant K(beta) = 2 beta/sin psi_T comes from one ordinary differential equation for a weight y. (slope_of_angle, lemma_2_1) Lemma 2.1: for every beta > 0 there is exactly one weight, it reaches 1/beta for the first time at an angle psi_T between pi/2 and pi, and it is strictly increasing. (theorem_2_2) Theorem 2.2: W(t_1) <= W(t_0) + K(beta) q c B R, and W(t_1) <= K(beta) q c B R if p = 0 at some time from t_0 to t_1. (remark_e_weight, remark_e, remark_e_from_start, remark_e_smaller) Remark (e): for m > 0 the same holds with a smaller constant, which depends on an upper bound of gamma. (corollary_2_3) Corollary 2.3: W(t_1) <= K(beta) q c B R if the path is longer than 6 R. (corollary_2_6) Corollary 2.6: the same if W(t_0) is small, with three explicit conditions. (theorem_2_4) Theorem 2.4: in a ball of radius R, for every epsilon between 0 and 1 and every size p_0 of the momentum at the start between 0 and q B R, there are a uniform constant magnetic field of size B and a smooth electric field, uniform in space and of size at most E, that obey Maxwell's equations without charge, in which a particle without drag stays in the ball and reaches at least the momentum (1 - epsilon) K(beta) q B R, so at least the energy (1 - epsilon) K(beta) q c B R - m c^2. So the constant cannot be lowered in the limit of small rest energy. (proposition_2_5) Proposition 2.5: K(beta) does not fall and K(beta)/beta does not rise when beta grows, 1 + 2 beta <= K(beta) <= 1.057 (1 + 2 beta) for every beta > 0, and K(beta) <= 1.012 (1 + 2 beta) for beta <= 1. (theorem_2_7, theorem_2_7_reached) Theorem 2.7: on a convex region an electric field that is steady, continuous, at most E in size and without curl gives at most q E |x(t_1) - x(t_0)| <= 2 q E R. If the region contains two points at the distance 2 R, a uniform field reaches 2 q E R, from rest, without magnetic field and drag. (theorem_2_8, theorem_2_8_spiral, theorem_2_8_diameter) Theorem 2.8: W(t_1) - W(t_0) <= q E c (t_1 - t_0), and for m = 0 and no drag this is reached in a ball of radius R, from positive energies at the start, until the energy is sqrt(1 + beta^2) q c B R, and with another field until the gain is 2 q E R. (corollary_2_9, corollary_2_9_reached) Corollary 2.9: the limit for the total energy that an observer finds for whom the region moves with a velocity V, |V| < c, and that it cannot be lowered in the limit of small rest energy and small energy at the start.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_electromagnetic_energy_limit",
+  "commit": "f4020e31507e91cda5777822ee54cd4fbe4d9f57",
+  "project_path": "lean",
+  "declarations": [
+    "HillasLimit.slope_of_angle",
+    "HillasLimit.lemma_2_1",
+    "HillasLimit.remark_e_weight",
+    "HillasLimit.theorem_2_2",
+    "HillasLimit.remark_e",
+    "HillasLimit.remark_e_from_start",
+    "HillasLimit.corollary_2_3",
+    "HillasLimit.corollary_2_6",
+    "HillasLimit.remark_e_smaller",
+    "HillasLimit.theorem_2_4",
+    "HillasLimit.proposition_2_5",
+    "HillasLimit.theorem_2_7",
+    "HillasLimit.theorem_2_7_reached",
+    "HillasLimit.theorem_2_8",
+    "HillasLimit.theorem_2_8_spiral",
+    "HillasLimit.theorem_2_8_diameter",
+    "HillasLimit.corollary_2_9",
+    "HillasLimit.corollary_2_9_reached"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "physics.plasm-ph",
+      "astro-ph.HE"
+    ],
+    "msc2020": [
+      "78A35",
+      "85A04",
+      "82D10",
+      "53A04"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:03:24Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f4020e31507e91cda5777822ee54cd4fbe4d9f57",
+        "fork_repository": "PalomarArchive/david44hello--paper_electromagnetic_energy_limit--b12f65c3c773",
+        "source_repository": "david44hello/paper_electromagnetic_energy_limit"
+      }
+    ]
+  },
+  "statement_hash": "sha256:868ddaf117005355b59bad1b77360c34933596dc3678370bc2f448d29aa1f843"
+}

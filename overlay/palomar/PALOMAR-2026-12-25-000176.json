@@ -1,0 +1,73 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000176",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000176",
+  "version": 1,
+  "title": "When does local search minimize a repulsive pair energy on a cycle?",
+  "abstract": "Lean verification of local and global minima of repulsive energies on cycles, descent with single and antipodal double moves, and examples and criteria for traps.",
+  "authors": [
+    "Christian Rolando"
+  ],
+  "repository": "https://github.com/LegatronX/palomar-minima-locaux",
+  "commit": "644da25c0bfeea0c1c066081e5d84d15901e611d",
+  "project_path": null,
+  "declarations": [
+    "LocalMinima.theorem_1_1",
+    "LocalMinima.theorem_1_1_odd",
+    "LocalMinima.theorem_1_2",
+    "LocalMinima.theorem_1_2_part1",
+    "LocalMinima.theorem_1_2_part2",
+    "LocalMinima.theorem_1_2_part3",
+    "LocalMinima.theorem_1_3",
+    "LocalMinima.theorem_1_3_no_trap",
+    "LocalMinima.theorem_1_3_gain",
+    "LocalMinima.corollary_1_4",
+    "LocalMinima.corollary_1_4_chord",
+    "LocalMinima.corollary_1_4_log",
+    "LocalMinima.corollary_1_4_periodic",
+    "LocalMinima.corollary_1_4_periodic_power",
+    "LocalMinima.corollary_1_4_periodic_geom",
+    "LocalMinima.theorem_1_5_part1",
+    "LocalMinima.theorem_1_5_part2",
+    "LocalMinima.theorem_1_5_part3",
+    "LocalMinima.theorem_1_5_part4",
+    "LocalMinima.theorem_1_6",
+    "LocalMinima.corollary_1_7",
+    "LocalMinima.corollary_1_7_traps",
+    "LocalMinima.corollary_1_8",
+    "LocalMinima.corollary_1_9",
+    "LocalMinima.proposition_6_1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C12",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T14:37:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "644da25c0bfeea0c1c066081e5d84d15901e611d",
+        "fork_repository": "PalomarArchive/LegatronX--palomar-minima-locaux--4d80e9ab9061",
+        "source_repository": "LegatronX/palomar-minima-locaux"
+      }
+    ]
+  },
+  "statement_hash": "sha256:678174f306619b4510913c85194c2fb2cd9686527527481107bf20bcfd52f41c"
+}

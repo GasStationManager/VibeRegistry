@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000073",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000073",
+  "version": 1,
+  "title": "Universal winning reverse-reply strategy for the permutation avoidance game (arXiv:2603.16004 Conjecture 2.9)",
+  "abstract": "A complete, self-contained Lean 4 proof of Conjecture 2.9 (and its second-player-wins corollary) from Henning Ulfarsson (arXiv:2603.16004), tracked in google-deepmind/formal-conjectures (FormalConjectures/Arxiv/2603.16004/PermutationAvoidanceGame.lean, reverse_strategy_wins and second_player_wins). Both compared Lean theorems establish that for every pattern length k >= 3 and all sufficiently large n, the move-by-move reverse strategy wins for Player II in the permutation avoidance game PAP on S_n, and hence S_n is a P-position. Our new uniform proof replaces finite-k witness-family casework with a one-point monotone-inflation minimality argument: given a legal move p from Av_n(F) for reverse-closed F, pigeonhole and Erdos-Szekeres extract an F-avoiding one-point monotone inflation containing p with at most k outside points; minimizing the number of outside points forces any copy of p in either the inflation or its reversal to use all outside points, whence a copy of p in the reversal would imply p = rev(p), impossible for k >= 2.",
+  "authors": [
+    "Scott Brown"
+  ],
+  "repository": "https://github.com/Presencis-com/formal-proofs",
+  "commit": "1811950185b7ab301682adc37ca9eccfbc2f5bc5",
+  "project_path": null,
+  "declarations": [
+    "Arxiv260316004.reverse_strategy_wins",
+    "Arxiv260316004.second_player_wins"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A05",
+      "91A46"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T05:35:28Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1811950185b7ab301682adc37ca9eccfbc2f5bc5",
+        "fork_repository": "PalomarArchive/Presencis-com--formal-proofs--c26c72fc9bee",
+        "source_repository": "Presencis-com/formal-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4026b63478f9a321e2e9f88a4ae824eb0d79a570fe7418cd03b735af01f75940"
+}

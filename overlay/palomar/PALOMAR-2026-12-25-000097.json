@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000097",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000097",
+  "version": 1,
+  "title": "Krylov–Safonov estimates for strong solutions with lower-order terms (Gilbarg–Trudinger §§9.7–9.8)",
+  "abstract": "A Lean 4 / Mathlib formalization of the Krylov–Safonov theory for strong solutions u ∈ W^{2,n}(Ω) of non-divergence elliptic equations Lu = aⁱʲDᵢⱼu + bⁱDᵢu + cu with measurable, bounded coefficients and lower-order terms, as presented in Gilbarg and Trudinger, Elliptic Partial Differential Equations of Second Order, §§9.7–9.8, under their standing assumption (9.47) (Λ/λ ≤ γ, (|b|/λ)², |c|/λ ≤ ν). It states and proves the local maximum principle for subsolutions (Theorem 9.20), its versions for supersolutions and solutions (Corollary 9.21), the mean value inequality (9.51), the weak Harnack inequality (Theorem 9.22), the measure-theoretic cube lemma (Lemma 9.23), the interior Hölder estimate (Corollary 9.24) and the Harnack inequality (Corollary 9.25). In the PDE estimates (Theorems 9.20 and 9.22, Corollaries 9.21, 9.24 and 9.25, and (9.51)) the constants depend only on n, γ and νR² (and p), as printed. Lemma 9.23 is a logarithmic bound for a real-valued function w integrable on a cube K₀: if, for a threshold 0 < δ < 1 and a constant C > 0, the essential supremum of w − k over K₀ ∩ K₃ᵣ(z) is at most C whenever a subcube K_r(z) ⊂ K₀ has the fraction of its measure where w ≤ k at least δ, then, for every k with |Γ_k| > 0, where Γ_k = {x ∈ K₀ : w(x) ≤ k}, the essential supremum of w − k over K₀ is at most C(1 + log(|Γ_k|/|K₀|)/log δ), as printed. In Corollary 9.24 the forcing term ‖f − cu‖_{L^n(B₀)} is finite only when f − cu is almost everywhere measurable on B₀; the Lean statement also covers the nonmeasurable case, where this norm is +∞ and the inequality holds trivially. Special cases without lower-order terms of Theorems 9.20–9.22 and Corollary 9.24 are in the Tau Ceti library, on which the proofs build; the versions with lower-order terms, the mean value inequality (9.51) and the Harnack inequality (Corollary 9.25) are, to the maintainer's knowledge, not formalized elsewhere (no systematic search was made).",
+  "authors": [
+    "Adrian Lam (King-Yeung Lam)"
+  ],
+  "repository": "https://github.com/kylamadrian-hub/ReactionDiffusionLib",
+  "commit": "8b8f6cc80f259e92e7cb5cd7b66cb179900fd04a",
+  "project_path": null,
+  "declarations": [
+    "KrylovSafonov.gt_thm_9_20",
+    "KrylovSafonov.gt_cor_9_21",
+    "KrylovSafonov.gt_eq_9_51",
+    "KrylovSafonov.gt_thm_9_22",
+    "KrylovSafonov.gt_lemma_9_23",
+    "KrylovSafonov.gt_cor_9_24",
+    "KrylovSafonov.gt_cor_9_25"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AP"
+    ],
+    "msc2020": [
+      "35J15",
+      "35B65",
+      "35B50",
+      "35B45",
+      "35D35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T08:45:30Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8b8f6cc80f259e92e7cb5cd7b66cb179900fd04a",
+        "fork_repository": "PalomarArchive/kylamadrian-hub--ReactionDiffusionLib--a0b9de97c545",
+        "source_repository": "kylamadrian-hub/ReactionDiffusionLib"
+      }
+    ]
+  },
+  "statement_hash": "sha256:48dce3b25a9c56664699fce0a7e904d8a337c7a4c076205bfbc26b09e8dc20bf"
+}

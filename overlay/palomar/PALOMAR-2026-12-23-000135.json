@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-23-000135",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-23-000135",
+  "version": 2,
+  "title": "Order-46 Five-Colour Triangle Threshold: Descent, Sharpness Witness and Order-47 Bridge (Erdős Problem #1011)",
+  "abstract": "Erdős Problem #1011 asks for f_r(n), the least number of edges that forces a triangle in every n-vertex graph of chromatic number at least r; in Lean the set of such thresholds is Erdos1011.thresholds r n, the definition of google-deepmind/formal-conjectures at commit ecc6eb8fff91580c0a16ad135adae1d1323b2c35. The general problem is open and is not claimed. This entry states seven theorems in Lean 4 for r = 5 at orders 46 and 47. Six are proved in this repository over Mathlib: surplus, a cross-edge bound for a triangle-free graph G and any vertex sets P, Q, R with R of size s at least 8, when R is not the union of two independent sets and every independent subset of R has at least as many neighbours in P, and in Q, as it has vertices: the sum Cost G P Q R of the adjacency counts from P to Q, from P to R and from Q to R (cut G P Q + cut G P R + cut G Q R; the number of edges with an endpoint outside R when P and Q are the two independent sets of a maximal pair and R is the rest of the vertices) is at most |P||Q| + s(s - 4) - 1; smallSides, the upper bound of 405 edges at order 46 when every independent set has at most 19 vertices; sides47, the upper bound of 424 edges at order 47 when the maximal pair of disjoint independent sets leaves at least 8 vertices; descend, the one-step descent 426 in T(5, 47) implies 406 in T(5, 46); Example.lower, the lower bound 406 at order 46 from an explicit 405-edge triangle-free 5-chromatic graph on 46 vertices; and exact46_of_at47, the implication 426 in T(5, 47) implies IsLeast (T(5, 46)) 406, which is the statement named Five.exact46 in versions 0.1.0 and 0.2.0. The seventh, exact46, is the unconditional statement IsLeast (thresholds 5 46) 406; it is the descent and the witness combined with the order-47 theorem of Prabhav Agrawal (Palomar PALOMAR-2026-11-28-000008), taken from that registered repository as a pinned Lake dependency and used only through its instance 426 in T(5, 47). The values f_5(n) for 25 <= n <= 45 are not proved in this entry: 25 <= n <= 43 remain open, and n = 44 and 45 are claimed by a record of 24 December 2026 that is not checked here.",
+  "authors": [
+    "Nicolas Fernando Martini"
+  ],
+  "repository": "https://github.com/rolottr/erdos-1011-five-colour-46",
+  "commit": "4ac7a23ed566ebd568557f463fbe92104b7f13da",
+  "project_path": null,
+  "declarations": [
+    "Five.exact46",
+    "Five.sides47",
+    "Five.exact46_of_at47",
+    "Five.descend",
+    "Five.Example.lower",
+    "Five.smallSides",
+    "Five.surplus"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T04:55:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4ac7a23ed566ebd568557f463fbe92104b7f13da",
+        "fork_repository": "PalomarArchive/rolottr--erdos-1011-five-colour-46--56ae88a2ea8d",
+        "source_repository": "rolottr/erdos-1011-five-colour-46"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0a3577c8ca1cf7e615f7b70f93c9189c3bf610c2a9485749ecbec1db73a8c01f"
+}

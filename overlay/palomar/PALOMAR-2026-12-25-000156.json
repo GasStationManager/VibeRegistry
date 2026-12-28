@@ -1,0 +1,69 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000156",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000156",
+  "version": 1,
+  "title": "Diameters of the Order and Chain Polytopes of a Connected Poset (From Cited Edge Criteria)",
+  "abstract": "A minimal Lean 4.35.0 formalization of \"Diameters of the order and chain polytopes of a connected poset\" (Dave Goel, v2.10, November 4, 2026), proving all main numbered results of the paper — the two-sided disproof of Lee's conjecture on connected posets (Conjecture 1.1), Theorem 1.3 (for k >= 1, the connected bands B_k with 3k elements, diam O(B_k) = k, and diam C(B_k) <= floor(3(k+1)/4), giving arbitrarily large order-minus-chain gaps), Theorem 1.4 (for n >= 4, the connected posets P_n with 2n^2 + 5n + 1 elements, diam O(P_n) = 2, and diam C(P_n) = 4), Theorem 1.5 (diam O(P) <= 2 implies diam C(P) <= 4 for every finite poset P), Proposition 2.3, Lemmas 2.2, 2.4, 3.1, 3.2, 4.14, 5.1, and 6.2(v), Theorems 3.3, 4.1, 6.7, and 6.13, and Stanley's vertex characterizations of O(P) and C(P) — with zero custom Lean axioms, zero new mathematical results of this paper assumed, zero native_decide, and zero proof holes in the library or solution. Of the 20 compared statements in lean/RegistryChallenge.lean, 8 take no cited external inputs and 12 take explicit typed inputs encoding the two halves of the paper's cited edge-adjacency criterion (Theorem 2.1): OrderEdgeCriterion (Ikebe-Tamura 1995; Hibi-Li 2019; HLSS 2017 Lemma 1.1(a)) and ChainEdgeCriterion (Chvatal 1975 with Stanley 1986; HLSS 2017 Lemma 1.1(b)).",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_diameters-order-chain-polytopes",
+  "commit": "f08187c33c88fd21f3efa5496b5b30f04de30c15",
+  "project_path": "lean",
+  "declarations": [
+    "LeeDiam.sec1_order_vertices",
+    "LeeDiam.sec1_chain_vertices",
+    "LeeDiam.sec1_same_vertices",
+    "LeeDiam.lem_2_2",
+    "LeeDiam.lem_3_1_pairs",
+    "LeeDiam.lem_3_2",
+    "LeeDiam.lem_4_14",
+    "LeeDiam.lem_6_2_v",
+    "LeeDiam.thm_3_3",
+    "LeeDiam.lem_5_1",
+    "LeeDiam.thm_6_7",
+    "LeeDiam.lem_2_4",
+    "LeeDiam.thm_4_1",
+    "LeeDiam.thm_6_13",
+    "LeeDiam.prop_2_3",
+    "LeeDiam.thm_1_3",
+    "LeeDiam.thm_1_3_consequence",
+    "LeeDiam.thm_1_4",
+    "LeeDiam.thm_1_5",
+    "LeeDiam.lee_conjecture_fails"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "52B05",
+      "06A07",
+      "05C12"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:07:21Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f08187c33c88fd21f3efa5496b5b30f04de30c15",
+        "fork_repository": "PalomarArchive/david44hello--paper_diameters-order-chain-polytopes--30bd6cc1bf04",
+        "source_repository": "david44hello/paper_diameters-order-chain-polytopes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9c5debe51b68a0a512be07a81b874f2e036e05560e18a93e05bf5c85d1e55a23"
+}

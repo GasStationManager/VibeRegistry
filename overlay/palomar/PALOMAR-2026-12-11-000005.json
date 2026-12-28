@@ -1,0 +1,63 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-11-000005",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-11-000005",
+  "version": 2,
+  "title": "On Albert's theorem and the cone without amplitudes",
+  "abstract": "A completely positive (CP) realization of dimension d reproduces a nonnegative function p on finite-alphabet words with p(∅)=1, by a d×d density matrix and one CP map per letter; a quasi-realization uses a real start vector, linear letter operators and linear readout. Let J be a simple Euclidean Jordan algebra of rank at least two and G the identity component of the determinant-one automorphism group of its cone of squares. A minimal quasi-realization on J is Zariski dense when the units in G of its closed word monoid are Zariski dense in G; units lie, with their inverses, in the closure of positively rescaled word operators.\n\nA function with such a quasi-realization has no finite nonnegative realization. Each d-dimensional CP realization yields a faithful unital Jordan representation of J by complex Hermitian matrices of size at most d, so none exists for the Albert algebra. If p is normalized and stationary, with letter operators positive multiples of elements of G, the least d is the least representation size: for n×n Hermitian matrices with n≥3, n over the reals or complexes and 2n over the quaternions; for spin factors of dimension m+1 with m≥2, 2^⌊m/2⌋.\n\nA stationary nine-letter process on the Albert algebra has rational probabilities, normalized states dense in the state space, and Hankel blocks of complex positive semidefinite (psd) rank at most twelve, with equality for long pasts and futures. The Albert cone's least complex psd lift has size twelve; least real and quaternionic sizes lie in [14, 17] and [7, 9]. Site-dependent locally purified states of bounded bond dimension, in CP, Kraus or periodic form, fail on long marginals, at total variation distance tending uniformly to one. A real subspace of octonion pairs with a complex structure preserving its intersections with octonionic lines has dimension at most ten.",
+  "authors": [
+    "Robert R. MacGregor"
+  ],
+  "repository": "https://github.com/macgregor-sudo/finite-quantum-memory",
+  "commit": "cdf025c7d691b0a3f8927e4fdb3269efb4e4f1f1",
+  "project_path": null,
+  "declarations": [
+    "FiniteMemoryTargets.amplitudes_of_realization",
+    "FiniteMemoryTargets.stationary_memory_classification",
+    "FiniteMemoryTargets.albert_record_separation",
+    "FiniteMemoryTargets.complex_lift_least_twelve",
+    "FiniteMemoryTargets.cut_psd_rank_twelve",
+    "FiniteMemoryTargets.field_lift_ranges",
+    "FiniteMemoryTargets.spread_finrank_le_ten",
+    "FiniteMemoryTargets.word_density"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.RA",
+      "math.RT",
+      "math.PR",
+      "math.OC"
+    ],
+    "msc2020": [
+      "81P16",
+      "17C40",
+      "17C55",
+      "17B20",
+      "90C22"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T15:35:20Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cdf025c7d691b0a3f8927e4fdb3269efb4e4f1f1",
+        "fork_repository": "PalomarArchive/macgregor-sudo--finite-quantum-memory--0d8b7e81293b",
+        "source_repository": "macgregor-sudo/finite-quantum-memory"
+      }
+    ]
+  },
+  "statement_hash": "sha256:92ca23088a5157cd669e48bc80451a5bdbef753b4023fbe16a7169d87c889563"
+}

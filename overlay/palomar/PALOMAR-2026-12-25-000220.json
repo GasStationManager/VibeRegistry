@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000220",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000220",
+  "version": 1,
+  "title": "The large fixed-palette Erdős–Rényi colourability threshold",
+  "abstract": "For every sufficiently large fixed palette size, the variational criterion of Ayre, Coja-Oghlan and Greenhill gives the exact strict-side colourability threshold in the binomial and uniform fixed-edge graph models. The threshold is the unique zero of the score on the small-mean warning fixed-point branch. It is the infimum of positive densities admitting a negative test law. The variational minimum at that density is zero. The formalization also gives the resulting chromatic-number location at every sufficiently large fixed density. This is one of three graph-colouring papers in the QRS collection, which also covers finite response laws, random 3-SAT, greedy processes and long-range spin glasses. Apache-2.0 covers the complete formalization snapshot, including its metadata and documentation. Manuscripts are cited externally. See LICENSE-SCOPE.md for attribution and redistribution terms.",
+  "authors": [
+    "Chan Tin Ping"
+  ],
+  "repository": "https://github.com/ChanTinPing/QRS",
+  "commit": "e252a7b8938d3393b3fc03cacb0f7000fa6e7265",
+  "project_path": null,
+  "declarations": [
+    "Palomar.ER.variational_branch",
+    "Palomar.ER.variational_zero",
+    "Palomar.ER.er_threshold_location"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020": [
+      "05C80",
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T18:39:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e252a7b8938d3393b3fc03cacb0f7000fa6e7265",
+        "fork_repository": "PalomarArchive/ChanTinPing--QRS--dca9b060879a",
+        "source_repository": "ChanTinPing/QRS"
+      }
+    ]
+  },
+  "statement_hash": "sha256:468c521e7f5ecb4badee577f41f8a0f0d753daa36adc1b052c4653090d3a13b7"
+}

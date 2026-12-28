@@ -1,0 +1,64 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000110",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000110",
+  "version": 1,
+  "title": "The sharp first-win tradeoff and the parity ceiling",
+  "abstract": "With d probes a positive-cost count vector wins if its gain against every rival is strictly positive. No vector wins through cost N, but deleting any one rival permits a win within that budget. For d ≥ 4, N ≥ 9d+20 and 1 ≤ r ≤ d, the sharp maximum number of these essential rivals is 2ᵈ−1−r when the first wins at N+1 span at least r dimensions. Integer profiles attain the real upper bound. At N the only possible addition to a set is the distinguished candidate, added exactly when missing and all rivals are present. Scores are distinct through N+1. Anti-exchange holds at every positive budget.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+  "project_path": "04-ceiling",
+  "declarations": [
+    "Graviterra.Extension.one_more",
+    "Graviterra.Extension.raise_many",
+    "Graviterra.Extension.four_starts",
+    "Graviterra.Extension.realize",
+    "Graviterra.Extension.all_ranks",
+    "Graviterra.Extension.seed_four",
+    "Graviterra.Extension.fourteen_offsets",
+    "Graviterra.Extension.seed_two",
+    "Graviterra.Extension.rank_two",
+    "Graviterra.Extension.rank_three",
+    "Graviterra.Ceiling.dyadic",
+    "Graviterra.Ceiling.configurations",
+    "Graviterra.Ceiling.maximal_offsets",
+    "Graviterra.Ceiling.eventual",
+    "Graviterra.Ceiling.ceiling_upper",
+    "Graviterra.Ceiling.sharp_rank"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:40:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9ad64d08688a08bcd212a0dfa51e01e8a3114947cc01699476e8ace6d701f75b"
+}

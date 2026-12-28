@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000179",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000179",
+  "version": 1,
+  "title": "Disproof of Erdős Problem #574 in Lean 4",
+  "abstract": "This formalization disproves Erdős Problem #574, which asked whether the extremal edge count ex(n; {C_{2k-1}, C_{2k}}) for forbidding two consecutive cycle lengths is asymptotic to the explicit benchmark (n/2)^{1 + 1/k} as n tends to infinity for all k >= 2. We formalize the explicit unbalanced algebraic bipartite graph construction over Z/pZ due to Füredi, Naor, and Verstraëte (2006) for k = 3. The constructed graph has N = 3p^3 vertices, at least 2p^4 edges, and is formally verified to contain neither C_5 nor C_6. Passing to infinitely many primes p establishes that the ratio ex(N; {C_5, C_6}) / (N/2)^{4/3} is bounded below by 23/20 > 1, refuting convergence to 1.",
+  "authors": [
+    "Rafif Abiyu Nofliza"
+  ],
+  "repository": "https://github.com/rexhaxyz/erdos-574-lean4",
+  "commit": "3d44c34983b509b89719930b425b249ef9649135",
+  "project_path": null,
+  "declarations": [
+    "Erdos574.erdos574_false"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C38"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T14:49:34Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3d44c34983b509b89719930b425b249ef9649135",
+        "fork_repository": "PalomarArchive/rexhaxyz--erdos-574-lean4--4bb5853c1c7f",
+        "source_repository": "rexhaxyz/erdos-574-lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:17a7a3553bcff8c9919607add0e883c7e9f0b57aa468e6e5bc07670b018e698a"
+}

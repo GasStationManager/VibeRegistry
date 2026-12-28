@@ -1,0 +1,70 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000071",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000071",
+  "version": 1,
+  "title": "Roudneff's conjecture in dimension five, with uniqueness of the cyclic arrangement",
+  "abstract": "In a rank d+1 oriented matroid without loops or parallel pairs, a complete projective cell is a pair of opposite topes admitting every single sign reversal. For dimensions two through five and every size at least d+1 the cyclic arrangement alone maximizes their number up to relabelling and reorientation. In dimension five from eleven walls onward this maximum is the sum of the first four entries of row n-1 of Pascal's triangle. Roudneff reduced the upper bound for n ≥ 2d+1 to simple arrangements of size 2d+1. The dimension-four bound and the deletion and contraction inequality were known. Here the Lean kernel checks the finite searches. The bound with cyclic uniqueness for all d ≥ 2 and n ≥ d+1 is equivalent to its restriction to d+1 ≤ n ≤ 2d+1 in every such dimension. Lean proves 23 of 23 compared statements (5 main and 18 supporting) in the oriented matroid model. AI systems generated and checked the proofs. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/roudneff-conjecture-in-dimension-five",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/roudneff-conjecture-in-dimension-five",
+  "commit": "2636b72daa34167d0609b6219e4d8582b4f44b31",
+  "project_path": null,
+  "declarations": [
+    "RoudneffConjectureDim.theorem_A",
+    "RoudneffConjectureDim.dimension_five",
+    "RoudneffConjectureDim.dimension_five_small",
+    "RoudneffConjectureDim.theorem_B",
+    "RoudneffConjectureDim.small_cases_suffice",
+    "RoudneffConjectureDim.cyclic_count",
+    "RoudneffConjectureDim.cyclic_exists",
+    "RoudneffConjectureDim.cyclic_unique",
+    "RoudneffConjectureDim.cellBound_large",
+    "RoudneffConjectureDim.cellBound_pascal",
+    "RoudneffConjectureDim.minors_chirotope",
+    "RoudneffConjectureDim.recursion",
+    "RoudneffConjectureDim.cyclic_order",
+    "RoudneffConjectureDim.glue_deletions",
+    "RoudneffConjectureDim.glue_contractions",
+    "RoudneffConjectureDim.noncyclic_step",
+    "RoudneffConjectureDim.low_corank_cyclic",
+    "RoudneffConjectureDim.plane_cyclic",
+    "RoudneffConjectureDim.pattern_extends",
+    "RoudneffConjectureDim.nonsimple_lt",
+    "RoudneffConjectureDim.finite_bounds",
+    "RoudneffConjectureDim.signs_chirotope",
+    "RoudneffConjectureDim.tope_iff_point"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "52C40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T05:15:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2636b72daa34167d0609b6219e4d8582b4f44b31",
+        "fork_repository": "PalomarArchive/mathdiscoveries--roudneff-conjecture-in-dimension-five--f60d2fc97e0f",
+        "source_repository": "mathdiscoveries/roudneff-conjecture-in-dimension-five"
+      }
+    ]
+  },
+  "statement_hash": "sha256:017a04ac993acff31e19c03d63613e46b2f121bada0001e1edb39ab55f6bcb46"
+}

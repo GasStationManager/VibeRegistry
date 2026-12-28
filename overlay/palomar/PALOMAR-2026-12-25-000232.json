@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000232",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000232",
+  "version": 1,
+  "title": "Two six-profile lists attain the factor of two",
+  "abstract": "For every integer n ≥ 12, each of two explicit lists of six real profiles on four probes has least readiness budget n and least determining budget 2n. A budget includes every nonnegative integer count vector whose coordinate sum is at most that budget. Readiness requires each profile to win strictly somewhere and its maximizing count vectors, including ties, to span all four real coordinates. Determination means that every list of at most six real profiles matching every measured maximum equals the original list up to reindexing.\nFor counts p with cost b, put x = p₁ − p₃ and y = p₂ − p₃. For every natural n the two maxima are the larger of 2n(|x|+|y|) − 2b and, respectively, |x+y| or |x−y|. For n ≥ 12 they agree for every b < 2n. At (1,1,0,2n−2) the first list gives two and the second zero.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "cec4e87497e91de4b9fe760a2c8f3594cc303e47",
+  "project_path": "04-sharpbudget",
+  "declarations": [
+    "Graviterra.Double.maxima",
+    "Graviterra.Double.six_ready",
+    "Graviterra.Double.agreement",
+    "Graviterra.Double.disagreement",
+    "Graviterra.Double.exact_ratio"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T19:26:41Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cec4e87497e91de4b9fe760a2c8f3594cc303e47",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5dc3f5c25796636c64f7e3d617b1eb854b24923e7100581d416a3d96c62753d2"
+}

@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000151",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000151",
+  "version": 1,
+  "title": "Four coordinate positions on an affine line in a binary code of length 48",
+  "abstract": "In a binary linear code of length 48 and dimension eight with all nonzero weights in {20,24,28}, at most four coordinate positions lie on one affine line in the dual. The count includes multiplicities, and four is attainable. The proof also excludes projective binary codes of length 43 and dimension seven with nonzero weights in the same set.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/three-weight-code-involutions",
+  "commit": "6bf7ca0d2693bb620a53fc97b361f1eb0d81df24",
+  "project_path": "results/sharp-line",
+  "declarations": [
+    "noProjective43",
+    "lineMaximum"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B05",
+      "05B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T12:46:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6bf7ca0d2693bb620a53fc97b361f1eb0d81df24",
+        "fork_repository": "PalomarArchive/Ranbaixin--three-weight-code-involutions--4cf6d5c5c0cb",
+        "source_repository": "Ranbaixin/three-weight-code-involutions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c78f416197d5674ab228bfac4770b2cf6b831fc0d9b5fa925001260e49400b2b"
+}

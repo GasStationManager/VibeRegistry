@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000084",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000084",
+  "version": 1,
+  "title": "Open Quantum Problem 40: the lower bound of the refined Bessis–Moussa–Villani conjecture",
+  "abstract": "For positive definite complex d x d matrices A, B and natural numbers n, m, the average p_nm(A, B) of tr W over the words W with n letters A and m letters B is at least tr exp(n log A + m log B). This is the lower bound of D. Hägele's refinement of the Bessis–Moussa–Villani conjecture (Open Quantum Problem 40, catalogued by Open Quantum Problems as M14), in the form stated in Google DeepMind's formal-conjectures repository, where it is marked open. For n = m = 1 it is the Golden–Thompson inequality. The Lean proof formalizes the claimed solution of an unrefereed, AI-written preprint by the GitHub account Saturnboots (December 2026): a positive planar measure turns traces of functions of sA + tB into a functional, which gives Hägele's evenly spread inequality tr (A^(n/m) B)^m <= p_nm(A, B) for diagonal positive definite A, positive definite B and m <= n; the Araki–Lieb–Thirring inequality and the Lie–Trotter formula then give the bound. The planar pinching measure of Dinh, Le and Vuong used in the preprint is replaced by a different positive measure, built from Jensen's formula.",
+  "authors": [
+    "Brett Kuprel"
+  ],
+  "repository": "https://github.com/Kuprel/oqm-m14",
+  "commit": "ebb9968ecf611255464786fae9cdf7214ed09093",
+  "project_path": null,
+  "declarations": [
+    "OpenQuantumProblem40.refined_bmv.parts.lower"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.FA",
+      "quant-ph"
+    ],
+    "msc2020": [
+      "15A45",
+      "47A63",
+      "15A16"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T06:24:24Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ebb9968ecf611255464786fae9cdf7214ed09093",
+        "fork_repository": "PalomarArchive/Kuprel--oqm-m14--15ad125357ff",
+        "source_repository": "Kuprel/oqm-m14"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0a0c9644d7eabe94bd2c2974a1d41444dd3dde8c8d7ed630f2a9bb9262180e55"
+}

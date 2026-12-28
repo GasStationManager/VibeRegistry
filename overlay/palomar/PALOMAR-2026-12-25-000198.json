@@ -1,0 +1,48 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000198",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000198",
+  "version": 1,
+  "title": "The cycle with 14 vertices has no closed labeling",
+  "abstract": "A closed labeling of the cycle C_n gives distinct elements x_0, ..., x_(n-1) of GF(2^d) to its vertices so that the sums x_i + x_(i+1) along the edges are again exactly these elements. We prove that C_14 has no closed labeling, for labels in any abelian group in which every element is its own inverse. R. E. Jamison and D. Zheng settled all other n in 1992.",
+  "authors": [
+    "Ernest Fadeev"
+  ],
+  "repository": "https://github.com/BIOSxDELIRIUM/closed-cycles-lean",
+  "commit": "6d8301d79c7e68e3d55f48084c26f30106362faa",
+  "project_path": null,
+  "declarations": [
+    "no_closed_labeling_14"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C78"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:07:09Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6d8301d79c7e68e3d55f48084c26f30106362faa",
+        "fork_repository": "PalomarArchive/BIOSxDELIRIUM--closed-cycles-lean--acd5be7f15c9",
+        "source_repository": "BIOSxDELIRIUM/closed-cycles-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:05d12cb9e94fa8b5cb80b9974b8eff6e997296325ed6b27a59c8822ab9f9832d"
+}

@@ -1,0 +1,63 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000113",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000113",
+  "version": 1,
+  "title": "Sharp spare-capacity minima with nonnegative integer profiles",
+  "abstract": "Fix d ≥ 2 and 1 ≤ k < m. A set of k real profiles in d dimensions reports the maximum dot product on every word of nonnegative integer counts. Each profile must win strictly at some word with all coordinates positive. A panel determines the response if every set of at most m real profiles matching these maxima on the panel matches them on all words. Over all such irredundant families the sharp minimum number of measured words is k + p_d(k). Here p_d(k) is the least integer p ≥ d with F(d,p) ≥ k+1. With C denoting binomial coefficients, F(2j,p) = C(p−j,j) + C(p−j−1,j−1) and F(2j+1,p) = 2 C(p−j−1,j). Nonnegative integer profiles attain the minimum with exactly p_d(k) facets in their downward convex hull.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "03968853b825fec266201037565d682025ca0ca7",
+  "project_path": "04-minimum",
+  "declarations": [
+    "Graviterra.Sweep.sweep",
+    "Graviterra.Sweep.transform",
+    "Graviterra.Sweep.slopes",
+    "Graviterra.Sweep.count_slice",
+    "Graviterra.Sweep.region_words",
+    "Graviterra.Facets.improve",
+    "Graviterra.Facets.attainment",
+    "Graviterra.Sweep.trim",
+    "Graviterra.Facets.transfer",
+    "Graviterra.Facets.whole_basis",
+    "Graviterra.Facets.transfer_whole",
+    "Graviterra.Facets.fill_gaps",
+    "Graviterra.Facets.spare_minimum",
+    "Graviterra.Facets.integer_panel",
+    "Graviterra.Facets.integer_minimum"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:54:15Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "03968853b825fec266201037565d682025ca0ca7",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:501eb5cbb00bf6079af569762367ed6374b588b7a2d75e1365eeedaaa57e6e65"
+}

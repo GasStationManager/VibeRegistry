@@ -1,0 +1,71 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000126",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000126",
+  "version": 1,
+  "title": "Parity transversals and the second optimum in open lattice cones",
+  "abstract": "Take one digit per parity class in the integer lattice. Suppose their hull contains no other lattice points. Let a finite family of integer linear forms be nonnegative on every digit and simultaneously positive at just one digit q. Every integer linear cost strictly maximized at q on the digits has q as unique minimum on the strict lattice solutions. All second minimizers are exactly the cheapest strict reflections 2q−a for digits a distinct from q. An excess cost below 2ⁿ times the second gap permits decoding in n midpoint steps, with a sharp strict threshold. We give a finite criterion for hull emptiness and characterize it by unique reduced binary expansions under a reflection condition. The results apply to the signed cubes of Paper 4 with any finite number of tail coordinates and all nonnegative integer offsets. The package also includes the paper’s grid counts, fifth coordinate bounds and simultaneous count inequalities.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "03968853b825fec266201037565d682025ca0ca7",
+  "project_path": "04-grids",
+  "declarations": [
+    "Graviterra.Grids.future",
+    "Graviterra.Grids.sizes",
+    "Graviterra.Grids.examples",
+    "Graviterra.Grids.fifth",
+    "Graviterra.Grids.every_win",
+    "Graviterra.Basins.weighted",
+    "Graviterra.Basins.cycle_hull",
+    "Graviterra.Basins.rigid_of_exposed",
+    "Graviterra.Basins.empty_iff",
+    "Graviterra.Basins.unique_code",
+    "Graviterra.Basins.coding_iff",
+    "Graviterra.Basins.trapped_lattice",
+    "Graviterra.Basins.win_code",
+    "Graviterra.Basins.simultaneous",
+    "Graviterra.Basins.reflection",
+    "Graviterra.Basins.second_iff",
+    "Graviterra.Basins.window",
+    "Graviterra.Basins.sharp_window",
+    "Graviterra.GridApplication.cube_rule",
+    "Graviterra.GridApplication.mass_top",
+    "Graviterra.GridApplication.cube_seed",
+    "Graviterra.GridApplication.cube_optimizer"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52B20",
+      "90C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:46:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "03968853b825fec266201037565d682025ca0ca7",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d021b5de882f1c638ead43381a4e4a800db52afa10f766df4724a73348b5452d"
+}

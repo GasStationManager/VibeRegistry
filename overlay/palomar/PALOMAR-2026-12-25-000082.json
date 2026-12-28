@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000082",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000082",
+  "version": 1,
+  "title": "Gallai's conjecture on covering a strong digraph by circuits (Bessy and Thomassé)",
+  "abstract": "Gallai asked in 1963 whether the vertices of every strongly connected digraph D are covered by alpha(D) directed circuits, where alpha(D) is the largest size of a set of vertices with no arc between them. Circuits of length two are allowed and circuits may share vertices. Bessy and Thomassé proved it in 2007. We give a Lean proof for finite digraphs on at least two vertices, with any upper bound k on the size of stable sets and with the stability number itself. The case alpha(D) = 1 gives Camion's theorem that a strong digraph in which any two vertices are joined by an arc has a Hamiltonian circuit. The proof uses integer weights on the arcs and a minimum weight circulation with its integer dual, a route close to published proofs by Charbit and Sebő and by Erdős, Frank and Kun. The contribution is the formalization.",
+  "authors": [
+    "Yerko Montenegro"
+  ],
+  "repository": "https://github.com/ymontenegro/formal-conjectures-palomar",
+  "commit": "e211980bb476eb828c3ecedec9287c3b623e18ff",
+  "project_path": "gallai-circuit-cover",
+  "declarations": [
+    "gallai_circuit_cover",
+    "gallai_alfa",
+    "camion"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C20",
+      "05C38",
+      "05C69",
+      "05C45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T06:16:46Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e211980bb476eb828c3ecedec9287c3b623e18ff",
+        "fork_repository": "PalomarArchive/ymontenegro--formal-conjectures-palomar--eb88888c0afe",
+        "source_repository": "ymontenegro/formal-conjectures-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e770f366590df3281bfbaba3c1d11ea2526ade2b36e6189f3963eaf70e8ca7d7"
+}

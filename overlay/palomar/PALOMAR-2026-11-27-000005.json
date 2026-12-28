@@ -1,0 +1,68 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-27-000005",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-27-000005",
+  "version": 3,
+  "title": "On sequential ideal measurements in the exceptional Jordan algebra",
+  "abstract": "The Albert algebra J is the 27-dimensional real Jordan algebra of Hermitian three-by-three octonionic matrices. Its atoms are the trace-one, equivalently primitive, idempotents. Each defines an ideal yes–no Lüders test; words record tests and answers. A representation uses fixed orthogonal projections and a state on a real, complex or quaternionic Hilbert space; an algebraic model uses self-adjoint idempotents in a real star algebra.\nIf atoms p₁,…,pₙ generate J, no representation or algebraic model matches all words from any initial element. Not generating J is equivalent to each of: some unital Jordan subalgebra containing them embeds in complex Hermitian matrices; one family of complex projections serves every state; some state has a representation or algebraic model matching all words.\nThree atoms never generate J; each state has a representation on ℂ³ matching all words. For four atoms, a polynomial in thirteen traces is nonnegative, positive exactly when they generate J. At zero, each state has such a representation on ℂ⁶. A rational quadruple has value 1/5832.\nFor a generating quadruple from the maximally mixed state, a representation on ℂ¹² matches all words through length six; seven is the least excluding length. Words through length seven beginning with yes on test 0 exclude representations and algebraic models; every representation errs on one by at least a model-independent positive constant. From the atom of test 0, length six suffices. From every state, words through length seven beginning with any yes exclude representations.\nFor symmetric overlaps and shape invariants, with positive off-diagonal overlaps, the tetrahedron statistic times the six overlaps equals the polynomial. With these scalars the statistic vanishes when bounded real Hilbert-space idempotents with nonzero base satisfy the pair, triangle and quadruple corner relations for four distinct indices. Every real-linear Jordan homomorphism from J into a possibly nonunital real associative algebra is zero.",
+  "authors": [
+    "Robert R. MacGregor"
+  ],
+  "repository": "https://github.com/macgregor-sudo/albert-sequential-measurements",
+  "commit": "50bd25c3cde2d5c9c6b9e87eecec49f428078338",
+  "project_path": null,
+  "declarations": [
+    "AlbertChallenge.no_representation_of_generates",
+    "AlbertChallenge.seven_steps_exclude",
+    "AlbertChallenge.six_step_model",
+    "AlbertChallenge.least_separating_length",
+    "AlbertChallenge.fourPoint_criterion",
+    "AlbertChallenge.quadrupleS_spec",
+    "AlbertChallenge.three_atoms",
+    "AlbertChallenge.zero_invariant_model",
+    "AlbertChallenge.albert_criterion",
+    "AlbertChallenge.isAtom_iff_primitive",
+    "AlbertChallenge.tetrahedron_identity",
+    "AlbertChallenge.tetrahedron_trace_identity",
+    "AlbertChallenge.albert_jordan_hom_eq_zero",
+    "AlbertChallenge.positive_seven_step_margin",
+    "AlbertChallenge.seven_steps_every_state"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "quant-ph"
+    ],
+    "msc2020": [
+      "17C40",
+      "81P15",
+      "81P16",
+      "17C90",
+      "46L70",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T15:43:25Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "50bd25c3cde2d5c9c6b9e87eecec49f428078338",
+        "fork_repository": "PalomarArchive/macgregor-sudo--albert-sequential-measurements--f3879fcf9120",
+        "source_repository": "macgregor-sudo/albert-sequential-measurements"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4465903cf98d992a30f3ccd24b80dd45fe778e312b28e752bf5040cc700ca4df"
+}

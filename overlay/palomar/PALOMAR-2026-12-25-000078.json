@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000078",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000078",
+  "version": 1,
+  "title": "Rigidity of the binary linear degrees",
+  "abstract": "Every order automorphism of the binary linear degrees is the identity. A reduction computes each output bit as the parity of a computably supplied finite list of oracle bits plus a computable constant bit. List lengths may grow without bound. We construct the degree order, obtain a Borel representative of any automorphism on a comeager set and use a shift recurrence to recover the input degree.",
+  "authors": [
+    "Bjørn Kjos-Hanssen"
+  ],
+  "repository": "https://github.com/bjoernkjoshanssen/linear-degrees",
+  "commit": "b51f16d8f364d36482dbdd4483cf4ff0c12c7a3d",
+  "project_path": null,
+  "declarations": [
+    "Lin.Palomar.exists_presentation",
+    "Lin.Palomar.rigidity"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.LO"
+    ],
+    "msc2020": [
+      "03D30",
+      "03E15",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T05:56:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b51f16d8f364d36482dbdd4483cf4ff0c12c7a3d",
+        "fork_repository": "PalomarArchive/bjoernkjoshanssen--linear-degrees--1ad62829a110",
+        "source_repository": "bjoernkjoshanssen/linear-degrees"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c79c98e2b68f9357fb9420c4d1ffbe80884270d5966c0ba59ccb4589e62b075e"
+}

@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000086",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000086",
+  "version": 1,
+  "title": "Splitting the squared distance: EVI gradient flows beyond one-sided curvature",
+  "abstract": "The implicit Euler scheme for a geodesically semiconvex energy on a metric space is known to converge to a gradient flow, in the sense of evolution variational inequalities (EVI), if half the squared distance is 1-convex along geodesics (nonpositive curvature), or if the squared distance is semiconcave and an angle condition holds. This project treats spaces that satisfy neither condition. It proves a criterion on complete geodesic spaces: the half squared distance to each observer is a sum of a semiconvex and a semiconcave Lipschitz function, with constants that do not depend on the observer, and one angle inequality holds. The criterion gives existence, uniqueness and contraction of the flow and convergence of the scheme for all proper lower semicontinuous weakly geodesically semiconvex energies. It is applied to cones over finite connected metric graphs, with a first-order error of the exact scheme if the girth is larger than pi and the initial slope is finite, to finite connected Euclidean complexes of dimension at most two and their quadratic Wasserstein spaces, and to the Hellinger-Kantorovich space over nonempty compact convex sets of diameter less than pi/2. Two further theorems concern finite continuous displacement semiconvex energies over the hyperbolic plane, which have a flow, and planes with a strictly convex norm that is differentiable away from zero and not Euclidean, where the scheme of every nonzero linear energy converges although no absolutely continuous curve satisfies the inequality.",
+  "authors": [
+    "Vaios Laschos"
+  ],
+  "repository": "https://github.com/artnoage/splitting-squared-distance-lean",
+  "commit": "63f2644167a1410271fe819cc806c94493c3723b",
+  "project_path": null,
+  "declarations": [
+    "SquaredDistance.spatial_split",
+    "SquaredDistance.graph_cone",
+    "SquaredDistance.complex_flow",
+    "SquaredDistance.complex_transport_flow",
+    "SquaredDistance.hellinger_kantorovich",
+    "SquaredDistance.hyperbolic_transport",
+    "SquaredDistance.affine_energy"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.AP",
+      "math.FA"
+    ],
+    "msc2020": [
+      "49Q22",
+      "53C23",
+      "49J40",
+      "65K15",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T07:27:31Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "63f2644167a1410271fe819cc806c94493c3723b",
+        "fork_repository": "PalomarArchive/artnoage--splitting-squared-distance-lean--e6d72e496913",
+        "source_repository": "artnoage/splitting-squared-distance-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1fbe7f7fcd18aa052249922979f99b8fc0b41f7ab0af8d566706aed5b76eaf23"
+}

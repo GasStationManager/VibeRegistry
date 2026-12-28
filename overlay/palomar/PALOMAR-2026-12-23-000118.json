@@ -1,0 +1,69 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-23-000118",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-23-000118",
+  "version": 2,
+  "title": "On entangled quantum loops and the Cayley plane",
+  "abstract": "A maximally entangled pair is in equal superposition over the links of a consistently oriented loop of m ≥ 3 sites, in unknown local SU(d) frames, d ≥ 2. One link changes sign, and all copies share it and the frames. We optimize over tests, operators 0 ≤ E ≤ 1 on the symmetric tensor power, that annihilate every unchanged (reference) state. Power is the least detection probability over frames and reversed links.\n\nFor k copies put g = gcd(m,d) and j = d/g. Positive power is possible exactly when d is odd and k ≥ d, or g > 1, j is odd and k ≥ (m − m/g)j. One copy never suffices. Just two cases have positive two-copy power. The qutrit triangle has a unique optimal test of power 16/135. On the qubit square the optimal tests are the operators E with Π₈ ≤ E ≤ Π₁₁ (projectors in the README), of power 1/8. For equally weighted special unitary links on either loop, optimal two-copy tests have detection probability proportional to Wilson’s plaquette term.\n\nThe triangle test’s unit zeros, the unit vectors it annihilates, have rays forming the complex Cayley plane. A unitary from the square’s space onto each tangent space identifies the test’s compression to the symmetric square with 4/5 of one optimal square test, the rank-ten projector Π₁₀. At a unit vector of largest detection probability, a maximizer, the test recovers Cartan’s cubic and the Albert algebra. Reflecting a unit zero in the hyperplane orthogonal to the maximizer gives probability at most 16/135, with equality precisely for the rays of a compact Cayley plane.\n\nThe README states all eighteen compared results, including vanishing quadratic forms, symmetries, four-probability identities, the excess criterion, a determinant’s Fourier expansion, the square test’s maximizers, link-reversal bounds and recovery of reference states.",
+  "authors": [
+    "Robert R. MacGregor"
+  ],
+  "repository": "https://github.com/macgregor-sudo/entangled-quantum-loops",
+  "commit": "b03b1220ea0eb3029f91519637ee059da13142da",
+  "project_path": null,
+  "declarations": [
+    "Challenge.EntangledLoops.classification",
+    "Challenge.EntangledLoops.triangle",
+    "Challenge.EntangledLoops.square",
+    "Challenge.EntangledLoops.restriction",
+    "Challenge.EntangledLoops.theorem_B_null",
+    "Challenge.EntangledLoops.theorem_B_real",
+    "Challenge.EntangledLoops.holonomy",
+    "Challenge.EntangledLoops.threshold",
+    "Challenge.EntangledLoops.four_probabilities",
+    "Challenge.EntangledLoops.symmetry",
+    "Challenge.EntangledLoops.vanishing_forms",
+    "Challenge.EntangledLoops.excess_extremes",
+    "Challenge.EntangledLoops.determinant_modes",
+    "Challenge.EntangledLoops.tangent_compression",
+    "Challenge.EntangledLoops.measured_algebra",
+    "Challenge.EntangledLoops.square_extremum",
+    "Challenge.EntangledLoops.square_reversal",
+    "Challenge.EntangledLoops.preparations"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math-ph",
+      "math.RA"
+    ],
+    "msc2020": [
+      "81P15",
+      "81P45",
+      "17C40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T15:31:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b03b1220ea0eb3029f91519637ee059da13142da",
+        "fork_repository": "PalomarArchive/macgregor-sudo--entangled-quantum-loops--4fc93c2619ea",
+        "source_repository": "macgregor-sudo/entangled-quantum-loops"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3769958b387f7960094901b743193aa4c6774f813f9805d160ff052ef232d207"
+}

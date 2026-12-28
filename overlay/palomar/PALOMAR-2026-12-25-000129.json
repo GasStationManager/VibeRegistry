@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000129",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000129",
+  "version": 1,
+  "title": "Vanishing DC Spin and Energy Transport with Gapless Absorption in the Strongly Disordered One-Dimensional XXZ Chain",
+  "abstract": "We study the open one-dimensional spin-1/2 XXZ chain H_L = ∑_{x=0}^{L-2} [J (S_x^x S_{x+1}^x + S_x^y S_{x+1}^y) + Δ S_x^z S_{x+1}^z] + ∑_{x=0}^{L-1} h_x S_x^z with independent random longitudinal fields h_x distributed uniformly on [-W, W], in the full Gibbs trace over all magnetization sectors (including the normalized trace at infinite temperature β = 0). For every finite chain we establish exact boundary-current, polarization, centered variational Lorentz, and time-integrated Hermitian current identities (finite_response and integrated_response), prove a volume- and block-size-independent thermal variance bound for sums of local block operators uniformly over β ∈ [0, B] and |h_x| ≤ W (thermal_variance, for any W ≥ 0 and B ≥ 0), and construct a common probability-one deterministic thermodynamic limit N and M of the per-site symmetrized spectral measure N_L and Kubo–Mori optical measure dM_L(e) = [tanh(β e / 2) / (β e / 2)] dN_L(e) (evaluating to 1 at β e / 2 = 0) together with all bilateral exponential moments of N_L simultaneously for all finite β ≥ 0 and all real spin-energy probe coefficients (u, v) (thermodynamic_limit, for any W > 0). Assuming J Δ ≠ 0 and W ≥ g exp(4096) with g = |J|/2 + |Δ|/4, we set λ = log(W / g), a = exp(-λ / 512), b = 7 λ / 16, κ = 2 a / (a + b), and s = 2 - 2 κ > 1.99, and prove on a single probability-one event that the limiting family N also captures weak convergence of the rescaled optical measures and fixed-time integrated-current mean squares for every T ∈ ℝ, while obeying strong low-frequency suppression and simultaneous gapless absorption. Writing F_μ(y) = ∫ [y² / (e² + y²)] dμ(e) and V_μ(T) = ∫ [T sinc(T e / 2)]² dμ(e), for every finite B ≥ 0 there exists C_B > 0 such that F_N(y), F_M(y), and (1/2) M([-y, y]) are all bounded above by C_B y^s (1 - log y)^(2 + κ) uniformly over 0 ≤ β ≤ B, u² + v² = 1, and 0 < y ≤ 1/2 (transport_vanishes). Consequently, both N and M have zero Drude weight (μ({0}) = 0), vanishing central band average (μ([-y, y]) / y → 0), vanishing Abel DC limit (∫ [y / (e² + y²)] dμ(e) → 0), and—via V_M(T) ≤ V_N(T) ≤ 5 T² F_N(1 / T) for T > 0—vanishing Einstein ratios V_N(T) / T → 0 and V_M(T) / T → 0 as T → ∞ after the thermodynamic limit. Simultaneously, for the same limiting family under the rescaled probe u J^s / W + v J^e / W² (u² + v² = 1) pushed forward by e ↦ e / W, there exists a temperature-independent threshold z ∈ (0, 1] such that for every finite B ≥ 0 there exists c_B > 0 satisfying M_scaled((x - w, x + w)) ≥ c_B w^(1 + 32.5 / λ) (x² + w²) uniformly for all 0 ≤ β ≤ B, all u² + v² = 1, all |x| ≤ z, and all 0 < w ≤ z (including windows crossing zero), together with [-z, z] ⊆ supp M_scaled and Insulating M_scaled (transport_bounds), as well as a temperature-independent threshold x₀ > 0 and constants c_β > 0 giving the positive-frequency resonant-pair bound c_β w^(1 + 33 / λ) x^(2 + 2 / λ) (log(1 / x))² for 0 < x < x₀ and 0 < w ≤ x / 4 (transport). All seven comparison targets in XXZ are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and have been locally verified with both Lean's default kernel and con-ron.",
+  "authors": [
+    "Kou Misaki"
+  ],
+  "repository": "https://github.com/takkyu2/xxz-transport-lean",
+  "commit": "8088e5dc8c8cc295741a833c9eac6f170ab943a6",
+  "project_path": null,
+  "declarations": [
+    "XXZ.finite_response",
+    "XXZ.thermal_variance",
+    "XXZ.thermodynamic_limit",
+    "XXZ.transport_vanishes",
+    "XXZ.transport",
+    "XXZ.integrated_response",
+    "XXZ.transport_bounds"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.dis-nn",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B44"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:57:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8088e5dc8c8cc295741a833c9eac6f170ab943a6",
+        "fork_repository": "PalomarArchive/takkyu2--xxz-transport-lean--e3363d9e96cf",
+        "source_repository": "takkyu2/xxz-transport-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:42bfa888439ce0ed6b6f1a741233fcc63ae7010f512b78d73b1a0fb8313cdb4a"
+}

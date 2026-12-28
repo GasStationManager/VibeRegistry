@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-10-000057",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-10-000057",
+  "version": 2,
+  "title": "At most four mutually unbiased bases in quaternionic dimension three",
+  "abstract": "Two orthonormal bases of the right quaternionic Hilbert space of dimension three are mutually unbiased if the squared norm of every cross-basis inner product is one third. Every pairwise mutually unbiased set of orthonormal bases is finite and has at most four members, and four distinct, pairwise mutually unbiased bases exist. The proof of existence uses the complex quartet: the standard basis and the three bases with entries ω^(am²+bm)/√3 in row m and column b, a = 0, 1, 2, where ω is a primitive cube root of unity in a complex subfield of the quaternions.\nSuppose five such bases exist, and send any one of them to the standard basis. Each of the other four then has the rays of a Fourier matrix multiplied on the left by a diagonal matrix of unit quaternions. In each row the Hopf map, which conjugates the imaginary unit i by a given unit quaternion, gives four unit vectors with six pairwise inner products. For exactly four of the six pairs of bases, two rows give the same value. These are the pairs that, together with the standard basis, admit a choice of vectors, one from each basis, that is linearly dependent with coefficients on the right. So each of the five bases lies in four unordered triples with such a choice. Counting by bases gives twenty incidences, and counting by triples gives a multiple of three.\nA further theorem, not part of the statement in `Challenge.lean`, shows that the four bases of Chterental and Đoković with real parameters s, t, where s² + t² = 3/4 and t ≠ 0, are not equivalent to the complex quartet.\nThis Lean development accompanies the paper of the same title. The README gives the statement in `Challenge.lean` in full and lists further results.",
+  "authors": [
+    "Robert R. MacGregor"
+  ],
+  "repository": "https://github.com/macgregor-sudo/quaternionic-mub-bound",
+  "commit": "d59bdf2de20589699e8e02d0050dd617a9e619a3",
+  "project_path": null,
+  "declarations": [
+    "QuaternionicMUB.DimensionThree.maximum_four"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.RA",
+      "quant-ph"
+    ],
+    "msc2020": [
+      "15B33",
+      "05B20",
+      "81P15",
+      "15A30",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T15:24:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d59bdf2de20589699e8e02d0050dd617a9e619a3",
+        "fork_repository": "PalomarArchive/macgregor-sudo--quaternionic-mub-bound--3dddff0452db",
+        "source_repository": "macgregor-sudo/quaternionic-mub-bound"
+      }
+    ]
+  },
+  "statement_hash": "sha256:646a0c561e81f47b90ceaadbbbe65bd1cde00676009b3474792760f397adc09a"
+}

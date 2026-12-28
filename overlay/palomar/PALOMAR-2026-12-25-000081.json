@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000081",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000081",
+  "version": 2,
+  "title": "Erdős 1176 and the simultaneous chromatic number",
+  "abstract": "Assuming syntactic consistency of first-order ZFC, ZFC with GCH is separately consistent with each answer to the simultaneous edge-colouring question at aleph one. Neither ZFC nor ZFC with GCH derives either answer. A separate theorem relates the first-order sentence interpreted in Lean's ZFSet to the graph statement adapted from Formal Conjectures.",
+  "authors": [
+    "Juan Rusakiewicz Serna"
+  ],
+  "repository": "https://github.com/jrusakie/erdos-1176",
+  "commit": "fb02e637b73398bbf8e3215ad110d60563b4a06a",
+  "project_path": "lean",
+  "declarations": [
+    "Erdos1176Registry.faithful",
+    "Erdos1176Registry.both",
+    "Erdos1176Registry.independence"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.LO",
+      "math.CO"
+    ],
+    "msc2020": [
+      "03E35",
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T14:13:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fb02e637b73398bbf8e3215ad110d60563b4a06a",
+        "fork_repository": "PalomarArchive/jrusakie--erdos-1176--7a96163a828c",
+        "source_repository": "jrusakie/erdos-1176"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b31f20b8ae568b93594c07465c9ed1dcd28163bc2d05c28b052be9e4c04db172"
+}

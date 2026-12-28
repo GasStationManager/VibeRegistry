@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000131",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000131",
+  "version": 1,
+  "title": "Perfect ternary sequences of length 3m with 3 not dividing m",
+  "abstract": "A perfect ternary sequence takes values among the complex cube roots of unity and has zero periodic autocorrelation at every nonzero shift. For positive m with 3 not dividing m, such a sequence of length 3m exists if and only if m equals one. This includes even m. We also exclude circulant Butson Hadamard matrices BH(3m,3) for m greater than one under the same divisibility hypothesis. The proof uses an alternating product over characters, a local comparison and a coefficient calculation over the Eisenstein integers. Lengths divisible by nine and matrices without the circulant condition lie outside these statements.",
+  "authors": [
+    "Filip Majchrzak"
+  ],
+  "repository": "https://github.com/kosza123/flow-certificate-thresholds",
+  "commit": "9987eaec876fe60f87f4e11deacdee4c35a309a7",
+  "project_path": "e3",
+  "declarations": [
+    "PalomarE3.ternary_iff",
+    "PalomarE3.no_circulant"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05B20",
+      "11T24",
+      "03B35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:16:37Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9987eaec876fe60f87f4e11deacdee4c35a309a7",
+        "fork_repository": "PalomarArchive/kosza123--flow-certificate-thresholds--9bb763dfd4c2",
+        "source_repository": "kosza123/flow-certificate-thresholds"
+      }
+    ]
+  },
+  "statement_hash": "sha256:aad580420686565eac7d08c4a8d89623f802cf71403db4b1ea81f1468b18fbc8"
+}

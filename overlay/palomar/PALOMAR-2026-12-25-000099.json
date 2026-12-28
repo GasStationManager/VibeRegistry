@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000099",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000099",
+  "version": 1,
+  "title": "Concrete Antiprism Full-Simplex & Series-Parallel Closing Law for Zero-Doubling 4/3 Planar Metric TSP",
+  "abstract": "Six machine-checked Lean 4 theorems (all formulated over rational weights) for the zero-doubling 4/3 planar half-integral Metric TSP program: (1)-(4) four unconditional graph-level theorems directly on concrete Mathlib SimpleGraphs representing the infinite family of opened antiprism strips A_k - v for every integer k >= 3 (antiprism_P1_half, antiprism_J_exact_half, antiprism_full_simplex, antiprism_full_simplex_convex), proving that every rational probability law over the 9 four-port boundary states is realized as a rational convex combination of valid zero-doubling open tours on A_k - v with every interior edge load at most 2/3 (and <= 1/2 for P1 and = 1/2 for J); and (5)-(6) the rational-weight algebraic core of the Series-Parallel Medials Closing Law (inGp_iff_convexHull_fiveVertices, sp_closing_law_chain_closure), characterizing the 5-vertex simplex G_p via rational convex coefficients and proving exact all-k chain closure for rational parent laws and connector weights for every k >= 2. All six theorems are proved in Lean 4 using only standard axioms [propext, Classical.choice, Quot.sound] and zero sorry. Note on scope: theorems (1)-(4) are concrete SimpleGraph theorems with no external hypotheses; for (5)-(6), the Lean formalization verifies the finite-state rational-weight algebra and all-k chain laws, while the real-valued extensions, the bridge from plane series-parallel medial graphs to state laws (medial-radial duality and tree gluing), and the Gadget-Tait theorem (B_2 <= 1/12) are proved on paper in companion Paper 06A.",
+  "authors": [
+    "James Kurz"
+  ],
+  "repository": "https://github.com/jameskurz-filecoin/math",
+  "commit": "577a63787a53cc9d045e365a0be7f462f48b4069",
+  "project_path": "lean/metric-tsp",
+  "declarations": [
+    "PalomarAntiprism.antiprism_P1_half",
+    "PalomarAntiprism.antiprism_J_exact_half",
+    "PalomarAntiprism.antiprism_full_simplex",
+    "PalomarAntiprism.antiprism_full_simplex_convex",
+    "PalomarAntiprism.inGp_iff_convexHull_fiveVertices",
+    "PalomarAntiprism.sp_closing_law_chain_closure"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cs.DM"
+    ],
+    "msc2020": [
+      "05C45",
+      "05C10",
+      "90C27"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T08:54:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "577a63787a53cc9d045e365a0be7f462f48b4069",
+        "fork_repository": "PalomarArchive/jameskurz-filecoin--math--b52b5a3f7e44",
+        "source_repository": "jameskurz-filecoin/math"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0920b12a8ebe190c0c0c7b293d7a3fe2a296ba1096cec4f010eda60916f0e2b2"
+}

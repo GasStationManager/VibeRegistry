@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000100",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000100",
+  "version": 1,
+  "title": "Star-Swap Potentials, Roman Vizing, and k-Rainbow Domination in Cartesian Products",
+  "abstract": "Six machine-checked Lean 4 theorems over Mathlib's SimpleGraph.boxProd establishing new bounds for domination-like invariants on Cartesian products of finite simple graphs, using two distinct proof arguments inside Lean. Four theorems use the by-hand Star-Swap Potential method via the domination-deficit functional tau_k(G) = min_D (k|D| + |V(G) \\ N_G[D]|), which interpolates between classical domination (tau_1 = gamma) and Roman domination (tau_2 = gamma_R): (1) tauK_star_swap_hand proves tau_k(G) * tau_k(H) <= (3k - 1)|D| + |V(G box H) \\ N[D]| for all integers k >= 1 and all vertex subsets D; (2) roman_vizing_two_fifths proves 2 * gamma_R(G) * gamma_R(H) <= 5 * gamma_R(G box H); (3) rainbow_vizing_four_minus_two_div_k proves the O(1) k-rainbow Vizing-type bound k * gamma_{rk}(G) * gamma_{rk}(H) <= (4k - 2) * gamma_{rk}(G box H) for all k >= 1; and (4) vizing_of_tau3_robust proves Vizing's conjecture whenever 8 * gamma(G) * gamma(H) <= tau_3(G) * tau_3(H). Two further theorems use a separate pair-peeling and random-rounding argument for four colors with explicit Taylor bounds checked inside Lean: (5) rainbow_vizing_ge_one_of_four_le proves exact constant 1 for cross-product k-rainbow domination gamma(G) * gamma(H) <= gamma_{rk}(G box H) for all k >= 4; and (6) gamma_box_box_ge_of_four_le deduces the 3-factor bound gamma(G) * gamma(H) <= gamma((G box H) box K) whenever |V(K)| >= 4 directly from the k >= 4 rainbow bound. All six theorems are proved end-to-end in Lean 4 using only standard axioms [propext, Classical.choice, Quot.sound] and zero external hypotheses. (The companion manuscript's sharper certificate-assisted bounds — including exact 1/2 Roman Vizing, 5/6 mixed Roman, 51/20 real-k Star-Swap, and 5323/2000 2-rainbow — are verified outside Lean via exact rational Python scripts and are outside this Lean formalization.)",
+  "authors": [
+    "James Kurz"
+  ],
+  "repository": "https://github.com/jameskurz-filecoin/math",
+  "commit": "5535146213ea8a0ea19a0697420cced7e011c663",
+  "project_path": "lean/integer-domination",
+  "declarations": [
+    "PalomarStarSwap.tauK_star_swap_hand",
+    "PalomarStarSwap.roman_vizing_two_fifths",
+    "PalomarStarSwap.rainbow_vizing_four_minus_two_div_k",
+    "PalomarStarSwap.rainbow_vizing_ge_one_of_four_le",
+    "PalomarStarSwap.gamma_box_box_ge_of_four_le",
+    "PalomarStarSwap.vizing_of_tau3_robust"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C76"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T08:58:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5535146213ea8a0ea19a0697420cced7e011c663",
+        "fork_repository": "PalomarArchive/jameskurz-filecoin--math--b52b5a3f7e44",
+        "source_repository": "jameskurz-filecoin/math"
+      }
+    ]
+  },
+  "statement_hash": "sha256:af60b32d55096772a81a212442a16cc54a177aeb51e5dbacfea491678aa2a282"
+}

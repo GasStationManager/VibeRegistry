@@ -1,0 +1,61 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000141",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000141",
+  "version": 1,
+  "title": "Simultaneous next wins, normalized frequencies and affine rank",
+  "abstract": "On d probes, a word has nonnegative integer counts and cost equal to their sum. Scores add over repetitions. A minimal premise blocks every strict root win at costs 1 through N, but deleting any rival restores such a win. The maximum number H(d,N) of rivals is attained. J(d,N) is the supremum when each rival must also beat the root on a private word through N where the root beats all other rivals, and the root must beat every rival at cost N+1. All these wins are strict.\nAny finite minimal premise can be replaced by one with at least as many rivals on the same probes such that the root wins on every word using N+1 distinct probes once each. These words exist exactly when N < d. In that range, J(d,N) = H(d,N). One table of nonnegative integer scores with H(d,N) rivals realizes all these wins simultaneously, gives each rival a private strict win and places some rival strictly above the root on every word of cost 1 through N. With one probe and N > 0, blockage through N implies that a single rival blocks the root at every repetition count. H(1,N) = 1 and J(1,N) = 0, with no qualifying system for J.\nDivide each word of cost 1 through N by its cost to obtain the available frequencies. H(d,N) equals the largest size of a barycentrically empty family selected from them. In such a family, every convex combination of the selected frequencies that yields any available frequency must have exactly one positive weight. This implies that the hull contains no additional available frequency and excludes selected points that are mixtures of others. Under the minimal-premise conditions, if the root wins at cost N+1 and the set of all such winning count vectors has affine dimension a, its linear rank is a+1 and there are at most 2^d − a − 2 rivals.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f",
+  "project_path": "04-early",
+  "declarations": [
+    "Graviterra.Uniform.simultaneous_extension",
+    "Graviterra.Uniform.maximum_attained",
+    "Graviterra.Uniform.simultaneous_natural",
+    "Graviterra.Uniform.single_probe_permanent",
+    "Graviterra.Uniform.single_probe_exact",
+    "Graviterra.Uniform.mass_rank",
+    "Graviterra.Uniform.winning_layer",
+    "Graviterra.Uniform.affine_penalty",
+    "Graviterra.Uniform.frequency_normalized",
+    "Graviterra.Uniform.frequency_score",
+    "Graviterra.Uniform.normalize_iff",
+    "Graviterra.Uniform.frequency_hull",
+    "Graviterra.Uniform.frequency_maximum"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:57:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:246d6987e60fe01ac68ced3c77158c37602cecb396d28e714fc886aa09f461ff"
+}

@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000159",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000159",
+  "version": 1,
+  "title": "The terminal size of the random greedy sum-free process on an even cyclic group",
+  "abstract": "Starting from the empty set in the cyclic group of order 2n, repeatedly insert a uniformly chosen unused residue whose insertion preserves sum-freeness. A sum-free set forbids solutions to a + b = c even when entries coincide. The terminal size divided by sqrt(n log n) converges in probability to sqrt(2/3), settling the even cyclic case of Bennett's conjecture. The finite probability law and the unconditional limit use the original successive uniform choices. This is one of three random greedy processes studied in the QRS collection, alongside finite response laws, random satisfiability, graph colouring and long-range spin glasses. Apache-2.0 covers the complete formalization snapshot, including its metadata and documentation. Manuscripts are cited externally. See LICENSE-SCOPE.md for attribution and redistribution terms.",
+  "authors": [
+    "Chan Tin Ping"
+  ],
+  "repository": "https://github.com/ChanTinPing/QRS",
+  "commit": "e252a7b8938d3393b3fc03cacb0f7000fa6e7265",
+  "project_path": null,
+  "declarations": [
+    "Response.SumFree.bennett"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020": [
+      "05D40",
+      "11B75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:18:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e252a7b8938d3393b3fc03cacb0f7000fa6e7265",
+        "fork_repository": "PalomarArchive/ChanTinPing--QRS--dca9b060879a",
+        "source_repository": "ChanTinPing/QRS"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9474bc7900bc593766b6dfb460e65379860fab683563874c4465cb6a9f5c5e66"
+}

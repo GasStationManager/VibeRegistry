@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000239",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000239",
+  "version": 1,
+  "title": "Strong Exchange Separates Electrons and Holes in the t-J Model into Two Phases at Every Density",
+  "abstract": "Six compared core theorems formalizing all main results of the paper on exact phase separation in the projected t-J model on the d-dimensional periodic cubic lattice (Z/LZ)^d (d >= 1, L > 0 with 4 | L, N = L^d): Theorem 1.1, Corollary 1.2 (finite volume and thermodynamic limit), Corollary 1.3 parts (i) and (ii), and the abstract outside-n-largest-clusters bound (with an added electron counterpart). Six additional results (the Section 1 exchange-density limit, Lemmas 2.1-2.3, the Section 1 finite-range complex hopping extension, and finite-volume ground-state existence) are proved in the same StrongExchangeTJ library and checked by Lean 4 and PrintAxioms.lean without being listed in comparator.json. Theorem 1.1 requires no bound on |t|/J; the finite-volume corollaries require |t| < lambda_L J, the thermodynamic limit requires |t| < lambda J, and the abstract n-largest-clusters bound is stated for J > 16 d (2d - 1) |t|. The fermionic Fock space with Jordan-Wigner signs, no-double-occupancy projection Pi, Hamiltonian H = -t Pi (sum_{<x,y>,sigma} (c^dag_{x,sigma} c_{y,sigma} + c^dag_{y,sigma} c_{x,sigma})) Pi - J sum_{<x,y>} P_{xy} summed over undirected nearest-neighbor bonds of (Z/LZ)^d, spin-1/2 operators S_x^a = (1/2) sum_{sigma,tau} c^dag_{x,sigma} sigma^a_{sigma,tau} c_{x,tau}, Heisenberg singlet projection P_{xy} = (1/4) n_x n_y - S_x . S_y (including the -(J/4) n_x n_y offset relative to +J sum S_x . S_y), boundary operator B (diagonal in site occupancy with eigenvalue b(S) = |{(x,y) in S x (Lambda \\ S) : x ~ y}|), b_min(n) = min_{|S|=n} b(S), A(S) = max eigenvalue of sum_{<x,y> subseteq S} P_{xy} on H_S, a_L = A(Lambda)/N, lambda_L = (a_L - d/2)/(2d), lambda = (a - d/2)/(2d), gamma_L = (a_L/(2d))(J/(lambda_L J - |t|)), ground energies E(N_e), density-operator ground states (trace-1 positive operators supported in the N_e-electron sector, covering pure and mixed states), and connected-component cluster observables in the periodic torus graph are defined concretely. Proved and compared in RegistryChallenge.lean: (1) Theorem 1.1 (operator lower bound H >= -a_L J N_e + (lambda_L J - |t|) B and dimer trial state bounds a_L >= d/2 + 1/(8(2d-1)), lambda_L >= 1/(16 d (2d-1))); (2) Corollary 1.2 (for J > 0, 0 <= N_e <= L^d, and |t| < lambda_L J, two-sided finite-volume bounds in terms of b_min(N_e) and ground-state <B> <= gamma_L b_min(N_e); and for J > 0, |t| < lambda J, 0 <= delta <= 1, and L_k -> infty with L_k > 0, 4 | L_k, N_e(k) <= L_k^d, and N_e(k)/L_k^d -> 1 - delta, thermodynamic limit E(N_e(k))/L_k^d -> -a J (1 - delta)); (3) Corollary 1.3 part (i) by a direct count in one dimension, and part (ii) for both holes and electrons via a self-contained slice induction for the discrete torus edge-isoperimetric inequality; and (4) the abstract bound (plus an added electron counterpart, which the paper does not print and which follows from Corollary 1.3 (ii) and (1.3)) on the expected fractions of holes and electrons outside the n largest clusters <= C n^{-1/d} (for n >= 1) in every ground state with 1 <= h <= L^d - 1 holes for J > 16 d (2d - 1) |t|. Also proved in StrongExchangeTJ (not in comparator.json): Section 1 exchange-density limit a = lim_{m->infty} a_{4(m+1)}, Lemmas 2.1-2.3 (reflection positivity with holes, chessboard estimate, static exchange bound via Anderson's bound), the Section 1 finite-range complex Hermitian hopping extension, and finite-volume ground-state existence. Not formalized: the threshold comparisons (10.4 for d = 1 from the cited exact value a = ln 2; 23.7 and 39.4 from numerical estimates), the free-fermion and pair-binding remarks, the monotonicity-in-J remark, the upper bound of Corollary 1.2 for all J > 0 without |t| < lambda_L J (Lean states it only for |t| < lambda_L J), the hard-core boson remark, the remark that at most 1/eta clusters have at least eta h holes, the explicit C_d gamma_L n^{-1/d} remark, the convergence of gamma_L and the uniform cluster bound for all large L under lambda J > |t|, the constant 1 for nearest-neighbor complex amplitudes, and the literature discussion.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_strong-exchange-phase-separation-t-j-model",
+  "commit": "63b3ce97227ce6ced7011a9e00c236fda0bc35bc",
+  "project_path": "lean",
+  "declarations": [
+    "StrongExchangeTJ.theorem_1_1",
+    "StrongExchangeTJ.corollary_1_2_finite_volume",
+    "StrongExchangeTJ.corollary_1_2_thermodynamic_limit",
+    "StrongExchangeTJ.corollary_1_3_part_i",
+    "StrongExchangeTJ.corollary_1_3_part_ii",
+    "StrongExchangeTJ.abstract_outside_n_largest_clusters"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.str-el"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20",
+      "82B26",
+      "82D40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T19:55:39Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "63b3ce97227ce6ced7011a9e00c236fda0bc35bc",
+        "fork_repository": "PalomarArchive/david44hello--paper_strong-exchange-phase-separation-t-j-model--46d0de8cb1c8",
+        "source_repository": "david44hello/paper_strong-exchange-phase-separation-t-j-model"
+      }
+    ]
+  },
+  "statement_hash": "sha256:058e7c94a7943b1f96a0702653c08665d9ed1880684739c74d57ff2cbcf645c5"
+}

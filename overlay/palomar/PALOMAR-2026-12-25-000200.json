@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000200",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000200",
+  "version": 1,
+  "title": "The pointwise decoding conjecture for quantum random access codes is false (Rødgaard's five-bit code)",
+  "abstract": "An (n, m, p) quantum random access code encodes every n-bit word x in a density operator on m qubits so that, for each position i, some two-outcome measurement recovers the bit x_i with probability at least p on every word. Such codes are a standard tool for lower bounds on one-way quantum communication complexity, one-way quantum finite automata and classical locally decodable codes. Lin and de Wolf (arXiv:2506.01903) proved that a single measurement of the whole word recovers x up to expected Hamming distance 2p(1-p)n, and asked in their Conjecture 1 whether every code also admits a single measurement that keeps the error probability of every bit of every word at most 2p(1-p), as reading a classical random access code with error 2p(1-p) does. This formalization proves that not every code admits one, so the guarantee on the average over the bits cannot be made pointwise. Following Theorem 2.1 of a December 2026 preprint by R. B. Rødgaard, it constructs a (5, 4, 3/4) code, five bits in four qubits, and proves that the least possible worst-case bit error of a measurement of the whole word is exactly 1/2 - 1/(4√5) ≈ 0.388, which exceeds 3/8 = 2p(1-p): every measurement errs with at least this probability at some bit of some word, and one measurement errs with at most this probability at every bit of every word. Ten special words carry a classical flag that reveals four of their bits, together with a state built from five pairwise anticommuting two-qubit Pauli products. The lower bound adds the errors of ten word-bit pairs: the flag terms add up to 5/2 whatever the measurement, and an operator inequality that follows from the anticommutation relations bounds the rest. The negation of Conjecture 1 follows; it is stated in plain Mathlib for all n, m and all real p ≥ 1/2 (Lin and de Wolf assume p > 1/2; at p = 1/2 the conjecture holds trivially). Rødgaard's Theorem 3.1, the exact region of simultaneous biases for n ≥ 5, is not formalized. The question is entry C24 of the Open Quantum Problems catalogue.",
+  "authors": [
+    "Brett Kuprel"
+  ],
+  "repository": "https://github.com/Kuprel/oqm-c24",
+  "commit": "96760c8f155ab600f561c4289805dc658a7f0690",
+  "project_path": "lean",
+  "declarations": [
+    "C24.fiveBitCode",
+    "C24.pointwiseConjecture_false"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "cs.IT"
+    ],
+    "msc2020": [
+      "81P45",
+      "81P15",
+      "81P70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:14:16Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "96760c8f155ab600f561c4289805dc658a7f0690",
+        "fork_repository": "PalomarArchive/Kuprel--oqm-c24--e7284fa203dc",
+        "source_repository": "Kuprel/oqm-c24"
+      }
+    ]
+  },
+  "statement_hash": "sha256:bbd1577090ab8615750b0ea54f984e9eed6dfc1ba8187927ae3482b53df494da"
+}

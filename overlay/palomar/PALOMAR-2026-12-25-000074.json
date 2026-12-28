@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000074",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000074",
+  "version": 1,
+  "title": "Erdős problem 256: the Erdős–Szekeres lower bound f(n) > sqrt(2n)",
+  "abstract": "Proves that for n > 0 the quantity f(n), the infimum over integers 1 <= a_1 <= ... <= a_n of the maximum of |(1 - z^a_1) ... (1 - z^a_n)| on the unit circle, is strictly greater than sqrt(2n). The definitions and the statement are copied verbatim from Google DeepMind's formal-conjectures repository, where the statement is recorded as solved without a formal proof.\nWrite P(z) = (1 - z^a_1) ... (1 - z^a_n) = sum c_k z^k. The remark after Tang's Theorem 3.2 is formalized first: a nonzero polynomial with integer coefficients divisible by (1 - z)^n has sum |c_k| >= 2n. The moments sum c_k k^j vanish for j < n, the positive and negative coefficients form two multisets of the same size with the same power sums, and Newton's identities show that the size is at least n. As the c_k are integers, S = sum c_k^2 >= 2n, which is Theorem 3.2. By Parseval, S is the mean of |P|^2 on the circle and the integer T, the sum of the squares of the coefficients of P^2, is the mean of |P|^4; so T <= max|P|^2 S. The difference T - S^2 is the mean of (|P|^2 - S)^2, which is positive because P(1) = 0, so T >= S^2 + 1 and max|P|^2 >= S + 1/S >= 2n + 1/(2n). This bound does not depend on the exponents, which gives f(n) >= sqrt(2n + 1/(2n)) > sqrt(2n). A non-exhaustive search found no earlier written account of this last step, which yields the strict inequality without the O'Hara–Rodriguez inequality. In formal-conjectures the docstring of the statement says that Erdős and Szekeres proved the bound; as explained below, they stated it and their argument has a gap, so the docstring of Challenge.lean says so.\nResearch context: Erdős and Szekeres stated the lower bound in 1959 as nearly trivial. Their argument assumed that P has at least 2n nonzero coefficients, which fails in general, as Billsborough, Freedman, Hart, Kowalsky, Lubinsky, Pomeranz and Sammel observed in 2021; they gave a correct proof of f(n) >= sqrt(2n) using the O'Hara–Rodriguez inequality. Tang (2025) proved Theorem 3.2 and, with the O'Hara–Rodriguez inequality, f(n) >= 2 sqrt(n); that stronger bound is not formalized here. The audience is researchers on extremal problems for polynomials on the unit circle and on Erdős–Szekeres products.",
+  "authors": [
+    "Gonzalo Olivares Velázquez"
+  ],
+  "repository": "https://github.com/GurdjieffTrader/lean-aportes",
+  "commit": "648e311f3e7ac819b027478e59b1f6eabd980384",
+  "project_path": null,
+  "declarations": [
+    "Erdos256.erdos_256.variants.sqrt_two_mul_lt_f"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.NT"
+    ],
+    "msc2020": [
+      "30C10",
+      "11B83",
+      "42A05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T05:39:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "648e311f3e7ac819b027478e59b1f6eabd980384",
+        "fork_repository": "PalomarArchive/GurdjieffTrader--lean-aportes--9a53df8657fe",
+        "source_repository": "GurdjieffTrader/lean-aportes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ff3ede9ed913be75a9468dd27f0485c152ce3ad513127f369237997d01545ae3"
+}

@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000230",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000230",
+  "version": 1,
+  "title": "Planar forcing and determination extrema",
+  "abstract": "On two probes, measure the maximum dot product of a real profile with a nonnegative integer count pair. Consider families of k ≥ 1 profiles in which each profile wins strictly on some pair. Among all such families and finite measurement sets, the least number of measurements forcing every profile to occur in every matching finite list is 2k+1. The least number determining the list up to reindexing against all matching lists of size at most k is 2k. Both minima are attained.\nThe geometric step holds for arbitrary real bounds on finitely many measured halfspaces. Any nonempty set of k distinct vertices of their intersection requires at least k+1 rows. Conversely k+1 rows suffice to realize k such vertices. The construction uses rows (j,1) at heights j² for j from 0 to k.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "cec4e87497e91de4b9fe760a2c8f3594cc303e47",
+  "project_path": "04-planar",
+  "declarations": [
+    "Graviterra.Ties.planar_bound",
+    "Graviterra.Ties.planar_examples",
+    "Graviterra.Ties.planar_minima"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T19:18:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cec4e87497e91de4b9fe760a2c8f3594cc303e47",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:57d1545304f26f6ce4fa6718ec6fbf7a34d483d6f182aa03a63e3274a1f4b7d7"
+}

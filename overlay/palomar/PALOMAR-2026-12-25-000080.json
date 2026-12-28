@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000080",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000080",
+  "version": 1,
+  "title": "The PPT-squared conjecture is false: a counterexample through dimensions 6, 25 and 10 (Open Quantum Problem 38)",
+  "abstract": "The PPT-squared conjecture (Open Quantum Problem 38) said that swapping entanglement between two states with positive partial transpose (PPT) always leaves a separable state, and, in the form for maps, that the composition of two PPT maps is always entanglement breaking. This project disproves both forms in Lean 4 with an explicit pair of PPT maps from 6 x 6 to 25 x 25 and from 25 x 25 to 10 x 10 complex matrices whose composition has an entangled Choi matrix. The first form and the negation of the map form over all dimensions are stated as in Google DeepMind's formal-conjectures repository. The conjecture had already been disproved in 2026 by OpenAI and by Correia and Faisal; the maps and the proof here are different. The maps are built from two and from three copies of a 6 x 5 matrix of integer linear forms, and entanglement is proved by a finite check modulo the prime 7001 that the Lean kernel evaluates.",
+  "authors": [
+    "Brett Kuprel"
+  ],
+  "repository": "https://github.com/Kuprel/oqm-c12",
+  "commit": "6a847662096f0f2fdb6fd40970ba9d9dce3427c6",
+  "project_path": "lean",
+  "declarations": [
+    "OpenQuantumProblem38.ppt_squared_conjecture",
+    "OpenQuantumProblem38.not_composition_6_25_10",
+    "OpenQuantumProblem38.ppt_squared_conjecture.variants.maps"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.OA"
+    ],
+    "msc2020": [
+      "81P40",
+      "81P42",
+      "15A69",
+      "46L07"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T06:08:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "6a847662096f0f2fdb6fd40970ba9d9dce3427c6",
+        "fork_repository": "PalomarArchive/Kuprel--oqm-c12--dcf982669118",
+        "source_repository": "Kuprel/oqm-c12"
+      }
+    ]
+  },
+  "statement_hash": "sha256:39ed2cf99f7e3b73e0a2eaedda37367f4a4795d2d0c7ad087a41d79d68b3480e"
+}

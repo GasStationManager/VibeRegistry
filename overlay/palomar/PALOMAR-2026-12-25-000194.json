@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000194",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000194",
+  "version": 1,
+  "title": "Reciprocal mass of rational Lambert sums",
+  "abstract": "Lean proves the reciprocal mass bound, a localized bound for polynomial mass, the dilation criterion at lower normalized mass zero, the fresh-prime consequence and the composite example including counting, mass and independence for every infinite subset. The arithmetic noncancellation proof also covers the enlarged blocks.",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/lambert-series-and-recurrences",
+  "commit": "8b4f784a1eb93c2dd57edaf1a9309e0db9540f5d",
+  "project_path": "reciprocal-mass/lean",
+  "declarations": [
+    "ReciprocalMass.fresh",
+    "ReciprocalMass.blocks",
+    "ReciprocalMass.lower",
+    "ReciprocalMass.restricted_mass",
+    "ReciprocalMass.dilation",
+    "ReciprocalMass.fresh_independent",
+    "ReciprocalMass.composite",
+    "ReciprocalMass.block_count",
+    "ReciprocalMass.block_mass",
+    "ReciprocalMass.block_independent"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:52:41Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8b4f784a1eb93c2dd57edaf1a9309e0db9540f5d",
+        "fork_repository": "PalomarArchive/twinheterodox--lambert-series-and-recurrences--523780844e5d",
+        "source_repository": "twinheterodox/lambert-series-and-recurrences"
+      }
+    ]
+  },
+  "statement_hash": "sha256:68fe67dc4389ffd6bfaceaa5a2dc2aa2cb5aed302287fee3972e4c05ecd5df07"
+}

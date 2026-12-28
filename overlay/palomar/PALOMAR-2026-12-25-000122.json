@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000122",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000122",
+  "version": 1,
+  "title": "On the Ramsey number of a tight path of length 3 versus a clique",
+  "abstract": "Let P be the 3-uniform tight path with edges 123, 234, and 345. We prove that the Ramsey number r(P,t) versus a clique of order t is Theta(t^2/log t), settling the question asked by Cooper and Mubayi and subsequently suggested in this form by Mattheus, Mubayi, Nie and Verstraëte. In fact, there is an absolute c > 0 such that every P-free triple system on n vertices with average degree at most d has an independent set of size at least c n sqrt(log d/d) for all sufficiently large d. Theorem 1.2 (this independence bound) and both directions of Theorem 1.1 (the Ramsey bound) are proved unconditionally in Lean 4, including the existence of the linear triple systems used for the lower bound.",
+  "authors": [
+    "Abhishek Methuku"
+  ],
+  "repository": "https://github.com/methuku-git-hub/tp3-ramsey-lean",
+  "commit": "2538c74948791a887540080f27ab3dde9a6316ae",
+  "project_path": null,
+  "declarations": [
+    "TP3.independence_bound_sharp",
+    "TP3.ramsey_upper_bound_sharp",
+    "TP3.ramsey_lower_bound_sharp",
+    "TP3.ramsey_sharp_order"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C65",
+      "05D10",
+      "05D40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:29:05Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "2538c74948791a887540080f27ab3dde9a6316ae",
+        "fork_repository": "PalomarArchive/methuku-git-hub--tp3-ramsey-lean--359f67ca7183",
+        "source_repository": "methuku-git-hub/tp3-ramsey-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:da016732ff3e524603e4d261d2dc79923b08d5f0103ffbac6579028b623968db"
+}

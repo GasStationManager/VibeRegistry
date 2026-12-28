@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000205",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000205",
+  "version": 1,
+  "title": "Six exact live-state counts for shifted Tribonacci words",
+  "abstract": "Tribonacci shifts 33, 34, 43, 45, 80 and 82 have minimum live-state counts 37, 44, 55, 55, 78 and 60 respectively. The forbidden run is 111. Numerals are binary, most significant digit first. The empty word and leading zeros are allowed. Inputs with a forbidden run of ones have undefined output. Counts exclude any rejecting sink.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/tribonacci-shift-complexity",
+  "commit": "5282d57149639e2db2e5039d5873de0f95c7e12f",
+  "project_path": "results/six-shifts",
+  "declarations": [
+    "Tribonacci.Shift33.exact_count",
+    "Tribonacci.Shift34.exact_count",
+    "Tribonacci.Shift43.exact_count",
+    "Tribonacci.Shift45.exact_count",
+    "Tribonacci.Shift80.exact_count",
+    "Tribonacci.Shift82.exact_count"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.FL",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68Q45",
+      "68R15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:35:52Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5282d57149639e2db2e5039d5873de0f95c7e12f",
+        "fork_repository": "PalomarArchive/Ranbaixin--tribonacci-shift-complexity--25a7ecaaec0f",
+        "source_repository": "Ranbaixin/tribonacci-shift-complexity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2bb414895ac5e32c9c8bfb55f45151d74e0af303db3d0f068f6a548cae63a7f0"
+}

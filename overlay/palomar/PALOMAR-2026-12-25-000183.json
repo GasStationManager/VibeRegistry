@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000183",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000183",
+  "version": 1,
+  "title": "Failure of ultra log-concavity for peak-nesting polynomials of unit interval graphs",
+  "abstract": "Alexandersson and Leite attach to a unit interval graph its peak-nesting, the largest number of peak-cliques with a common vertex, and conjecture that the polynomials recording its distribution over all unit interval graphs on n vertices, and over the connected ones, have ultra log-concave coefficients for every positive integer n (Conjecture 3.14 of arXiv:2609.38084v1). We give a Lean proof that the conjecture is false. The full family fails at n = 130 and the connected family at n = 139. The refutation was already known: an asymptotic argument was made public in November 2026. This project contributes a formalization from the definitions through graphs, including the passage to bicolored Motzkin paths for every n.",
+  "authors": [
+    "Yerko Montenegro"
+  ],
+  "repository": "https://github.com/ymontenegro/formal-conjectures-palomar",
+  "commit": "e211980bb476eb828c3ecedec9287c3b623e18ff",
+  "project_path": "peak-nesting-ulc",
+  "declarations": [
+    "UIG.not_conjecture_3_14",
+    "UIG.not_ulc_Pnest_130",
+    "UIG.not_ulc_PnestC_139"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A20",
+      "05A15",
+      "05C30",
+      "05C62"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:08:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e211980bb476eb828c3ecedec9287c3b623e18ff",
+        "fork_repository": "PalomarArchive/ymontenegro--formal-conjectures-palomar--eb88888c0afe",
+        "source_repository": "ymontenegro/formal-conjectures-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:758b1d697accbe4289590b691ed26da3e8ee0b4b6c2f3d900c2129be9996b8a9"
+}

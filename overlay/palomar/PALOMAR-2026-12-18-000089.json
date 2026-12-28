@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-18-000089",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-18-000089",
+  "version": 2,
+  "title": "Ordinary Chowla correlations of all orders",
+  "abstract": "For every nonempty finite set of distinct nonnegative shifts, the ordinary mean of the product of the shifted Liouville functions tends to zero through all positive integer cutoffs. Every specified pattern of k signs has natural density 2^(-k). The cancellation also holds for pairwise nonproportional affine forms with positive slopes and a fixed periodic complex weight. Odd positive powers of the Möbius function may replace any Liouville factors, and additional positive even Möbius powers are allowed. At all orders ordinary cancellation is equivalent to iterated local Gowers uniformity. The local averages tend to zero for every growing window length eventually bounded by the starting scale. All five results are unconditional. The formalization includes a proof of the Dirichlet GRH theorem used in the prime estimates.",
+  "authors": [
+    "Vlado Vojdanovski"
+  ],
+  "repository": "https://github.com/Vlado-V/ordinary-chowla",
+  "commit": "f84ef6cf387ae0a6f45338b3ccc21b2e5c5a065d",
+  "project_path": null,
+  "declarations": [
+    "OrdinaryChowla.shifts",
+    "OrdinaryChowla.patterns",
+    "OrdinaryChowla.affine",
+    "OrdinaryChowla.localCriterion",
+    "OrdinaryChowla.localUniformity"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11N37",
+      "11N32",
+      "11B30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T06:04:54Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f84ef6cf387ae0a6f45338b3ccc21b2e5c5a065d",
+        "fork_repository": "PalomarArchive/Vlado-V--ordinary-chowla--63ecb279d23f",
+        "source_repository": "Vlado-V/ordinary-chowla"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6f08a217481fa4cc9f84e1e76d4737de79f7e9bdfcb116eb1ae85c8d40cbe27e"
+}

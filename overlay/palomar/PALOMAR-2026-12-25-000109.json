@@ -1,0 +1,64 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000109",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000109",
+  "version": 1,
+  "title": "Sharp maximum and two-sided panel bounds with spare capacity",
+  "abstract": "For k > 0 profiles in dimension d ≥ 2, each strictly exposed by a positive integral direction, consider determining panels against competitors with up to m > k profiles. When a finite panel exists, its least size lies between k plus the inverse cyclic facet threshold and k plus the cyclic facet count on k+d vertices minus one. Integer profiles attain the upper bound. In the plane the sharp minimum is 2k+1. The polar argument uses a base point with strictly positive slack. The facet count requires every facet to admit a supporting equality in a nonnegative integral direction.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+  "project_path": "04-bounds",
+  "declarations": [
+    "Graviterra.LinearBound.real_bound",
+    "Graviterra.Facets.Polar.polar_vertices",
+    "Graviterra.Facets.Polar.panel_hull",
+    "Graviterra.Facets.Polar.needed_below",
+    "Graviterra.Facets.Polar.enclose",
+    "Graviterra.Facets.bounds",
+    "Graviterra.Facets.facet_interval",
+    "Graviterra.Facets.panel_interval",
+    "Graviterra.Facets.dual_bound",
+    "Graviterra.Facets.mandatory",
+    "Graviterra.Facets.attain",
+    "Graviterra.Facets.attain_integral",
+    "Graviterra.Facets.integral_max",
+    "Graviterra.Facets.spare_maximum",
+    "Graviterra.Facets.hundred_profiles",
+    "Graviterra.Facets.spare_plane"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:37:07Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:439f736eb8c012e690fe84be677287185451dd373b5a68b2a649708d991dc4f7"
+}

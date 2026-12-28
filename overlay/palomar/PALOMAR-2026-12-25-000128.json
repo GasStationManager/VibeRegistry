@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000128",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000128",
+  "version": 1,
+  "title": "Non-D-finiteness of the winning-word series for one-dimensional Same Game",
+  "abstract": "Formalization of the four principal results of Ryan Kielhorn's manuscript dated 15 December 2026 (Zenodo DOI 10.5281/zenodo.25265688). For every fixed alphabet of at least three letters, the ordinary generating series counting distinct words reducible to the empty word by deleting entire maximal constant runs of length at least two is not D-finite. Its coefficient sequence satisfies no nontrivial eventual linear recurrence with complex polynomial coefficients. The entry also formalizes the following prime-section theorem. Let a and b be signed integer sequences with at most exponential growth. Assume a satisfies a nontrivial eventual recurrence with integer polynomial coefficients and that, for every fixed positive integer n, a(pn) is congruent to b(n) modulo p for all sufficiently large primes p. Then b satisfies a nontrivial eventual recurrence with integer polynomial coefficients. There is a constant c > 0 for which the congruence holds simultaneously at every positive integer n ≤ cp for each prime outside an exceptional set with summable reciprocals. The entry further formalizes finite first winning exponents greater than 2^(m^3) for ternary words of explicitly bounded length, and the inherent ambiguity of the winning language with the stated LR(k) handle condition. The source is the exact published version-one proof, migrated to the Lean module system.",
+  "authors": [
+    "Ryan Kielhorn"
+  ],
+  "repository": "https://github.com/rkielgpt-creator/same-game-nondfinite-lean",
+  "commit": "391892e1670f5abee7b648e36d284bc1f5b40104",
+  "project_path": null,
+  "declarations": [
+    "SameGamePalomar.winning_series",
+    "SameGamePalomar.prime_sections",
+    "SameGamePalomar.first_win",
+    "SameGamePalomar.winning_language"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cs.FL"
+    ],
+    "msc2020": [
+      "05A15",
+      "68Q45",
+      "13F25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:53:29Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "391892e1670f5abee7b648e36d284bc1f5b40104",
+        "fork_repository": "PalomarArchive/rkielgpt-creator--same-game-nondfinite-lean--d82de4e58791",
+        "source_repository": "rkielgpt-creator/same-game-nondfinite-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9e4b6fb612430288bdf96954996c42d13d1caf1945e84bb54c44488b2042467a"
+}

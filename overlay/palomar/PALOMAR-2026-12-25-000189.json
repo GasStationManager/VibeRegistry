@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000189",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000189",
+  "version": 1,
+  "title": "Lean 4 Proofs of Written on the Wall II Conjectures 111, 157, 169, 356 and Ciobanu–Turaev (2026) Theorem 2 & Conjecture 1",
+  "abstract": "Standalone Mathlib-only Lean 4 (v4.36.0) formalizations and proofs of six statements: (1) WOWII Conjecture 111: for any nonempty finite connected simple graph G, α(G) ≤ ⌈1 + |NS| · (l(G) − 1)⌉ where S is the set of maximum-degree vertices of Gᶜ, NS is its open neighborhood in Gᶜ, and l(G) is the average neighborhood independence number; (2) WOWII Conjecture 157: for any nonempty finite connected simple graph G, pendant(G) + √(2 · maxE) ≤ Ls(G) where maxE maximizes internal edges among vertices at distance radius(G) from a central vertex and Ls(G) is the maximum spanning-tree leaf count; (3) WOWII Conjecture 169: for any finite connected simple graph G with |V| ≥ 2, 1 + maxDistEven(G) − minDistEven(G) ≤ Ls(G) where distEven(G, v) counts vertices at even distance from v; (4) WOWII Conjecture 356: for any finite tree T with |V| > 2, |center(T)| · (∑_{v ∈ P} dist(v, L)) / |P| ≤ γ_t(T) where L is the leaf set, P is the set of non-leaf vertices, and γ_t(T) is the total domination number; (5) Ciobanu–Turaev (2026, arXiv:2604.22375) Theorem 2 (formalized): for a finitely generated group G = ⟨X⟩ and S ⊆ G, if the full preimage π⁻¹(S) over Σ = X × Bool is a visibly pushdown language over a non-symmetric call/internal/return partition, then π⁻¹(S) is regular; (6) Ciobanu–Turaev (2026, arXiv:2604.22375) Conjecture 1 (proved): removing the non-symmetry hypothesis, if π⁻¹(S) is a visibly pushdown language over any partition (symmetric or not), then π⁻¹(S) is regular. Each problem was tagged research open in google-deepmind/formal-conjectures when submitted; external prior resolution status outside that catalog has not been exhaustively surveyed.",
+  "authors": [
+    "Raidh Shaaz Waleed"
+  ],
+  "repository": "https://github.com/raidwaleed/formal-conjectures-proofs-2",
+  "commit": "1bbe9eb97ec41b709da81402cd2310175d5887ea",
+  "project_path": null,
+  "declarations": [
+    "WrittenOnTheWallII.GraphConjecture111.conjecture111",
+    "WrittenOnTheWallII.GraphConjecture157.conjecture157",
+    "WrittenOnTheWallII.GraphConjecture169.conjecture169",
+    "WrittenOnTheWallII.GraphConjecture356.conjecture356",
+    "Arxiv2604_22375.isRegular_preimage_of_isVPLOver_of_not_isSymmetric",
+    "Arxiv2604_22375.isRegular_preimage_of_isVPL"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.GR",
+      "cs.FL"
+    ],
+    "msc2020": [
+      "05C05",
+      "05C12",
+      "05C69",
+      "20F10",
+      "68Q45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:32:30Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1bbe9eb97ec41b709da81402cd2310175d5887ea",
+        "fork_repository": "PalomarArchive/raidwaleed--formal-conjectures-proofs-2--03efcefb915e",
+        "source_repository": "raidwaleed/formal-conjectures-proofs-2"
+      }
+    ]
+  },
+  "statement_hash": "sha256:baf2b11429eedde7eaaf2441057c8c432de70d8d5dad8606b9e92250a2dfbe0d"
+}

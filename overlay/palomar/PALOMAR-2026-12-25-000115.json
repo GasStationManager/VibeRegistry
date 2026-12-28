@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000115",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000115",
+  "version": 1,
+  "title": "Exact extremal heights of integer kernels under Kronecker products",
+  "abstract": "For an integer matrix A with nontrivial integer kernel, let h(A) be the least maximum norm of a nonzero integer kernel vector. For all 1 <= H <= J the formalization determines the maximum of h(A ⊗ B) over integer matrices of all finite sizes with h(A) = H and h(B) = J. The maximum is 1 if H = 1. For H >= 2 it is min(H, floor(J/2)), lowered by one exactly when J = 2L <= 2H and either L is odd with 4H <= 5L, or 3 divides L and H = L. It is attained by 0-1 matrices of sizes 2H x (2H+1) and 2J x (2J+1) with at most three ones in each row. For H >= 2 it is also shown that the values of h(A ⊗ A) with h(A) = H are exactly 1, ..., floor(H/2), all attained by 0-1 matrices of size 2H x (2H+1).",
+  "authors": [
+    "Tae Coshida"
+  ],
+  "repository": "https://github.com/taecoshida/lean-proofs",
+  "commit": "f1697025e5d3de851385ced8cfd945679dd3b0f4",
+  "project_path": "kronecker-height",
+  "declarations": [
+    "KroneckerHeight.exact_extremal_height",
+    "KroneckerHeight.square_height_spectrum"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "15B36",
+      "15A69",
+      "05B20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:01:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f1697025e5d3de851385ced8cfd945679dd3b0f4",
+        "fork_repository": "PalomarArchive/taecoshida--lean-proofs--911afbb174ee",
+        "source_repository": "taecoshida/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a34c69558a1e8be7dc44175beddc39d427b4e366d8f8d5ec8285f6d641c1e5a9"
+}

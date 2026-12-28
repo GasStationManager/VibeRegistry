@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000112",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000112",
+  "version": 1,
+  "title": "Four-probe attainment at 29 and all budgets from 38",
+  "abstract": "With four probes, a test is a nonnegative integer count vector of positive cost, the sum of its counts. Both maxima count rivals that prevent the root from strictly beating every rival on any test of cost at most N. For H, deleting any one rival must permit a strict root win within that budget. For J, each rival must strictly beat the root on a private test within budget on which the root strictly beats all other rivals. The root must also win strictly at cost exactly N+1. For every budget N, J(4,N) ≤ H(4,N) ≤ 14. Explicit integer gains attain both maxima with fourteen rivals at 29, 32, 35, 36 and every N ≥ 38. These are exactly the budgets of the offset construction. Other constructions are not excluded.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "03968853b825fec266201037565d682025ca0ca7",
+  "project_path": "04-onset",
+  "declarations": [
+    "Graviterra.Onset.third_table",
+    "Graviterra.Onset.offset_spectrum",
+    "Graviterra.Onset.explicit_exit",
+    "Graviterra.Onset.shifted_floor",
+    "Graviterra.Onset.upper_four",
+    "Graviterra.Onset.four_onset",
+    "Graviterra.Onset.rival_maxima"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:49:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "03968853b825fec266201037565d682025ca0ca7",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2f454b49d5916e1382db85229c58eb42d551912c33d9c505f514cb90ce2fddd6"
+}

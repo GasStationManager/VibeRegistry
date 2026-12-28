@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000218",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000218",
+  "version": 1,
+  "title": "Three clouds cover the plane if and only if the continuum hypothesis holds",
+  "abstract": "A cloud around a point a of the plane is a set that every line through a meets in finitely many points. Komjáth proved that the continuum hypothesis is equivalent to the statement that three clouds cover the plane. We give a Lean proof of this equivalence and of its extension by Komjáth and Schmerl: for every n at least 1, the continuum is at most aleph_n if and only if n + 2 clouds cover the plane, and then clouds around any n + 2 distinct noncollinear points do. The same is proved in every real normed space of finite dimension at least 2. We also show that finitely many clouds with collinear centers, and in particular two clouds, never cover. The mathematics is known. The contribution is the formalization.",
+  "authors": [
+    "Yerko Montenegro"
+  ],
+  "repository": "https://github.com/ymontenegro/formal-conjectures-palomar",
+  "commit": "26c20b54ed4d0d7b5ab2c2f34f0ea415871d0317",
+  "project_path": "clouds-continuum",
+  "declarations": [
+    "Clouds.komjath_schmerl",
+    "Clouds.komjath",
+    "Clouds.komjath_schmerl_general",
+    "Clouds.iUnion_ne_univ_of_collinear",
+    "Clouds.two_clouds_ne_univ"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.LO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "03E50",
+      "03E05",
+      "03E10",
+      "51M05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T18:31:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "26c20b54ed4d0d7b5ab2c2f34f0ea415871d0317",
+        "fork_repository": "PalomarArchive/ymontenegro--formal-conjectures-palomar--eb88888c0afe",
+        "source_repository": "ymontenegro/formal-conjectures-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:72ff54502d023988ad745d3f37e72bab8084410c6af5037c27e71847cbbb808f"
+}

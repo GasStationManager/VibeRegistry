@@ -1,0 +1,71 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000138",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000138",
+  "version": 1,
+  "title": "Beierle–Beyne's Digit-Sum Conjecture (n = 2, 3) and Classification of Planar Monomials over F_{p^6} and F_{p^{12}} (p > 5)",
+  "abstract": "Sorry-free Lean 4 + Mathlib formalization advancing the 1968 Monomial Dembowski–Ostrom Conjecture and settling open cases of Beierle–Beyne's Digit-Sum Conjecture (Combinatorial Theory 5(2), 2025, #8, arXiv:2407.04570, Conjecture 5.1), formalizing Abdul Rahim Iqbal's preprint (doi:10.5281/zenodo.25582194) end-to-end directly from IsPlanar (fun x : F => x ^ d): (1) Full reduction of Conjecture 5.1 and n = 2: conjecture51_not_two_mod (all primes p, all n >= 1, all d != 1, 2, floor((p+1)/2) mod p-1), beierle_beyne_remark52_unique_obstruction (unique odd composite obstruction (m, r) = (9, 3)), and conjecture51_n2 (all primes p, n = 2); (2) Open Conjecture 5.1 for n = 3 and all primes p > 5: conjecture51_n3; (3) Even Case A, base-P CRT reduction, and Families 1-3 for all n = 3 * 2^k (P = p^r, n = 6r): beierle_beyne_caseA_even (all even n = 2m, m >= 2, p > 5), crt_reduction_3_mul_pow2 (P >= 5), and complete all-r Stickelberger violations for Families 1-3 (family1_violates for p >= 5; family2_violates and family3_violates for primes p >= 5); (4) Complete Family 4 closure for n = 6 (family4_n6_violates, p >= 5) and n = 12 (family4_n12_violates, p >= 5 prime); (5) Self-contained global cyclotomic proof of Stickelberger's monomial degree bound (planar_monomial_stickelberger_bound) together with the Dembowski–Ostrom monomial criterion (isPlanar_do_monomial_iff, odd primes p >= 3) and unconditional end-to-end planar monomial classifications over any finite field of cardinality p^n for n = 1, 2 (p >= 5: planar_monomial_p1, planar_monomial_p2) and n = 3, 2^k, 6, 12 (p > 5: planar_monomial_p3, planar_monomial_pow2, planar_monomial_p6, planar_monomial_p12). Open frontier and scope boundaries: the remaining multi-block boundary regimes of Family 4 at k >= 3 (n = 24, 48, ...), as well as p = 5 (for n >= 3) and p = 3 (where Coulter–Matthews non-DO planar monomials exist), are outside the scope of the unconditional classifications in this submission.",
+  "authors": [
+    "Abdul Rahim Iqbal"
+  ],
+  "repository": "https://github.com/abdulrahimiqbal/dembowski-ostrom-planar",
+  "commit": "f7b82ecea49546b083245baf137ea7dedd120249",
+  "project_path": null,
+  "declarations": [
+    "DembowskiOstromPlanar.beierle_beyne_remark52_unique_obstruction",
+    "DembowskiOstromPlanar.conjecture51_not_two_mod",
+    "DembowskiOstromPlanar.conjecture51_n2",
+    "DembowskiOstromPlanar.conjecture51_n3",
+    "DembowskiOstromPlanar.beierle_beyne_caseA_even",
+    "DembowskiOstromPlanar.crt_reduction_3_mul_pow2",
+    "DembowskiOstromPlanar.family1_violates",
+    "DembowskiOstromPlanar.family2_violates",
+    "DembowskiOstromPlanar.family3_violates",
+    "DembowskiOstromPlanar.family4_n6_violates",
+    "DembowskiOstromPlanar.family4_n12_violates",
+    "DembowskiOstromPlanar.isPlanar_do_monomial_iff",
+    "DembowskiOstromPlanar.planar_monomial_stickelberger_bound",
+    "DembowskiOstromPlanar.planar_monomial_p1",
+    "DembowskiOstromPlanar.planar_monomial_p2",
+    "DembowskiOstromPlanar.planar_monomial_p3",
+    "DembowskiOstromPlanar.planar_monomial_pow2",
+    "DembowskiOstromPlanar.planar_monomial_p6",
+    "DembowskiOstromPlanar.planar_monomial_p12"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11T06",
+      "11T24",
+      "11A63",
+      "11R18",
+      "51E15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:45:32Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f7b82ecea49546b083245baf137ea7dedd120249",
+        "fork_repository": "PalomarArchive/abdulrahimiqbal--dembowski-ostrom-planar--1573b389bf5d",
+        "source_repository": "abdulrahimiqbal/dembowski-ostrom-planar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:400c6e3c505afc2ba612bd93bb3828f802a2b86aed7cd7384aa04a1250c60728"
+}

@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000197",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000197",
+  "version": 1,
+  "title": "Erdős Problem 902: Schütte's tournaments lower bound and f(2) = 7",
+  "abstract": "A Lean 4 / Mathlib formalization of two solved variants of Erdős Problem 902 on Schütte's tournament property S_n: Erdős's (1963) inductive lower bound 2^(n+1) - 1 <= f(n) for all n, and the exact value f(2) = 7 witnessed by the Paley tournament on 7 vertices. To ensure the infimum f(n) is taken over a nonempty set of natural numbers, the library also proves the existence of an S_n tournament on Fin m for every n via elementary finite double counting.",
+  "authors": [
+    "liuhua (GitHub: liuhua3251)"
+  ],
+  "repository": "https://github.com/liuhua3251/erdos-902-schutte-tournaments",
+  "commit": "cd77a176afbde7578c448599d240147717bd823d",
+  "project_path": null,
+  "declarations": [
+    "Erdos902.erdos_902.variants.erdos_lower",
+    "Erdos902.erdos_902.variants.f_two"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C20",
+      "05D40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:03:33Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cd77a176afbde7578c448599d240147717bd823d",
+        "fork_repository": "PalomarArchive/liuhua3251--erdos-902-schutte-tournaments--b14027878536",
+        "source_repository": "liuhua3251/erdos-902-schutte-tournaments"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d129c2f431a1409a73a0e186c66b205672cec3afd19479383a02f0420317ca2f"
+}

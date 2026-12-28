@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000135",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000135",
+  "version": 1,
+  "title": "Unconditional Ω(N^(5/8)) lower bound on tree independent set counts (Linek 1989 Problem)",
+  "abstract": "A complete, self-contained Lean 4 proof establishing that for every integer N >= 84, the number I(N) of distinct positive integers n <= N equal to the number of independent vertex sets of some finite tree satisfies ((N : R) / 84)^5 <= I(N)^8 and hence I(N) >= (1/16) * N^(5/8). Constructed via an explicit 5-branch caterpillar grammar and exact rational weights summing to 1 with w_k^4 * C_k^5 <= 1. This improves the previous published unconditional bound I(N) >> N^0.1966 and conditional bound I(N) >> N^(1/2) (Chan, Heilman, and Panova, arXiv:2604.19094, April 2026); Linek's full asymptotic conjecture (that every sufficiently large integer is realized) remains open.",
+  "authors": [
+    "Scott Brown"
+  ],
+  "repository": "https://github.com/Presencis-com/formal-proofs",
+  "commit": "4455a8e9a010bd6b72a1fcde02362abf25cc38d6",
+  "project_path": null,
+  "declarations": [
+    "LinekLowerBound.linek_lower_bound_pow8",
+    "LinekLowerBound.linek_lower_bound_rpow"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05C05",
+      "05C69",
+      "11B75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:33:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4455a8e9a010bd6b72a1fcde02362abf25cc38d6",
+        "fork_repository": "PalomarArchive/Presencis-com--formal-proofs--c26c72fc9bee",
+        "source_repository": "Presencis-com/formal-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:89f0e763d366451be35ab72121aca23cb59a578c191358e257a095483d828f6d"
+}

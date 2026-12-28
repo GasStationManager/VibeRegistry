@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-24-000061",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-24-000061",
+  "version": 2,
+  "title": "A quadratic lower bound for affine conjunction decision lists",
+  "abstract": "Fix an indexed dictionary of binary affine features with spanning linear parts on a finite binary vector space, and a nonzero target parity p. Let rho be the minimum number of actual dictionary labels whose linear parts XOR to p. Every covering first-match list of conjunctions of feature literals that computes the target has length at least rho squared divided by 65536, counting every rule including the final default. There is no test-width, independence-across-tests, or regular-matroid hypothesis. The proof normalizes each consistent test to independent actual rows, constructs weighted primal and dual real subspace witnesses, controls their mean squared energy by a coordinate-toggle identity, and averages a product of orthogonal reflections. A telescoping displacement bound gives a low-degree approximation and Fourier orthogonality yields the lower bound. The complete argument is formalized using finite-dimensional real linear algebra.",
+  "authors": [
+    "Bo Cowgill"
+  ],
+  "repository": "https://github.com/bocowgill/affine-decision-lists",
+  "commit": "67864ef7b67a88c47595fa5969ec515892f214c5",
+  "project_path": null,
+  "declarations": [
+    "AffineDecisionLists.quadratic_lower_bound",
+    "AffineDecisionLists.covering_quadratic_lower_bound",
+    "AffineDecisionLists.spanning_quadratic_lower_bound",
+    "AffineDecisionLists.affine_quadratic_lower_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CC",
+      "cs.DM",
+      "math.CO",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "68Q17",
+      "68Q12",
+      "68Q25",
+      "94B05",
+      "42C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T06:50:59Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "67864ef7b67a88c47595fa5969ec515892f214c5",
+        "fork_repository": "PalomarArchive/bocowgill--affine-decision-lists--d7d8db927bee",
+        "source_repository": "bocowgill/affine-decision-lists"
+      }
+    ]
+  },
+  "statement_hash": "sha256:cdaefeb03c4a9bbad03361f77a4f7a40919b99fffcef337c1a36075367a69be4"
+}

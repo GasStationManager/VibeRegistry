@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000201",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000201",
+  "version": 1,
+  "title": "Beam-splitter states of Fock-bounded pure states need not be extreme Wigner-positive states (OQM F17)",
+  "abstract": "Van Herstraeten, Davis, Dias, Prata, Cerf and Chabaud (\"Extreme non-negative Wigner functions\", arXiv:2512.14831, Section 6) asked whether, for any two pure states with finite Fock support, the beam-splitter state (the state of one output mode of a balanced beam splitter fed with the two states) is an extreme point of the convex set D₊ of single-mode states with nonnegative Wigner function. The question is entry F17 of the Open Quantum Problems catalogue. Wigner negativity is a necessary resource for quantum computational advantage, and D₊ is the set of states without it; by a Krein–Milman theorem for D₊ proved in a companion paper (arXiv:2512.14820), describing D₊ comes down to describing its extreme points, and the source proves that beam-splitter states of two Fock states are extreme (its Theorem 4). This formalization proves that the answer is negative, for the family claimed by The Omega Institute (trureturing repository, pull request #14609): for every real a > 0 the beam-splitter state σ of (|0⟩ + a|2⟩)/√(1+a²) and (|0⟩ − a|2⟩)/√(1+a²) lies in D₊ and is not an extreme point of D₊; the repository also proves, outside the compared statements, that σ is the midpoint of two distinct states of D₊, both supported on the Fock levels 0 to 4. Operators are represented by their matrices in the Fock basis. The displacement operator and the balanced beam splitter are given by closed formulas for their matrix elements, which are proved to be the only matrices with the vacuum element and the ladder relations of exp(αa† − α*a) and exp(π/4 (a†b − ab†)). The Wigner function is defined as the Fock-basis series of (2/π) Tr[ρ D(α)(−1)^(a†a) D(α)†]; it is proved to converge for every state and to agree with the paper's Laguerre formula on |m⟩⟨n|. Mathlib's extreme points of D₊, defined by open segments, are proved to be the paper's, defined by midpoints. In the proof σ is computed explicitly; it is supported on the Fock levels 0, 1, 2 and 4. Up to a Gaussian factor its Wigner function is a sum of two squares, and a Hermitian operator H on the same levels has a Wigner function proportional to the second square. The two states are σ ± ε (H − 8σ)/(1+a²)² with ε = a⁶/(100(1+a²)²).",
+  "authors": [
+    "Brett Kuprel"
+  ],
+  "repository": "https://github.com/Kuprel/oqm-f17",
+  "commit": "9bc44f1bf866659524efb622684db0089a92b99f",
+  "project_path": "lean",
+  "declarations": [
+    "F17.familyNotExtreme",
+    "F17.beamSplitterExtremality_false"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math-ph"
+    ],
+    "msc2020": [
+      "81S30",
+      "81P16",
+      "81V80",
+      "52A05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:18:03Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9bc44f1bf866659524efb622684db0089a92b99f",
+        "fork_repository": "PalomarArchive/Kuprel--oqm-f17--c18c1e61f1cb",
+        "source_repository": "Kuprel/oqm-f17"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8d6a0de8a29fe96863d040dc5915f2483ff6f0aa376fe77c03dae2602fdc2191"
+}

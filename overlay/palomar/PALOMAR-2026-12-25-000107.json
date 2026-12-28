@@ -1,0 +1,63 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000107",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000107",
+  "version": 1,
+  "title": "Disjoint pair sums and optimal point certificates",
+  "abstract": "A finite catalogue reports its largest score in each measured direction. For a nonempty panel of nonzero count vectors with realizable heights that forces a point, one original measurement suffices in dimension one. In dimension d ≥ 2, at most 2d−1 original measurements suffice. Disjoint pair sums compress the certificate to the sharp size d+1. The proof pairs vectors in a minimal positive spanning family and verifies the coordinate and height conditions.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+  "project_path": "04-certificate",
+  "declarations": [
+    "Graviterra.PairSums.pairing",
+    "Graviterra.PairSums.compressed",
+    "Graviterra.Lift.positiveSpan",
+    "Graviterra.Lift.exposing",
+    "Graviterra.Lift.select",
+    "Graviterra.Lift.projected",
+    "Graviterra.Lift.counts",
+    "Graviterra.Lift.lower",
+    "Graviterra.Lift.unpaired",
+    "Graviterra.Lift.positiveLift",
+    "Graviterra.Lift.independent",
+    "Graviterra.Lift.certificates",
+    "Graviterra.Lift.oneProbe",
+    "Graviterra.Lift.coordinates",
+    "Graviterra.Lift.verify"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:28:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:328a298e4f2e65db253adc84874fa111c6c3942a43cebe1d94e33defbba0bb92"
+}

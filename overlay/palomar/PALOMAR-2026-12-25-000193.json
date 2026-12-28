@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000193",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000193",
+  "version": 1,
+  "title": "Rational subsums with fixed sparse Mersenne shifts",
+  "abstract": "Lean proves all eight selected results as stated. They include a single sparse pattern for all positive rationals, a logarithmic bound for finite lists, the polynomial bound for ordinary greedy search, the strict gap, uniqueness, unbounded delay, almost-everywhere infinite representation and the restoration criterion.",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/lambert-series-and-recurrences",
+  "commit": "3216d45d4ade0de13c8993eb3018f637e94fd2d8",
+  "project_path": "fixed-mersenne-shifts/lean",
+  "declarations": [
+    "FixedShifts.gap",
+    "FixedShifts.unique",
+    "FixedShifts.delay",
+    "FixedShifts.almost_every",
+    "FixedShifts.restore",
+    "FixedShifts.all_rationals",
+    "FixedShifts.finite_list",
+    "FixedShifts.ordinary_horizon"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D68",
+      "11J72",
+      "11A63"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:49:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3216d45d4ade0de13c8993eb3018f637e94fd2d8",
+        "fork_repository": "PalomarArchive/twinheterodox--lambert-series-and-recurrences--523780844e5d",
+        "source_repository": "twinheterodox/lambert-series-and-recurrences"
+      }
+    ]
+  },
+  "statement_hash": "sha256:15e30778a9eb4b585639a7f79d2b7bcfda504ef3c465fe2070d2ac3f0c2fe203"
+}

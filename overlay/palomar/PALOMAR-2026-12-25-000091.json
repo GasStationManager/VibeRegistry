@@ -1,0 +1,64 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000091",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000091",
+  "version": 1,
+  "title": "A missing position in the minimum supports of binary codes of length 32",
+  "abstract": "Consider a binary linear code of length 32, dimension ten and minimum distance at least twelve. Suppose some position vanishes on every word of weight twelve. We obtain twenty classes up to arbitrary coordinate permutation, determine their automorphism orders, labelled counts and weight enumerators, and characterize the farthest cosets. At length 31 with the same dimension and distance bound we identify the entire distance-ten layer as the 31 one-bit neighbours of the all-one coset.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/three-weight-code-involutions",
+  "commit": "a698599030e59dee7168becbcb9f56ae8c2a66da",
+  "project_path": "results/missed32",
+  "declarations": [
+    "ThreeWeight.Missed.classification",
+    "ThreeWeight.Missed.gap_iff",
+    "ThreeWeight.Missed.positions",
+    "ThreeWeight.Missed.triple_test",
+    "ThreeWeight.Missed.mass",
+    "ThreeWeight.Missed.mass_by_type",
+    "ThreeWeight.Missed.mass_by_triple",
+    "ThreeWeight.Missed.weights",
+    "ThreeWeight.Missed.enumerator",
+    "ThreeWeight.Missed.radius",
+    "ThreeWeight.Missed.farthest",
+    "ThreeWeight.Missed.farthest_count",
+    "ThreeWeight.Missed.last_pair",
+    "ThreeWeight.Missed.penultimate",
+    "ThreeWeight.Missed.layer_count"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B05",
+      "94B65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T07:47:24Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a698599030e59dee7168becbcb9f56ae8c2a66da",
+        "fork_repository": "PalomarArchive/Ranbaixin--three-weight-code-involutions--4cf6d5c5c0cb",
+        "source_repository": "Ranbaixin/three-weight-code-involutions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:53737f6e84a70c227f1c7e7acdf0c49d1375d29b4a000694abd66421e9a933a7"
+}

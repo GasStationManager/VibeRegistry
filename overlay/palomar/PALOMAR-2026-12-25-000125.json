@@ -1,0 +1,112 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000125",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000125",
+  "version": 1,
+  "title": "Erdos and Renyi 1960: the evolution of random graphs",
+  "abstract": "A Lean 4 formalization of Paul Erdos and Alfred Renyi, \"On the evolution of random graphs\" (Publ. Math. Inst. Hung. Acad. Sci. 5, 17-61, 1960), the paper that describes how the structure of a random graph with n points and N edges changes as N grows.\n\nProved: the thresholds of balanced subgraphs; the limit distributions of the numbers of isolated trees, cycles and components with one cycle; the probability of connectedness; the numbers of points in trees and on cycles and the number of components below, at and above N = n/2; the size of the greatest tree; planarity below n/2 and its loss above; the giant component; and the degrees of the points.\n\nSeveral statements of the paper are false as printed, among them the normalization in Theorem 2b, the Poisson limit of the number of cycles with diagonals (Theorem 8a) and that of the number of large trees at N = n/2 (Theorem 7d). Each is proved in its closest correct form. The results from the literature that the proofs use are proved too.",
+  "authors": [
+    "The-Anh Vu-Le"
+  ],
+  "repository": "https://github.com/formal-network-science/lean4-erdos1960",
+  "commit": "0d5b74b3ee5146700ccdf29cd1970a5502bbcda9",
+  "project_path": null,
+  "declarations": [
+    "Erdos1960Challenge.process",
+    "Erdos1960Challenge.theorem1",
+    "Erdos1960Challenge.corollary1",
+    "Erdos1960Challenge.corollary2",
+    "Erdos1960Challenge.corollary3",
+    "Erdos1960Challenge.corollary4",
+    "Erdos1960Challenge.corollary5",
+    "Erdos1960Challenge.treeCount_eq",
+    "Erdos1960Challenge.theorem2a",
+    "Erdos1960Challenge.theorem2b",
+    "Erdos1960Challenge.theorem2b_sparse",
+    "Erdos1960Challenge.theorem2b_dense",
+    "Erdos1960Challenge.theorem2c",
+    "Erdos1960Challenge.equation6",
+    "Erdos1960Challenge.theorem3a",
+    "Erdos1960Challenge.theorem3b",
+    "Erdos1960Challenge.theorem3c",
+    "Erdos1960Challenge.theorem4a",
+    "Erdos1960Challenge.x_eq_root",
+    "Erdos1960Challenge.theorem4b",
+    "Erdos1960Challenge.theorem4c",
+    "Erdos1960Challenge.theorem4d",
+    "Erdos1960Challenge.theorem4e_points",
+    "Erdos1960Challenge.theorem4e_trees",
+    "Erdos1960Challenge.theorem5a",
+    "Erdos1960Challenge.theorem5a_critical",
+    "Erdos1960Challenge.equation5_5",
+    "Erdos1960Challenge.theorem5b",
+    "Erdos1960Challenge.theorem5c",
+    "Erdos1960Challenge.theorem5d",
+    "Erdos1960Challenge.theorem5d_critical",
+    "Erdos1960Challenge.theorem5e",
+    "Erdos1960Challenge.theorem6",
+    "Erdos1960Challenge.theorem6_critical",
+    "Erdos1960Challenge.theorem6_supercritical",
+    "Erdos1960Challenge.theorem7a_upper",
+    "Erdos1960Challenge.theorem7a_lower",
+    "Erdos1960Challenge.theorem7b",
+    "Erdos1960Challenge.theorem7b_from",
+    "Erdos1960Challenge.corollary7b",
+    "Erdos1960Challenge.theorem7c_upper",
+    "Erdos1960Challenge.theorem7c_lower",
+    "Erdos1960Challenge.theorem7d",
+    "Erdos1960Challenge.criticalMoment_one",
+    "Erdos1960Challenge.criticalLaw_not_poisson",
+    "Erdos1960Challenge.not_isPlanar_completeBipartiteGraph",
+    "Erdos1960Challenge.theorem8a_mean",
+    "Erdos1960Challenge.theorem8a",
+    "Erdos1960Challenge.theorem8a_not_poisson",
+    "Erdos1960Challenge.theorem8b_planar",
+    "Erdos1960Challenge.theorem8b_nonplanar",
+    "Erdos1960Challenge.tendsto_prob_isPlanar_zero",
+    "Erdos1960Challenge.theorem9a",
+    "Erdos1960Challenge.theorem9b",
+    "Erdos1960Challenge.theorem9c",
+    "Erdos1960Challenge.theorem10",
+    "Erdos1960Challenge.theorem10_poisson"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C80",
+      "60C05",
+      "60F05",
+      "05C05",
+      "05C10",
+      "05C30",
+      "05C38",
+      "05C40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:41:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0d5b74b3ee5146700ccdf29cd1970a5502bbcda9",
+        "fork_repository": "PalomarArchive/formal-network-science--lean4-erdos1960--57d0a2f172e8",
+        "source_repository": "formal-network-science/lean4-erdos1960"
+      }
+    ]
+  },
+  "statement_hash": "sha256:627084c79bbf89f834aa7d159caa909d50bf6cd96c6efb89d320bfc4c0b2f682"
+}

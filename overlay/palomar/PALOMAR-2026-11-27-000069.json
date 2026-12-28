@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-27-000069",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-27-000069",
+  "version": 3,
+  "title": "Uniform equilibrium in planar quitting games",
+  "abstract": "Every finite quitting game whose singleton prizes lie in an affine plane has a uniform Nash equilibrium payoff under independent randomization. One profile per tolerance works at every sufficiently large horizon against arbitrary unilateral behavioral deviations.",
+  "authors": [
+    "Bo Cowgill"
+  ],
+  "repository": "https://github.com/bocowgill/planar-quitting-games",
+  "commit": "b0033a4601d67e86d7487251085e08d3f2d9b366",
+  "project_path": null,
+  "declarations": [
+    "PlanarQuitting.planar_uniform_payoff"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "econ.TH",
+      "math.OC"
+    ],
+    "msc2020": [
+      "91A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T04:43:53Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b0033a4601d67e86d7487251085e08d3f2d9b366",
+        "fork_repository": "PalomarArchive/bocowgill--planar-quitting-games--04e730e81206",
+        "source_repository": "bocowgill/planar-quitting-games"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1a6996566a6d003644994702ed4bbcbcc484c0d9637aaef4b00a22a92167cb59"
+}

@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000161",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000161",
+  "version": 1,
+  "title": "A counterexample to Grünbaum's conjecture on nonconvex parallelohedra",
+  "abstract": "A nonconvex polyhedral ball with 14 integer vertices, 25 straight edges and 13 faces in distinct planes tiles three-space by translations in 2ℤ × ℤ × ℤ. No grouping of whole faces has the incidences of any of the five convex Fedorov types. A second example has 38 triangular faces. For a third tile the minimum number of translated pairs of patches is exactly twenty.",
+  "authors": [
+    "Adam Henriksson"
+  ],
+  "repository": "https://github.com/ad-he-nx/grunbaum-parallelohedra-lean",
+  "commit": "c06b29e9d8350d6c75fa92147b37d06f4efe5d31",
+  "project_path": null,
+  "declarations": [
+    "Fedorov.theorem1",
+    "Fedorov.proposition1",
+    "Fedorov.proposition2",
+    "Fedorov.minimum_twenty_pairs"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.CO"
+    ],
+    "msc2020": [
+      "52C22",
+      "05B45",
+      "05C83"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:26:05Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c06b29e9d8350d6c75fa92147b37d06f4efe5d31",
+        "fork_repository": "PalomarArchive/ad-he-nx--grunbaum-parallelohedra-lean--db3eb1270c9f",
+        "source_repository": "ad-he-nx/grunbaum-parallelohedra-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c560c758c12a8bfa39fc1aef85cb8e22b41e9a6be4f48d4852901c8b3283da11"
+}

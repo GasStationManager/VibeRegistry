@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000226",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000226",
+  "version": 1,
+  "title": "Epidemic threshold and global stability in a multi-group SAIRS model with vaccination, waning immunity and disease-induced deaths",
+  "abstract": "An infection with two infectious stages spreads between cities. People may be vaccinated, immunity may fade, and additional deaths may occur, even among the immune. Does it settle or swing forever? We prove in Lean 4 that this model settles under the conditions below. The main one: the immune have no higher additional death rate than the infected. Without it, settling can fail.\n\nThe model extends the multi-group SAIRS model of Ottaviano, Sensi and Sottile (arXiv:2202.02993) by vaccination of newborns (not only the susceptible) and additional deaths in both stages and among the immune (recovered or vaccinated). Constant rates may vary by city. Infection depends on numbers of infected, not shares. We assume that people enter the second stage and leave it, by recovery or natural death; in every city immunity fades or some newborns are unvaccinated; cities without births have no deaths; and infection can reach every city from every city. R0 is the spectral radius of the next-generation matrix.\n\nIf R0 > 1, there is exactly one equilibrium with infection. It is Lyapunov stable, and every solution starting with somebody who can still infect others converges to it, if every city satisfies one of:\n(A) no additional deaths;\n(B) people recover from the second stage, and either the susceptible are not vaccinated, or (D) holds and the first stage or immunity lasts on average (deaths included) at least as long as the second (weaker inequalities suffice);\n(C) lifelong immunity.\n(D) means: the additional death rate of the immune is at most that of each stage.\n\nIf R0 <= 1, there is no equilibrium with infection. The infection-free state is Lyapunov stable and attracts every solution if every city satisfies (C) or (D) or does not vaccinate the susceptible.\n\n(D) cannot simply be dropped from (B): in some network with R0 > 1, where every city satisfies the rest of (B), by the weaker inequalities, and only the immune have additional deaths, a solution with infection never converges (at unrealistic rates). Other cases are not proved here.\n\nWithout additional deaths, the result contains the source's theorems on extinction, equilibria and global stability for rates allowed here (its printed R0 differs in one index), and a case it leaves open.\n\nOthers published related Lean proofs before us (11-18 December 2026). We read the statements, but neither checked nor used the proofs. Our result contains most of their statements, some fully and others only in part. Details and possibly overlapping papers: see metadata. Limited searches until 25 December 2026 found no proof of the full result.\n\nAn AI model wrote statements, proofs and texts. Lean accepts the proofs without sorry, with standard axioms only. No mathematician has checked them, this text, or whether both agree.",
+  "authors": [
+    "Justus Jeserigk"
+  ],
+  "repository": "https://github.com/Justus42/sirs-global-stability",
+  "commit": "81665b34e52db6ba616f50766178613334372e35",
+  "project_path": "lean",
+  "declarations": [
+    "NetworkSAIRS.solutions",
+    "NetworkSAIRS.extinction",
+    "NetworkSAIRS.convergence",
+    "NetworkSAIRS.not_every_solution_converges"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "q-bio.PE"
+    ],
+    "msc2020": [
+      "34D23",
+      "92D30",
+      "37N25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T19:04:05Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "81665b34e52db6ba616f50766178613334372e35",
+        "fork_repository": "PalomarArchive/Justus42--sirs-global-stability--1e43a071fb87",
+        "source_repository": "Justus42/sirs-global-stability"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fd0e2790ea77837944523f9696006fde4340d4b808a05807bb3891ac6af67761"
+}

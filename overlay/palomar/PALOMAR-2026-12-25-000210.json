@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000210",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000210",
+  "version": 1,
+  "title": "A quadratic lower bound for factor equality in binary automatic sequences",
+  "abstract": "For odd p at least three, marking the multiples of p uses p input states. Testing equality of factors on synchronized binary tracks for two starts and a length needs at least p^2 states, even with partial transitions. An input budget m at least three gives a worst-case lower bound (m-1)^2.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/tribonacci-shift-complexity",
+  "commit": "34052ea4e96e071fc086a94aa5dbf58d905f59ea",
+  "project_path": "results/factor",
+  "declarations": [
+    "FactorEquality.p_state_input",
+    "FactorEquality.quadratic_lower",
+    "FactorEquality.worst_case_lower"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.FL",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68Q45",
+      "68R15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:55:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "34052ea4e96e071fc086a94aa5dbf58d905f59ea",
+        "fork_repository": "PalomarArchive/Ranbaixin--tribonacci-shift-complexity--25a7ecaaec0f",
+        "source_repository": "Ranbaixin/tribonacci-shift-complexity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:734930a09b69400250a0ca773bd16c61e82232f64505fc78d24e6a99977b6c22"
+}

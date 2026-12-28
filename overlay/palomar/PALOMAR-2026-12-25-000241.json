@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000241",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000241",
+  "version": 1,
+  "title": "Dimensional Classification and Higher-Dimensional Non-Uniqueness of Minimum-Surface Integral Boxes",
+  "abstract": "Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization establishing the known two-dimensional uniqueness baseline and resolving in the negative for every dimension k >= 3 the open uniqueness question of J. Rotgé and G. Tenenbaum (arXiv:2602.02349, February 2026, Section 1, equation (1.1) and the open question immediately following it) on minimum-surface positive integer boxes of fixed volume n, using the exact definitions of Google DeepMind's FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean. This mixed development proves four theorems across all k >= 2: (1) in dimension k = 2, an independent elementary proof (via finite minimum existence and the integer quadratic factorization (a - c)(a - d) = 0, without invoking the sqrt(n) divisor characterization of equation (1.1)) of the known result that for every positive volume n >= 1 there exists a unique sorted pair of positive integer edge lengths minimizing half the surface area (minimum_surface_box_unique_two); (2) in dimension k = 3, a newly contributed explicit 9-prime squarefree counterexample by Aleksei Voskresenskii at witnessVolume = 4027 * 6397 * 8101 * 93861839 * 154582871 * 197475821 * 1829498161 * 2905031119 * 3678506239, where two distinct sorted integral boxes U != V achieve the exact global minimum half-surface area witnessMinHalfSurface and an admissible 3-tuple minimizes half the surface area if and only if it equals U or V (three_dimensional_explicit_counterexample); (3) the negative resolution of universal uniqueness across all n >= 1 and k >= 2 (minimum_surface_box_not_unique); and (4) a newly contributed higher-dimensional extension by Aleksei Voskresenskii proving, by inductively adjoining primes strictly exceeding the current volume and establishing an exact surface lower-bound lifting theorem (lower_lift and collision_lift), that non-uniqueness occurs in every dimension k >= 3 (nonunique_every_dimension).",
+  "authors": [
+    "Aleksei Voskresenskii"
+  ],
+  "repository": "https://github.com/patators-commits/rotge-tenenbaum-box-nonuniqueness",
+  "commit": "9a4bfcf56ea7a775c70da5b9b58a8f718646f832",
+  "project_path": null,
+  "declarations": [
+    "IntegralBoxUniqueness.minimum_surface_box_unique_two",
+    "IntegralBoxUniqueness.three_dimensional_explicit_counterexample",
+    "IntegralBoxUniqueness.minimum_surface_box_not_unique",
+    "IntegralBoxUniqueness.nonunique_every_dimension"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11A51",
+      "11D72",
+      "52B10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T20:03:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9a4bfcf56ea7a775c70da5b9b58a8f718646f832",
+        "fork_repository": "PalomarArchive/patators-commits--rotge-tenenbaum-box-nonuniqueness--3460821fc497",
+        "source_repository": "patators-commits/rotge-tenenbaum-box-nonuniqueness"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7bc8ebe445a58d4c4eea7f458012670390542c4b6247bd95878a6945c1b34ef9"
+}

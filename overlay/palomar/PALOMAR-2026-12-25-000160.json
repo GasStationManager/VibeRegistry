@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000160",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000160",
+  "version": 1,
+  "title": "Not every finite octal game is ultimately periodic",
+  "abstract": "A finite octal game with zero initial digit has bounded nim-values and an ultimately periodic set of losing heap sizes, while its nim-sequence has no eventual period. On an explicit arithmetic progression one value occurs precisely at the indices that are powers of four.",
+  "authors": [
+    "Adam Henriksson"
+  ],
+  "repository": "https://github.com/ad-he-nx/nonperiodic-octal-game-lean",
+  "commit": "a49718c69179f53737fe1b44097839fa2f4c26f2",
+  "project_path": null,
+  "declarations": [
+    "OctalGame.digit_counterexample",
+    "OctalGame.finite_octal_game"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "91A46",
+      "68Q45"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:23:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a49718c69179f53737fe1b44097839fa2f4c26f2",
+        "fork_repository": "PalomarArchive/ad-he-nx--nonperiodic-octal-game-lean--d0fc52911685",
+        "source_repository": "ad-he-nx/nonperiodic-octal-game-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:dd19dfc19c638324a3faa133d564bdfe7bcfb769bed6da9c4330cd3970e4984c"
+}

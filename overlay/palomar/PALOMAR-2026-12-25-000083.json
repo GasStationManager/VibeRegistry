@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000083",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000083",
+  "version": 1,
+  "title": "Not every 2-tough graph is Hamiltonian",
+  "abstract": "A graph G is t-tough if |S| >= t c(G - S) for every set S of vertices whose deletion leaves c(G - S) > 1 components. Bauer, Broersma and Veldman (2000) refuted the conjecture that every 2-tough graph is Hamiltonian, usually attributed to Chvátal. We give a Lean proof of their result that for every epsilon > 0 there is a (9/4 - epsilon)-tough graph without a Hamilton path. Their graphs consist of m copies of an 8-vertex graph L, joined through two vertices of each copy, and l further vertices adjacent to all others. We prove that the toughness is (l + 4m)/(2m + 1) for l >= 2 and m >= 1, that there is no Hamilton path if m >= 2l + 3, and that there is no Hamilton cycle if l >= 1 and m >= 2l + 1. The case l = 2, m = 5 is a 2-tough graph on 42 vertices without a Hamilton cycle. All these results are due to Bauer, Broersma and Veldman. This project contributes the formalization.",
+  "authors": [
+    "Yerko Montenegro"
+  ],
+  "repository": "https://github.com/ymontenegro/formal-conjectures-palomar",
+  "commit": "e211980bb476eb828c3ecedec9287c3b623e18ff",
+  "project_path": "two-tough-nonhamiltonian",
+  "declarations": [
+    "Toughness.exists_tough_nontraceable",
+    "Toughness.bbv_tough_iff",
+    "Toughness.bbv_two_five",
+    "Toughness.bbv_nontraceable",
+    "Toughness.bbv_nonhamiltonian"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C45",
+      "05C38",
+      "05C42"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T06:20:33Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e211980bb476eb828c3ecedec9287c3b623e18ff",
+        "fork_repository": "PalomarArchive/ymontenegro--formal-conjectures-palomar--eb88888c0afe",
+        "source_repository": "ymontenegro/formal-conjectures-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1f2d3bd4347ad17d4746d7bbbc617e23535d812cb9f13e475a6f672d3f38f1a0"
+}

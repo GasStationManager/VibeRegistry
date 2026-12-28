@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000120",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000120",
+  "version": 1,
+  "title": "Odd-union antichains of subspaces: maximum and second-largest families",
+  "abstract": "Let V be a finite-dimensional vector space over a finite field with q elements, let d >= 1 and 2d+1 < dim V, and consider antichains F of subspaces of V such that dim(A+B) <= 2d+1 for all A, B in F. Let N be the number of d-dimensional subspaces of V. The formalization proves that |F| <= N and that equality holds exactly for the family of all d-dimensional subspaces and for the families obtained from it by replacing the d-dimensional subspaces of a (2d+1)-dimensional subspace S by the (d+1)-dimensional subspaces of S. The bound |F| <= N was already known (Frankl 2021; Shan and Zhou, Theorem 1.6(i)). It also proves that a family contained in no maximum family satisfies |F| <= N - q(q^d-1)/(q-1), and determines all families attaining this bound; there are two types. The second type shows that the uniqueness clause of Conjecture 5.1 of Shan and Zhou (arXiv:2207.06727v1) fails for all these parameters, while the numerical bound in that conjecture is correct.",
+  "authors": [
+    "Yoshitsugu Kojima"
+  ],
+  "repository": "https://github.com/YK-math/odd-union-antichains",
+  "commit": "3ba1c0fbaf11ac2680028417517f4a68509a70f2",
+  "project_path": null,
+  "declarations": [
+    "SZ.extremal_classification",
+    "SZ.conjecture_uniqueness_fails"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D05",
+      "06A07"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:20:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "3ba1c0fbaf11ac2680028417517f4a68509a70f2",
+        "fork_repository": "PalomarArchive/YK-math--odd-union-antichains--179a0ec75418",
+        "source_repository": "YK-math/odd-union-antichains"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d0dae33f6deff44a0fdbef98f4739d4dff524615d52f7f59f39b311322d1a130"
+}

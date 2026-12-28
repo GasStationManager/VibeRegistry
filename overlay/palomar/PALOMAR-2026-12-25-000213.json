@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000213",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000213",
+  "version": 1,
+  "title": "Reverse Strategy and Second-Player Win in the Permutation Avoidance Game (Ulfarsson Conjecture 2.9) in Lean 4",
+  "abstract": "Self-contained conceptual Lean 4 (v4.36.0, Mathlib fc4f59e5, 9 P1 module files, 667 lines total; 8 non-Challenge modules with zero sorry, zero native_decide, zero custom axioms, and zero proof warnings) proving Ulfarsson's reverse-strategy conjecture (arXiv:2603.16004, Conjecture 2.9) and the second-player win as its consequence, matching the two upstream Lean targets Arxiv.«2603.16004».reverse_strategy_wins and Arxiv.«2603.16004».second_player_wins (exported under the canonical unescaped Palomar namespace Arxiv2603_16004 over the verbatim definitions Contains, moves, IsPPosition, IsNPosition, reversePattern, avoiding, and ReverseStrategyWins from google-deepmind/formal-conjectures, FormalConjectures/Arxiv/2603.16004/PermutationAvoidanceGame.lean, marked research open in upstream as of 2026-12-25; whether any independent prior resolution exists in the literature is unknown). Previous work by Ulfarsson (arXiv:2603.16004) established that the reverse strategy wins for k = 3 and k = 4 once n >= 10. The proof formalized here establishes both results for every k >= 3 with the explicit sufficient threshold n >= (k + 1)^4 + 1 (without claiming sharpness) using no finite lookup tables or pattern classification: (1) Reservoir.lean partitions the n > (k + 1)^4 points of any legal witness permutation sigma containing p into at most (k + 1)^2 grid cells determined by the k occurrence points, finds a cell with more than k^2 points, applies Erdős-Szekeres inside that cell to obtain a monotone sequence of length k + 1, and discards its last point to obtain a k-point monotone reservoir comparing identically in both coordinates to every occurrence point; (2) Block.lean constructs, for any subset S of the occurrence, a permutation tau_S of length n retaining S and filling the remaining n - |S| places with a monotone block in that cell, proving every k-pattern in tau_S already occurs in sigma; (3) Minimal.lean chooses S of minimum cardinality such that tau_S contains either p or reversePattern p, showing every occurrence of either pattern must use all of S plus k - |S| points in the monotone block (forcing identical order type and therefore excluding coexistence of p and reversePattern p since k >= 3); (4) Game.lean proves preservation of reversal-invariance and downward pattern closure, derives ReverseStrategyWins by well-founded induction on |X| (win), proves reverse_strategy_wins for n >= (k + 1)^4 + 1, and deduces IsPPosition (toP) and second_player_wins; (5) NonVacuity.lean exhibits an explicit legal move and certifies both ReverseStrategyWins and IsPPosition at k = 3, n = 257. Provenance: the mathematical proof argument and Lean 4 formalization were generated autonomously by OpenAI GPT-6.3 Astra (high, in Codex) operating inside a research pipeline designed, configured, and supervised by Romain Kocupyr, with workspace scaffolding, target scanning, and repository packaging assisted by Google Gemini 4 Neon (in Antigravity).",
+  "authors": [
+    "Romain Kocupyr"
+  ],
+  "repository": "https://github.com/RoaminS/perm-avoidance-game-lean4",
+  "commit": "bde7f240be8ebb6d8c3205fa00f99b6b858329cb",
+  "project_path": null,
+  "declarations": [
+    "Arxiv2603_16004.reverse_strategy_wins",
+    "Arxiv2603_16004.second_player_wins"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A05",
+      "91A46"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T18:09:35Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bde7f240be8ebb6d8c3205fa00f99b6b858329cb",
+        "fork_repository": "PalomarArchive/RoaminS--perm-avoidance-game-lean4--d572019e6bfe",
+        "source_repository": "RoaminS/perm-avoidance-game-lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d795c59a47c4b11062f555e89e45d83642272ad8929d20b1c17fb3d43051b9d9"
+}

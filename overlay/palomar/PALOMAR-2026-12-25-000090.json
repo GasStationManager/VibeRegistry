@@ -1,0 +1,73 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000090",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000090",
+  "version": 1,
+  "title": "Intersections, antipodes and graph symmetries of binary codes of length 32",
+  "abstract": "Use labelled binary linear codes of length 32, dimension eleven and minimum distance at least twelve as vertices. Join two when they meet in dimension ten. The graph is connected and bipartite. On retaining only edges between inequivalent codes, each component is determined by an intrinsic affine space and has 129024 vertices. We prove its distance distribution, characterize the unique vertex at distance seven by the coordinate group and determine the full group of graph symmetries of the component.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/three-weight-code-involutions",
+  "commit": "71a6fc80472392de89286a99d0f87ee7c3a3ab7a",
+  "project_path": "results/geometry32",
+  "declarations": [
+    "ThreeWeight.Geometry.inhabited_graph",
+    "ThreeWeight.Geometry.swap_criterion",
+    "ThreeWeight.Geometry.within_components",
+    "ThreeWeight.Geometry.connected",
+    "ThreeWeight.Geometry.bipartite",
+    "ThreeWeight.Geometry.core_chart",
+    "ThreeWeight.Geometry.core_size",
+    "ThreeWeight.Geometry.core_weight",
+    "ThreeWeight.Geometry.component_core",
+    "ThreeWeight.Geometry.core_within",
+    "ThreeWeight.Geometry.part_count",
+    "ThreeWeight.Geometry.arcs",
+    "ThreeWeight.Geometry.diameter_bound",
+    "ThreeWeight.Geometry.opposite_vertex",
+    "ThreeWeight.Geometry.opposite_iff",
+    "ThreeWeight.Geometry.opposite_across",
+    "ThreeWeight.Geometry.meet_far",
+    "ThreeWeight.Geometry.reverse_edge",
+    "ThreeWeight.Geometry.symmetry_count",
+    "ThreeWeight.Geometry.coordinate_iff",
+    "ThreeWeight.Geometry.distance_profile",
+    "ThreeWeight.Geometry.second_split",
+    "ThreeWeight.Geometry.unequal_intersections"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B05",
+      "05C25",
+      "05C12"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T07:43:54Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "71a6fc80472392de89286a99d0f87ee7c3a3ab7a",
+        "fork_repository": "PalomarArchive/Ranbaixin--three-weight-code-involutions--4cf6d5c5c0cb",
+        "source_repository": "Ranbaixin/three-weight-code-involutions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:940ca28533e2c76891247b2ba54b087c1f8ba274c2ace8bd77547306dbbf3b44"
+}

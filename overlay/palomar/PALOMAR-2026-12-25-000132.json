@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000132",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000132",
+  "version": 1,
+  "title": "Green's Problem 12 for sets of density at least 1/7",
+  "abstract": "Let G be a finite abelian group of order N and A a subset of density α. Green's Problem 12 asks whether there are at least α¹⁵N¹⁰ tuples (x₀, …, x₄, y₀, …, y₄) in G¹⁰ with xᵢ + yⱼ in A whenever j is i, i+1 or i+2 modulo 5; this is Sidorenko's inequality for the ten-vertex Möbius ladder with an abelian sum host. Proves this in Lean 4 with Mathlib for every A with N ≤ 7|A|, that is α ≥ 1/7. The lowest earlier density threshold we found is 1/4 (a written proof in the solved-conjectures project, 12 December 2026). The proof bounds the negative spectrum of the rung operator when the additive energy is small and uses an operator inequality when it is large. It is a partial result: the problem for densities below 1/7 stays open.",
+  "authors": [
+    "Miles Bimrose"
+  ],
+  "repository": "https://github.com/MBimrose/formal-results",
+  "commit": "0577eab82fab7e6120d87198b859469364e73a97",
+  "project_path": "results/green-12-density-one-seventh",
+  "declarations": [
+    "Green12.green_12_of_density_ge_one_seventh"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05C35",
+      "11B30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:22:01Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0577eab82fab7e6120d87198b859469364e73a97",
+        "fork_repository": "PalomarArchive/MBimrose--formal-results--83435d30aaa1",
+        "source_repository": "MBimrose/formal-results"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c7980d78bc925780ba6eeb3b8a08a82d0c1ab541222f09d590cea31595157c0b"
+}

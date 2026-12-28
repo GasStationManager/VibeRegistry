@@ -1,0 +1,71 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000070",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000070",
+  "version": 1,
+  "title": "Sharp jumps of least generators under budgeted additive tests",
+  "abstract": "For a finite catalogue of real score vectors, observe maxima against nonnegative integer counts of positive sum at most the budget. When inclusion-least generating subsets exist at two budgets, they are nested and the number of new labels is at most the number of newly affordable primitive count directions. A single bounded nonnegative integer table attains equality at every budget up to a chosen horizon. For two fixed budgets, restricting its catalogue realizes every jump size from zero to this bound. For two probes the one-step maximum at cost n ≥ 2 is Euler’s totient of n. The package also treats unrestricted additive tests and the five-label example.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "19fb24a74b72a445895a92bc0326f9a46cd83014",
+  "project_path": "04-additive",
+  "declarations": [
+    "Graviterra.Layers.least_iff",
+    "Graviterra.Layers.layer_bound",
+    "Graviterra.Layers.quadratic_gap",
+    "Graviterra.Layers.all_layers_sharp",
+    "Graviterra.Layers.select_jump",
+    "Graviterra.Layers.jump_iff",
+    "Graviterra.Layers.primitive_divides",
+    "Graviterra.Layers.first_iff",
+    "Graviterra.Layers.two_probe_count",
+    "Graviterra.Layers.two_probe_jump",
+    "Graviterra.Layers.opening_iff",
+    "Replication.additive_exp",
+    "Replication.additive_antiExchange",
+    "Replication.additive_missing_empty",
+    "Replication.additive_classification",
+    "Replication.seen_iff_hull",
+    "Replication.winner_iff_extreme",
+    "Replication.reconstruction",
+    "Replication.winning_generator",
+    "Graviterra.Opening.opening_witnesses",
+    "Graviterra.Opening.opening_hidden",
+    "Graviterra.Opening.generators",
+    "Graviterra.Opening.forced_three_five"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T05:08:31Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "19fb24a74b72a445895a92bc0326f9a46cd83014",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:24e0cd339b9d5e56d90a8ab83ed33f2bb731e8383812478daf054790753364a5"
+}

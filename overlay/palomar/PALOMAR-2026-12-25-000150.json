@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000150",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000150",
+  "version": 1,
+  "title": "Quartic state complexity of factor equality for periodic markers",
+  "abstract": "In any integer base k >= 2, mark the multiples of k^s, where s >= 0. The minimal generator has s+1 states. Every partial deterministic factor comparator has at least s(s-1)^2(s-2)/6 states, and a total one exists with 8192(s+1)^4 states. Inputs are synchronous, padded and read most significant digit first. For every purely periodic word a correct partial comparator can be completed on the same states.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/tribonacci-shift-complexity",
+  "commit": "96a5cb6ff763f8a93332e5f1712c3e413e3fc9a1",
+  "project_path": "results/power-marker",
+  "declarations": [
+    "FactorBound.PowerTests.generator_minimum",
+    "FactorBound.PowerTests.quartic",
+    "FactorBound.PowerTests.upper",
+    "FactorBound.Live.totalize"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.FL",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68Q45",
+      "68R15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T12:42:33Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "96a5cb6ff763f8a93332e5f1712c3e413e3fc9a1",
+        "fork_repository": "PalomarArchive/Ranbaixin--tribonacci-shift-complexity--25a7ecaaec0f",
+        "source_repository": "Ranbaixin/tribonacci-shift-complexity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:788478468f1a53bcbcb9f1861662dc7a7b723bfad3f255205a85407b4bf949dc"
+}

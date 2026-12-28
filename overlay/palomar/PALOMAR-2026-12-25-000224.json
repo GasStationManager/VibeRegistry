@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000224",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000224",
+  "version": 1,
+  "title": "Finite-injury priority arguments: the Friedberg–Muchnik and Sacks splitting theorems",
+  "abstract": "A Lean 4 and Mathlib formalization of two classical finite-injury priority arguments of computability theory. Friedberg–Muchnik (1956/57), the solution of Post's problem: there are two computably enumerable sets of natural numbers neither of which is Turing reducible to the other. Sacks splitting (1963), in its splitting-with-non-reducibility form: every computably enumerable non-computable set is the disjoint union of two computably enumerable sets, neither of which computes it. The advertised statements use only Mathlib's notions: REPred for computable enumerability, ComputablePred for computability, and TuringReducible (RecursiveIn) between characteristic functions. The proofs are carried out over a project-local oracle machine model with a use principle, a numbering of oracle programs, and a stage-wise approximation layer; Mathlib's RecursiveIn reductions are shown to be realized by this model, and the evaluator is shown primitive recursive in Mathlib's sense, which yields the computable enumerability of the constructed sets and the translation between the project's and Mathlib's notions of c.e. and computable sets. Both priority arguments are built on the same foundation and neither depends on the other.",
+  "authors": [
+    "Ara Aslyan"
+  ],
+  "repository": "https://github.com/aaslyan/friedberg-muchnik-lean",
+  "commit": "422284cafd12c79693f7ea372228f3c268146901",
+  "project_path": null,
+  "declarations": [
+    "PriorityArgumentsStatement.friedberg_muchnik",
+    "PriorityArgumentsStatement.sacks_splitting"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.LO",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "03D25",
+      "03D30",
+      "68V15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T18:56:46Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "422284cafd12c79693f7ea372228f3c268146901",
+        "fork_repository": "PalomarArchive/aaslyan--friedberg-muchnik-lean--4a79f3d01424",
+        "source_repository": "aaslyan/friedberg-muchnik-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c86947806c0d3780b559aa1586045537c49528a45c2887140d58d830b5b5c62a"
+}

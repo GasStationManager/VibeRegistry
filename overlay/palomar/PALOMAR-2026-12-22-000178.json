@@ -1,0 +1,109 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-22-000178",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-22-000178",
+  "version": 3,
+  "title": "Erdős Problem #563 (Balanced 2-Colourings of K_n): Window-Propagation Lower Bounds, the Values of F(n, α) for n ≤ 8, a Uniform Window-Death Theorem, the Three Window Regimes, and a Second-Moment Lower Bound — Lean 4 Proofs",
+  "abstract": "Erdős Problem #563 asks whether, for every 0 ≤ α < 1/2, F(n, α) is asymptotic to c_α log n, where F(n, α) is the least m such that some red-blue colouring of K_n has, for every vertex set X with |X| ≥ m, more than α·binom(|X|, 2) edges of each colour inside X; in Lean the statement is erdos_563 of google-deepmind/formal-conjectures at commit 6fbb54f24ccc2e64dcfaffc28c58950e377110d2, over the definitions Erdos563.HasBalancedSubsets and Erdos563.F. The problem is open and is not claimed. This entry proves 60 partial results about the same function F, all elementary double counting (32 since v0.1.1, 12 added in v0.2.0, 16 added in v0.3.0). Provenance: the heredity lemma and the exact values for n ≤ 7 were presented in a working report of 27 July 2026, the exact values for n = 8 in two submissions of 21 December 2026, and the classical Erdős–Szekeres bound in 1935; these are proved independently in Lean here. The window-propagation lower bounds are the entry's own finite results; no new mathematics is claimed for them either. Version 0.2.0 adds the uniform window-death theorem (for every odd D the symmetric window of size D + 1 at α = (D-1)/(2D) first dies at size 2D, so D + 2 ≤ F(n, α) for n ≥ 2D, α ≥ (D-1)/(2D), in closed form 2⌊(1-α)/(1-2α)⌋ + 1 ≤ F(n, α) for n ≥ 4⌊(1-α)/(1-2α)⌋ - 2, above the Ramsey bound at those sizes; no earlier claim found on 2026-12-23), and the exact value of the last bracketed cell, F(8, α) = 7 on [2/5, 7/15), which is in the exhaustive tables of the submissions of 21 December 2026, in a hand proof of one of them, and inside the near-half theorem of Ivaj (22 December 2026). Heredity (Erdos563Struct.hasBalancedSubsets_iff_card_eq): the condition on all sets of size at least m ≥ 2 is the condition on the sets of size exactly m. Basic structure: F(n, α) ≤ n + 1; 2 ≤ F(n, α) for n ≥ 1; 3 ≤ F(n, α) for n ≥ 2, α ≥ 0; 4 ≤ F(n, α) for n ≥ 6, α ≥ 0 (Erdos563Struct.four_le_F_ramsey, every 2-colouring of K_6 has a monochromatic triangle). The jump at the top: F(n, α) = n + 1 exactly when no integer e ≤ binom n 2 lies strictly between α·binom n 2 and (1-α)·binom n 2 (Erdos563Struct.F_eq_succ_iff); for n ≥ 2 and odd binom n 2 the jump is at α = 1/2 - 1/(2·binom n 2), for n ≥ 2 and even binom n 2 at α = 1/2 (F_eq_succ_iff_odd, F_eq_succ_iff_even); F(n, 1/2) = n + 1 (F_half). The plateau at zero: F(n, α) = F(n, 0) for 0 ≤ α < 1/binom n 2, n ≥ 3 (F_eq_zero_of_lt); F is not decreasing in α (F_mono_alpha). Obstructions: the integrality obstruction F_gt_of_no_integer (2 ≤ m ≤ n), the constant-count obstruction F_gt_of_constant_of_not_dvd (3 ≤ m ≤ k ≤ n), and the window propagation edgeCount_in_propagated_window with F_gt_of_window_dead (3 ≤ m ≤ j ≤ n): if every m-set has between a and b red edges, the deletion identity forces a rounded window on every larger set, and when the window is empty at size j no such colouring of K_j exists. Five explicit finite lower bounds (erdos_563_propagation_bounds, and seven_le_F_of_two_fifths, eleven_le_F, thirteen_le_F, seventeen_le_F, twentythree_le_F): F(n, α) ≥ 7 for n ≥ 10, α ≥ 2/5; ≥ 11 for n ≥ 14, α ≥ 7/15; ≥ 13 for n ≥ 22, α ≥ 7/15; ≥ 17 for n ≥ 30, α ≥ 7/15; ≥ 23 for n ≥ 42, α ≥ 10/21 (the Ramsey bound gives 5 at n = 30 and n = 42). The table for n ≤ 8 (erdos_563_exact_small_values): thirty cells on the five intervals [0,1/3), [1/3,2/5), [2/5,7/15), [7/15,10/21), [10/21,1/2), twenty-nine exact and one bracket 6 ≤ F(8, α) ≤ 7 on [2/5, 7/15) (F_eight_bounds); since v0.2.0 the cell is exact (F_eight_seven_of_two_fifths) and erdos_563_exact_small_values_complete states all thirty cells exact; every upper bound is an explicit colouring checked by the kernel, every lower bound a general obstruction. The classical lower bound with the explicit constant: log n / log 4 < F(n, α) for n ≥ 1, α ≥ 0 (F_gt_log, Erdős–Szekeres proved from scratch in es_aux), and the case α = 0 (hasBalancedSubsets_zero_iff): F(n, 0) is the inverse diagonal Ramsey function. Version 0.3.0 adds the exact three-regime dichotomy of every symmetric window under the propagation: with the width σ of the window at the size m, it is dying (σ < ⌊m/2⌋: empty at the exact size m + 2σ + 2 for even m, m + 2σ + 1 for odd m, and non-empty at every earlier size), subcritical (⌊m/2⌋ ≤ σ ≤ m − 2: the width gains one at every odd step, non-empty at every size) or supercritical (σ ≥ m − 1: non-empty at every size, width growing); so the window method proves m < F(n, α) exactly for the dying α-windows, and its constant 1 in (1-2α)^-1 (m < F(n, α) whenever (1 − 2α)·binom m 2 ≤ ⌊m/2⌋ and n ≥ m + 2⌊m/2⌋) is the ceiling of that method. Version 0.3.0 also adds the second-moment obstruction in the subcritical range: the exact second moment of the edge counts of the j-subsets (∑ e(X)² = E·C(n−2,j−2) + T·C(n−3,j−3) + (E² − E − T)·C(n−4,j−4), T = ∑ deg(v)(deg(v) − 1)), Cauchy–Schwarz on the degrees (4E² ≤ nT + 2nE) and an exact identity for the variance Q = ∑ (n(n−1) e(X) − j(j−1) E)² of the j-subsets give m < F(n, α) throughout the subcritical range for m ≥ 10 and n ≥ 100(10m + 1), hence ⌊2/(1 − 2α)⌋ < F(n, α) for ⌊2/(1 − 2α)⌋ ≥ 10 (that is, for 2/5 ≤ α < 1/2) and n ≥ 100(10⌊2/(1 − 2α)⌋ + 1): the constant 2 in (1-2α)^-1, against the constant 1 of the window method, at a threshold in n that is not meant to be sharp (no earlier claim found on 2026-12-25; a second-moment count with Cauchy–Schwarz is a standard technique and no novelty is claimed for the mathematics). What is not claimed: the asymptotic statement erdos_563; any upper bound of order log n; any lower bound with a dependence on α beyond the two uniform window families (constant 1 for n ≥ m + 2⌊m/2⌋; constant 2 for ⌊2/(1 − 2α)⌋ ≥ 10 and n ≥ 100(10⌊2/(1 − 2α)⌋ + 1)) and the exact values for n ≤ 8 (the classical graph discrepancy results of Erdős–Spencer 1971 and Erdős–Goldberg–Pach–Spencer 1988 give F(n, α) = Ω((1-2α)^-2) for n large enough, asymptotically stronger in α; they are not formalised here and yield no explicit value at the (n, α) above); and F(17, α) = 4 for α < 1/6 (the Paley graph on 17 vertices; a search-only result, not formalised).",
+  "authors": [
+    "Nicolas Fernando Martini"
+  ],
+  "repository": "https://github.com/rolottr/erdos-563-balanced-subsets",
+  "commit": "8229bf8580468baaef824d4bb55e309a14a871d7",
+  "project_path": null,
+  "declarations": [
+    "Erdos563Struct.hasBalancedSubsets_iff_card_eq",
+    "Erdos563Struct.F_le_succ",
+    "Erdos563Struct.two_le_F",
+    "Erdos563Struct.three_le_F",
+    "Erdos563Struct.F_eq_succ_iff",
+    "Erdos563Struct.F_eq_succ_iff_odd",
+    "Erdos563Struct.F_eq_succ_iff_even",
+    "Erdos563Struct.F_half",
+    "Erdos563Struct.F_eq_zero_of_lt",
+    "Erdos563Struct.F_mono_alpha",
+    "Erdos563Struct.F_gt_of_no_integer",
+    "Erdos563Struct.F_gt_of_constant_of_not_dvd",
+    "Erdos563Struct.five_le_F",
+    "Erdos563Struct.six_le_F",
+    "Erdos563Struct.seven_le_F",
+    "Erdos563Struct.eight_le_F",
+    "Erdos563Struct.edgeCount_in_propagated_window",
+    "Erdos563Struct.F_gt_of_window_dead",
+    "Erdos563Struct.seven_le_F_of_two_fifths",
+    "Erdos563Struct.eleven_le_F",
+    "Erdos563Struct.thirteen_le_F",
+    "Erdos563Struct.seventeen_le_F",
+    "Erdos563Struct.twentythree_le_F",
+    "Erdos563Struct.erdos_563_propagation_bounds",
+    "Erdos563Struct.es_aux",
+    "Erdos563Struct.four_le_F_ramsey",
+    "Erdos563Struct.card_lt_pow_of_hasBalancedSubsets",
+    "Erdos563Struct.F_gt_log",
+    "Erdos563Struct.hasBalancedSubsets_zero_iff",
+    "Erdos563Struct.four_le_F",
+    "Erdos563Struct.F_eight_bounds",
+    "Erdos563Struct.erdos_563_exact_small_values",
+    "Erdos563Struct.winLo_symmetric",
+    "Erdos563Struct.winHi_symmetric",
+    "Erdos563Struct.symmetric_window_alive",
+    "Erdos563Struct.symmetric_window_death",
+    "Erdos563Struct.F_ge_of_symmetric_window",
+    "Erdos563Struct.F_ge_of_floor",
+    "Erdos563Struct.F_ge_of_floor_exact",
+    "Erdos563Struct.symmetric_window_beats_ramsey",
+    "Erdos563Struct.erdos_563_uniform_window_bound",
+    "Erdos563Struct.seven_le_F_eight",
+    "Erdos563Struct.F_eight_seven_of_two_fifths",
+    "Erdos563Struct.erdos_563_exact_small_values_complete",
+    "Erdos563Struct.dying_window_odd",
+    "Erdos563Struct.dying_window_even",
+    "Erdos563Struct.subcritical_window_odd",
+    "Erdos563Struct.subcritical_window_even",
+    "Erdos563Struct.supercritical_window",
+    "Erdos563Struct.F_gt_of_dichotomy",
+    "Erdos563Struct.F_ge_of_dichotomy",
+    "Erdos563Struct.sum_edgeCount_sq_subsets",
+    "Erdos563Struct.cauchy_degrees",
+    "Erdos563Struct.Q_identity",
+    "Erdos563Struct.Q_upper",
+    "Erdos563Struct.Q_lower",
+    "Erdos563Struct.C6_inequality",
+    "Erdos563Struct.F_gt_of_subcritical",
+    "Erdos563Struct.F_gt_of_delta",
+    "Erdos563Struct.F_gt_of_floor_two_delta"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D10",
+      "05C55",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:05:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8229bf8580468baaef824d4bb55e309a14a871d7",
+        "fork_repository": "PalomarArchive/rolottr--erdos-563-balanced-subsets--2177fb2a9320",
+        "source_repository": "rolottr/erdos-563-balanced-subsets"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ca13c1844691378acd4a800c2ff4970659f0a7cc6d84676306a38f35ac263a6e"
+}

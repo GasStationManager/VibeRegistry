@@ -1,0 +1,77 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000242",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000242",
+  "version": 1,
+  "title": "Blondel, Guillaume, Lambiotte, Lefebvre 2008: the Louvain method",
+  "abstract": "A Lean 4 formalization of Blondel, Guillaume, Lambiotte and Lefebvre, \"Fast unfolding of communities in large networks\" (J. Stat. Mech. P10008, 2008), which introduces the Louvain method: nodes of a weighted network move one at a time to the neighbouring community that increases the modularity most, until no move does; the communities become the nodes of a new network; and the two phases are repeated until nothing changes.\n\nProved, for an algorithm that allows every way of breaking ties: the gain of modularity of a move, Eq. (2), and its analogue for a removal; the first phase stops, at a local maximum of the modularity; the second phase keeps the modularity; a pass that changes something gives fewer communities and a larger modularity, and the passes stop; merging two communities of the output does not improve the modularity; the output depends on the order of the nodes; and the communities and the weights of Figure 1. On the ring of 30 cliques of 5 nodes, the first pass finds the cliques, the global maximum of the modularity is 293/330, reached by the groups of 2 cliques only, and the second pass finds it in the order of the ring and can miss it in another. On Zachary's Karate Club the passes give 6 communities, then 4, then no change, with modularity 0.42.\n\nThe experiments and the running times of the paper are not formalized.",
+  "authors": [
+    "The-Anh Vu-Le"
+  ],
+  "repository": "https://github.com/formal-network-science/lean4-louvain",
+  "commit": "c3c4e3ca54344d798532183136a172e7b161e61e",
+  "project_path": null,
+  "declarations": [
+    "LouvainChallenge.modularity_mem_Icc",
+    "LouvainChallenge.equation2",
+    "LouvainChallenge.removal_gain",
+    "LouvainChallenge.gain_eq_removal_add_insertion",
+    "LouvainChallenge.firstPhase_stops",
+    "LouvainChallenge.exists_firstPhase",
+    "LouvainChallenge.firstPhase_gain_nonpos",
+    "LouvainChallenge.exists_pass_isolate_lt",
+    "LouvainChallenge.modularity_aggregate",
+    "LouvainChallenge.pass_cases",
+    "LouvainChallenge.hierarchy_stops",
+    "LouvainChallenge.exists_isOutput",
+    "LouvainChallenge.output_merge_le",
+    "LouvainChallenge.pass_isLocalMax",
+    "LouvainChallenge.output_depends_on_order",
+    "LouvainChallenge.figure1",
+    "LouvainChallenge.exists_ringOfCliques",
+    "LouvainChallenge.ring_firstPass",
+    "LouvainChallenge.ring_globalMax",
+    "LouvainChallenge.ring_secondPass",
+    "LouvainChallenge.ring_output",
+    "LouvainChallenge.ring_output_lt",
+    "LouvainChallenge.karate_passes"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "physics.soc-ph",
+      "cs.SI",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C82",
+      "91D30",
+      "68R10",
+      "90C35",
+      "90C59"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T20:06:44Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c3c4e3ca54344d798532183136a172e7b161e61e",
+        "fork_repository": "PalomarArchive/formal-network-science--lean4-louvain--56e27b51021d",
+        "source_repository": "formal-network-science/lean4-louvain"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c6ac00ece721bed8e312193db05d2d85f3ba7ec43e276e1ce8e6a89dd6350805"
+}

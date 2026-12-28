@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000209",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000209",
+  "version": 1,
+  "title": "Exact unit-distance counts near the cross-polytope",
+  "abstract": "For d >= 3 and 2d <= n <= (5d-3)/2, the maximum number of unordered pairs at unit distance among n real d-dimensional points is C(n,2)-4n+7d. Under 2n <= 5d-4, every extremal set lies on a sphere of radius 1/sqrt(2). This resolves a finite-cardinality variant of Erdős problem 1085, not the general problem.",
+  "authors": [
+    "Fernando Moreno Ruiz"
+  ],
+  "repository": "https://github.com/f3rnandomoreno/erdos-1085-palomar",
+  "commit": "c8cec1b24e2a4e36e801d47c7ce3e12c47d00332",
+  "project_path": null,
+  "declarations": [
+    "PalomarErdos1085.finite_band",
+    "PalomarErdos1085.finite_band_sphere"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C10",
+      "05C35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:51:49Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c8cec1b24e2a4e36e801d47c7ce3e12c47d00332",
+        "fork_repository": "PalomarArchive/f3rnandomoreno--erdos-1085-palomar--93130455d305",
+        "source_repository": "f3rnandomoreno/erdos-1085-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ed2ea3b67244632d8646d96c325960a0255bc934ce7fe3ec70f0080813562e64"
+}

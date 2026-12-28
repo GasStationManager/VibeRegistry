@@ -1,0 +1,49 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000175",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000175",
+  "version": 1,
+  "title": "Erdos Problem 1090: Monochromatic Lines in 2-Colored Planar Point Sets",
+  "abstract": "Complete Lean 4 (v4.36.0) formalization of Erdos Problem 1090: for every integer k >= 3, there exists a finite set A in R^2 such that in any 2-coloring of A, some line intersects A in at least k points and all points of A on that line have the same color. The proof combines Mathlib's Hales-Jewett theorem with an explicit deterministic ternary-exponent moment projection of [k]^n into R^2 that is injective on [k]^n and introduces no extra grid points on the affine span of any projected combinatorial line.",
+  "authors": [
+    "liuhua (GitHub: liuhua3251)"
+  ],
+  "repository": "https://github.com/liuhua3251/erdos-1090-monochromatic-lines",
+  "commit": "0eea04f73abb13dafec2247c46d72a1f4aaebb0c",
+  "project_path": null,
+  "declarations": [
+    "Erdos1090.erdos_1090"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05D10",
+      "52C10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T14:33:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0eea04f73abb13dafec2247c46d72a1f4aaebb0c",
+        "fork_repository": "PalomarArchive/liuhua3251--erdos-1090-monochromatic-lines--7865c5bec5ff",
+        "source_repository": "liuhua3251/erdos-1090-monochromatic-lines"
+      }
+    ]
+  },
+  "statement_hash": "sha256:313594105e170f05ea28a143f041c150f2cc69328871af585f4c99bfa8049e82"
+}

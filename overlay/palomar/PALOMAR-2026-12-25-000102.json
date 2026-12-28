@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000102",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000102",
+  "version": 1,
+  "title": "Gallai's path decomposition for 2-degenerate graphs (Anto and Basavaraju)",
+  "abstract": "Proves Theorem 1 and Corollary 1 of Anto and Basavaraju: a 2-degenerate graph on n vertices none of whose connected components is a triangle can be partitioned into at most floor(n/2) edge-disjoint paths, and so can a connected 2-degenerate graph that is not a triangle. As a consequence, Gallai's conjecture (Erdős problem 583, `erdos_583` in Google DeepMind's formal-conjectures) holds for connected 2-degenerate graphs: at most ceil(n/2) paths, the triangle included. The statements use the definitions `SimpleGraph.IsDecomposition`, `SimpleGraph.IsDegenerate` and `Erdos583.IsPathSubgraph`, copied verbatim from formal-conjectures; the three statements themselves are not in formal-conjectures.\nThe proof follows the paper. It works with finite sets of edges and lists of vertices for paths, and proves, by strong induction on the number of edges, that a loopless 2-degenerate edge set without triangle components decomposes into at most floor(m/2) paths, where m is the number of non-isolated vertices. A minimal counterexample is ruled out by the paper's argument: Lemma 1 (triangle components left after removing a path are absorbed by that path), Claim 1 (no two vertices of degree at most 2, with Subclaims 1 and 2 on short cycles), Claim 2 (no vertex of degree 1, with Cases 1, 2, 2.1 and 2.2), Claims 3 and 4, and the final cases on the neighbours of the vertex x of degree 3. Each case removes a path P, decomposes the rest by induction after setting aside its triangle components, and extends one path through the removed edges. The result is then transferred to `SimpleGraph`, with a walk with no repeated vertices for each path.\nResearch context: Gallai conjectured that every connected graph on n vertices decomposes into at most ceil(n/2) paths. Lovász proved the bound for paths and cycles; Pyber, Fan, Bonamy and Perrett (maximum degree at most 5), Botler, Jiménez and Sambinelli, and others proved it for further classes. Anto and Basavaraju settled 2-degenerate graphs, a class that contains outerplanar and series-parallel graphs and planar graphs of girth at least 6, with the sharper floor(n/2) unless the graph is a triangle. Their paper lists planar graphs of girth at least 5, but the dodecahedral graph is planar, has girth 5 and is 3-regular, so it is not 2-degenerate. A non-exhaustive search found no earlier Lean formalization of their result. The audience is researchers on path decompositions and Gallai's conjecture.",
+  "authors": [
+    "Gonzalo Olivares Velázquez"
+  ],
+  "repository": "https://github.com/GurdjieffTrader/lean-aportes",
+  "commit": "e6989dd26b2aa13fc83c991c558b2b930b26c282",
+  "project_path": null,
+  "declarations": [
+    "Erdos583.erdos_583.variants.two_degenerate",
+    "Erdos583.erdos_583.variants.two_degenerate_floor",
+    "Erdos583.erdos_583.variants.two_degenerate_no_triangle_component"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C38",
+      "05C70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:06:21Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e6989dd26b2aa13fc83c991c558b2b930b26c282",
+        "fork_repository": "PalomarArchive/GurdjieffTrader--lean-aportes--9a53df8657fe",
+        "source_repository": "GurdjieffTrader/lean-aportes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d19943af7ecaa08a8aaba6df07c4cdab0699b782f9625cc510c9eeccd7c41789"
+}

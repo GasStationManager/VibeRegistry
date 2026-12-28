@@ -1,0 +1,72 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000162",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000162",
+  "version": 1,
+  "title": "The Exact Threshold and Gaussian Window for Random Quantum 3-SAT",
+  "abstract": "Random rank-one quantum 3-SAT on qubits has satisfiability threshold α₃ = 0.917935276658… clauses per site. The first unsatisfiable prefix has Gaussian fluctuations on the scale σ√n, with σ = 0.321005677161…. The result holds for general and product constraints and for uniform triples sampled with or without replacement. With probability 1 − O(1/n), product solutions span the whole kernel of every indexed subfamily of the first ⌊5n/4⌋ clauses. On this event an alternating sum gives every such dimension and failure of a matching determines the transition. We prove the leading exception to simultaneous spanning, the obstruction criterion in arbitrary local dimensions, and a uniform comparison with full binary row rank and consistency of random 3-XORSAT.",
+  "authors": [
+    "Vlado Vojdanovski"
+  ],
+  "repository": "https://github.com/Vlado-V/random-quantum-3-sat",
+  "commit": "05e4fe6e8e591645059c1403d7a62b35f49bcc29",
+  "project_path": null,
+  "declarations": [
+    "Quantum3SAT.Results.critical_parameters",
+    "Quantum3SAT.Results.threshold",
+    "Quantum3SAT.Results.gaussian_window",
+    "Quantum3SAT.Results.uniform_window",
+    "Quantum3SAT.Results.first_failure",
+    "Quantum3SAT.Results.matching_comparison",
+    "Quantum3SAT.Results.simultaneous_spanning",
+    "Quantum3SAT.Results.all_prefixes",
+    "Quantum3SAT.Results.random_directions",
+    "Quantum3SAT.Results.leading_exception",
+    "Quantum3SAT.Results.transverse_exception",
+    "Quantum3SAT.Results.core_surplus",
+    "Quantum3SAT.Results.binary_coupling",
+    "Quantum3SAT.Results.binary_window",
+    "Quantum3SAT.Results.arbitrary_dimensions",
+    "Quantum3SAT.Results.dimension_formula",
+    "Quantum3SAT.Results.mixed_supports",
+    "Quantum3SAT.Results.pair_dimensions",
+    "Quantum3SAT.Results.pair_threshold",
+    "Quantum3SAT.Results.adaptive_window"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.PR",
+      "math.CO"
+    ],
+    "msc2020": [
+      "81P45",
+      "05C80",
+      "68R07",
+      "82B26"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:30:13Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "05e4fe6e8e591645059c1403d7a62b35f49bcc29",
+        "fork_repository": "PalomarArchive/Vlado-V--random-quantum-3-sat--3b17208a0b60",
+        "source_repository": "Vlado-V/random-quantum-3-sat"
+      }
+    ]
+  },
+  "statement_hash": "sha256:bed6b97c7e1fa59c5da40f600cb02f25a4e2577582d307cc6002d40865b85a45"
+}

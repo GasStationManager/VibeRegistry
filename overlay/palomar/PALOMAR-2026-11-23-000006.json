@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-23-000006",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-23-000006",
+  "version": 3,
+  "title": "Prime numbers and powers of two",
+  "abstract": "Lean 4 proofs of results of Yu. V. Linnik, Prime numbers and powers of two, Trudy Mat. Inst. Steklov 38, 1951, pages 152 to 169. The theorem assumes the following, each stated as an explicit hypothesis; no axioms are added beyond Lean's standard three. The one hypothesis is GRH: for every modulus q >= 1, every Dirichlet character chi modulo q and every s in the open strip 0 < Re s < 1, if the L-function of chi vanishes at s then Re s = 1/2. First, there is a constant K such that every sufficiently large even integer is the sum of two primes and at most K powers of two, each power 2^v with v >= 1. Second, the counting formula of page 154 in the form of page 168: there are constants C, eta < 1 and c3, independent of k, such that for every fixed k >= 3 and every sufficiently large even N the number of representations of N as two primes and exactly k powers of two differs from the singular sum by at most 5 C N log2(N)^(k-2) (1-eta)^(k-2), and the singular sum is at least c3 N log2(N)^(k-2). Third, the error bound as printed on page 154, with the logarithm exponent k-1 where page 168 prints k-2; it is weaker than the second, follows from it and alone gives no positivity. The constants and thresholds are not explicit. Linnik 1953 and Gallagher 1975 later removed the hypothesis from the qualitative result, and the gallagher1975 entry of this repository is the unconditional result. The route uses a repaired bound for the mixed integral of page 160 with log N to the power 7 in place of the power 6 printed in display 5.5, whose power 6 form the lab could not derive. Binary Goldbach, the case K = 0, is open and is not claimed. AI agents wrote the Lean code, Claude by Anthropic and Codex by OpenAI, as listed in PORTING.md, and it is offered for human audit.",
+  "authors": [
+    "Steve Hubbard"
+  ],
+  "repository": "https://github.com/sthubbar/goldbach-lean",
+  "commit": "359208f9f35697b6569cebd725b2141319261c36",
+  "project_path": "entries/linnik1951",
+  "declarations": [
+    "LeanLab.Linnik1951.linnik1951_decomposed_final_b1122",
+    "LeanLab.Linnik1951.linnik1951_theorem_printed1129",
+    "LeanLab.Linnik1951.linnik1951_error_page154_1129"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11P32",
+      "11P55",
+      "11M26"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:50:34Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "359208f9f35697b6569cebd725b2141319261c36",
+        "fork_repository": "PalomarArchive/sthubbar--goldbach-lean--98d36766e5ae",
+        "source_repository": "sthubbar/goldbach-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a52ef52d617b9513ef5bed35e503413751e96ff35c79302677f101a864d9341b"
+}

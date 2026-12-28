@@ -1,0 +1,65 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000140",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000140",
+  "version": 1,
+  "title": "Independent composition, decoding panels and first wins",
+  "abstract": "For closure operators on finite subsets, anti-exchange is equivalent to the existence of a least generator for every closed set. On finite ground sets with the empty set closed it also characterizes realization by independent tests on a fixed label. We characterize forced points by observed faces and give positive weighted certificates.\nA real profile scores a word by its dot product with the nonnegative integer counts. For k profiles each winning strictly somewhere in dimension d ≥ 2, a panel of k times d words with positive coordinates recovers the list up to permutation among lists of size at most k. Determining panels with unique winners need at least that many entries. On any determining panel each row must win strictly somewhere and its tight words, including ties, must span. If both conditions hold through cost n (total count), pairing words gives recovery through 2n. For every integer n ≥ 12 two six-row lists in four dimensions satisfy both conditions by n, agree in all maxima below cost 2n and first differ at 2n.\nNow take a nonempty set of k profiles. Suppose each wins strictly on some word positive in every coordinate. With a competitor limit m > k, a finite panel determines all word maxima exactly when its upper bounds imply all word bounds for every real profile and, for each original profile and each subset of at most m+1−k coordinates, one measured strict win for that profile uses the entire subset. For (1,0) and (0,√2), no finite panel suffices against three profiles.\nIf r rivals block every strict root win through budget N on d probes and deleting any one restores a win, parity bounds r plus the linear rank of the root wins at N+1 by 2^d−1. Fourteen rivals on four probes realize a unique first win at T = 30+11a+7b+3c for all nonnegative integers a,b,c. The uniqueness and absence of ties hold even on signed integer vectors of coordinate sum in (0,T].",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f",
+  "project_path": "04-composition",
+  "declarations": [
+    "Replication.antiExchange_iff_leastBases",
+    "Replication.independent_iff_antiExchange",
+    "Graviterra.Panels.forced_iff",
+    "Graviterra.Panels.positive_certificate",
+    "Graviterra.Panels.doubled",
+    "Graviterra.Panels.rank_budget",
+    "Graviterra.Panels.fourteen_rivals",
+    "Graviterra.Capacity.capacity",
+    "Graviterra.Capacity.no_ties_lower",
+    "Graviterra.Capacity.spare_iff",
+    "Graviterra.Capacity.spare_root_two",
+    "Graviterra.Capacity.tangent",
+    "Graviterra.Capacity.needed",
+    "Graviterra.Double.cutoff",
+    "Graviterra.Double.common",
+    "Graviterra.Double.extra",
+    "Graviterra.Double.sign_winner"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:54:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fea5c039963019ecdf919019cbdbee5f3db8afa781734d411aed05bdc64087b5"
+}

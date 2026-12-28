@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000172",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000172",
+  "version": 1,
+  "title": "Formal Proof of Alon's Asymptotic Linear Arboricity Theorem (1988)",
+  "abstract": "A machine-checked, self-contained Lean 4 formalization of Alon's 1988 asymptotic linear arboricity theorem (LinearArboricityConjecture.linear_arboricity_conjecture.variants.alon): for every ε > 0 there exists Δ₀ such that every finite simple graph G of maximum degree at most Δ >= Δ₀ satisfies linearArboricity(G) <= (1/2 + ε) * Δ. The proof is purely elementary with zero MeasureTheory, combining iterated Sum-doubling 2d-regularization, Eulerian orientation, a finite-space Asymmetric/Symmetric Lovász Local Lemma and Chernoff bound over uniform product spaces, Hall's Marriage Theorem splitting into partial bijections, and Alon's length-p cycle-truncation Second LLL over a Bertrand prime modulus ZMod p.",
+  "authors": [
+    "ysf"
+  ],
+  "repository": "https://github.com/ysf/lean-proofs",
+  "commit": "98af882bc85376ef484d45c3e5c6e9ed324ad1eb",
+  "project_path": null,
+  "declarations": [
+    "LinearArboricityConjecture.linear_arboricity_conjecture.variants.alon"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C70",
+      "05D40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T14:18:20Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "98af882bc85376ef484d45c3e5c6e9ed324ad1eb",
+        "fork_repository": "PalomarArchive/ysf--lean-proofs--810582870691",
+        "source_repository": "ysf/lean-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4b2fbe12aa8856774ca21ab2bda7251f598fd27c4a4dcdae31c18bee4706b385"
+}

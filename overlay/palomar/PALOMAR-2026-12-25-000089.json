@@ -1,0 +1,77 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000089",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000089",
+  "version": 1,
+  "title": "Optimal binary linear codes of length 31, their extensions and duals",
+  "abstract": "Binary linear codes of length 31 and minimum distance at least twelve have dimension at most ten. There are two classes attaining ten and twelve labelled cyclic codes among the optima. Each optimum has a unique extension at a specified new zero position to a dimension-eleven parent of distance at least twelve. We prove the weight restrictions, class sizes, automorphism orders, covering radius eleven and the description of the deepest coset. For the duals of the optima in lengths 31 and 32 we determine the full spectra, the designs of minimum supports and the covering radii three and four.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/three-weight-code-involutions",
+  "commit": "70b018a91c5991613918af09e6b358010a866490",
+  "project_path": "results/short31",
+  "declarations": [
+    "ThreeWeight.General.Base31.forced",
+    "ThreeWeight.General.Distance31.optimal",
+    "ThreeWeight.General.Distance31.profile",
+    "ThreeWeight.General.Distance31.parent_iff",
+    "ThreeWeight.General.Distance31.unique_extension",
+    "ThreeWeight.General.Distance31.labelled_bijection",
+    "ThreeWeight.General.Distance31.symmetry",
+    "ThreeWeight.General.Distance31.cyclic_classes",
+    "ThreeWeight.General.Distance31.labelled_per_class",
+    "ThreeWeight.General.Distance31.labelled_count",
+    "ThreeWeight.General.CyclicMass.per_class",
+    "ThreeWeight.General.CyclicMass.all_cyclic",
+    "ThreeWeight.General.Distance31.radius",
+    "ThreeWeight.General.Distance31.deepest_iff",
+    "ThreeWeight.General.Distance31.outer_distances",
+    "ThreeWeight.General.Distance31.farthest_count",
+    "ThreeWeight.General.BinaryDual.macWilliams",
+    "ThreeWeight.General.BinaryDual.spectrum31",
+    "ThreeWeight.General.BinaryDual.spectrum32",
+    "ThreeWeight.General.BinaryDual.dual31",
+    "ThreeWeight.General.BinaryDual.dual32",
+    "ThreeWeight.General.BinaryDual.design31",
+    "ThreeWeight.General.BinaryDual.design32",
+    "ThreeWeight.General.BinaryDual.hamming",
+    "ThreeWeight.General.BinaryDual.packing31",
+    "ThreeWeight.General.BinaryDual.packing32",
+    "ThreeWeight.General.BinaryDual.radius31",
+    "ThreeWeight.General.BinaryDual.radius32"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B05",
+      "05B05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T07:39:52Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "70b018a91c5991613918af09e6b358010a866490",
+        "fork_repository": "PalomarArchive/Ranbaixin--three-weight-code-involutions--4cf6d5c5c0cb",
+        "source_repository": "Ranbaixin/three-weight-code-involutions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8feb6614b87808b60631e8ae4902cb0d97b8686bb665abe232ad248637b9c365"
+}

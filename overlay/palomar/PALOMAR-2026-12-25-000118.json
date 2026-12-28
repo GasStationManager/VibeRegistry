@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000118",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000118",
+  "version": 1,
+  "title": "Resource independence of the log-negativity entangling capacity of bipartite unitaries (Brambilla and Perinotti)",
+  "abstract": "Campbell (2010) conjectured that prior shared entanglement cannot increase the entangling capacity of a bipartite unitary measured by the logarithmic negativity E_LN(ρ) = log₂ ‖ρ^Γ‖₁, where Γ is the partial transpose on Bob's side. For a unitary U on C^dA ⊗ C^dB and local ancillas A', B' of any finite dimensions, let K = U ⊗ I. The capacity from separable inputs, E_LN(U), is the supremum of E_LN(KσK†) over all finite ancilla dimensions and all separable states σ of AA' : BB'; the capacity assisted by prior entanglement, E^D_LN(U), is the supremum of the net gain E_LN(KρK†) − E_LN(ρ) over all finite ancilla dimensions and all density operators ρ. The formalization proves E^D_LN(U) = E_LN(U) for every bipartite unitary of every positive finite dimension, together with the fact that both suprema are taken over nonempty sets that are bounded above. This answers in the affirmative the question of entry E36 of the Open Quantum Problems catalogue, as Brambilla and Perinotti (2026) claimed in a preprint that has not been peer reviewed. The Lean proof follows their argument in a simplified form: a bound on the outputs of product vectors extends to all vectors through the Schmidt decomposition, and a regrouping of indices across a crossed cut turns multiplication by K under the partial transpose into the action of the gate, with larger ancillas, on the coefficient matrix of a vector; adjoints take the place of the paper's second, complex-conjugated copy of the gate. The paper's formula 2 log₂ κ₁(U) for the common value, its attainment on a pure product input and its diamond-norm identity are not formalized. The theorem says nothing about fixed ancilla dimensions or general channels.",
+  "authors": [
+    "Brett Kuprel"
+  ],
+  "repository": "https://github.com/Kuprel/oqm-e36",
+  "commit": "9befbf5459a21ec0240508b25f5cb4df653414e9",
+  "project_path": "lean",
+  "declarations": [
+    "E36.resourceIndependence"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math-ph"
+    ],
+    "msc2020": [
+      "81P40",
+      "81P45",
+      "15A60",
+      "15A18"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:12:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9befbf5459a21ec0240508b25f5cb4df653414e9",
+        "fork_repository": "PalomarArchive/Kuprel--oqm-e36--64726648f05b",
+        "source_repository": "Kuprel/oqm-e36"
+      }
+    ]
+  },
+  "statement_hash": "sha256:edc3c18a614f7b95c27662c95a9a23c4464bd198320dfd36271b31c32f1a56ca"
+}

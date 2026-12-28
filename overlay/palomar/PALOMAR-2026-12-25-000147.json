@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000147",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000147",
+  "version": 2,
+  "title": "Tuza's Inequality for Books over Triangle-Free Cores and for Graphs with Two Vertices Meeting Every Triangle in Lean 4: the Book Inequality, the Book Lemma, the Strict Book Lemma and the Two-Hub Theorem (Erdős Problem #167)",
+  "abstract": "Erdős Problem #167 is Tuza's conjecture that every graph G satisfies tau(G) <= 2 nu(G), where nu(G) is the maximum number of pairwise edge-disjoint triangles and tau(G) the minimum size of a set of edges meeting every triangle; in Lean the statement is Erdos167.erdos_167, the proposition of FormalConjectures/ErdosProblems/167.lean of google-deepmind/formal-conjectures at commit 92123779a5974d3bdd8e5b662b8e9f1fad8d816c, taken word for word. The conjecture is open and is not claimed. This entry proves Tuza's inequality on two nested classes of instances: books over triangle-free cores, and graphs in which two vertices meet every triangle. A book B(C) over a triangle-free graph C with at least one edge consists of two adjacent hubs, all spokes from the hubs to the vertices of C, and the edges of C. For books it proves the Book Inequality f(G) <= 2 beta(G) - 1 for every finite simple graph G with an edge (Book167.book_inequality), where beta(G) is the maximum size of a 2-matching of G whose edge set is the disjoint union of two matchings and f(G) the minimum cost 2|S| + |F| of a 2-cover (S, F); the Book Lemma tau(B(C)) <= 2 nu(B(C)) (Book167.book_lemma) and its upstream shape (Book167.book_erdos_167); the Strict Book Lemma tau(B(C)) <= 2 nu(B(C)) - 1 for every C with more than two vertices (Book167.strict_book_lemma) and its upstream shape (Book167.strict_book_erdos_167); the equality case tau(B(C)) = 2 nu(B(C)) if and only if C has exactly two vertices (Book167.book_equality_iff); and the sharpness example B(K2) = K4 with tau = 2 and nu = 1 (Book167.K4_sharp). For the larger class of the graphs with two distinct vertices that meet every triangle, which contains the books, it proves the Two-Hub Theorem tau(G) <= 2 nu(G) (Book167.two_hub) and its upstream shape (Book167.two_hub_erdos_167). Books and graphs with two vertices meeting every triangle are K5-free, so these are instances of the K5-free case posed as Question 12.4 in Gupta's 2026 preprint; that case and the conjecture remain open. Parts of these results overlap with earlier work, and novelty beyond those overlaps is not established. Books over triangle-free cores with at most six vertices are covered by the t = 1 template inequality verified by computer in Proposition 7.1 of Gupta's preprint, and books over bipartite cores by the theorem of Aparna Lakshmanan, Bujtás and Tuza (2012) for 4-colourable graphs. For two non-adjacent vertices the Two-Hub Theorem is the case |S| = 2 of Corollary 1.2 of the preprint of Jandhyala (hexagon:2612.03499v1) and, with all spokes present, the case k = 2 of Theorem 1.9 of Puleo (2017). The Book Inequality 1 + f(G) <= 2 beta(G) is related to the t = 1 template inequality of Gupta's Lemma 6.3, but uses a different packing parameter (beta(G) maximizes over all core edges of G, whereas Gupta's p(R) restricts which core edges can contribute packing triangles to edges in R); it does not prove Gupta's template inequality at R = F or for general t and R.",
+  "authors": [
+    "Nicolas Fernando Martini"
+  ],
+  "repository": "https://github.com/rolottr/erdos-167-book-lemma",
+  "commit": "f0297536622effedf43ee59564c7ff7490236b46",
+  "project_path": null,
+  "declarations": [
+    "Book167.book_inequality",
+    "Book167.book_lemma",
+    "Book167.book_erdos_167",
+    "Book167.K4_sharp",
+    "Book167.strict_book_lemma",
+    "Book167.book_equality_iff",
+    "Book167.strict_book_erdos_167",
+    "Book167.two_hub",
+    "Book167.two_hub_erdos_167"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C70",
+      "05C65",
+      "68V20",
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T15:48:06Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f0297536622effedf43ee59564c7ff7490236b46",
+        "fork_repository": "PalomarArchive/rolottr--erdos-167-book-lemma--418c02d8e3c7",
+        "source_repository": "rolottr/erdos-167-book-lemma"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b290adda7b8d79f1f3d139755f325537443240e07720759360687bee71d46761"
+}

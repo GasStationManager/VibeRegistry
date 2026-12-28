@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000186",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000186",
+  "version": 1,
+  "title": "Sums and differences of one set, the reverse direction: |A + A| ≤ |A − A|^(4/3 − 106/66495)",
+  "abstract": "For every finite set A with at least two elements in an abelian group, |A + A| ≤ |A − A|^(4/3 − 106/66495). Here A + A is the set of sums a + b and A − A the set of differences a − b with a, b in A, and 4/3 − 106/66495 = 29518/22165 ≈ 1.33174. Freiman and Pigarev proved the bound with exponent 4/3 in 1973. Usually a set has more differences than sums, but not always, and the best construction known shows that the least exponent is at least about 1.0306. On the page of constant 3e, Tao's list of optimization constants mentions this direction as a companion constant, the least C with |A + A| ≤ |A − A|^C for all finite nonempty sets of integers, and on 23 December 2026 gives 4/3 as its upper bound. The second theorem proves 1 ≤ C ≤ 4/3 − 106/66495 < 4/3. The proof uses Shannon entropy. It takes one pair for each sum, picks one at random and moves each endpoint while keeping the other fixed, and an information inequality on five and on eight conditionally independent copies bounds what the two moves can reveal about the starting pair. The first of its three parts gives the exponent 4/3 − 2/1377 on its own.",
+  "authors": [
+    "Tomasz Hoogendijk"
+  ],
+  "repository": "https://github.com/TomaszHoogendijk/palomar-proofs",
+  "commit": "898b76d8698a9e448d2ada4ca0aa257382d52847",
+  "project_path": "freiman-pigarev-reverse-palomar",
+  "declarations": [
+    "FP.reverse_theorem",
+    "FP.C_3e_rev_bounds"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B13",
+      "11P70",
+      "94A17"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:20:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "898b76d8698a9e448d2ada4ca0aa257382d52847",
+        "fork_repository": "PalomarArchive/TomaszHoogendijk--palomar-proofs--4dd00133c98b",
+        "source_repository": "TomaszHoogendijk/palomar-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:001d74380c38c82d9a1d5eaabae315b6f8c471b0ab9380613d06835a23a6d4fd"
+}

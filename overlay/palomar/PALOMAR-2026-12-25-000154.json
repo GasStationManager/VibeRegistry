@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000154",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000154",
+  "version": 1,
+  "title": "Ranks of weight-twelve spans in subcodes of binary codes of lengths 31 and 32",
+  "abstract": "For each ten-dimensional binary code of length 32 with nonzero weights in {12,16,20}, determine every pair consisting of a subcode dimension and the rank of the span of its weight-twelve words. There are 29 pairs in full support and 26 with a zero coordinate. The latter spectrum holds for every binary code of length 31, dimension ten and minimum distance at least twelve. We prove sharp generation thresholds, an internal gap at dimension five, and general projection and moment bounds.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/three-weight-code-involutions",
+  "commit": "25b8b64c79877e19a6fe0eb375bc4f3728d39cf3",
+  "project_path": "results/rank32",
+  "declarations": [
+    "ThreeWeight.Ranks.projection",
+    "ThreeWeight.Ranks.light_multiplicity",
+    "ThreeWeight.Ranks.two_moments",
+    "ThreeWeight.Ranks.quotient",
+    "ThreeWeight.Ranks.generate",
+    "ThreeWeight.Ranks.drop_two",
+    "ThreeWeight.Ranks.interval31",
+    "ThreeWeight.Ranks.gap_at_five",
+    "ThreeWeight.Ranks.restrict_rank",
+    "ThreeWeight.Ranks.spectrum32",
+    "ThreeWeight.Ranks.threshold32",
+    "ThreeWeight.Ranks.spectrum31",
+    "ThreeWeight.Ranks.extremal31"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B05",
+      "94B65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T12:59:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "25b8b64c79877e19a6fe0eb375bc4f3728d39cf3",
+        "fork_repository": "PalomarArchive/Ranbaixin--three-weight-code-involutions--4cf6d5c5c0cb",
+        "source_repository": "Ranbaixin/three-weight-code-involutions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2639e8eedcfc10af16cd55e3f42c9fc0495a62229dc515d4571ede8865324aa5"
+}

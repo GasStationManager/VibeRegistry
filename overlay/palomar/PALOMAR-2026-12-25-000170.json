@@ -1,0 +1,69 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000170",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000170",
+  "version": 1,
+  "title": "The doping energy and the phase separation of the Hubbard model in two dimensions at strong repulsion",
+  "abstract": "Seventeen compared theorems on the repulsive Hubbard model and the projected t-J model on the square lattice at strong repulsion U > 0 and small hole density, on Schroedinger operators in a turning background, and on a quadratic form on projections. The Hamiltonians, ground energies and ground states are defined concretely on the fermionic Fock space of the even torus of side L >= 4 with N = L^2 sites. The hopping amplitude is 1, and the interaction of the Hubbard model is (U/2) times the sum of (n_x - 1)^2. Put R = (U/4)^(1/4). (1) At infinite repulsion let e(rho) be the lower limit, along even tori, as L tends to infinity and the hole density to rho, of the lowest kinetic energy per site over all states with h holes and no doubly occupied site, measured from the bottom of the band: 4 is added to the hopping energy for each hole. Then e(rho)/rho^2 tends to 2 pi as rho > 0 tends to zero. The same holds with the upper limit. (2) With h holes let E_h and F_h be the ground energies of the Hubbard model and of the projected t-J model with J = 4/U. The doping energies are E_h - E_0 - h(U/2 - 4) and F_h - F_0 + 4h. The exchange density a is the limit of -F_0/(JN). Let R and L/R tend to infinity, and let the hole density times R^2 tend to c, 0 < c < rho_* = (a/(2 pi))^(1/2). Then the doping energy per hole times R^2 tends to kappa_2 = 4 pi rho_*, in both models. (3) In the same limit, with the same c, every translation-averaged local spin limit of ground states of either model, pure or mixed, is the mixture of a saturated state with the weight c/rho_* and an antiferromagnetic energy minimizer with the weight 1 - c/rho_*. Both are translation invariant. Saturated means that the spins of every finite window are in totally symmetric states, and the minimizer has the lowest Heisenberg energy density. Parts (2) and (3) also hold with the thermodynamic limit first, without the claim that the inner limit of the energies exists. (4) Let chi be a smooth map from an open set Omega in R^2 of finite area to the unit vectors of C^2, with the Berry connection A and W = |grad chi|^2 - |<chi, grad chi>|^2. For alpha >= 0.466 and mu > 0 the values lambda_j of the variational principle for -(grad + iA)^2 + alpha W with Dirichlet conditions satisfy sum_j (mu - lambda_j)_+ <= mu^2 |Omega|/(8 pi). (5) On X = R^d or Z^d with d >= 1 let P(x) be orthogonal projections of C^2 of rank at most one that are nonzero exactly on a set Omega of finite volume, and let n = 2P - 1 on Omega and n = 0 elsewhere. Let Gamma <= P be a projection of finite rank, and let S be Gamma minus its time reversal. Let w(p - p') = |q(p) - q(p')|^2 for a continuous map q of the momenta with q(0) = 0, let mu > 0, 0 <= theta < 1 and e = w - mu. Put Q_theta(Gamma) = tr w Gamma - (theta/8) int int w(p - p') Re tr S(p,p') n^(p' - p) dp dp'. Let Phi be a trial map of the momenta to a separable real Hilbert space such that for every K other than 0 the number D = (|e(p)| + |e(p')|)/2 - |Phi(p)|^2 - |Phi(p')|^2 + <Phi(p), Phi(p')> with p' = p + K is positive for almost every p. Then, under the regularity and growth conditions of the paper, Q_theta(Gamma) - mu tr Gamma + |Omega| int e_- is at least the integral of tr |n^(K)|^2 Xi(K) over K. Here Xi(K) is the integral over p of F/2 - (2F + 2B - G)^2/(8D) with p' = p + K, F = (e_-(p) + e_-(p'))/2, B = theta w(p - p')/8 and G = |Phi(p) - Phi(p')|^2/2. The Fourier transform of f is the integral of exp(-i p.x) f(x) over x, and the integrals over momenta are taken with dp/(2 pi)^d. (6) For d = 2, w(p) = |p|^2, mu = 1, theta = 0.534 and the trial map Phi(p) = (theta/2)^(1/2) (1 - |p|^(-4)) p for |p| >= 1, Phi(p) = 0 for |p| <= 1, one has 8 Xi(K)/(rho_0 |K|^2) >= 0.025 min(1, 4/|K|^2) for all K other than 0, with rho_0 = 1/(4 pi). (7) For M_0 >= 1 and 0 < zeta < 1 there are eps_0, C_1, Q_0 > 0 such that every state with 1 <= h <= N holes and no doubly occupied site satisfies <K> + Q_0 eps^2 sum_(x not in Omega) <p_x> >= (mu - zeta eps^2) h - (1 + zeta) mu^2 |Omega|/(8 pi), for 0 < eps <= eps_0, even L >= 4 with L >= C_1/eps, 0 < mu <= M_0 eps^2 and every set Omega of sites. Here K is the hopping energy with 4 added for each hole, and p_x is the projection onto a hole at x. This bound is the main step for (1) to (3). Everything is proved from Lean's three axioms alone. No theorem assumes an outside result. The inequality (6), which (1) to (4) and (7) need, is proved with a certificate that Lean's kernel evaluates.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_phase-separated-state-hubbard-doping-energy-two-dimensions",
+  "commit": "b92aaa32518159b90f23705a387c40e8cfc0ed4a",
+  "project_path": "lean",
+  "declarations": [
+    "HubbardPlane.theorem_1_1",
+    "HubbardPlane.theorem_1_2_energy",
+    "HubbardPlane.theorem_1_2_states",
+    "HubbardPlane.theorem_1_2_energy_iterated",
+    "HubbardPlane.theorem_1_2_states_iterated",
+    "HubbardPlane.theorem_1_3",
+    "HubbardPlane.theorem_2_1",
+    "HubbardPlane.theorem_5_3_continuum",
+    "HubbardPlane.theorem_5_3_lattice",
+    "HubbardPlane.prop_5_6",
+    "HubbardDoping.eInfty_genuine",
+    "HubbardDoping.scalingSequence_exists",
+    "HubbardDoping.section_1_3_undoped_energy",
+    "HubbardDoping.section_1_3_minimal_energy",
+    "HubbardCoexistence.section_1_1_exchange_density",
+    "HubbardCoexistence.joint_limits_exist",
+    "HubbardCoexistence.iterated_limits_exist"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.str-el",
+      "math.SP"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20",
+      "81V74",
+      "35P15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T14:05:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b92aaa32518159b90f23705a387c40e8cfc0ed4a",
+        "fork_repository": "PalomarArchive/david44hello--paper_phase-separated-state-hubbard-doping-energy-two-dimensions--705d0cba3da9",
+        "source_repository": "david44hello/paper_phase-separated-state-hubbard-doping-energy-two-dimensions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:35640a9a461dba652a1a89da357ab93f8b8b1f561f1e0408113559d029b96e10"
+}

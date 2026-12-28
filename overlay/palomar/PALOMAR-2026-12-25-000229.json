@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000229",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000229",
+  "version": 1,
+  "title": "Simultaneous neighbor-prefix bounds on arbitrary finite graphs",
+  "abstract": "For every legal table and every strictly winning word there is one finite law of orders bounding the expected loaded count at each vertex by its exact positive prefix against neighbor losses. The law works for all rows simultaneously. The result allows cycles, unequal gains, repeated probes and any nonnegative integer row thresholds.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "654c1c689c39da5369dfa3bb295b27db235e8499",
+  "project_path": "05-simultaneous",
+  "declarations": [
+    "Graviterra.Delay.Prefix.all_graphs",
+    "Graviterra.Delay.Prefix.all_hits",
+    "Graviterra.Delay.Prefix.simultaneous",
+    "Graviterra.Delay.Prefix.arbitrary_word",
+    "Graviterra.Delay.Prefix.priced_neighbors"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.OC"
+    ],
+    "msc2020": [
+      "05C20",
+      "05C38",
+      "90C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T19:15:29Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "654c1c689c39da5369dfa3bb295b27db235e8499",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4a081c0ba9a19466608de49603ed769652c0dbf58d4b4735b443daa83759dc97"
+}

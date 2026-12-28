@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000165",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000165",
+  "version": 1,
+  "title": "A sharp simplex bound counting only positive weights in ReLU network compression",
+  "abstract": "The limiting inverse-energy frame objective for M ≥ 2 unit directions in real dimension d ≥ 1 is at most the reciprocal simplex energy, with equality exactly for centered regular simplices. Lean also proves Gaussian identities and the dimension threshold for attaining the specified value among mass-one signed measures with at most p positive sites. The signed bound allows any finite negative mass. For random targets with N > M ≥ 2 neurons and d ≥ M − 1 it bounds the gain from changing the simplex orientation or reoptimizing the student, with lower bounds for a chosen direction law and reference simplex and target weights equal to one in even dimension d ≥ 2M. Lean proves 11 of 11 compared theorems. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/relu-simplex-conjecture-with-signed-weights",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights",
+  "commit": "7820b95d63f9a7b43b74c46d25552610042d16be",
+  "project_path": null,
+  "declarations": [
+    "ReLUSimplex.positive_weights",
+    "ReLUSimplex.gaussian_kernel",
+    "ReLUSimplex.gaussian_energy",
+    "ReLUSimplex.signed_bound",
+    "ReLUSimplex.list_equality",
+    "ReLUSimplex.attainment",
+    "ReLUSimplex.strict_decrease",
+    "ReLUSimplex.frame_objective",
+    "ReLUSimplex.clipped_optimum",
+    "ReLUSimplex.finite_targets",
+    "ReLUSimplex.sharp_rates"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.LG",
+      "math.PR"
+    ],
+    "msc2020": [
+      "68T07",
+      "52A40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:43:18Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "7820b95d63f9a7b43b74c46d25552610042d16be",
+        "fork_repository": "PalomarArchive/mathdiscoveries--relu-simplex-conjecture-with-signed-weights--39f7d2b0f34e",
+        "source_repository": "mathdiscoveries/relu-simplex-conjecture-with-signed-weights"
+      }
+    ]
+  },
+  "statement_hash": "sha256:de092f0900e166397f1e58e8a7a03507dfe2617af58265fa899ceb378ac02550"
+}

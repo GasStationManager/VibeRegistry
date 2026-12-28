@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000095",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000095",
+  "version": 1,
+  "title": "Subexponential parameterized algorithms for Pseudoforest Deletion, Almost Forest Deletion, Feedback Vertex Set and r-Path Vertex Cover",
+  "abstract": "A Lean 4 formalisation of the correctness, success probability and running time of parameterized algorithms for vertex deletion problems on multigraphs, with the cited algorithms as explicit hypotheses. Pseudoforest Deletion (delete at most k vertices to leave a graph in which every component has at most one cycle) is solved by a randomized algorithm with one-sided error in time 2^{O(k/(log k)^{1/38})} n^{O(1)}. Almost Forest Deletion (delete at most k vertices so that at most l edges must still be removed to obtain a forest) is solved with one-sided error in time 2^{O(κ/(log κ)^{1/38})} n^{O(1)} with κ = k + l. Feedback Vertex Set is solved deterministically in time 2^k times the running time of the cited algorithm of Wu and Wang on 4k-vertex instances, 3-Path Vertex Cover in the time of the cited counting algorithm on 5k variables, and r-Path Vertex Cover for every fixed r in the time of the cited d-Hitting Set algorithm. Running times are stated in the query cost model of the Algolean library: each cited algorithm is a query whose cost is its cited bound, polynomial bookkeeping is a query of polynomial cost, and pure computation is free. For each theorem the development also proves that its hypotheses can be satisfied. The results are those of the manuscript \"Subexponential Parameterized Algorithms for Pseudoforest Deletion and Almost Forest Deletion\" by Serge Gaspers.",
+  "authors": [
+    "Serge Gaspers"
+  ],
+  "repository": "https://github.com/serggasp/subexp-forest-deletion",
+  "commit": "c46864bec1b8807544395ddf67842c07ae87c68f",
+  "project_path": null,
+  "declarations": [
+    "SubexpDeletion.Main.pd_correct_and_time",
+    "SubexpDeletion.Main.coreAdmissible_exists"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.DS",
+      "cs.DM"
+    ],
+    "msc2020": [
+      "68Q27",
+      "05C85",
+      "68R10",
+      "68W20",
+      "68Q25",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T08:37:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c46864bec1b8807544395ddf67842c07ae87c68f",
+        "fork_repository": "PalomarArchive/serggasp--subexp-forest-deletion--50aac75c95a5",
+        "source_repository": "serggasp/subexp-forest-deletion"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f0d248681afe535b6f39f681004816d002b263b905f1730e6e8b79d30f471f1e"
+}

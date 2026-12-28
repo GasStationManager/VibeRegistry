@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000085",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000085",
+  "version": 1,
+  "title": "A characterization of word-representable planar graphs by cyclic orders and partition inequalities",
+  "abstract": "A graph is word-representable if its vertices can be written in a word in which two distinct letters alternate exactly when their vertices are adjacent. For a finite simple planar graph, such a word exists precisely when the triangles admit cyclic orders satisfying the following conditions. Triangles sharing an edge must agree along it when their opposite vertices are nonadjacent, and the orders on each four-clique must come from a single cyclic order. After splitting the graph into blocks and cutting along separating triangles, the choices must also satisfy partition and copartition inequalities on the nontriangular faces of every terminal piece. The passing choices are precisely those realized by semi-transitive orientations. A second characterization uses real face weights and cycle bounds. For every integer t ≥ 3 there is a graph on 3t + 1 vertices with a prescription that passes every test with fewer than t parts but misses the singleton copartition bound by one.",
+  "authors": [
+    "Adam Henriksson"
+  ],
+  "repository": "https://github.com/ad-he-nx/planar-word-representability-lean",
+  "commit": "012ef71b61f91dc0abf1dc1f20350943387b66d4",
+  "project_path": null,
+  "declarations": [
+    "PW.sphere_iff",
+    "PW.Paper.block_partitions",
+    "PW.Paper.face_weights",
+    "PW.Paper.partition_obstructions"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C62",
+      "05C10",
+      "05C20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T07:23:12Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "012ef71b61f91dc0abf1dc1f20350943387b66d4",
+        "fork_repository": "PalomarArchive/ad-he-nx--planar-word-representability-lean--ba61f2f34b83",
+        "source_repository": "ad-he-nx/planar-word-representability-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9a08cb7d7bf30e4e52803909a4ae9f4a4d9757508ce0b10a851f96bedad58e5e"
+}

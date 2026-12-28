@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000104",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000104",
+  "version": 1,
+  "title": "The Gazi et al. equality box is quantum exactly when it is local (N ≤ 13)",
+  "abstract": "For N measurement settings per party and two outcomes, the equality box p_N of Gazi, Chatterjee, Karmakar, Patra, Banik and Das Bhowmik (arXiv:2610.41448) gives the outcome pairs 00, 01, 10, 11 on the settings x, y the probabilities (δ, 3 − δ, 3 − δ, 11 + δ)/17, where δ = 1 if x = y and δ = 0 otherwise. They showed that p_N is local exactly for N ≤ 13 and lies outside the commuting-operator set for N ≥ 18, and left open whether it is quantum for 14 ≤ N ≤ 17 (Open Quantum Problems, entry N23). This formalization proves that, for every N, p_N belongs to the local set, to the finite-dimensional quantum set, to the spatial quantum set, to the approximate quantum set (the closure of the finite-dimensional set) or to the commuting-operator set, each taken separately, if and only if N ≤ 13. In particular, for 14 ≤ N ≤ 17 it lies in none of the four quantum sets. With Theorem 2 of Gazi et al. (not formalized), p_N is therefore almost quantum but not quantum for every N ≥ 14, so the almost-quantum/quantum separation that Gazi et al. established from N = 18 starts exactly where p_N becomes nonlocal; the question is of interest to researchers on Bell nonlocality, the Navascués–Pironio–Acín hierarchy and almost-quantum correlations. Measurements are arbitrary two-outcome POVMs; the finite-dimensional set uses density matrices, and the spatial and commuting-operator sets use unit vectors. A further theorem, not among the compared declarations, excludes general states on C*-algebras for N ≥ 14. The result was claimed by Zach Sparks in a research note, which supplies the linear witness 169 S + N (W − 25 D), where S = Σ_{x,y} p(00|xy), D = Σ_x p(00|xx) and W = Σ_x p(11|xx), whose value on p_N is 13 N (13 − N)/17, and the 17-label local model for N ≤ 13. The witness is nonnegative on the commuting-operator set because 24 c ≤ 169 a b + 1 − a − b, where a and b are the averages of Alice's and Bob's outcome-0 effects and c the average of the products of matched effects, whenever a and b commute, 0 ≤ c ≤ a ≤ 1 and c ≤ b ≤ 1. This operator inequality is proved here in every unital C*-algebra, by a route different from the note's: a harmonic-mean bound, an algebraic identity and a limit argument.",
+  "authors": [
+    "Brett Kuprel"
+  ],
+  "repository": "https://github.com/Kuprel/oqm-n23",
+  "commit": "f793c9c07462efe7bd50dd9518763ad3fe3a8945",
+  "project_path": "lean",
+  "declarations": [
+    "N23.threshold",
+    "N23.outsideQuantum"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.OA"
+    ],
+    "msc2020": [
+      "81P40",
+      "47A63",
+      "46L60"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:16:02Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f793c9c07462efe7bd50dd9518763ad3fe3a8945",
+        "fork_repository": "PalomarArchive/Kuprel--oqm-n23--00e2952fb1da",
+        "source_repository": "Kuprel/oqm-n23"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4807cfd2387a1bf498ad9aec90c3f604b59a5b7c8dbbda2f92070790fe1d983d"
+}

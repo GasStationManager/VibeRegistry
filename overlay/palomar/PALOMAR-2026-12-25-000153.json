@@ -1,0 +1,79 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000153",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000153",
+  "version": 1,
+  "title": "Extendible binary codes of length 32, their covering layers and their parents",
+  "abstract": "Every binary linear code of length 32, dimension ten and minimum distance at least 12 has covering radius at most 12. Equality holds exactly when an eleven-dimensional code of minimum distance at least 12 contains it on the same coordinates. The number of four-sets meeting every weight-20 support distinguishes the nine equality classes. Equal weight enumerators need not imply equal extendibility. We count labelled parents and determine the distance layers. In each parent, the minimum-weight supports form a 3-(32,12,22) design. Each block meets 60, 255 and 180 other blocks in 2, 4 and 6 points, respectively. Each labelled parent intersects 496 other parents of its own permutation type and 31 of the other type in dimension ten.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/three-weight-code-involutions",
+  "commit": "091ed00cb3a73479eff9cb6dc79dedcc3e699905",
+  "project_path": "results/layers32",
+  "declarations": [
+    "ThreeWeight.Layers.Design32.point_design",
+    "ThreeWeight.Layers.Design32.pair_design",
+    "ThreeWeight.Layers.Design32.triple_design",
+    "ThreeWeight.Layers.Design32.intersection_numbers",
+    "ThreeWeight.Layers.Design32.split12_count",
+    "ThreeWeight.Layers.Design32.split16_count",
+    "ThreeWeight.Layers.Design32.split20_count",
+    "ThreeWeight.Layers.Design32.span_minimum",
+    "ThreeWeight.Layers.Mass32.nearest_counts",
+    "ThreeWeight.Layers.Odd32.all_odd",
+    "ThreeWeight.Layers.Deep32.distribution",
+    "ThreeWeight.Layers.Deep32.quotient_counts",
+    "ThreeWeight.Layers.Deep32.deepest",
+    "ThreeWeight.Layers.Deep32.deepest_count",
+    "ThreeWeight.Layers.Hit32.joint_count",
+    "ThreeWeight.Layers.Hit32.complete",
+    "ThreeWeight.Layers.Hit32.spectrum",
+    "ThreeWeight.Layers.Hit32.zero_criterion",
+    "ThreeWeight.Layers.Hyper32.all_hyperplanes",
+    "ThreeWeight.Layers.Hyper32.cover_bound",
+    "ThreeWeight.Layers.Hyper32.extendible",
+    "ThreeWeight.Layers.Hyper32.no_constant",
+    "ThreeWeight.Layers.Hyper32.one_or_two",
+    "ThreeWeight.Layers.Hyper32.five_classes",
+    "ThreeWeight.Layers.Hyper32.nine_classes",
+    "ThreeWeight.Layers.Hyper32.classification",
+    "ThreeWeight.Layers.Hyper32.catalogue",
+    "ThreeWeight.Layers.Hyper32.labelled",
+    "ThreeWeight.Layers.Hyper32.boundary",
+    "ThreeWeight.Layers.Peer32.degrees"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B05",
+      "05B05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T12:56:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "091ed00cb3a73479eff9cb6dc79dedcc3e699905",
+        "fork_repository": "PalomarArchive/Ranbaixin--three-weight-code-involutions--4cf6d5c5c0cb",
+        "source_repository": "Ranbaixin/three-weight-code-involutions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8073f820931d381521c8b1c79a1e04c4ed07c8a2ed142a589318360bfa7a1561"
+}

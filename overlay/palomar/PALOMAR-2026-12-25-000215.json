@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000215",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000215",
+  "version": 1,
+  "title": "The sharp amount of correlation shrinkage that prevents re-entry under a common position limit",
+  "abstract": "As risk appetite t > 0 grows, a mean-variance portfolio may drop an asset and buy it back later (re-entry). For n >= 3 equal-volatility assets, w(t) maximizes t mu'w - (1/2) w'Sw over weights with sum 1 and 0 <= w_j <= c, where 1/(n-1) <= c < 1, S = delta I + (1-delta) R, 0 < delta <= 1 and R is a correlation matrix. Call delta safe if no asset re-enters for any R and any mu. For (n, c) different from (3, 1/2), delta is safe if and only if delta >= Theta/(1+Theta), with the explicit Theta(n, c) > 0 given in theta_cases. For (n, c) = (3, 1/2) every delta in (0, 1] is safe. For 3/4 <= c < 1, delta is safe if and only if delta = 1 or delta/(1-delta) >= (n-2)(4c-2)/(1-c). Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/sharp-shrinkage-threshold-against-re-entry",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/sharp-shrinkage-threshold-against-re-entry",
+  "commit": "ce3c9658d801ada5ba4e668d41e43f76caacc074",
+  "project_path": null,
+  "declarations": [
+    "ShrinkageThresholdReentryUnderPositionL.existsUnique_isOpt",
+    "ShrinkageThresholdReentryUnderPositionL.parameter_ranges",
+    "ShrinkageThresholdReentryUnderPositionL.theta_cases",
+    "ShrinkageThresholdReentryUnderPositionL.reentry_shrinkage_threshold",
+    "ShrinkageThresholdReentryUnderPositionL.large_limits",
+    "ShrinkageThresholdReentryUnderPositionL.least_safe_shrinkage",
+    "ShrinkageThresholdReentryUnderPositionL.one_way_exit",
+    "ShrinkageThresholdReentryUnderPositionL.exceptional_heldTimes",
+    "ShrinkageThresholdReentryUnderPositionL.witness_one",
+    "ShrinkageThresholdReentryUnderPositionL.witness_two",
+    "ShrinkageThresholdReentryUnderPositionL.four_asset_instance",
+    "ShrinkageThresholdReentryUnderPositionL.three_asset_instance"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "q-fin.PM",
+      "math.OC"
+    ],
+    "msc2020": [
+      "91G10",
+      "90C20",
+      "90C31"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T18:17:57Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ce3c9658d801ada5ba4e668d41e43f76caacc074",
+        "fork_repository": "PalomarArchive/mathdiscoveries--sharp-shrinkage-threshold-against-re-entry--374fadb6c1a4",
+        "source_repository": "mathdiscoveries/sharp-shrinkage-threshold-against-re-entry"
+      }
+    ]
+  },
+  "statement_hash": "sha256:89fae71db6a6d4326b681df35492bccf2eeafb8f68c11c3eb800bc695a63e61a"
+}

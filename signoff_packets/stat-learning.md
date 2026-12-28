@@ -1,11 +1,11 @@
 # Sign-off packet — Lean Statistical Learning Theory
 
-*Generated 2026-12-21 09:59 UTC by `scripts/generate_signoff_packet.py`. Do not edit by hand.*
+*Generated 2026-12-28 10:45 UTC by `scripts/generate_signoff_packet.py`. Do not edit by hand.*
 
 - **Entry**: `stat-learning`
 - **Upstream**: https://github.com/YuanheZ/lean-stat-learning-theory @ `7b82b1323c80`
 - **Lean**: leanprover/lean4:v4.27.0-rc1
-- **Machine checks**: comparator, nanoda — overall **fail** at 2026-12-20T07:41:34Z
+- **Machine checks**: comparator, nanoda — overall **fail** at 2026-12-27T08:15:36Z
 - **Informal statements**: none adopted yet — run `python3 scripts/fetch_blueprint_statements.py entries/stat-learning.toml`
 
 ## What you are attesting

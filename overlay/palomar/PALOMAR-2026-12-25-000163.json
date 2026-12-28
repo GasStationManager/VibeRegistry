@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000163",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000163",
+  "version": 1,
+  "title": "The Leading Satisfiability Threshold and Entropy of Random Quantum k-SAT",
+  "abstract": "Random quantum k-SAT on sites of local dimension q with r rows per clause has leading satisfiability threshold q^k/(e r k²) clauses per site. For every fixed q ≥ 2 and r ≥ 1, the supremum of high-probability satisfiable densities and the infimum of high-probability unsatisfiable densities both tend to 1/e after multiplication by r k²/q^k. At density u exp(−u) q^k/(r k²), for 0 ≤ u ≤ 1, the solution dimension D is positive with high probability for all sufficiently large k, and k² log(q^n/D)/n tends in probability to u − u²/2 as n and then k tend to infinity. At the critical scaled load 1/e this gives 1/2. Both laws hold for generic general and product rows and for uniform supports sampled with or without replacement. The results extend to varying dimensions and ranks under explicit growth and load conditions. A separate finite-arity estimate bounds the unsatisfiable density of rank-one qubit triples strictly below 1.687.",
+  "authors": [
+    "Vlado Vojdanovski"
+  ],
+  "repository": "https://github.com/Vlado-V/random-quantum-k-sat",
+  "commit": "5f13e78769c10463dfc8cb658e61a7f3d4bb7570",
+  "project_path": null,
+  "declarations": [
+    "QuantumKSAT.leading_threshold",
+    "QuantumKSAT.entropy_profile",
+    "QuantumKSAT.critical_entropy",
+    "QuantumKSAT.varying_threshold",
+    "QuantumKSAT.all_rows",
+    "QuantumKSAT.varying_entropy",
+    "QuantumKSAT.vanishing",
+    "QuantumKSAT.generic_dimensions",
+    "QuantumKSAT.qubit_bound",
+    "QuantumKSAT.qubit_three"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.PR",
+      "math.CO"
+    ],
+    "msc2020": [
+      "81P45",
+      "05C80",
+      "68R07",
+      "82B26"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:35:21Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5f13e78769c10463dfc8cb658e61a7f3d4bb7570",
+        "fork_repository": "PalomarArchive/Vlado-V--random-quantum-k-sat--e1a7ca0f9fc5",
+        "source_repository": "Vlado-V/random-quantum-k-sat"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4e848055d630bd5eca3dec1888f20bb7507d7b5a2bac00e00e434e1b79544f68"
+}

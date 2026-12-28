@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000134",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000134",
+  "version": 1,
+  "title": "Geometric-Chain Lower Bound C_3a > 1.214181425095974371",
+  "abstract": "Lean 4.36.0 and Mathlib v4.36.0 formalization establishing the strict lower bound 1214181425095974371 / 10^18 < MaskedDigit.C3a on the Gyarmati-Hennecart-Ruzsa sum-difference constant C_3a (teorth/optimizationproblems constant 3a). Combines an L = 64 resonant geometric-chain single-set sum-difference witness with exponent R = 1272558363897332140 / 10^18 and a formalized Bertrand-prime cyclic compression and Cauchy-Schwarz collision transfer proving 2 - 1 / R < MaskedDigit.C3a.",
+  "authors": [
+    "G. Du"
+  ],
+  "repository": "https://github.com/math-optimization-problems/c3a-ghr-constant",
+  "commit": "9b06e06596569918b044b2b4e4e973c5fa101d6b",
+  "project_path": "lower-bound-lean",
+  "declarations": [
+    "PalomarC3a.c3a_world_record"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B30",
+      "11P70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:29:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9b06e06596569918b044b2b4e4e973c5fa101d6b",
+        "fork_repository": "PalomarArchive/math-optimization-problems--c3a-ghr-constant--b8e3615c2290",
+        "source_repository": "math-optimization-problems/c3a-ghr-constant"
+      }
+    ]
+  },
+  "statement_hash": "sha256:48b49909108399ec2047c6f01ce611a47fcc8e9e277605c7485f770eb4f205af"
+}

@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000188",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000188",
+  "version": 1,
+  "title": "The joint spectrum of a heavy word and the positive weight-28 frequency in length 42",
+  "abstract": "In a binary linear code of length 42 with minimum distance at least 20, suppose there are t > 0 words of weight 28 and a word of weight h at least 32. The latter is unique. The attainable triples (h,t,k), where k is the dimension, are exactly h = 32 with 1 <= t <= 4 and t+1 <= k <= 6, or t = 1 with 2 <= k <= 5 for h = 33 or 34, 2 <= k <= 4 for h = 35, or 2 <= k <= 6 for h = 36. Zero and repeated columns are allowed.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/three-weight-code-involutions",
+  "commit": "251a294fe87b3eaf2bb4e3abfbe304702c2e404d",
+  "project_path": "results/heavy42",
+  "declarations": [
+    "HeavySpectrum.spectrum",
+    "HeavySpectrum.projected",
+    "HeavySpectrum.unique"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B05",
+      "05B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:28:33Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "251a294fe87b3eaf2bb4e3abfbe304702c2e404d",
+        "fork_repository": "PalomarArchive/Ranbaixin--three-weight-code-involutions--4cf6d5c5c0cb",
+        "source_repository": "Ranbaixin/three-weight-code-involutions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6bfba134a2b058fbcc6ff7d10565602ab0f8cb90e0f0f5b76ec7ebe9f7118c33"
+}

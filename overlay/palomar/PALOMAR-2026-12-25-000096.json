@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000096",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000096",
+  "version": 1,
+  "title": "Stiebitz's theorem on decomposing graphs under degree constraints",
+  "abstract": "Stiebitz proved in 1996 that if every vertex v of a finite simple graph has degree at least a(v) + b(v) + 1, where a and b are functions from the vertices to the nonnegative integers, then the vertex set splits into two nonempty parts A and B such that every v in A has at least a(v) neighbours in A and every v in B has at least b(v) neighbours in B. For constant functions this is a conjecture of Thomassen from 1983: every graph of minimum degree at least s + t + 1 splits into two induced subgraphs of minimum degree at least s and at least t. We give a Lean proof of the theorem with functions, of the constant case, and of the version for k parts, where the degree is at least f_1(v) + ... + f_k(v) + k - 1. We also prove that the bound s + t + 1 is sharp for all s and t, by the complete graph on s + t + 1 vertices. The mathematics is known; the contribution is the formalization.",
+  "authors": [
+    "Yerko Montenegro"
+  ],
+  "repository": "https://github.com/ymontenegro/formal-conjectures-palomar",
+  "commit": "e211980bb476eb828c3ecedec9287c3b623e18ff",
+  "project_path": "stiebitz-partition",
+  "declarations": [
+    "stiebitz",
+    "stiebitz_minDegree",
+    "stiebitz_sharp",
+    "stiebitz_parts"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C70",
+      "05C07",
+      "05C75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T08:41:25Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e211980bb476eb828c3ecedec9287c3b623e18ff",
+        "fork_repository": "PalomarArchive/ymontenegro--formal-conjectures-palomar--eb88888c0afe",
+        "source_repository": "ymontenegro/formal-conjectures-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c95d97bfe8cec46100f64ad4edccb41e2ab76cefb06724d647198917dd436c98"
+}

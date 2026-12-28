@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000167",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000167",
+  "version": 1,
+  "title": "The Mandelbrot set is locally connected",
+  "abstract": "A Lean 4 proof, without additional hypotheses or axioms, that the Mandelbrot set is locally connected (the MLC conjecture of Douady and Hubbard). The Mandelbrot set is defined as the set of all complex c for which the orbit of 0 under z -> z^2 + c is bounded, with the topology of the complex plane, and the statement uses Mathlib definitions only. A second form of the theorem uses only norms and connected subsets of the plane: every point of the Mandelbrot set has, in each disk around it, a connected set of points of the Mandelbrot set that contains all its points near the given one. The proof adapts a series of preprints by Manvir Jaswal (December 2026) on primitive small copies of the Mandelbrot set, on satellite copies with unbounded denominators, and on nearly neutral cycles. It departs from them for the parameters that are infinitely renormalizable of eventually satellite and bounded type. There the preprints cite a theorem of Dudko and Lyubich, which is not formalized here; a different rigidity argument, found by AI agents and checked by Lean, takes its place. The older results that are needed (tuning, Yoccoz's theorem outside a countable set, external rays) are proved as well. The preprints' further conclusions on the area of the boundary and on the density of hyperbolicity are not formalized. The proofs and the formal statements were written by AI agents. No human expert has reviewed them.",
+  "authors": [
+    "Kaarel Kurik"
+  ],
+  "repository": "https://github.com/KaarelKurik/mandelbrot-mlc",
+  "commit": "1927e00ddc59c199d6968d699b3ab8f20c5e8296",
+  "project_path": "lean",
+  "declarations": [
+    "mandelbrot_locallyConnected",
+    "mandelbrot_locallyConnected_metric"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "math.CV"
+    ],
+    "msc2020": [
+      "37F46",
+      "37F25",
+      "37F10",
+      "37F31",
+      "30C62",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:53:55Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1927e00ddc59c199d6968d699b3ab8f20c5e8296",
+        "fork_repository": "PalomarArchive/KaarelKurik--mandelbrot-mlc--b28b26cbc23f",
+        "source_repository": "KaarelKurik/mandelbrot-mlc"
+      }
+    ]
+  },
+  "statement_hash": "sha256:46956de48352ef4c9d5e74705a7a146ce6e21d9667544dc9ad0a07e90ae6e042"
+}

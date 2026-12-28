@@ -1,0 +1,71 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-24-000117",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-24-000117",
+  "version": 3,
+  "title": "Erdős Problem #307: Pure-Kernel Lean 4 Four-Prime Odd Side Barrier (|P ∪ Q| ≥ 145, ∏ ≥ 10^671), Two-Tail Mod-4 Exclusion, All-Odd Barriers for Odd Sides of at Most 3, 5, 7 Primes, and the Uniform All-Odd Theorem (Smaller Side ≥ 11 Primes) for Sides of Every Odd Cardinality",
+  "abstract": "Erdős Problem #307 (Barbeau 1976; equivalent to proper two-cycles n'' = n of the arithmetic derivative, Ufnarovski–Åhlander 2003) asks whether there exist finite sets of primes P, Q satisfying 1 = (∑_{p ∈ P} 1/p)(∑_{q ∈ Q} 1/q), formalized as Erdos307.erdos_307 in google-deepmind/formal-conjectures at commit c92e9b90b5f9d2f433d49516ab938480f6260764 (FormalConjectures/ErdosProblems/307.lean, SHA-256 226b9308d37e2c12bcdf89e306aeb0ede3a3ef3b201d70afdb9bc9d419a0fabf, 4,899 bytes). The full conjecture remains open and is not claimed. This entry proves twenty-two compared partial theorems in pure-kernel Lean 4 (zero sorry in Solution.lean and all proof modules, zero native_decide, standard axioms {propext, Classical.choice, Quot.sound} only). First, Erdos307.erdos307_four_odd_side_ge_145 (for |P| = 4, 2 ∉ P) and symmetric Erdos307.erdos307_four_odd_side_ge_145_symm (for |Q| = 4, 2 ∉ Q) prove unconditionally that whenever one side of a prime solution consists of four odd primes, the union satisfies |P ∪ Q| ≥ 145 and ∏(P ∪ Q) ≥ 10^671, the side opposite the four odd primes has at least 141 elements and product at least 3·10^335, while the four-prime side has product at least 4·10^335, via five exact reciprocal-mass reductions and a 3-level continued-fraction Diophantine cascade against the 138-prime reference set R_138. This strictly improves Vico Bonfioli's sorry-free Lean 4 theorem giant_b (ElVec1o/erdos307 v1.78.4, |P ∪ Q| ≥ 132) and D. Phillips' refereed non-Lean C116 bound (|P ∪ Q| ≥ 142) while unconditionally kernel-certifying Phillips' uncertified conditional corollary |P ∪ Q| ≥ 145 in pure-kernel Lean 4. Second, combining an independent proof of the global mod-4 law (erdos307_mod4_law, crediting Bonfioli OneModFour.lean and Phillips C57) with a self-contained port adapting Yicheng Qiao's norm_character (twoTail_norm_character, commit 658eb1e6, which already covers both k ≡ 3 and k ≡ 1 mod 4), we prove the unified Jacobi-symbol obstruction erdos307_twoTail_mod4_exclusion; the global mod-4 law alone yields the 7-line height-independent exclusion erdos307_twoTail_b1_mod4_ne_three of every b1 ≡ 3 (mod 4) prime core S ∋ 2 with two additional primes u, v ∉ S, and its specialization erdos307_first59_twoTail_impossible rules out the first 59 primes without big-integer Jacobi arithmetic. Third, erdos307_barrier_59 reproduces the exact signature of upstream Erdos307.erdos_307.barrier (59 ≤ #(P ∪ Q) and 4·10^112 ≤ (∏ P)^2, originally due to Bonfioli). Fourth, seven new compared theorems on odd-cardinality sides (erdos307_odd_side_forces_all_odd, erdos307_odd_side_le_three_ge_5763, erdos307_odd_side_le_five_ge_1802, erdos307_odd_side_le_seven_ge_1437, and the three _symm counterparts) prove unconditionally that whenever one side of a prime solution has odd cardinality at most 3, 5, or 7 and avoids 2, the solution is all-odd and |P ∪ Q| ≥ 5763, 1802, or 1437 (with the opposite side having at least 5760, 1797, or 1430 primes, respectively). They re-prove the parity fact of Bonfioli's prop:oddsector independently and restrict the mass method of Bonfioli's prop:sectorbarrier to sides avoiding 2, kernel-checking the odd-prime prefix data up to 56827 in pure-kernel Lean 4 (certificate scan and bounded trial division by decide +kernel). As of 2026-12-24 no earlier claim of these odd-side barriers was found in the sources recorded in docs/prior_work_2026-12-24.md; they strengthen Bonfioli's prop:threeplus (at least 211 for any three-prime member) on three-prime sides avoiding 2 and refine Phillips' C56. Fifth, seven compared theorems on all-odd solutions (erdos307_all_odd_cards_and_floor, erdos307_all_odd_smaller_side_ge_11, erdos307_all_odd_smaller_side, erdos307_all_odd_smaller_side_symm, erdos307_odd_side_nine, erdos307_odd_side_uniform, erdos307_odd_side_uniform_symm) prove that if 2 ∉ P ∪ Q then both sides have odd cardinality, |P ∪ Q| >= 1412, and the smaller-number side (the side with the smaller product) has at least 11 prime factors; for every odd cardinality k, a side of k primes avoiding 2 forces 2 ∉ Q, Odd |Q|, |P ∪ Q| >= 1412, and whichever side S of the solution has the smaller product has at least 11 primes and leaves the opposite side at least 1412 − |S| primes (natural subtraction, so no condition once |S| >= 1412); a nine-prime side avoiding 2 is always the larger-number side (1403 <= |Q|). Method: the cofactor-sum identity csum P = dprod Q (reduced reciprocal sums) combined with the pure-mass floor 1412 and Kovič's threshold: a 9-prime 2-free side of reciprocal sum above 1 has all primes at most 957 (since the other 8 primes have mass at most M_8 = 111429982/111546435), so its cofactor sum is at most 9·957^8 < 3^1403, contradicting |Q| >= 1403. This improves Kovič (2012) Proposition 17 (at least nine prime factors for the smaller odd member of a two-cycle) and extends the v0.2.0 odd-side barriers from k <= 7 to every odd k. As of 2026-12-24 no earlier claim of the eleven-prime bound was found in the sources recorded in docs/prior_work_2026-12-24-v030.md; the parity law and the mass floor are prior work (Bonfioli, EuclidProofs, Phillips C56 step 1) and all-odd product bounds (Bonfioli > 10^2519, Phillips C56 > 10^2523.9, refereed, not in Lean) are not claimed. What is not claimed: the open existence conjecture erdos_307; any general cardinality record (Qiao and Bonfioli already prove |P ∪ Q| ≥ 61 in Lean 4); any general max-prime or product record (Zi Ye & Weiqi Tao establish max ≥ 617, min(A,B) > 9.35·10^62, AB > 10^126, and general 4-prime four_force_68); or any improvement to the even 4-prime side (bounded at 68 by Sancar and Ye–Tao); and, for the odd-side barriers, any statement about even-cardinality sides, sides containing 2, or odd sides of more than seven primes; for the uniform all-odd theorem, any statement about a smaller-number side of exactly 11 primes (the counting step does not reach it), about sides containing 2, the cardinality bound 1414 (Phillips C56) or any all-odd product bound. Release v0.3.0 (2026-12-24; revised 2026-12-25 in documentation and metadata only) adds the seven uniform all-odd theorems and their controls on top of v0.2.0; the fifteen v0.2.0 compared statements, their proofs and the eleven v0.2.0 proof modules under Erdos307/ are unchanged. The extension was checked mechanically (lake build with 0 warnings, lake comparator accepted on the 22-theorem tree, lean_gate.py, verify.sh end to end, second-kernel replay with con-ron on the full-environment export and with con-ron and nanoda on the declaration-closure export) and reviewed by two independent Gemini sessions on 2026-12-25 (a proof-blind statement check: MATCH / NON-VACUOUS for all 22 compared theorems; a cross-family blind adversarial review: no mathematical or kernel objection), whose citation, count and metadata findings are applied in the revision of 2026-12-25. Release v0.2.0 (2026-12-24) adds the seven odd-side theorems and eight auxiliary controls on top of v0.1.1 (a metadata- and documentation-only revision over v0.1.0): the eight v0.1.1 compared statements, their proofs, the six v0.1.1 proof modules, the toolchain, and the manifest are unchanged.",
+  "authors": [
+    "Nicolas Fernando Martini"
+  ],
+  "repository": "https://github.com/rolottr/erdos-307-four-odd-side",
+  "commit": "ae6c845b36e9b7c120945ca633b43d6b72211929",
+  "project_path": null,
+  "declarations": [
+    "Erdos307.erdos307_four_odd_side_ge_145",
+    "Erdos307.erdos307_four_odd_side_ge_145_symm",
+    "Erdos307.erdos307_mod4_law",
+    "Erdos307.twoTail_norm_character",
+    "Erdos307.erdos307_twoTail_mod4_exclusion",
+    "Erdos307.erdos307_twoTail_b1_mod4_ne_three",
+    "Erdos307.erdos307_first59_twoTail_impossible",
+    "Erdos307.erdos307_barrier_59",
+    "Erdos307.erdos307_odd_side_forces_all_odd",
+    "Erdos307.erdos307_odd_side_le_three_ge_5763",
+    "Erdos307.erdos307_odd_side_le_five_ge_1802",
+    "Erdos307.erdos307_odd_side_le_seven_ge_1437",
+    "Erdos307.erdos307_odd_side_le_three_ge_5763_symm",
+    "Erdos307.erdos307_odd_side_le_five_ge_1802_symm",
+    "Erdos307.erdos307_odd_side_le_seven_ge_1437_symm",
+    "Erdos307.erdos307_all_odd_cards_and_floor",
+    "Erdos307.erdos307_all_odd_smaller_side_ge_11",
+    "Erdos307.erdos307_all_odd_smaller_side",
+    "Erdos307.erdos307_all_odd_smaller_side_symm",
+    "Erdos307.erdos307_odd_side_nine",
+    "Erdos307.erdos307_odd_side_uniform",
+    "Erdos307.erdos307_odd_side_uniform_symm"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D68",
+      "11A41",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T06:54:31Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ae6c845b36e9b7c120945ca633b43d6b72211929",
+        "fork_repository": "PalomarArchive/rolottr--erdos-307-four-odd-side--7dd6d24cd7c9",
+        "source_repository": "rolottr/erdos-307-four-odd-side"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8151db5385f93d9d70757f82ca602512d3f50a7f3767c026575012ce46eb77ea"
+}

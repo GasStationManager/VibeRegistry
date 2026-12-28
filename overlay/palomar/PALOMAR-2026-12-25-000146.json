@@ -1,0 +1,78 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000146",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000146",
+  "version": 1,
+  "title": "Sun Defect Submultiplicativity, Non-Solvable Menon Engines, and the Herzog–Schönheim Conjecture",
+  "abstract": "Sorry-free, zero-native_decide Lean 4 + Mathlib formalization accompanying the Zenodo preprint doi:10.5281/zenodo.25581981 on the Herzog–Schönheim Conjecture (1974; Erdős Problem #274). The development establishes two general non-solvable structural engines without invoking CFSG, proves concrete Herzog–Schönheim theorems from bare Mathlib group definitions, proves a reduction for unique nonabelian composition factor A_5 to its {2,3,5,7}-quotients, and proves parametric general-family theorems with explicit classical subgroup-index and automorphism-order hypotheses: (1) Engine 1 (unconditional): defines the finite Sun defect delta(G) >= 1 and proves submultiplicativity sunDefect_mul_le (delta(G) <= delta(N) * delta(G / N)), a three-line proof of Z.-W. Sun's 2004 solvable inequality (sunDefect_solvable: delta(G) = 1 for finite solvable G), the exact non-solvable Sun defect of A_5 (sunDefect_alternatingGroup_five: delta(A_5) = 8/7), and unboundedness (sunDefect_unbounded: sup_G delta(G) = infinity); (2) Engine 2 (unconditional): proves the local index divisibility theorem nonSolvable_local_index_div (via Scott's projection-kernel lemma and minimal normal decomposition: for any finite F with no proper p'-index normal subgroup and any proper p'-index Y < F, either q^(ord_p(q)) | [F : Y] for a prime q != p dividing |F| or M_0.index | [F : Y] for a p'-index maximal subgroup M_0 of a nonabelian simple normal factor T ◁ N ◁ F/R), generalizes Menon's cyclotomic weight-space engine to arbitrary finite groups (nonSolvable_menon_criterion, taking the explicit p'-index covering hypothesis hD_cov on all proper p'-index subgroups Y < O^{p'}(G), which nonSolvable_local_index_div discharges from composition-factor maximal subgroup hypotheses), proves the 5-line Automorphism Lemma (automorphism_solvable_O_p_prime), and proves the non-solvable p = 7 chamber-charging theorem (nonSolvable_seven_universal); (3) Engine 3 & concrete simple groups (unconditional): proves the 6-line Monoid Index Theorem (isHS_of_smooth_monoid_le_one: for nonempty finite prime set P and nonempty finite set D of positive P-smooth integers, if every proper subgroup H < G has P-smooth index divisible by some m in D and eulerProd P * unionDens D <= 1, then IsHS G), the Quasisimple Cover Lemma (quasisimple_central_mul_eq_top), and from-scratch simplicity and Sun defect bound for PSL2_7 := SL(2, ZMod 7) / {±I} (isSimpleGroup_PSL2_7, sunDefect_PSL2_7_le: delta(PSL_2(7)) <= 9/7); (4) Concrete Herzog–Schönheim theorems & A_5 base reduction: self-contained proof of Menon's 2026 solvable theorem (solvable_isHS), unconditional Theorem A for unique nonabelian composition factor PSL2_7 with arbitrary solvable radical and solvable quotient (theoremA_PSL2_7_unconditional), unconditional P^+(|G|) >= 11 subgroup-containment elimination for unique nonabelian CF A_5 (theoremA_A5_no_nonuniversal_ge_11), reduction for unique nonabelian CF A_5 to {2,3,5,7}-quotients (theoremA_A5_extensions_isHS, explicitly taking the base hypothesis hBase that every quotient of G whose order has prime divisors <= 7 — including G itself when P^+(|G|) <= 7 — satisfies IsHS), the separate concrete homogeneous-power theorem for PSL2_7 (theoremB_PSL2_7_homogeneous_powers, assuming AllNonabelianCFsIso G PSL2_7 and P^+(|G|) <= 7), and unconditional HS theorems for concrete iterated extensions, direct powers, index-2-normal-subgroup C_2 extensions, and quasisimple covers built from {A_5, A_6} and PSL2_7 (isHS_of_series_A5_A6, isHS_of_series_A5_A6_at_most_one_C2 taking an index-2 normal subgroup N ◁ G built from {A_5, A_6}, isHS_of_series_PSL2_7, isHS_of_series_quasisimple_A5_A6, isHS_of_series_quasisimple_PSL2_7); (5) Parametric general-family theorems with explicit classical hypotheses in Lean (using the subnormal composition-factor predicate AllNonabelianCFsIso G S, which constrains every nonabelian simple normal factor T ◁ N ◁ (H / R) of any normal subgroup H ◁ G): theoremA_PSL2_r_all_primes (general primes r >= 7, taking Dickson's subgroup-order list HasDicksonOrders, automorphism-order coprimality hAut, and r'-index maximal subgroup divisibility hLoc7/hLoc11 as explicit Lean hypotheses; discharged unconditionally from scratch at r = 7 by theoremA_PSL2_7_unconditional), theoremB1_An_homogeneous_powers (n >= 11, ambient prime bound P^+(|G|) <= n, taking explicit Lean hypotheses modeling A_n's intransitive/primitive maximal subgroup dichotomy, Jordan 1873, small-n reciprocal bounds for 11 <= n <= 15, and Bochert 1889), and theoremB2_PSL2q_homogeneous_powers (prime p >= 11, q >= p - 1, ambient prime bound P^+(|G|) <= p, taking explicit Lean hypotheses modeling Dickson's reciprocal-sum bounds in three explicit branches hcase: q = p; p >= 17 and q = p - 1; or q >= 25 when p <= 13 and q >= p + 1 when p >= 17). Concrete instantiation of those classical subgroup classifications for general PSL_2(r) (r >= 11), A_n (n >= 11), PSL_2(q) (q > 7), and the 15 {2,3,5,7}-simple groups beyond A_5, A_6, and PSL_2(7) is outside the scope of this Lean formalization.",
+  "authors": [
+    "Abdul Rahim Iqbal"
+  ],
+  "repository": "https://github.com/abdulrahimiqbal/herzog-schonheim-sun-defect",
+  "commit": "4e1e652e29152cd95329ec136e4b60c6476616a7",
+  "project_path": null,
+  "declarations": [
+    "HerzogSchonheim.sunDefect_mul_le",
+    "HerzogSchonheim.sunDefect_solvable",
+    "HerzogSchonheim.sunDefect_alternatingGroup_five",
+    "HerzogSchonheim.sunDefect_unbounded",
+    "HerzogSchonheim.opPrimeSubgroup_normal",
+    "HerzogSchonheim.nonSolvable_local_index_div",
+    "HerzogSchonheim.nonSolvable_menon_criterion",
+    "HerzogSchonheim.automorphism_solvable_O_p_prime",
+    "HerzogSchonheim.nonSolvable_seven_universal",
+    "HerzogSchonheim.isHS_of_smooth_monoid_le_one",
+    "HerzogSchonheim.quasisimple_central_mul_eq_top",
+    "HerzogSchonheim.isSimpleGroup_PSL2_7",
+    "HerzogSchonheim.sunDefect_PSL2_7_le",
+    "HerzogSchonheim.isHS_of_series_A5_A6",
+    "HerzogSchonheim.isHS_of_series_A5_A6_at_most_one_C2",
+    "HerzogSchonheim.isHS_of_series_PSL2_7",
+    "HerzogSchonheim.isHS_of_series_quasisimple_A5_A6",
+    "HerzogSchonheim.isHS_of_series_quasisimple_PSL2_7",
+    "HerzogSchonheim.solvable_isHS",
+    "HerzogSchonheim.theoremA_PSL2_7_unconditional",
+    "HerzogSchonheim.theoremA_PSL2_r_all_primes",
+    "HerzogSchonheim.theoremA_A5_no_nonuniversal_ge_11",
+    "HerzogSchonheim.theoremA_A5_extensions_isHS",
+    "HerzogSchonheim.theoremB_PSL2_7_homogeneous_powers",
+    "HerzogSchonheim.theoremB1_An_homogeneous_powers",
+    "HerzogSchonheim.theoremB2_PSL2q_homogeneous_powers"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.GR",
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "20D60",
+      "20D06",
+      "20D10",
+      "11B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T12:26:30Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4e1e652e29152cd95329ec136e4b60c6476616a7",
+        "fork_repository": "PalomarArchive/abdulrahimiqbal--herzog-schonheim-sun-defect--157e4aaeffcd",
+        "source_repository": "abdulrahimiqbal/herzog-schonheim-sun-defect"
+      }
+    ]
+  },
+  "statement_hash": "sha256:33dbafee819094feef8ebd5c4a45a9c926f26976d63a4f2f86830953739f6556"
+}

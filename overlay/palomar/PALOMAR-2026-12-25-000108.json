@@ -1,0 +1,73 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000108",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000108",
+  "version": 1,
+  "title": "Uniform asymptotics of minimal finite premises",
+  "abstract": "The largest minimal premise size H and the immediate-exit supremum J both approach the number of affordable nonempty parity classes uniformly over positive budgets. J is zero when no system qualifies. Lower bounds use a translated cube and a retained band of supports. The fixed-budget law is dᴺ/N!, the subcritical law gives a binomial-layer multiple, and the central regime has a Gaussian transition at half the dimension.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+  "project_path": "04-limits",
+  "declarations": [
+    "Graviterra.Uniform.budget",
+    "Graviterra.Uniform.basic",
+    "Graviterra.Uniform.le_H",
+    "Graviterra.Uniform.le_J",
+    "Graviterra.Uniform.upper",
+    "Graviterra.Uniform.certify",
+    "Graviterra.Uniform.early",
+    "Graviterra.Uniform.separate",
+    "Graviterra.Uniform.hullBound",
+    "Graviterra.Uniform.thin_of_premise",
+    "Graviterra.Uniform.characterization",
+    "Graviterra.Uniform.cube",
+    "Graviterra.Uniform.commonMixed",
+    "Graviterra.Uniform.common",
+    "Graviterra.Uniform.blocks",
+    "Graviterra.Uniform.top",
+    "Graviterra.Uniform.one",
+    "Graviterra.Uniform.two_lower",
+    "Graviterra.Uniform.two",
+    "Graviterra.Uniform.random_band",
+    "Graviterra.Uniform.uniform",
+    "Graviterra.Uniform.exponential",
+    "Graviterra.Uniform.transition",
+    "Graviterra.Uniform.below_half",
+    "Graviterra.Uniform.fixed"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:32:47Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ea0e299778bb001b64ea252c350320b968fb6ad63ec83c8e7be0d28267297ad1"
+}

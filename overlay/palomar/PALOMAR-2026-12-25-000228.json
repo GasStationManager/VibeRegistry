@@ -1,0 +1,66 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000228",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000228",
+  "version": 1,
+  "title": "The geometric criterion for parity extremizers",
+  "abstract": "On d ≥ 2 probes, words are nonnegative integer count vectors with cost equal to their sum. A minimal premise blocks every strict root win at costs 1 through N, but deleting any rival permits one. Scores are real and additive. Let H(d,N) be the supremum of the number of rivals in a finite minimal premise. For J(d,N) each rival must strictly beat the root on an affordable word where the root strictly beats all others, and the root must strictly beat everyone at cost N+1.\nJ ≤ H ≤ 2^d−2. Equality for H is equivalent to the existence of 2^d−2 contacts of costs 1 through N and a count q of cost T > N. Together with zero they represent every parity class exactly once, and their real convex hull contains no further lattice points. Each contact divided by its cost lies outside the convex hull of the other normalized contacts and normalized q. Equivalently each contact admits a linear form vanishing there and strictly positive on every other contact and on q.\nRequiring T ≤ R characterizes the existence of a premise of this size with a strict root win by deadline R. Requiring T = N+1 characterizes equality for J. The supporting forms exclude every earlier positive-cost win. From a premise at the bound one can construct a configuration with T ≤ 2N and T no larger than any winning cost of the original gains. The gains may change, including when private ties are made strict.\nBoth suprema equal 2^d−2 for d = 2 and N > 0, and for d ≥ 4 and N ≥ 9d+20. They also attain the bound at N = 29+11a+7b+3c for d = 4 and N = 9d+11+11a+7b+3c for d ≥ 5, for any nonnegative integers a,b,c. Both are at least five for d = 3 and N ≥ 3.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "cec4e87497e91de4b9fe760a2c8f3594cc303e47",
+  "project_path": "04-parity",
+  "declarations": [
+    "Graviterra.Criterion.noEarlier",
+    "Graviterra.Criterion.reverse",
+    "Graviterra.Criterion.hull_iff",
+    "Graviterra.Criterion.primal_iff",
+    "Graviterra.Criterion.forward",
+    "Graviterra.Criterion.characterization",
+    "Graviterra.Criterion.deadline",
+    "Graviterra.Criterion.next_cost",
+    "Graviterra.Frontier.premise_iff",
+    "Graviterra.Frontier.strict_exit",
+    "Graviterra.Frontier.upper_limit",
+    "Graviterra.Frontier.H_iff",
+    "Graviterra.Frontier.J_iff",
+    "Graviterra.Frontier.every_rank_one",
+    "Graviterra.Frontier.all_offsets",
+    "Graviterra.Frontier.all_four",
+    "Graviterra.Frontier.three_lower",
+    "Graviterra.Frontier.two"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T19:12:04Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "cec4e87497e91de4b9fe760a2c8f3594cc303e47",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:cd2457e13041f5d7b0b76a038111a83686bddd94354471433e0d6b512b3e36c1"
+}

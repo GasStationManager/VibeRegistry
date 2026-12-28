@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000206",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000206",
+  "version": 1,
+  "title": "The last distinguishing suffix length for equal phases of shifted d-bonacci words",
+  "abstract": "For shift s > 0 and d ≥ 2, let j be the unique index with cut(j) < s ≤ cut(j+1), where cut sums the initial positional weights. Legal prefixes with the same trailing count of ones agree on every suffix longer than j. Some pair differs on a suffix of length j with both extensions legal. This measures a distinguishing length within one phase, without claiming a minimum machine size.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/tribonacci-shift-complexity",
+  "commit": "a2ecd828cee1056b0a303c5a78b7cdd9d0d0f26b",
+  "project_path": "results/late",
+  "declarations": [
+    "Multinacci.Late.cutoff",
+    "Multinacci.Late.precise"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.FL",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68Q45",
+      "68R15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:39:53Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "a2ecd828cee1056b0a303c5a78b7cdd9d0d0f26b",
+        "fork_repository": "PalomarArchive/Ranbaixin--tribonacci-shift-complexity--25a7ecaaec0f",
+        "source_repository": "Ranbaixin/tribonacci-shift-complexity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ce19c8dc17bfcff7966a69c099a4382583a8be42170dfe6c6cc4a280094cdd90"
+}

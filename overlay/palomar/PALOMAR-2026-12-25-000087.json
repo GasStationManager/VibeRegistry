@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000087",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000087",
+  "version": 2,
+  "title": "A 54-vertex counterexample to Tutte's conjecture on bicubic graphs",
+  "abstract": "In 1971 Tutte wrote that it is tempting to conjecture that every 3-connected bipartite cubic graph is Hamiltonian. We give a Lean proof that this is false, and that the Ellingham–Horton graph on 54 vertices is a counterexample: it is cubic, bipartite, 3-connected and not Hamiltonian. The result is known. Horton gave the first counterexample, with 96 vertices, in 1976, Ellingham and Horton published the one with 54 vertices in 1983, and Brinkmann, Goedgebeur and McKay proved that the smallest has 50. The contribution is the formalization. The proof that the graph is not Hamiltonian evaluates, in the Lean kernel, a certificate found by a SAT solver, using a checker proved correct in Lean.",
+  "authors": [
+    "Yerko Montenegro"
+  ],
+  "repository": "https://github.com/ymontenegro/formal-conjectures-palomar",
+  "commit": "4e68b72228fc2656cf921a2b8e8f7de0dc4d349d",
+  "project_path": "tutte-bicubic-counterexample",
+  "declarations": [
+    "tutte_bicubic_conjecture_general_false",
+    "tutte_bicubic_conjecture_false"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C45",
+      "05C40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T15:12:33Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4e68b72228fc2656cf921a2b8e8f7de0dc4d349d",
+        "fork_repository": "PalomarArchive/ymontenegro--formal-conjectures-palomar--eb88888c0afe",
+        "source_repository": "ymontenegro/formal-conjectures-palomar"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1af7d5d1fa326283ba22a9835ed043e3f88320d04900b851a80f9ae1e07893fe"
+}

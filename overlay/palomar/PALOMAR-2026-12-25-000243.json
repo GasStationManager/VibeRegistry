@@ -1,0 +1,66 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000243",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000243",
+  "version": 1,
+  "title": "Nagamochi and Ibaraki 1992: computing edge-connectivity in multigraphs and capacitated graphs",
+  "abstract": "A Lean 4 formalization of Hiroshi Nagamochi and Toshihide Ibaraki, \"Computing Edge-Connectivity in Multigraphs and Capacitated Graphs\" (SIAM J. Discrete Math. 5, 54-66, 1992).\n\nThe edge-connectivity of a multigraph G = (V, E) is the least number of edges whose removal disconnects it. The paper computes it, with a minimum cut, without any maximum flow: a search of the graph finds an edge whose ends are separated by no cut smaller than the minimum degree, the edge is contracted, and this is repeated. The edge-connectivity is the least of the minimum degrees met on the way. Proved: this characterization, for multigraphs and for networks with real capacities; the lower bounds that the search gives for the maximum flow between the ends of each edge; and the correctness of the algorithms with their running times, O(|E||V|) and O(|E| + k|V|^2), k the edge-connectivity, for a multigraph, and O(|E| + p|V| + |V|^2 log |V|), p the number of adjacent pairs of nodes, for a network.\n\nThe running times are theorems about programs of a random-access machine with unit costs, which the formalization defines. The results from the literature that the proofs use are proved too: the sparse subgraphs of Nagamochi and Ibaraki, the max-flow min-cut theorem, and a priority queue with the amortized bounds of Fibonacci heaps. One lemma, false for a graph without edges, is proved for the other graphs.",
+  "authors": [
+    "The-Anh Vu-Le"
+  ],
+  "repository": "https://github.com/formal-network-science/lean4-nagamochi1992",
+  "commit": "8b0d817a1ef2a510cde1fa489c44a80cf36e13da",
+  "project_path": null,
+  "declarations": [
+    "Nagamochi1992Challenge.equation2_1",
+    "Nagamochi1992Challenge.maxFlow_eq_minCut",
+    "Nagamochi1992Challenge.runs_unique",
+    "Nagamochi1992Challenge.exists_isContractionSequence",
+    "Nagamochi1992Challenge.lemma4_2",
+    "Nagamochi1992Challenge.theorem4_1",
+    "Nagamochi1992Challenge.corollary4_1_1",
+    "Nagamochi1992Challenge.corollary4_1_2",
+    "Nagamochi1992Challenge.lemma5_1_1",
+    "Nagamochi1992Challenge.lemma5_1_2",
+    "Nagamochi1992Challenge.exists_isNetworkContractionSequence",
+    "Nagamochi1992Challenge.lemma5_3",
+    "Nagamochi1992Challenge.theorem5_1",
+    "Nagamochi1992Challenge.corollary5_1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C85",
+      "05C40",
+      "05C21",
+      "68R10",
+      "68W40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T20:10:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8b0d817a1ef2a510cde1fa489c44a80cf36e13da",
+        "fork_repository": "PalomarArchive/formal-network-science--lean4-nagamochi1992--ee9ed0ad15df",
+        "source_repository": "formal-network-science/lean4-nagamochi1992"
+      }
+    ]
+  },
+  "statement_hash": "sha256:1844715814ad83c1a236964153ad2626d6aef4701cf101c439fca476f76d835f"
+}

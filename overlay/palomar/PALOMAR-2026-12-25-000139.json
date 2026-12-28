@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000139",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000139",
+  "version": 1,
+  "title": "Counting optimal solutions to the Tower of Hanoi",
+  "abstract": "For every fixed number of pegs from four onward, the logarithm of the number of shortest Tower of Hanoi solutions has the same lower and upper limits after stage normalization. The proof characterizes both constants using four-peg counts and bounds each within an interval of width one millionth.",
+  "authors": [
+    "Atsuki Sato"
+  ],
+  "repository": "https://github.com/atsukisato/algorithm-proofs",
+  "commit": "908c7cdcfb4db8b9e5e4f8e85c55010db3ea708f",
+  "project_path": "01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean",
+  "declarations": [
+    "Hanoi.main_theorem"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cs.DM"
+    ],
+    "msc2020": [
+      "05A16",
+      "68R05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:50:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "908c7cdcfb4db8b9e5e4f8e85c55010db3ea708f",
+        "fork_repository": "PalomarArchive/atsukisato--algorithm-proofs--4a9b478e8739",
+        "source_repository": "atsukisato/algorithm-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5f24344125fc7dd1cfcccd035ff71bc9ea643cffe88321c515391dae4e67f57f"
+}

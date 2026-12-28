@@ -1,0 +1,83 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000223",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000223",
+  "version": 1,
+  "title": "A proof of the sharp four exponentials conjecture",
+  "abstract": "Let x₁, x₂ and y₁, y₂ be two pairs of complex numbers, each linearly independent over ℚ. If the four shifts βᵢⱼ and all four exponentials exp(xᵢyⱼ − βᵢⱼ) are algebraic, then xᵢyⱼ = βᵢⱼ for every i and j.\nPut τ = 2πi and let K be the algebraic closure of ℚ(τ) in ℂ. For ℚ ⊊ F ⊆ K, the degree of τ over F determines the possible matrices of differences for shifts in F and the answers to the three, four and five exponentials tests. Over ℚ no such matrix occurs. In a family of maximal proper algebraically closed subfields of ℂ constructed from ratios of logarithms, the sharp and strong four exponentials tests reduce to a sum-free condition and a Sidon condition, respectively. Laurent monomials generate arbitrary intersections of these fields up to algebraic closure.\nFor nonzero logarithms u and v of algebraic numbers, uv lies in K if and only if both u and v are rational multiples of τ. It lies in the K-linear span of 1 and all logarithms of algebraic numbers if and only if u or v is a rational multiple of τ. For multiplicatively independent positive algebraic bases a and b, the powers aˢ and bˢ are both algebraic precisely for rational values of the real exponent s.\nFor nonzero algebraic nomes q and r in the open unit disk, log(q)/τ and log(r)/τ lie in the same GL₂⁺(ℚ)-orbit precisely when q and r are multiplicatively dependent. For a finite family, the transcendence degree of the normalized logarithms over K equals the multiplicative rank of the nomes modulo roots of unity.\nLet x be a family of rationally independent logarithms of algebraic numbers. For a polynomial P with algebraic coefficients, exp(P(x)) is algebraic precisely when P is a rational linear form with no constant term. Monomials in x are algebraically independent over ℚ̄ if and only if their exponent vectors are linearly independent over ℚ. Every nontrivial finite product of integer powers of the numbers exp(πⁿ), n = 0, 1, 2, …, is transcendental. The same holds for exp(M) as M runs through the distinct monomials in x of total degree at least two.",
+  "authors": [
+    "Adam Henriksson"
+  ],
+  "repository": "https://github.com/ad-he-nx/sharp-shifts-lean",
+  "commit": "aaeb5249852f182a131920b19d3b046982870a63",
+  "project_path": null,
+  "declarations": [
+    "SharpShiftTests.sharp_four_exponentials",
+    "SharpShiftTests.algebraic_shifts",
+    "SharpShiftTests.rational_shifts",
+    "SharpShiftTests.classification",
+    "SharpShiftTests.torsion",
+    "SharpShiftTests.power_shifts",
+    "SharpShiftTests.corollary7",
+    "SharpShiftTests.ordinary_four_exponentials",
+    "SharpShiftTests.strong_four_exponentials",
+    "SharpShiftTests.three_exponentials",
+    "SharpShiftTests.sharp_three_exponentials",
+    "SharpShiftTests.strong_three_exponentials",
+    "SharpShiftTests.sharp_five_exponentials",
+    "SharpShiftTests.exp_pi_sq",
+    "SharpShiftTests.log_product_iff",
+    "SharpShiftTests.log_product_in_field",
+    "SharpShiftTests.complex_log_product",
+    "SharpShiftTests.real_log_product",
+    "SharpShiftTests.weak_four_exponentials",
+    "SharpShiftTests.algebraic_powers_iff_rational",
+    "SharpShiftTests.integer_of_prime_powers",
+    "SharpShiftTests.exponent_criteria",
+    "SharpShiftTests.bounded_degree",
+    "SharpShiftTests.many_maximal_fields",
+    "SharpShiftTests.intersection_rank",
+    "SharpShiftTests.intersection_generators",
+    "SharpShiftTests.nome_orbit_iff",
+    "SharpShiftTests.nome_relations",
+    "SharpShiftTests.nome_argument_rank",
+    "SharpShiftTests.logarithm_field",
+    "SharpShiftTests.polynomial_exp_iff",
+    "SharpShiftTests.monomial_independence",
+    "SharpShiftTests.pi_power_product",
+    "SharpShiftTests.monomial_product"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J85",
+      "11J81",
+      "11J91"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T18:53:16Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "aaeb5249852f182a131920b19d3b046982870a63",
+        "fork_repository": "PalomarArchive/ad-he-nx--sharp-shifts-lean--044262a55385",
+        "source_repository": "ad-he-nx/sharp-shifts-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3c00d8a7bd2648a11514386b87877c33ce0e705f183d3fa3d5704df1d5542788"
+}

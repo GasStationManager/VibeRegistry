@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000174",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000174",
+  "version": 1,
+  "title": "Half-Integral Metric TSP on Degree-Cut Graphs and Cubic Line Graphs (187/128, 7/6, 17/15, and 39-Vertex Tour-Cost Certificate)",
+  "abstract": "Four machine-checked Lean 4 theorems for half-integral Held-Karp points of Metric TSP on degree-cut 4-regular multigraphs and line graphs of 3-edge-connected loopless cubic multigraphs: (1) Graph.degreeCut187 proves that every degree-cut 4-regular multigraph on n >= 5 vertices has integrality gap at most 187/128 = 1.4609375 for all nonnegative edge costs, conditional on the explicit PolytopeFacts interface (Edmonds' matching polytope theorem, max-entropy spanning-tree transfer matrix, and Edmonds-Johnson T-join dominant); (2) Graph.Cubic.sevenSixths proves the zero-doubling weighted integrality-gap bound 7/6 on C.line, the multigraph line graph of any 3-edge-connected loopless cubic multigraph H under the common-endpoint convention (one edge of C.line for each corner of H, i.e., each incident pair of edges at a vertex of H — coinciding with the ordinary line graph when H is a simple cubic graph, and producing a 4-regular doubled triangle on the 2-vertex 3-parallel-edge multigraph), conditional on Edmonds and Cographic; (3) Graph.Cubic.seventeenFifteenths improves this bound to 17/15 for cyclically 5-edge-connected loopless cubic multigraphs under the same common-endpoint line-graph convention; and (4) Diamonds.metricPrices unconditionally proves the graph-level edge-cost certificate on the explicit 39-vertex, 78-edge diamond graph (Diamonds.graph) with explicit edge weights (Diamonds.weights): the scaled and shifted half-vector cost satisfies 16 * cost weights half + 39 = 327, every spanning Eulerian tour H on Diamonds.graph satisfies 391 <= 16 * cost weights H + 39, and (7/6) * 327 < 391. The companion manuscript supplies the shortest-path positive metric on K_39, Held-Karp optimality, the transfer of this graph-level tour lower bound to the complete metric TSP counterexample OPT/LP >= 391/327 > 7/6, and the sharp 4/3 supremum over bridgeless cubic line graphs. All four theorems are proved in Lean 4 using only standard axioms [propext, Classical.choice, Quot.sound] and zero sorry, with all classical polyhedral hypotheses explicitly packaged as structure parameters.",
+  "authors": [
+    "James Kurz"
+  ],
+  "repository": "https://github.com/jameskurz-filecoin/math",
+  "commit": "9b076612c6db628852fe4e51a9dd72eadaf1caab",
+  "project_path": "lean/metric-tsp",
+  "declarations": [
+    "PalomarTsp187.Graph.degreeCut187",
+    "PalomarTsp187.Graph.Cubic.sevenSixths",
+    "PalomarTsp187.Graph.Cubic.seventeenFifteenths",
+    "PalomarTsp187.Diamonds.metricPrices"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "cs.DS"
+    ],
+    "msc2020": [
+      "90C27",
+      "05C45",
+      "05C70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T14:26:20Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9b076612c6db628852fe4e51a9dd72eadaf1caab",
+        "fork_repository": "PalomarArchive/jameskurz-filecoin--math--b52b5a3f7e44",
+        "source_repository": "jameskurz-filecoin/math"
+      }
+    ]
+  },
+  "statement_hash": "sha256:15b61df4791bb9a4e2dfabbbb97339da7a1dce7e7d3436521d95f5123e93e534"
+}

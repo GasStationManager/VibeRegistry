@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000236",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000236",
+  "version": 1,
+  "title": "The path has the most zero forcing sets of every size",
+  "abstract": "Let z(G;k) be the number of zero forcing sets of size k of a finite simple graph G with n >= 1 vertices. The formalization proves z(G;k) <= z(P_n;k) for all G and k, where P_n is the path (Conjecture 2 of Boyer et al., arXiv:1801.08910v1). It also proves the probabilistic version with its equality cases (Conjecture 1.2 of Curtis et al., arXiv:2208.12899v1), and the bound z(G;k) <= C(n,k) - C(n-k,k) when all degrees of G are at least two. The formula z(P_n;k) = C(n,k) - C(n-k-1,k) for n >= 2, which was already known (Boyer et al., Proposition 5), is proved again.",
+  "authors": [
+    "Yoshitsugu Kojima"
+  ],
+  "repository": "https://github.com/YK-math/zero-forcing-path",
+  "commit": "1b13e0a8309951f6c765f33dde2c9db6c71f36c7",
+  "project_path": null,
+  "declarations": [
+    "ZF.boyer_conjecture",
+    "ZF.path_exact",
+    "ZF.curtis_conjecture",
+    "ZF.min_two_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C30",
+      "05C35",
+      "05C57"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T19:43:48Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "1b13e0a8309951f6c765f33dde2c9db6c71f36c7",
+        "fork_repository": "PalomarArchive/YK-math--zero-forcing-path--3131ca5a240b",
+        "source_repository": "YK-math/zero-forcing-path"
+      }
+    ]
+  },
+  "statement_hash": "sha256:480f38ca8c903e145bfe663263228b1ab44fa2bc27bacfa912d4275a531b4046"
+}

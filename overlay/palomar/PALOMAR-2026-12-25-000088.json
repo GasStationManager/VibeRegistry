@@ -1,0 +1,69 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000088",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000088",
+  "version": 1,
+  "title": "Four equivalence classes of extremal binary three-weight codes of length 32",
+  "abstract": "Binary linear codes of length 32 with all nonzero weights in {12,16,20} have dimension at most ten. At dimension ten there are precisely four classes under permutations of all 32 positions. The class of the extension by the all-ones word and the number of zero positions together form a complete invariant. Each optimal parent contains 1024 complements in two orbits of sizes 992 and 32. The solution also classifies binary [32,11] codes of minimum distance at least twelve under that hypothesis alone, proves optimality and determines automorphism orders and labelled counts. It includes a general square bound with an equality criterion and a sharp dimension bound of nine in length 19 at minimum distance at least six.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/three-weight-code-involutions",
+  "commit": "b5b03fa2e36fa4416cd42e3bd2340ebb8b403c24",
+  "project_path": "results/all32",
+  "declarations": [
+    "ThreeWeight.General.square_bound",
+    "ThreeWeight.General.length32_pair_criterion",
+    "ThreeWeight.General.Sharp32.optimal",
+    "ThreeWeight.General.Sharp32.spectrum",
+    "ThreeWeight.General.Sharp32.extension_spec",
+    "ThreeWeight.General.Sharp32.selfComplementary",
+    "ThreeWeight.General.Sharp32.extended_spectrum",
+    "ThreeWeight.General.Sharp32.complement_iff",
+    "ThreeWeight.General.Sharp32.two_parents",
+    "ThreeWeight.General.Sharp32.equivalence_criterion",
+    "ThreeWeight.General.Sharp32.four_classes",
+    "ThreeWeight.General.Sharp32.class_size",
+    "ThreeWeight.General.Parent32.short_optimal",
+    "ThreeWeight.General.Parent32.forced",
+    "ThreeWeight.General.Parent32.optimal_parents",
+    "ThreeWeight.General.Group32.parent_automorphisms",
+    "ThreeWeight.General.Group32.complement_automorphisms",
+    "ThreeWeight.General.Group32.parent_count",
+    "ThreeWeight.General.Group32.complement_count",
+    "ThreeWeight.General.Group32.same_group"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B05",
+      "05B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T07:35:43Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b5b03fa2e36fa4416cd42e3bd2340ebb8b403c24",
+        "fork_repository": "PalomarArchive/Ranbaixin--three-weight-code-involutions--4cf6d5c5c0cb",
+        "source_repository": "Ranbaixin/three-weight-code-involutions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:b9cf780c9f19a3ac83eeab79c54c1c2ee13037b5bc8e8d1a5eb4ef6a60de9397"
+}

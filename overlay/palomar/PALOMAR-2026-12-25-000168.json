@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000168",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000168",
+  "version": 1,
+  "title": "Granularity of cycle graph Lie algebras",
+  "abstract": "For every simple cycle on at least three vertices, fix a vertex weight in the Chevalley–Eilenberg complex of its associated two-step graph Lie algebra over the complex numbers. The theorem asserts that homology in this weight can be nonzero in at most one degree. The degree may vary with the weight, and a weight may have zero homology. This is Conjecture 6.3 of Hanlon, Moon and Park.",
+  "authors": [
+    "Jiaqi Lyu"
+  ],
+  "repository": "https://github.com/jiaqi32768/cycle-granularity",
+  "commit": "5e7b3f130f07ce22d2a70e83fb529cb95a430c75",
+  "project_path": null,
+  "declarations": [
+    "CycleGranular.cycle_granular"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.RA"
+    ],
+    "msc2020": [
+      "17B56",
+      "05C38"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:58:20Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "5e7b3f130f07ce22d2a70e83fb529cb95a430c75",
+        "fork_repository": "PalomarArchive/jiaqi32768--cycle-granularity--200324617207",
+        "source_repository": "jiaqi32768/cycle-granularity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:c9469e914a877b614c6fd514434ec611e733c789fa5b69e9f3da3a7ed4db9ea8"
+}

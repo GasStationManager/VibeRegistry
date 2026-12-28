@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000121",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000121",
+  "version": 1,
+  "title": "Formal Disproof of Davidson's Conjecture 4.3 on Coloring Monomial Cayley Graphs in Lean 4",
+  "abstract": "Self-contained Lean 4 (v4.36.0, Mathlib fc4f59e5, 24 P1 module files, 51,526 lines total; 23 non-Challenge modules with zero sorry, zero native_decide, zero custom axioms, and zero proof warnings) unconditionally disproving Conjecture 4.3 of Jonathan Davidson (arXiv:2610.09474) via Arxiv2610_09474.not_chromaticNumber_le_three_of_not_isIntegral (canonical unescaped Palomar namespace wrapper for the exact negation of upstream Arxiv.«2610.09474».chromaticNumber_le_three_of_not_isIntegral over the verbatim definition monomialCayleyGraph from google-deepmind/formal-conjectures, FormalConjectures/Arxiv/2610.09474/MonomialCayleyGraphs.lean). Conjecture 4.3 asserted that for every complex number alpha of modulus 1 that is algebraic over Q and not an algebraic integer, the monomial Cayley graph Gamma_alpha on Z[alpha] satisfies chromaticNumber <= 3; Davidson proved this whenever the primitive integer minimal polynomial has leading coefficient at least 3, leaving leading coefficient 2 open. This formalization constructs an explicit counterexample from the trace sextic F(Y) = 1 + Y(Y^2 - 4)(Y + 1)(2Y^2 - 3) = 2Y^6 + 2Y^5 - 11Y^4 - 11Y^3 + 12Y^2 + 12Y + 1: (1) NonVacuity.lean proves via the intermediate value theorem on [-1/2, 0] and four-point evaluation F(-2) = F(-1) = F(0) = F(2) = 1 (ruling out any non-unit integer factor of degree <= 3) that there exists z : Complex with ||z|| = 1, IsAlgebraic Q z, not IsIntegral Z z, and P(z) = 0 for the reciprocal degree-12 polynomial P(X) = X^6 F(X + X^-1) of l1-norm 19 (selecting one of the two complex conjugate roots without fixing its imaginary sign); (2) Lift.lean lifts any hypothetical proper 3-coloring of Gamma_z to commuting permutations hop : Equiv.Perm (R x Z) (via mod-3 winding increments in {-1, +1} that sum to zero on every Cayley square), extracting an infinite sequence k : Nat -> Z in {-5, -3, -1, 1, 3, 5} satisfying the exact integer convolution bound |3 * dot v w| <= mass (convolve w) on every finite window; (3) Language.lean, Symmetry.lean, Blocks.lean, Cuts0..7.lean, Branches0..4.lean, and Certificate.lean verify a 6,404-node elimination DAG (1,583 leaf inequalities checked by the Lean kernel via decide on pure integer arithmetic, 4,821 six-way branching steps with reversal and negation symmetries, and 945 shared prefix blocks) proving no such sequence exists (Bad []), hence not Colorable 3 and not_chromaticNumber_le_three_of_not_isIntegral in Disproof.lean. The exact upper bound chi(Gamma_z) = 4, exact degree 12 over Q, and the finite-radius subgraph obstruction appear only in the supplementary note docs/PROOF_v1.md and are not part of the audited Lean theorem. Davidson's Conjecture 4.7 (chromaticNumber <= 4 for all ||alpha|| = 1) remains open and is not addressed here.",
+  "authors": [
+    "Romain Kocupyr"
+  ],
+  "repository": "https://github.com/RoaminS/monomial-cayley-disproof-lean4",
+  "commit": "f8b9cf4f7636cb8d13b6a9d1c83bd1b4f3ec255b",
+  "project_path": null,
+  "declarations": [
+    "Arxiv2610_09474.not_chromaticNumber_le_three_of_not_isIntegral"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C25",
+      "11R04"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:25:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f8b9cf4f7636cb8d13b6a9d1c83bd1b4f3ec255b",
+        "fork_repository": "PalomarArchive/RoaminS--monomial-cayley-disproof-lean4--c03f7f9e8db8",
+        "source_repository": "RoaminS/monomial-cayley-disproof-lean4"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2b6efc3c446706e2c8468a39b94dc3db1e1413dd97ff7df1517ac4abbbd96656"
+}

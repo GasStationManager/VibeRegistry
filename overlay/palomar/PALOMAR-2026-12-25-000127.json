@@ -1,0 +1,82 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000127",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000127",
+  "version": 1,
+  "title": "Girth of Lazebnik–Ustimenko Graphs Λ_{k,F} and D(k,q): Characteristic-0 & Cubic Finite-Field Thresholds, Sylvester–Hankel Algebraic Lemmas, and Diagonal-Flip Transfer Duality",
+  "abstract": "Sorry-free Lean 4 + Mathlib formalization of the formally verified theorems in the companion Zenodo preprint \"Asymptotic Resolution and Transfer Duality for the Girth Conjecture of Lazebnik–Ustimenko Graphs D(k, q) in Odd Characteristic\" (Abdul Rahim Iqbal, doi:10.5281/zenodo.25576879), working directly in the Xu–Cheng–Tang algebraic bipartite graph model Λ_{k, F} (isomorphic to Lazebnik–Ustimenko's D(k, q) over F = F_q; that classical isomorphism is background and not re-proved here): (1) Preprint Theorem 1.2 & Proposition 4.1 (proved unconditionally end-to-end): universal girth lower bound g(Λ_{k, F}) >= g_k over every field F (girth_lower_bound), exact binomial Hankel determinant product formula for (1 + w)^{-N} (binomial_hankel_det), exact characteristic-0 girth g(Λ_{k, F}) = g_k over every characteristic-0 field F including Q and R (theorem1_charZero), and explicit cubic finite-field threshold g(Λ_{k, F}) = g_k whenever char(F) = p >= g_k / 2 and 16 |F| > g_k^3 (theorem1_finite_field); (2) Selected algebraic and combinatorial components supporting Preprint Theorem 1.4 (Lemmas 5.1, 5.3 & conditional point-to-circuit bridge): exact Sylvester Jacobian determinants det(J) = (-1)^m / (-1)^{m-1} over every commutative ring R (sylvester_jacobian_odd_det, sylvester_jacobian_even_det), characteristic-free exact Hankel specializations H_k^{(1)} = ±a^k and H_k^{(2)} = ±a^{k+1} for the auxiliary series (1 + a w^k)^{-1} (hankel_special_1, hankel_special_2), and conditional circuit existence given a rational point satisfying the Sylvester–Hankel open-locus conditions (variety_point_gives_circuit_odd, variety_point_gives_circuit_even); (3) Selected algebraic, affine-equation, elementary zero-Hasse, and small-field results supporting Preprint Theorem 1.5 (Theorems 6.3–6.5, and checked affine/circuit parts of Propositions 6.6–6.8): Forward Diagonal-Flip Transfer Duality for N = p^t(p^r + G), N = p^t(G p^r + 1), and N = p^t(G p^{m_A} + p^{m_B}) (forward_transfer_duality_pr_plus_G, forward_transfer_duality_Gpr_plus_1, forward_transfer_duality_general), Pole-Free Converse Transfer Duality in post-Ũ-conjugation matP_AGB coordinates (converse_transfer_duality_pole_free), Palindromic Annihilation for all G >= 1 and exact completeness for G in {3, 4} (palindromic_annihilation, completeness_G3, completeness_G4), common-root exclusion for the defining cubic of E_3 when char(F) not in {2, 3} and dual circuits from admissible affine E_3(F) points (E3_smooth_ge_five, E3_gives_dual_circuits), common-root exclusion for the defining quintic of C̃_4 and cubic of E_+ in all odd characteristics (C4_smooth_all_odd, Eplus_smooth_all_odd), the affine coordinate identity on u != 0 sending an affine solution of C̃_4 to a solution of the affine E_+ equation (C4_to_Eplus_morphism), the integer cubic discriminant polynomial identity reproducing Bai's degree-8 discriminant factor (C4_bai_discriminant_match), unconditional elementary zero-Hasse existence of an admissible affine point on C̃_4 and resulting dual circuits for all finite fields with q = 3 (mod 4), q >= 11 (C4_valid_point_exists_mod4_eq3, C4_circuits_all_q_mod4_eq3), and certified dual circuits from explicit affine witnesses for q in {13, 17, 25, 29} (C4_circuits_q13, C4_circuits_q17, C4_circuits_q25, C4_circuits_q29). Explicitly outside Challenge.lean (proved in the companion preprint): (i) for Preprint Theorem 1.4: existence and descent of a smooth geometrically irreducible component of the Sylvester variety to the prime field F_p (Proposition 5.2), generic nonvanishing of the required Hankel determinants in the constrained monic polynomial family (Corollary 5.4), the Lang–Weil point-counting bound for small odd primes 3 <= p < g_k / 2, and the characteristic-2 theorem of Zhang–Meng–Cheng–Tang–Ji (2026); (ii) for Preprint Theorem 1.5: the inverse rational map from Bai's G = 4 insert variety C_4 to the affine curve C̃_4 and its birational inverse identities, the smooth projective models and genus identifications for C̃_4 (genus 2), E_+, and E_3, the extension of C4_to_Eplus_morphism to smooth projective curves together with its degree-two morphism, bi-elliptic quotient, and Jacobian isogeny claims, Table 1's mod-8 excluded-point counts, and the Hasse–Weil point-count bounds for E_3(F_q) (q not in {3, 5, 7, 11}) and E_+(F_q) (q = 1 mod 4, q >= 37).",
+  "authors": [
+    "Abdul Rahim Iqbal"
+  ],
+  "repository": "https://github.com/abdulrahimiqbal/dkq-odd-girth",
+  "commit": "ee8c9872ac6c1273d91d20a9f9bd1824a6dc4e86",
+  "project_path": null,
+  "declarations": [
+    "DkqOddGirth.girth_lower_bound",
+    "DkqOddGirth.binomial_hankel_det",
+    "DkqOddGirth.theorem1_charZero",
+    "DkqOddGirth.theorem1_finite_field",
+    "DkqOddGirth.sylvester_jacobian_odd_det",
+    "DkqOddGirth.sylvester_jacobian_even_det",
+    "DkqOddGirth.hankel_special_1",
+    "DkqOddGirth.hankel_special_2",
+    "DkqOddGirth.variety_point_gives_circuit_odd",
+    "DkqOddGirth.variety_point_gives_circuit_even",
+    "DkqOddGirth.forward_transfer_duality_pr_plus_G",
+    "DkqOddGirth.forward_transfer_duality_Gpr_plus_1",
+    "DkqOddGirth.forward_transfer_duality_general",
+    "DkqOddGirth.converse_transfer_duality_pole_free",
+    "DkqOddGirth.palindromic_annihilation",
+    "DkqOddGirth.completeness_G3",
+    "DkqOddGirth.completeness_G4",
+    "DkqOddGirth.E3_smooth_ge_five",
+    "DkqOddGirth.E3_gives_dual_circuits",
+    "DkqOddGirth.C4_smooth_all_odd",
+    "DkqOddGirth.Eplus_smooth_all_odd",
+    "DkqOddGirth.C4_to_Eplus_morphism",
+    "DkqOddGirth.C4_bai_discriminant_match",
+    "DkqOddGirth.C4_valid_point_exists_mod4_eq3",
+    "DkqOddGirth.C4_circuits_all_q_mod4_eq3",
+    "DkqOddGirth.C4_circuits_q13",
+    "DkqOddGirth.C4_circuits_q17",
+    "DkqOddGirth.C4_circuits_q29",
+    "DkqOddGirth.C4_circuits_q25"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT",
+      "math.AG"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C38",
+      "05C25",
+      "11T06",
+      "14G15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:50:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ee8c9872ac6c1273d91d20a9f9bd1824a6dc4e86",
+        "fork_repository": "PalomarArchive/abdulrahimiqbal--dkq-odd-girth--174aea838233",
+        "source_repository": "abdulrahimiqbal/dkq-odd-girth"
+      }
+    ]
+  },
+  "statement_hash": "sha256:ddfeabd1bb51a6d05ea8ba0049e22b32ca437c160ccf91032a891d21a8851f4e"
+}

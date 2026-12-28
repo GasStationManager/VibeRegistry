@@ -1,0 +1,72 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000152",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000152",
+  "version": 1,
+  "title": "Uniform Separation for Runners with a Free Common Shift",
+  "abstract": "For k ≥ 1, place k runners with distinct integer speeds and arbitrary starting points on the circle ℝ/ℤ and let ‖x‖ be the distance to the nearest integer. For a set V of k integers let Γ(V) be the minimum over phases α of the maximum over a shift s and a time t of min_v ‖s + α_v + v·t‖, and let a_k be the infimum of k·Γ(V) over all such V. Then 2·a_k/k is the length of the largest empty arc guaranteed at some time. For V in ℤ^r the time t ranges over (ℝ/ℤ)^r. This project formalizes the main results of the cited preprint. A forest lemma gives a_k ≥ 1 for k ≥ 2, with a_2 = 1. Uniform separation holds, a_k ≥ 1 + 10^(-600)/2 for every k ≥ 3, so inf_(k≥3) a_k > 1. The infimum of k·Γ(V) over sets of k integer vectors of any rank is again a_k. For k distinct positive integers with midpoint m and diameter D, k·max_t min_i ‖α_i + v_i·t‖ ≥ a_k − k·D/(4m) without the shift. For n ≥ 2 the grid {0,1}×{0,…,n−1} has 2n·Γ ≥ 1 + n/(4(n−1)), with equality at n = 2. For six runners a_6 = 48/35, attained exactly by six-term arithmetic progressions, for integers, integer vectors and real speeds. The integer sets with 6Γ < 24/17 are, up to translation and nonzero dilation, 012345, 012456, 012346 and 012347, with values 48/35, 18/13, 7/5 and 7/5, and 012567 has 24/17. The minima of k·Γ over sets not on a line are 3/2, 3/2, 25/16, 3/2 for k = 3, 4, 5, 6, and 3/2 is the value of the 2×3 grid. Without the shift, for fixed phases the infimum over distinct positive real speeds of sup_(t≥0) min_i ‖v_i·t + α_i‖ equals the infimum over distinct positive integer speeds. On the first unit window let L_1(v;α) = max_(0≤t≤1) min_i ‖v_i·t + α_i‖. Then k·L_1 ≥ √2 − 1 for real speeds v_i ≥ 1, allowing repeats. The infimum over distinct such speeds and phases is √2 − 1 for each positive even k. The odd infima tend to the same value. Not formalized are the soft proof of inf a_k > 1 by a limiting line system in Section 3, the table of minima by residue class modulo three and the Fourier comparison in Section 4, the exact values w_3, w_4, w_5 and the margin 1/288 of Lemma 4.2, Remark 4.1, the statement that inf L_1 = 0 without v_i ≥ 1, and the printed collision test. For the finite classification in Theorem 1.3, the Lean kernel evaluates a verified checker on decision-tree certificates with decide +kernel.",
+  "authors": [
+    "Daniel Dubats"
+  ],
+  "repository": "https://github.com/manthedan/lonely-runner-formal",
+  "commit": "26b0c8deb0fdca6700198f62379dcf0efceb9e14",
+  "project_path": "uniform-free-shift",
+  "declarations": [
+    "UniformFreeShift.uniform_separation",
+    "UniformFreeShift.one_lt_iInf_aConst",
+    "UniformFreeShift.exists_large_gap",
+    "UniformFreeShift.uniform_separation_rank",
+    "UniformFreeShift.uniform_separation_real",
+    "UniformFreeShift.isGLB_rank",
+    "UniformFreeShift.shifted_lower_bound",
+    "UniformFreeShift.grid_lower",
+    "UniformFreeShift.aConst_six_eq",
+    "UniformFreeShift.six_rank",
+    "UniformFreeShift.six_real",
+    "UniformFreeShift.six_lt_iff",
+    "UniformFreeShift.six_values",
+    "UniformFreeShift.noncollinear_minima",
+    "UniformFreeShift.sInf_real_eq_sInf_nat",
+    "UniformFreeShift.isGLB_real",
+    "UniformFreeShift.window_lower_bound",
+    "UniformFreeShift.window_sharp_even",
+    "UniformFreeShift.window_odd_tendsto",
+    "UniformFreeShift.joins_forest",
+    "UniformFreeShift.baseline",
+    "UniformFreeShift.baseline_aConst"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11J71",
+      "11B25",
+      "52C17"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T12:52:21Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "26b0c8deb0fdca6700198f62379dcf0efceb9e14",
+        "fork_repository": "PalomarArchive/manthedan--lonely-runner-formal--79a7fe74395f",
+        "source_repository": "manthedan/lonely-runner-formal"
+      }
+    ]
+  },
+  "statement_hash": "sha256:be3bab5b2b639e02991055264526f4174f6d50a66783ccc56f80e4731b1cbd9f"
+}

@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000222",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000222",
+  "version": 1,
+  "title": "Certified simple nonreal zero and lower bound >= 0.30527071302430734025933741421668949936919662459971549503767384451189551146161044 for the Epstein zeta heat flow (C_21b)",
+  "abstract": "Lean 4.36.0 formalization certifying an 80-digit rational lower bound t0Bound = 7631767825607683506483435355417237484229915614992887375941846112797387786540261 / (2.5 * 10^79) (= 0.30527071302430734025933741421668949936919662459971549503767384451189551146161044) for the heat-evolved completed Epstein zeta function epsteinH t z of the binary quadratic form m^2 + m n + 4 n^2 (discriminant -15, teorth/optimizationproblems constant 21b). The proof establishes two-step Gaussian Poisson theta symmetry and strip holomorphicity of epsteinPhi, proves an analytic strip trapezoidal quadrature error theorem via Poisson summation and rectangular Cauchy integration, encloses H(z0), H'(z0), and sup |H''(z)| on a closed disk in the upper half-plane via 576-bit and 256-bit outward-rounded integer interval arithmetic, and locates a simple non-real zero strictly in {Im z > 0} by a Newton-Kantorovich Banach contraction argument.",
+  "authors": [
+    "G. Du"
+  ],
+  "repository": "https://github.com/math-optimization-problems/c21b-epstein-dbn-constant",
+  "commit": "8c2ee406db37524f9ced023205abeab7c1154bc6",
+  "project_path": "lower-bound-lean",
+  "declarations": [
+    "EpsteinDBN.epstein_nonreal_simple_zero",
+    "EpsteinDBN.epstein_eventual_real_zeros_threshold"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CA"
+    ],
+    "msc2020": [
+      "11M41",
+      "30C15",
+      "65G20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T18:49:35Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8c2ee406db37524f9ced023205abeab7c1154bc6",
+        "fork_repository": "PalomarArchive/math-optimization-problems--c21b-epstein-dbn-constant--ddabc902e3c7",
+        "source_repository": "math-optimization-problems/c21b-epstein-dbn-constant"
+      }
+    ]
+  },
+  "statement_hash": "sha256:eeb8f02afb9a95b24c16323336c3ffb96f84c0d8c40053d605a09b5528360455"
+}

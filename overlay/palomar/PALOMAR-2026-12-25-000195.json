@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000195",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000195",
+  "version": 1,
+  "title": "Variation of the coefficients of a rational Lambert sum",
+  "abstract": "Lean proves the prime coloring in the abstract and the Boolean covering and odd face results. It derives all three variation bounds in the abstract from the relative hypergraph removal lemma of Conlon, Fox and Zhao.",
+  "authors": [
+    "twinheterodox"
+  ],
+  "repository": "https://github.com/twinheterodox/lambert-series-and-recurrences",
+  "commit": "25d47ed5e5d0888c54073a71532dd15c456c47c9",
+  "project_path": "lambert-sum-variation/lean",
+  "declarations": [
+    "LambertVariation.covering",
+    "LambertVariation.odd_face",
+    "LambertVariation.variation",
+    "LambertVariation.prime_coloring"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11J72"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:56:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "25d47ed5e5d0888c54073a71532dd15c456c47c9",
+        "fork_repository": "PalomarArchive/twinheterodox--lambert-series-and-recurrences--523780844e5d",
+        "source_repository": "twinheterodox/lambert-series-and-recurrences"
+      }
+    ]
+  },
+  "statement_hash": "sha256:259f1d14bb23a1c087386717562f9a6df0faef5aded8ef4e70f49b9960fa78c4"
+}

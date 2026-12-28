@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000098",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000098",
+  "version": 1,
+  "title": "The half-gap threshold for spectral-subspace rotation",
+  "abstract": "Let A be a self-adjoint operator, possibly unbounded, on a complex Hilbert space, whose spectrum splits into two nonempty closed parts at distance at least d > 0, and let V be a bounded self-adjoint operator with ‖V‖ < d/2. Then the spectral subspace of each part turns by less than a right angle: the spectral projection P of A for the part and the spectral projection Q of A + V for the points within d/2 of it satisfy ‖P − Q‖ < 1. The constant 1/2 is sharp: for A = diag(0, d) and V = diag(d/2, −d/2), both eigenvalues meet at the midpoint d/2 and ‖P − Q‖ = 1. This answers a question of Kostrykin, Makarov and Motovilov; Seelmann's earlier general bound was 0.4548.",
+  "authors": [
+    "Ezzeri Esa"
+  ],
+  "repository": "https://github.com/savarin/NLA-SP-01-subspace-rotation-threshold",
+  "commit": "bec777aca2bbf1b1fc0d6af792bfb1934a46cc63",
+  "project_path": null,
+  "declarations": [
+    "NLA.SP01.half_gap_threshold",
+    "NLA.SP01.half_gap_threshold_sharp",
+    "NLA.SP01.operator_half_gap_threshold",
+    "NLA.SP01.operator_half_gap_threshold_sharp"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.SP",
+      "math.FA"
+    ],
+    "msc2020": [
+      "47A55",
+      "15A42"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T08:50:00Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bec777aca2bbf1b1fc0d6af792bfb1934a46cc63",
+        "fork_repository": "PalomarArchive/savarin--NLA-SP-01-subspace-rotation-threshold--990bbbe32476",
+        "source_repository": "savarin/NLA-SP-01-subspace-rotation-threshold"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a51f4d00ee080aa83e33de0cf5d37d083482d51b23734494e56a5da91e47a5e2"
+}

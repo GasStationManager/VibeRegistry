@@ -1,0 +1,62 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000105",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000105",
+  "version": 1,
+  "title": "The least determining budget and decoding from any full clique",
+  "abstract": "Observations are maxima of linear scores in nonnegative integer directions. In positive dimension, let R be the first budget at which every profile has a strict win and its maximizing directions span, allowing ties in the span. For an irredundant list the least determining budget lies between R and 2R. Any full clique of directions costing at most R decodes the list up to permutation against lists no longer than the original, using observations of sums through 2R. With capacity m above the true size k, assume every profile wins strictly in an everywhere-positive integral direction and every facet has a nonnegative integral supporting normal. The least budget determining all future maxima is the largest of the minimum costs for these facet normals and for strict wins positive on each prescribed subset of min(d, m+1−k) coordinates in dimension d. Each listed price is attained by a feasible direction.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+  "project_path": "04-budgets",
+  "declarations": [
+    "Graviterra.Budgets.full_iff",
+    "Graviterra.Budgets.rank_necessary",
+    "Graviterra.Budgets.eventual_ready",
+    "Graviterra.Budgets.joint_equality",
+    "Graviterra.Budgets.has_clique",
+    "Graviterra.Budgets.clique_assignment",
+    "Graviterra.Budgets.decode_any",
+    "Graviterra.Budgets.doubled_suffices",
+    "Graviterra.Budgets.least_budgets",
+    "Graviterra.Budgets.primitive_minimum",
+    "Graviterra.Budgets.prices_attained",
+    "Graviterra.Budgets.prices_finite",
+    "Graviterra.Budgets.spare_at",
+    "Graviterra.Budgets.spare_budget"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:20:25Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:165c55b894b639220b5d085e61b7b154e1e8f88124cab14129bc3c2a7ce5d3f3"
+}

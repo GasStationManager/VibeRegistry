@@ -1,0 +1,64 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000244",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000244",
+  "version": 1,
+  "title": "NP-completeness of tiling simply connected regions with five Wang tiles having two colors and with three rectangles",
+  "abstract": "It is NP-complete to decide whether a finite simply connected region of the square grid can be tiled with a fixed set of five Wang tiles having two colors, or with a fixed set of three rectangles. For every set of fewer Wang tiles, fewer colors, or fewer rectangles, the problem is in P; thus, five Wang tiles, two colors, and three rectangles are the least possible numbers if and only if P ≠ NP. Here, tiles are translated and not rotated, and Wang tiles are unit squares with a color on each side, where neighboring tiles agree on their common side and the input prescribes the colors along the boundary of the region. The hardness results hold for the five Wang tiles 0000, 0010, 1110, 1011, and 0101 (colors on the north, east, south, and west sides) and for the three rectangles 97 × 3, 98 × 2938, and 122 × 148. The problem is also in P for every finite set of Wang tiles that show the same color on one of their four sides, and in NP for every finite set of Wang tiles or of rectangles. Both hardness proofs reduce from the feasibility problem of prefix-to-suffix rewriting programs, a problem on binary strings that is introduced for this purpose and proved NP-complete. The results on Wang tiles and on rewriting programs are original to this formalization. The result for three rectangles proves a conjecture of Pak and Yang (2013); Yang and Shen were the first to publish a proof of this conjecture, in a stronger form (arXiv:2612.31055), and the proof formalized here, for other rectangles, was developed independently and concurrently. The result for at most two rectangles is the theorem of Rémila (2005), of which this formalization gives an independent, self-contained proof.",
+  "authors": [
+    "Robert D. Barish"
+  ],
+  "repository": "https://github.com/RBarish-UTokyo/Wang-Rectangle-Simply-Connected-Region-Tiling-Complexity",
+  "commit": "51f09fd8df783bfd1afd2a43a8fe0cf8db8535eb",
+  "project_path": null,
+  "declarations": [
+    "Tiling.rewritingFeasibility_np_complete",
+    "Tiling.rectTiling_inNP",
+    "Tiling.wangTiling_inNP",
+    "Tiling.threeRectangles_inNP",
+    "Tiling.threeRectangles_np_complete",
+    "Tiling.fiveTiles_np_complete",
+    "Tiling.fiveTiles_binary_np_complete",
+    "Tiling.rectTiling_inP_of_length_le_two",
+    "Tiling.wangTiling_inP_of_length_le_four",
+    "Tiling.wangTiling_inP_of_constant_side",
+    "Tiling.leastPossible"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CC",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68Q17",
+      "68Q15",
+      "52C20",
+      "05B45",
+      "68Q42",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T20:15:34Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "51f09fd8df783bfd1afd2a43a8fe0cf8db8535eb",
+        "fork_repository": "PalomarArchive/RBarish-UTokyo--Wang-Rectangle-Simply-Connected-Region-Tiling-Complexity--87fe0f07f0f6",
+        "source_repository": "RBarish-UTokyo/Wang-Rectangle-Simply-Connected-Region-Tiling-Complexity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2c0a74cf6a032142343c436aa64ec6a7eabbe84dcb1ef77620bb201bfae30ac7"
+}

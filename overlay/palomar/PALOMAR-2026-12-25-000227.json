@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000227",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000227",
+  "version": 1,
+  "title": "Rigidity of the first wins at even budgets",
+  "abstract": "For integers B ≥ k ≥ 1, a word gives k+1 nonnegative integer probe counts. Its cost is their sum. One rival is assigned to each of the following contacts A_a in signed coordinates (h,z) in ℤ × ℤ^k. For every subset S of the indices 0 through k−1 there is a cube contact (1, indicator of S). For every S of size at least two there is a second contact of height 2 with entry +1 at min S, −1 on the rest of S and zero elsewhere. The prescribed wins are W_j = (2,e_j) for each unit vector e_j. The physical counts are P(h,z) = (h,z+h s), where s₀ = B−k and s_i = 1 for i > 0.\nA gain is the candidate score minus a rival score. A win requires every gain to be strictly positive. For physical_rigid, take real additive gains on the integer count lattice. For each rival a require g_a(P(A_a)) ≤ 0 at its own contact, g_a(P(A_b)) > 0 at every other contact b ≠ a in either family and g_a(P(W_j)) > 0 for every j. Among nonnegative integer counts of total at most 2B+1, a word wins if and only if it equals some P(W_j).\nFor k ≥ 0, B > 0 and B ≥ k, rigid uses these three signs directly on the signed lattice, with real additive gains at A_a, A_b and W_j. For h ≥ 0 and Bh + sum(z) ≤ 2B+1, a point wins exactly when it equals some W_j. For every k ≥ 0, expose gives integer additive gains equal to zero at each row's own contact. The gains in strict_rows are strictly negative there. In both constructions each row is strictly positive at every other contact and every prescribed win.\nFor every k ≥ 0, count gives the number of rivals plus k+1 as 2^(k+1). For any integer B, rank gives real linear independence of the k vectors P(W_j). For B ≥ k ≥ 1, sharp combines these facts with a nonnegative integer table of one candidate and 2^(k+1)−(k+1) rivals scoring by dot product. Each physical contact has cost from 1 through 2B. Its assigned rival strictly beats the candidate there and the candidate strictly beats all other rivals. Among all nonnegative integer counts through cost 2B+1, the only wins are the k vectors P(W_j), each of cost exactly 2B+1.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "0a31b897e42214b401f16b8c2016bc6dfe491e4f",
+  "project_path": "04-rigidity",
+  "declarations": [
+    "Graviterra.Rigidity.rigid",
+    "Graviterra.Rigidity.expose",
+    "Graviterra.Rigidity.strict_rows",
+    "Graviterra.Rigidity.count",
+    "Graviterra.Rigidity.rank",
+    "Graviterra.Rigidity.physical_rigid",
+    "Graviterra.Rigidity.sharp"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T19:07:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "0a31b897e42214b401f16b8c2016bc6dfe491e4f",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4997b3060877360da77e2ebebf07408ae912fa9e2f3a5d72d306e57ddc68ede5"
+}

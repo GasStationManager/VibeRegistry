@@ -1,11 +1,11 @@
 # Sign-off packet — Archon FirstProof Results
 
-*Generated 2026-12-21 09:59 UTC by `scripts/generate_signoff_packet.py`. Do not edit by hand.*
+*Generated 2026-12-28 10:45 UTC by `scripts/generate_signoff_packet.py`. Do not edit by hand.*
 
 - **Entry**: `archon-first-proof`
 - **Upstream**: https://github.com/frenzymath/Archon-FirstProof-Results @ `35550f2bc0a5`
 - **Lean**: leanprover/lean4:v4.28.0
-- **Machine checks**: comparator, nanoda — overall **pass** at 2026-12-20T07:39:14Z
+- **Machine checks**: comparator, nanoda — overall **pass** at 2026-12-27T08:13:38Z
 - **Informal statements**: none adopted yet — run `python3 scripts/fetch_blueprint_statements.py entries/archon-first-proof.toml`
 
 ## What you are attesting

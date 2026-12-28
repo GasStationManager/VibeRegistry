@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000164",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000164",
+  "version": 1,
+  "title": "Polylogarithmic Decision Region Determination: Operational SGSD Minimax and Expected-Cost Policy Guarantees, Universal Chvatal Greedy Covers, and Single-Blocker Lower Bounds",
+  "abstract": "Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide) of the operational Stem-Greedy Splitting and Doubling (SGSD) decision-tree policies, universal Chvatal greedy minority-cover obstacle certificates, and linear single-blocker lower bounds for general Decision Region Determination (DRD) with overlapping decision regions, arbitrary finite test outcome alphabets, and nonuniform rational test costs (adapting and formalizing Voskresenskii, doi:10.5281/zenodo.25430043): (1) Existence and universal H_m = sum_{k=1}^m 1/k harmonic approximation over every execution of Chvatal's weighted greedy minority-cover rule (GreedyCover), paired with the greedy obstacle lower-bound contrapositive (NoCheapCover); (2) Operational OPT-oblivious minimax SGSD policy (SgsdMinimaxTree): proves execution existence for every feasible DRD instance and proves that EVERY decision tree produced by SgsdMinimaxTree is valid and achieves worst-case path cost at most floor(log_2 |U|) * H_{|U|} * B against every valid decision tree of worst-case path cost <= B; (3) Operational OPT-oblivious expected-cost SGSD policy (SgsdExpectedTree, Section 3 / Theorem 1 of doi:10.5281/zenodo.25430043): specifies the complete zero-cost/zero-mass preprocessing, budget-doubling and exact beta*-restart phase loop (where restart-budget activity not-ParkedAt at B and parkedness on [2a, B) are evaluated relative to the phase's chosen majority map b, while the round chooses a majority map anew so an equal-count tie choice can immediately park the round without issuing a query), existential Step-1 GreedyCover stem termination (requiring Step 1 whenever ANY tied GreedyCover execution meets the H_m * B cost cap, as round_step2 is gated by not-Step1Available), and Step-2 maximum weighted minority-density splitting under the pre-query spend threshold tau < 4 B checked before each Step-2 query (allowing a final B-affordable query to bring round spending up to 5 B), proving execution existence for every feasible finite DRD instance and proving that EVERY decision tree produced by SgsdExpectedTree is valid and achieves expected query cost 3 * E[cost(t_alg, U)] <= 16 * (5 + H_{|U|}) * floor(log_2 |U|) * E[cost(t_opt, U)] (and E[cost(t_alg, U)] <= 7 * (5 + H_{|U|}) * floor(log_2 |U|) * E[cost(t_opt, U)]) against every valid decision tree t_opt on U; and (4) Exact (3/4)|I|(|I|+1) vs. 2|I| (Theta(|U|) * OPT) U-summed expected-cost separation on a DRD instance with finite target support U (|U| = |I|) and Boolean outcomes, proved when both unrestricted trees and SingleBlockerTree policies are required to be globally valid on every hypothesis h : H (including hypotheses outside U).",
+  "authors": [
+    "Aleksei Voskresenskii"
+  ],
+  "repository": "https://github.com/patators-commits/drd-sgsd-polylog-approximation",
+  "commit": "b5c3910e4f64b901e14709eb1d4566c83f6ca07d",
+  "project_path": null,
+  "declarations": [
+    "DrdSgsd.chvatal_greedy_harmonic_and_obstacle_certificate",
+    "DrdSgsd.sgsd_minimax_policy_polylog_approximation",
+    "DrdSgsd.sgsd_expected_cost_policy_polylog_approximation",
+    "DrdSgsd.single_blocker_linear_separation"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.DS",
+      "math.OC",
+      "cs.AI"
+    ],
+    "msc2020": [
+      "68W25",
+      "90C27",
+      "68T05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:39:06Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b5c3910e4f64b901e14709eb1d4566c83f6ca07d",
+        "fork_repository": "PalomarArchive/patators-commits--drd-sgsd-polylog-approximation--e8d267805700",
+        "source_repository": "patators-commits/drd-sgsd-polylog-approximation"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4c7222e26b550078dfaa45918d6e6d1d268521ff21fbd6fa42fb47a9c2823a56"
+}

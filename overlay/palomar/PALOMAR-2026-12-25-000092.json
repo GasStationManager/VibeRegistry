@@ -1,0 +1,55 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000092",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000092",
+  "version": 1,
+  "title": "The extension spectrum of six-position planes in binary codes of length 48",
+  "abstract": "In an eight-dimensional binary length 48 code with nonzero weights in {20,24,28}, a plane of column mass six lies in at most five or exactly seven three-flats of mass eight. All seven possible counts occur in full-support examples. Both counts five and seven occur in one full-support example. The proof counts fibres, permits repeated and zero columns, and establishes multiplicity and incidence theorems for the full-support length 42 quotient with 64 messages.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/three-weight-code-involutions",
+  "commit": "bf874f1c308772527960d20506abfce3b35f74b4",
+  "project_path": "results/flat-extensions",
+  "declarations": [
+    "FlatPlane.gap",
+    "FlatPlane.both",
+    "FlatGap.doubles",
+    "FlatGap.fano",
+    "FlatGap.all_matched",
+    "FlatPlane.spectrum"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B05",
+      "05B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T07:51:19Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "bf874f1c308772527960d20506abfce3b35f74b4",
+        "fork_repository": "PalomarArchive/Ranbaixin--three-weight-code-involutions--4cf6d5c5c0cb",
+        "source_repository": "Ranbaixin/three-weight-code-involutions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:f8078a5e40381ff7c56672fa881d5b8adcad32c3a593aad776fffb7a79735b31"
+}

@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000240",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000240",
+  "version": 1,
+  "title": "The terminal velocity of a softening spring",
+  "abstract": "Complete Lean proof of an asymptotic formula, with its first correction and a uniform error bound, for the limiting velocity of x'' + lam^2 exp(-2 phi(t)) x = 0 as lam tends to infinity, for a general class of profiles phi, and of the aging spring x'' + exp(-eps t^p) x = 0 for every p > 0. The Bessel functions J0 and Y0 that the proof needs are built from one Laplace integral.",
+  "authors": [
+    "Christian Rolando"
+  ],
+  "repository": "https://github.com/LegatronX/lean-asymptotics",
+  "commit": "221bde919c7b61b8c9171481c263926895ebdf7b",
+  "project_path": null,
+  "declarations": [
+    "AgingSpring.terminal_velocity",
+    "AgingSpring.aging_spring"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math-ph"
+    ],
+    "msc2020": [
+      "34E20",
+      "34E05",
+      "34L40",
+      "81U05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T19:59:08Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "221bde919c7b61b8c9171481c263926895ebdf7b",
+        "fork_repository": "PalomarArchive/LegatronX--lean-asymptotics--8d668ac71113",
+        "source_repository": "LegatronX/lean-asymptotics"
+      }
+    ]
+  },
+  "statement_hash": "sha256:fd76f81a3e6df80ec988956f27238e4f4e4eabdbaf1f45bd2cffc38df2d745dc"
+}

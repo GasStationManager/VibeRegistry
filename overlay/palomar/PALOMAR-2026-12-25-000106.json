@@ -1,0 +1,87 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000106",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000106",
+  "version": 1,
+  "title": "Stability and sharp cyclic bounds for determining panels",
+  "abstract": "For k real profiles in d ≥ 2 dimensions, assume each wins strictly at a positive integral word. A panel determines the score at capacity m > k if agreement on that panel by any family of at most m real profiles implies agreement at every natural word. For a score admitting a finite optimum n, each profile without a positive strict witness in the panel adds at least m+1−k measurements above n. Below that excess the same panel determines the score at every finite capacity. The gap is attained for every m ≥ 2 when k=1 and d=m+1. The cyclic minimum and maximum each have a fixed nonnegative integer realization and a fixed panel simultaneously optimal at all spare capacities.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+  "project_path": "04-cyclic",
+  "declarations": [
+    "Graviterra.Cyclic.defect_bound",
+    "Graviterra.Cyclic.capacity_gap",
+    "Graviterra.Cyclic.gap_attained",
+    "Graviterra.Cyclic.uniform_extrema",
+    "Graviterra.Cyclic.budget_frontier",
+    "Graviterra.Cyclic.even",
+    "Graviterra.Cyclic.odd",
+    "Graviterra.Cyclic.scaled_even",
+    "Graviterra.Cyclic.endpoint",
+    "Graviterra.Cyclic.simplex",
+    "Graviterra.Cyclic.count_mono",
+    "Graviterra.Cyclic.count_growth",
+    "Graviterra.Cyclic.count_lower",
+    "Graviterra.Cyclic.threshold_one",
+    "Graviterra.Cyclic.specified",
+    "Graviterra.Cyclic.inverse",
+    "Graviterra.Cyclic.threshold_iff",
+    "Graviterra.Cyclic.growth",
+    "Graviterra.Cyclic.mono",
+    "Graviterra.Cyclic.subadd",
+    "Graviterra.Cyclic.upper",
+    "Graviterra.Cyclic.saturation",
+    "Graviterra.Cyclic.search_bound",
+    "Graviterra.Cyclic.planar_count",
+    "Graviterra.Cyclic.planar",
+    "Graviterra.Cyclic.planar_inputs",
+    "Graviterra.Cyclic.spatial_count",
+    "Graviterra.Cyclic.spatial",
+    "Graviterra.Cyclic.middle_inputs",
+    "Graviterra.Cyclic.four_count",
+    "Graviterra.Cyclic.four_inverse",
+    "Graviterra.Cyclic.four_root",
+    "Graviterra.Cyclic.four_inputs",
+    "Graviterra.Cyclic.hundred",
+    "Graviterra.Cyclic.sandwich",
+    "Graviterra.Cyclic.polynomial",
+    "Graviterra.Cyclic.threshold_order",
+    "Graviterra.Cyclic.spare_order",
+    "Graviterra.Cyclic.spare_small"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:24:41Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4508c840f8f8f93bc218ba7a3b4a4445a78f3465",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6a2b173e5d29e8205ba45a089e0e11a46db94cfd11f292863139f94847e902f6"
+}

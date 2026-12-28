@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-04-000079",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-04-000079",
+  "version": 3,
+  "title": "Reducing uniform Nash equilibrium payoff existence in finite stochastic games to games with deterministic transitions and one unit prize per stage",
+  "abstract": "The universal existence of a uniform Nash equilibrium payoff in finite stochastic games with public monitoring is equivalent to universal existence with deterministic transitions. It remains equivalent when every stage pays one unit to one player and zero to the others. Any counterexample gives a deterministic counterexample with one additional strategic player. The payoff vector is fixed across tolerances, and at each tolerance the same profile and threshold cover every initial state, later horizon, and unilateral behavioral deviation. The general existence question remains open.",
+  "authors": [
+    "Bo Cowgill"
+  ],
+  "repository": "https://github.com/bocowgill/deterministic-game-reduction",
+  "commit": "d41b3d4e0f1f067da343312db8be63dbe715a107",
+  "project_path": null,
+  "declarations": [
+    "PalomarReduction.fullReduction",
+    "PalomarReduction.deterministicCounterexample"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "econ.TH",
+      "math.OC"
+    ],
+    "msc2020": [
+      "91A15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T04:47:59Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d41b3d4e0f1f067da343312db8be63dbe715a107",
+        "fork_repository": "PalomarArchive/bocowgill--deterministic-game-reduction--2b66fd60402f",
+        "source_repository": "bocowgill/deterministic-game-reduction"
+      }
+    ]
+  },
+  "statement_hash": "sha256:8f59f13ed744caf4c90958cb028d7275775923072d108db713a162747d8b73cd"
+}

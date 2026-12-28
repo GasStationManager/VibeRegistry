@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000214",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000214",
+  "version": 1,
+  "title": "Six-dimensional sections of cubic signs of sum -184",
+  "abstract": "A sign has values +1 and -1. Cubic and quadratic mean degree at most three and two, respectively, in the binary exponent. Write D_v g(x) = g(x+v)g(x). A nine-bit cubic sign g of sum -184 has an affine six-dimensional section of sum -36. Its parameter space splits as a direct sum U + W of two three-dimensional subspaces. There are distinguished points a in U and b in W. The sign at (r,s) is positive exactly when exactly one of r = a and s = b holds. It is negative at (a,b). For each nonzero direction v with autocorrelation 256 and radical of D_v g of size 128, after translating g there exist independent linear forms A,B vanishing on v for which D_v g is negative precisely at A=B=0. A third form L satisfies L(v)=1. In the other three fibres of (A,B), there exist six-dimensional sections parallel to the common kernel of A,B,L whose sums are (-36,-36,-20) or (-36,-28,-28) up to permutation. For three six-bit cubic signs f,g,h with pointwise products fg and fh quadratic, if their sums are in nondecreasing order and total -92, the ordered sum triple is (-36,-36,-20) or (-36,-28,-28). Pointwise multiplication of a six-bit cubic sign by a quadratic sign preserves its integer sign sum modulo 8.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/three-weight-code-involutions",
+  "commit": "eb1a92e5d3e83e8ee8245fb05d8d3264d148740d",
+  "project_path": "results/twist48",
+  "declarations": [
+    "SliceStatement.Unrestricted.Twist.six_split",
+    "SliceStatement.Unrestricted.Twist.profiles_at",
+    "SliceStatement.Unrestricted.Twist.triples",
+    "SliceStatement.Unrestricted.Twist.bias"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B05",
+      "05B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T18:13:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "eb1a92e5d3e83e8ee8245fb05d8d3264d148740d",
+        "fork_repository": "PalomarArchive/Ranbaixin--three-weight-code-involutions--4cf6d5c5c0cb",
+        "source_repository": "Ranbaixin/three-weight-code-involutions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:9cead2d4e88d4c6efa6fcd78941348d8b615682aea71fda75ff227e8878e60e8"
+}

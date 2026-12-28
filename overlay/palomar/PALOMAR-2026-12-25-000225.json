@@ -1,0 +1,60 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000225",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000225",
+  "version": 1,
+  "title": "Finiteness in the generalized Brocard–Ramanujan problem",
+  "abstract": "Let P be a fixed integer polynomial of degree d ≥ 2. The equation P(m) = n! has only finitely many solutions with n a nonnegative integer and m an integer. This includes n! + 1 = m². If P is unbounded above, the distance from n! to the nearest value of P on either side is (n!)^(1−1/d+o(1)). Otherwise the nearest value is eventually the maximum of P on the integers.\nWrite N = κuᵈ with κ dth-power-free. For fixed d and sufficiently large N = n!, the least height of a degree-d integer polynomial representing N is κ. Here height means the largest absolute value of a coefficient. Allowing an error of at most N^(1−1/d−ε) for fixed ε > 0 leaves the minimum unchanged. Each signed error attained at this height gives exactly two polynomial–argument pairs, related by a change of sign in the variable. Fix 0 < δ < 1 and put Y = N^((1−δ)/(2d+1)). For height at most Y and |r| ≤ Y, every representation P(m) = N + r has a unique form P(X) = κ(aX+b)ᵈ + r with a, b integral and am+b = u. For d ≥ 3 this holds up to |r| ≤ N^((2−δ)/(2d+1)).\nFor sufficiently large products N of factorials and prescribed |r| ≤ Y, minimizing the height of κ(X+h)ᵈ + r over integral h gives the exact minimum for N + r. A fixed P represents products of s factorials for infinitely many tuples precisely when s ≥ d and P(X) = a(X+h)ᵈ for integers a, h with a > 0 or d odd. For monic quadratics representing n!, the least height is (n!)^(1/4+o(1)) and eventually lies within two of the square root of the gap from 4n! to the next square.",
+  "authors": [
+    "Adam Henriksson"
+  ],
+  "repository": "https://github.com/ad-he-nx/brocard-ramanujan-lean",
+  "commit": "8c9e6242153a0a4dda1e1634cdc10e62b066869a",
+  "project_path": null,
+  "declarations": [
+    "BrocardRamanujan.factorial_finiteness",
+    "BrocardRamanujan.classical_finiteness",
+    "BrocardRamanujan.factorial_distance",
+    "BrocardRamanujan.bounded_distance",
+    "BrocardRamanujan.factorial_minimum",
+    "BrocardRamanujan.minimizing_pairs",
+    "BrocardRamanujan.two_per_error",
+    "BrocardRamanujan.factorial_rigidity",
+    "BrocardRamanujan.shifted_minimum",
+    "BrocardRamanujan.infinitely_many_products",
+    "BrocardRamanujan.monic_quadratic_minimum"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11D45",
+      "11D85",
+      "11D75"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T19:00:41Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "8c9e6242153a0a4dda1e1634cdc10e62b066869a",
+        "fork_repository": "PalomarArchive/ad-he-nx--brocard-ramanujan-lean--44d68ff730fd",
+        "source_repository": "ad-he-nx/brocard-ramanujan-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:00ffd659351dfaa80875b2c213cd3add139d56e7da37590fa7f350a8852c8a9a"
+}

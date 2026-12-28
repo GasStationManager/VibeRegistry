@@ -1,0 +1,65 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000056",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000056",
+  "version": 2,
+  "title": "Strong Chromatic Index at Most 56 for Maximum Degree at Most 6, at Most 79 for Maximum Degree at Most 7, and at Most 2Δ² − 2Δ − 6 for Every Maximum Degree Δ ≥ 8 (Erdős Problem #149)",
+  "abstract": "Erdős Problem #149 is the Erdős–Nešetřil conjecture that every finite simple graph G of maximum degree Δ satisfies sq(G) <= (5/4) Δ² when Δ is even (45 at Δ = 6) and sq(G) <= (5Δ² - 2Δ + 1)/4 when Δ is odd (58 at Δ = 7); it is open and is not claimed. This entry proves in Lean 4 (Mathlib only) unconditional upper bounds: sq(G) <= 56 for every finite simple graph G with Δ(G) <= 6 (Erdos149.degree_six), sq(G) <= 79 for every finite simple graph G with Δ(G) <= 7 (Erdos149.degree_seven), and the uniform bound sq(G) <= 2d² - 2d - 6 for every integer d >= 8 and every finite simple graph G with Δ(G) <= d (Erdos149.uniform_bound; 106 at d = 8, also compared as Erdos149.degree_eight), with no connectivity, regularity, girth, density, bipartiteness or triangle-freeness hypothesis. Fifteen statements are compared: degree_six, degree_seven, uniform_bound and degree_eight, the main theorems; regular_reduction, which reduces a graph of maximum degree at most d (d >= 2) to its d-regular connected components when (2d - 3)d < k (its applications here are (d, k) = (6, 56), (7, 79) and (d, 2d² - 2d - 6) for every d >= 8); six_irregular, the case of a graph with no 6-regular vertex set; girth_component and six_girth, the case of components without triangles or 4-cycles, where an independent transversal of the d branches gives a monochromatic matching that saves d - 1 colours on the root's spokes (five at d = 6, six at d = 7, and d - 1 at every d >= 8); six_no_triangle and six_triangle_free, the triangle-free 6-regular case with 4-cycles; seven_no_triangle and seven_triangle_free, the triangle-free 7-regular case, where the demand number 4 is closed by a double count that yields a sixth precoloured edge and a third colour; and fan_exists, spoke_complete and triangle_component, the case of components of maximum degree d >= 6 with a triangle, where a triangle fan, a remote-conflict bound of (d - 3)(d - 1) + (d - 1)d and a monochromatic set of d - 4 remote edges at a tight triangle vertex (a pair at d = 6, a triple at d = 7) complete the colouring for (d, k) = (6, 56) and (7, 79). The uniform bound (introduced in version 0.4.0; version 0.4.1 is a wording- and metadata-only update with identical Lean sources and comparator configuration) uses the same machinery at k = 2d² - 2d - 6 for every d >= 8: the rooted scheme then has a slack of d - 8, so that the witness set of the demand number supplies the precoloured branch matching through an exchange bound and a degeneracy colouring (SquareUniform.lean), and at a triangle a semi-tight vertex (every wing with at least limit - 2 remote conflicts) has pairwise non-adjacent outside neighbours with d - 3 fresh branch vertices each, which gives one precoloured remote edge per outside neighbour and three light wings (TriangleUniform.lean). It improves, by 6 at every Δ >= 8 (106 against 112 at Δ = 8), the bound 2Δ(Δ - 1) of Brooks' theorem, which is the published explicit unrestricted bound on 8 <= Δ < 1275 (the refereed asymptotic bounds need Δ sufficiently large, and the conjectured bound is claimed only for Δ >= 1275). The definitions SimpleGraph.StronglyIndependent, SimpleGraph.IsStrongEdgeColoring and SimpleGraph.strongChromaticIndex are those of google-deepmind/formal-conjectures at commit ecc6eb8fff91580c0a16ad135adae1d1323b2c35, byte for byte, and Erdos149.degree_six, Erdos149.degree_seven and Erdos149.degree_eight use the quantification of the cubic case Erdos149.erdos_149.variants.max_degree_le_three (a statement only in the upstream file) with 6 and 56, with 7 and 79, and with 8 and 106 in place of 3 and 10; Erdos149.uniform_bound is the same quantification with a general maximum degree d >= 8 in place of 3 and the bound 2d*d - 2*d - 6 in place of 10. The bound 56 improves the published bound 57 of Runze Wang (arXiv:2609.33945). The published unrestricted bound at Δ = 7 given by Brooks' theorem is 2Δ(Δ - 1) = 84; the bound 79 improves it. The internal stage Erdos149.girth_component proves again, for d-regular components of girth at least 5, the bound 2d² - 3d + 2 that Zang (arXiv:1510.00785) proved for graphs of girth at least 5. In unrefereed prose without a proof-assistant formalization, Tomás Correia's Zenodo preprint (zenodo:25408224, with a Python verification suite and formalization listed as pending) claims sharper explicit finite-degree bounds: min(2d² - 3d + 1 for d <= 16, floor(1.91 d²)) for d >= 5 (specifically 2d² - 3d + 1 for 5 <= d <= 16, giving 55 at Δ = 6, 78 at Δ = 7 and 105 at Δ = 8; 2d² - 3d for 17 <= d <= 33; and floor(1.91 d²) for d >= 34). Separately, the unrefereed Peng–Wu Zenodo preprint (zenodo:25033813, in prose without a formalization) claims the conjectured bound for Δ >= 10^1000 and an asymptotic upper bound 5Δ²/4 + O(Δ log Δ) with an unspecified implied constant; that asymptotic expression is smaller than 2Δ² - 2Δ - 6 as Δ -> infinity, but without an explicit error constant it does not establish which bound is smaller at a given intermediate degree such as Δ = 8, in contrast to explicit finite-degree bounds such as Brooks' 2Δ(Δ - 1), Correia's unrefereed finite-degree claim 2d² - 3d + 1, and our kernel-checked uniform bound 2d² - 2d - 6 for all d >= 8. In our documented searches conducted on 20, 21, 24 and 25 December 2026 across GitHub (repositories and code), google-deepmind/formal-conjectures (files, issues, PRs and BoltonBailey/formal-conjectures-ai-review), the Palomar Registry, erdosproblemaday.com, erdosproblems.com / teorth/erdosproblems, erdosproblems.ai, arXiv, Zenodo, OEIS and web search, covering the intermediate unrestricted degrees Δ in {6, 7, 8} and the explicit uniform range 8 <= Δ < 1275 before large-Δ asymptotic thresholds, no stronger matching Lean 4 formalization was found at the search date. A separate Lean 4 development (methuku-git-hub/erdos-nesetril-lean) targets sufficiently large maximum degree Δ; accordingly, our intermediate-degree search does not establish a global ranking of formalized or uniform bounds across all degrees, and any comparison beyond the searched sources and intermediate degree ranges is qualified because the broader literature was not exhaustively surveyed. The conjectured bounds 45 at Δ = 6, 58 at Δ = 7, 80 at Δ = 8 and the general conjecture remain open.",
+  "authors": [
+    "Nicolas Fernando Martini"
+  ],
+  "repository": "https://github.com/rolottr/erdos-149-strong-chromatic-six",
+  "commit": "68a49deabb34279fd381d1d7277e1a04991b02a7",
+  "project_path": null,
+  "declarations": [
+    "Erdos149.degree_six",
+    "Erdos149.regular_reduction",
+    "Erdos149.six_irregular",
+    "Erdos149.six_girth",
+    "Erdos149.girth_component",
+    "Erdos149.six_no_triangle",
+    "Erdos149.six_triangle_free",
+    "Erdos149.fan_exists",
+    "Erdos149.spoke_complete",
+    "Erdos149.triangle_component",
+    "Erdos149.seven_no_triangle",
+    "Erdos149.seven_triangle_free",
+    "Erdos149.degree_seven",
+    "Erdos149.uniform_bound",
+    "Erdos149.degree_eight"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C15",
+      "05C35",
+      "05C70",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:01:22Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "68a49deabb34279fd381d1d7277e1a04991b02a7",
+        "fork_repository": "PalomarArchive/rolottr--erdos-149-strong-chromatic-six--d12e13cb4beb",
+        "source_repository": "rolottr/erdos-149-strong-chromatic-six"
+      }
+    ]
+  },
+  "statement_hash": "sha256:395ac5d97c923a6ff3716b53d3ef0eb93e371ce38812224ba7ea3693c6a65687"
+}

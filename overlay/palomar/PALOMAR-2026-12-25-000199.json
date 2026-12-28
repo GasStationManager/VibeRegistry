@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000199",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000199",
+  "version": 1,
+  "title": "The edge Folkman numbers F_e(3,5;13) = 18 and F_e(4,4;17) = 22",
+  "abstract": "G -> (a,b) means that every colouring of the edges of G in red and blue contains a red K_a or a blue K_b. The edge Folkman number F_e(a,b;q) is the least number of vertices of a graph without K_q such that G -> (a,b). We prove F_e(3,5;13) = 18, a value that C. A. Wood found in 2013 with a SAT solver, and F_e(4,4;17) = 22, for which the bounds 22 (S. Lin 1972) and 25 (N. Kolev 2011) were known. The upper bounds are attained by the joins K_8 + C_5 + C_5 and K_12 + C_5 + C_5. We also show that K_7 + Q does not arrow (3,5), where Q is the complement of the circulant graph on 13 vertices with distances 1 and 5, which answers a question of N. D. Nenov (2010).",
+  "authors": [
+    "Ernest Fadeev"
+  ],
+  "repository": "https://github.com/BIOSxDELIRIUM/edge-folkman-numbers-lean",
+  "commit": "d601e449dc8b83b2187d30f65501fb2b4cfb7eea",
+  "project_path": null,
+  "declarations": [
+    "Folkman.arrows_K8_C5_C5",
+    "Folkman.arrows_K12_C5_C5",
+    "Folkman.edgeFolkman_3_5_13",
+    "Folkman.edgeFolkman_4_4_17",
+    "Folkman.not_arrows_K7_Q"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C55",
+      "05D10",
+      "05C15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:10:45Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d601e449dc8b83b2187d30f65501fb2b4cfb7eea",
+        "fork_repository": "PalomarArchive/BIOSxDELIRIUM--edge-folkman-numbers-lean--a0343db82b78",
+        "source_repository": "BIOSxDELIRIUM/edge-folkman-numbers-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5539603a69b6b303c2cc848bc7d64e58c6f0e15061f75e0e83d944973cf90017"
+}

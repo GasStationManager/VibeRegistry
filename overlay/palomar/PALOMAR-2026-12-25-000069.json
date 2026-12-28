@@ -1,0 +1,57 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000069",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000069",
+  "version": 1,
+  "title": "Undecidability of Strict Stability for Finite Families of Rational Matrices (Blondel–Tsitsiklis / Jungers Open Problem, All-Dimensions Formulation)",
+  "abstract": "Standalone Lean 4.35.0 formalization over Mathlib proving that strict stability—equivalently, the strict Rota–Strang joint spectral radius inequality `JSR(A) < 1`—is undecidable for nonempty finite families of rational square matrices of positive dimension, even under the uniform product-boundedness promise, and that the critical boundary `JSR(A) = 1` is not recursively enumerable. This resolves negatively the uniform all-dimensions formulation (Jungers 2009, §2.2.3, Open Question 1) of the decidability problem raised as Open Problem 2 by Blondel and Tsitsiklis (1999). The proof combines three modular ingredients across 91 internal Lean modules: (1) adapting a complex 2×2 folding identity and odd-order root-of-unity filter from Du (hexagon:2612.02259v1) together with a coefficientwise scalar-descent argument over ℚ (adapting the linear-functional argument in module `P.Elimination.W.WittEliminationScalarDescent` of the Alpöge–Anonymous–Claude Lean proof suite from Witt-polynomial substitution to word-indexed interpolation) and a generalized Hankel inverse to obtain a single pair of rational matrices whose products remain uniformly bounded while enforcing arbitrarily long 2-adic paperfolding words; (2) constructing a fixed bounded-speed multi-wire controller whose synchronized 2-adic clocks simulate a universal counter machine (built via counter-machine compilation adapted from openai/math commit 0a7d702b under Apache-2.0) with input `n` encoded by a periodic counter of length `2^(2^n)`; and (3) tensoring wire payloads over the controller's phase graph so that simultaneous extraction and Tychonoff compactness equate non-decay with infinite non-halting runs, while finite-address lookup makes the reduced-fraction matrix table map `n ↦ table(A_n)` primitive recursive. `Challenge.lean` defines `Table`, `wordProd`, `StrictlyStable`, `ProductBounded`, `largestRow`, `jointSpectralRadius`, `fraction`, `table`, and `halts` directly on Mathlib interfaces—all 9 explicitly audited in `comparator.json`—and states the 5 audited theorems `radius_iff`, `halting_reduction`, `boundary_not_re`, `joint_spectral_radius_undecidable`, and `strict_stability_undecidable`. Scope boundary: the reduction keeps the number of matrices `k` fixed while the matrix dimension `d_n` grows with `n`; the fixed-dimension decidability variant (fixed `(n, m)`) remains open and out of scope. Background remarks on norm independence, the Berger–Wang formula, semidecidability of `JSR(A) < 1`, and the non-constructive implication for the rational Lagarias–Wang finiteness conjecture are external literature context not formalized here. `Solution.lean` matches `Challenge.lean` in Lean 4.35.0 under the Apache-2.0 license across 91 internal modules under `StrictStabilityImpl/` with zero `sorry` outside Challenge.lean, zero `native_decide`, zero `_private` constants in Challenge.lean, and strictly the three standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).",
+  "authors": [
+    "Toru Tanaka"
+  ],
+  "repository": "https://github.com/truth-mines/strict-stability-undecidable",
+  "commit": "04ac73f4e0f00539d4822cbaa6722166caf07399",
+  "project_path": null,
+  "declarations": [
+    "StrictStability.radius_iff",
+    "StrictStability.halting_reduction",
+    "StrictStability.boundary_not_re",
+    "StrictStability.joint_spectral_radius_undecidable",
+    "StrictStability.strict_stability_undecidable"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.OC",
+      "math.DS",
+      "math.LO"
+    ],
+    "msc2020": [
+      "15A60",
+      "03D35",
+      "15A18",
+      "93D05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T05:03:53Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "04ac73f4e0f00539d4822cbaa6722166caf07399",
+        "fork_repository": "PalomarArchive/truth-mines--strict-stability-undecidable--e6d4cda0d970",
+        "source_repository": "truth-mines/strict-stability-undecidable"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e1497f95c3384fe1868dad8eef523442db8fd4ebf8e3d479164bdc14a41b85c1"
+}

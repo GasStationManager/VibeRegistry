@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000111",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000111",
+  "version": 1,
+  "title": "Spectral Gap and Exact Structural Rigidity for Almost Perfect Additive Complements",
+  "abstract": "Unconditional, sorry-free Lean 4 + Mathlib formalization of the companion preprint (doi:10.5281/zenodo.25578090), resolving Conjecture 1.3 and overcoming the Section 5.1 subsequence-loss barrier of van Doorn, Liu, and Tang (arXiv:2610.35027) for infinite almost perfect additive complements A, B in N. The compared Challenge suite establishes: (1) AdditiveComplementsGap.main_theorem (Preprint Theorem 1.2): whenever infinite almost perfect additive complements A, B satisfy upperRatio A B < 8/5, writing a_0 = sInf A, b_0 = sInf B, A' = shiftSet A a_0, and B' = shiftSet B b_0, we have minExcess A' B' = 1, rep A B n <= 1 for every n : N, existence of M >= 1 and a direct-sum modular factorization C_0 (+) D_0 == Z/MZ (IsModFactorization M C_0 D_0) such that up to swapping A and B we have A = modBinaryA a_0 M C_0 and B = modBinaryB b_0 M D_0, and upperRatio A B = 3/2; (2) AdditiveComplementsGap.spectral_gap_theorem (Preprint Corollary 1.3): for every infinite almost perfect pair (A, B), upperRatio A B = 3/2 or 8/5 <= upperRatio A B <= 2; (3) AdditiveComplementsGap.characterization_iff (Preprint Corollary 1.4): exact iff classification of almost perfect additive complements with upperRatio A B < 8/5 as affine-shifted modular binary lifts up to swap; (4) AdditiveComplementsGap.modBinary_properties (Preprint Proposition 2.3), upperRatio_ebin_eq_three_halves (Chen-Fang canonical binary pair sharpness), and upperRatio_le_two (Preprint Lemma 2.1(3)); (5) AdditiveComplementsGap.exact_endpoint_asymptotics (Preprint Theorem 3.6, Step 1 {2/3, 1/3} endpoint localization at all large minimal-excess levels) and AdditiveComplementsGap.pure_polynomial_rigidity (Preprint Theorem 6.3, Step 4 pure polynomial rigidity in Z[X] via UFD divisibility and shifted discrete Parseval-AM-GM). Sharpness constructions at or above 8/5 (such as the constant radix-3 pair at 8/5 and the Section 5.1 mixed-radix example) are outside the scope of the Lean theorems in Challenge.lean; separately, the standalone Python script scripts/verify_examples.py runs finite numerical checks on seven specific modular binary lifts (M in {1, 4, 8, 12, 16, 25}) at finite truncation levels (k_levels in {3, 4}), three specific unit-circle-root polynomials, a 10,001-point grid check of the Step 1 trigonometric barrier, and finite recurrence evaluations (constant radix 2 for 200 steps, constant radix 3 for 200 steps, and periodic radix 3 every 20 steps for 400 steps).",
+  "authors": [
+    "Abdul Rahim Iqbal"
+  ],
+  "repository": "https://github.com/abdulrahimiqbal/additive-complements-gap",
+  "commit": "fb61dcbc8838eb3ee4179425d0e1c7073055dd7b",
+  "project_path": null,
+  "declarations": [
+    "AdditiveComplementsGap.main_theorem",
+    "AdditiveComplementsGap.spectral_gap_theorem",
+    "AdditiveComplementsGap.characterization_iff",
+    "AdditiveComplementsGap.modBinary_properties",
+    "AdditiveComplementsGap.upperRatio_ebin_eq_three_halves",
+    "AdditiveComplementsGap.upperRatio_le_two",
+    "AdditiveComplementsGap.exact_endpoint_asymptotics",
+    "AdditiveComplementsGap.pure_polynomial_rigidity"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.NT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "11B13",
+      "11B34",
+      "42A16"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T09:44:59Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fb61dcbc8838eb3ee4179425d0e1c7073055dd7b",
+        "fork_repository": "PalomarArchive/abdulrahimiqbal--additive-complements-gap--019d719f6ad8",
+        "source_repository": "abdulrahimiqbal/additive-complements-gap"
+      }
+    ]
+  },
+  "statement_hash": "sha256:514644a07a521f90d35ec9e5b43e058167fa9dd4c691fca4fd256196fccd922c"
+}

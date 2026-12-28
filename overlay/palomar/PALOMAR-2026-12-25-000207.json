@@ -1,0 +1,78 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000207",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000207",
+  "version": 1,
+  "title": "A limit on the heat that a flow takes from walls, for a given dissipated power",
+  "abstract": "All numbered results of the paper. A fluid of constant viscosity mu and thermal diffusivity alpha fills an open set of finite volume in three-dimensional space, between solid walls at rest, with openings. The velocity has no divergence and vanishes at the walls. The temperature T, counted from that of the entering fluid and divided by the difference D to the heated walls, obeys the heat equation with this flow, is 1 on the heated wall G of area A and 0 at the inlets and on cold walls. The other walls are insulated, and at the outlets the normal derivative is 0. q is the long-time mean of alpha times the integral of the normal derivative of T over G, that is, the mean heat per time divided by rho c D. P is the long-time mean of 2 mu times the integral of |e|^2, with the rate of strain e, the power that viscosity turns into heat. q_* = (alpha A^2 P/(4 mu))^(1/3) and lambda = alpha A/q_*. Openings and cold walls are at ordinary distance at least h from G (in Theorem 5.2, at least hW, with hW >= h or, when there are edges, hW >= R/2). Conditions that stand in the definitions and are not proved for concrete domains: for t > 0 the velocity is continuously differentiable in the fluid and continuous up to the walls, and the temperature is twice continuously differentiable in the fluid, continuous up to G and differentiable in time; the divergence theorem holds for the fields that the proofs use, with boundary values as limits along the normals, the fundamental theorem of calculus in time holds for the integrals of w T (with every bounded Lipschitz weight w) and of T^2, T, u, grad T and the strain are square integrable at each time, and the integral of T^2 stays bounded at all times (this is the paper's \"regular enough for the integrations by parts\"); and the volume element (1 - kappa_1 s)(1 - kappa_2 s) in normal coordinates (Faces.tube). For walls with edges, both the one-to-one coordinates of an edge up to 2h (when h < R/2, as Theorem 5.2 uses for h' < R/2) and the glued Lipschitz function delta in space (using the ordinary distance from G on normals and d beyond edges) are proved in Lean from the coordinate conditions of EdgedWalls. Three facts that the paper reads off from its ball condition are asked as hypotheses there: near an edge the distance from G is at least the smaller of the height and the distance from a heated end; points beyond an edge that are nearer to a heated end wall lie on its normals; and when there are edges, the set of points on normals is open. (lemma_3_1) Lemma 3.1: for k > 0, 2k int g f^2 J <= int f'^2 J on (0, h) with g(s) = k sech^2(ks), for J >= 0 that does not increase and f absolutely continuous with f(0) = 0, with equality for J = 1, h = infinity, f = tanh(ks). (theorem_3_2) Theorem 3.2: for heated walls without edges that are flat or bend towards the fluid, q <= alpha A k (1 - t^2/3)/t + P/(12 mu alpha k^2 t^2) for every k > 0, with t = tanh(kh), and q <= q_* coth^2(h/lambda) if P > 0. (proposition_3_3, proposition_3_3_conduction) Proposition 3.3: without cold walls, for 0 <= T <= 1 at the openings and without conduction of heat through the openings in sum at each time, an idealization, the same limits with the factor 1 - epsilon/2, where epsilon = q/V is the mean temperature of the leaving fluid, whose mean volume per time is V > 0. If no heat is conducted in through the openings in sum at each time, and epsilon V is the mean of the heat that leaves with the fluid, q >= epsilon V, and for q > 0 the factor is 1 - eta/2 with eta = epsilon^2 V/q. (theorem_4_1) Theorem 4.1: if G also has straight rims, square edges or edges of thin plates, or rims around ducts, of total length l, and 0 <= T <= 1, two more terms c_1 alpha l/t^2 + c_2 (l P/mu)^(1/2)/(2kt), and q <= (q_* + c_2 (alpha l q_*)^(1/2) + c_1 alpha l) coth^2(h/lambda) if P > 0, with c_1 = 0.60, c_2 = 1.18 for rims, 0.60 and 1.44 for square edges, 1.21 and 7.6 for thin plates. (trial_functions_fit) In the plane across an edge the function that takes the place of the distance has a Lipschitz constant and has the values that the proof uses; the full gluing in space is proved in HeatLimit/OwnSteps.lean. (appendix_A_constants) The integrals of Appendix A in closed form and the bounds that give the constants c_1 and c_2. (temperature_range) If 0 <= T <= 1 at the start, this holds at all times, for a T that is regular enough for the integrations by parts with the negative parts of T and 1 - T. (start_does_not_matter) For the walls of Theorem 5.2, two temperatures for the same flow, same inlets at each time and same boundary values, with a difference that is regular enough, have the same mean heat, if both means and the mean power exist. (theorem_5_1) Theorem 5.1: for walls without edges that may bend away from the fluid with principal radii of curvature of at least R, q <= (2/3 alpha A k + P/(12 mu alpha k^2))/S^2 for k > 0 with S = tanh(kh/(1 + h/R)) - 2 ln 2/(kR) > 0, and q <= q_*/S^2 with k = 1/lambda, if P > 0 and S > 0 for this k. (theorem_5_2) Theorem 5.2: edges and curvature together, for all allowed k and h' <= h (with edges, h' < R/2 and wall description height hW >= h or hW >= R/2), with edges for 0 <= T <= 1, and q <= K q_* for P > 0. (theorem_5_2_factor, theorem_5_2_monotone) For P > 0 the right side has a smallest value, which is taken. K is this value divided by q_*. K does not grow with P, has an explicit bound, and does not grow with h or R, for P > 0. (eight_times_the_power) The limit K q_* at the power 8P is at most twice the limit at the power P > 0. (corollary_6_1) Corollary 6.1, under the hypotheses of Theorem 5.2 (so with edges for 0 <= T <= 1) and P > 0: St <= (K/2)(f/Pr)^(1/3), with a reference velocity U > 0, St = q/(U A) and f = 2P/(rho U^3 A) for the area A of the heated walls, and Pr = mu/(rho alpha). (corollary_6_2, corollary_6_2_without_power) Corollary 6.2: a lower bound for A^2 P if a heat Q > 0 per time is taken from the walls, under the hypotheses of Theorem 5.2 (so with edges for 0 <= T <= 1) with K and P > 0, and for the walls of Theorem 3.2 in a form in which the power does not enter on the other side. (corollary_6_3_a, corollary_6_3_b) Corollary 6.3: the limits for uneven temperatures between 0 and 1, at the start too, for temperatures continuous on G and equal on both faces of a thin plate, and for each of two fluids and a solid wall with disjoint interiors, two faces with no common point, one constant diffusivity and heat capacity in the solid, constant entering temperatures 0 and 1, continuous temperature and heat flux at the faces, bounded integral of T^2 in the solid, and all temperatures at the start between them, for given comparison solutions with their mean heats. (corollary_6_4) Corollary 6.4: the limit for the uptake and for the absorption of dissolved substances, for the walls of Theorem 5.2, C > 0 and P > 0, and with edges for concentrations between 0 and C. (corollary_6_5) Corollary 6.5: natural convection between two plates at the distance H, with insulated side walls and no openings, for the Boussinesq equations with a kinetic energy that is finite at the start and any further body force whose long-time mean work is zero (such as the Coriolis force): for Nu > 1, Nu <= N coth^2 N with N = ((Nu - 1) Ra/4)^(1/3), and P <= mu alpha^2 A (Nu - 1) Ra/H^3, with equality if the kinetic energy stays bounded. (proposition_6_6, proposition_6_6_convection) Proposition 6.6: for two such plates, any forces and P > 0, qH/(alpha A) <= N_2 coth^2 N_2 with N_2 = (P H^3/(64 mu alpha^2 A))^(1/3), and in natural convection as in Corollary 6.5 with Nu > 1 the same for N_2 = ((Nu - 1) Ra/64)^(1/3). (large_Ra) For every eps > 0, all large Ra and all Nu > 1 these two bounds give Nu <= (1/2 + eps) Ra^(1/2) and Nu <= (1/8 + eps) Ra^(1/2). (example_without_edges, example_with_a_rim, example_two_plates) One device each for Theorem 3.2, for Theorems 4.1 and 5.2 (one rim, R = infinity, temperature 1 everywhere, so no heat flows) and for Proposition 6.6, each with positive power and no openings. There is no example for Proposition 3.3, square edges, thin plates, walls that bend away, Corollary 6.3 or the Boussinesq equations.",
+  "authors": [
+    "Dave Goel"
+  ],
+  "repository": "https://github.com/david44hello/paper_heat_transfer_limit",
+  "commit": "930890f22b4c01e5120033f87343aac8414f0bc0",
+  "project_path": "lean",
+  "declarations": [
+    "HeatLimit.Paper.lemma_3_1",
+    "HeatLimit.Paper.theorem_3_2",
+    "HeatLimit.Paper.proposition_3_3",
+    "HeatLimit.Paper.proposition_3_3_conduction",
+    "HeatLimit.Paper.theorem_4_1",
+    "HeatLimit.Paper.trial_functions_fit",
+    "HeatLimit.Paper.appendix_A_constants",
+    "HeatLimit.Paper.temperature_range",
+    "HeatLimit.Paper.start_does_not_matter",
+    "HeatLimit.Paper.theorem_5_1",
+    "HeatLimit.Paper.theorem_5_2",
+    "HeatLimit.Paper.theorem_5_2_factor",
+    "HeatLimit.Paper.theorem_5_2_monotone",
+    "HeatLimit.Paper.eight_times_the_power",
+    "HeatLimit.Paper.corollary_6_1",
+    "HeatLimit.Paper.corollary_6_2",
+    "HeatLimit.Paper.corollary_6_2_without_power",
+    "HeatLimit.Paper.corollary_6_3_a",
+    "HeatLimit.Paper.corollary_6_3_b",
+    "HeatLimit.Paper.corollary_6_4",
+    "HeatLimit.Paper.corollary_6_5",
+    "HeatLimit.Paper.proposition_6_6",
+    "HeatLimit.Paper.proposition_6_6_convection",
+    "HeatLimit.Paper.large_Ra",
+    "HeatLimit.Paper.example_without_edges",
+    "HeatLimit.Paper.example_with_a_rim",
+    "HeatLimit.Paper.example_two_plates"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AP",
+      "physics.flu-dyn"
+    ],
+    "msc2020": [
+      "76R05",
+      "80A19",
+      "76R10",
+      "76M30"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T17:43:58Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "930890f22b4c01e5120033f87343aac8414f0bc0",
+        "fork_repository": "PalomarArchive/david44hello--paper_heat_transfer_limit--521411223c13",
+        "source_repository": "david44hello/paper_heat_transfer_limit"
+      }
+    ]
+  },
+  "statement_hash": "sha256:601289df0c4034c2c1b8c537ea390e60d363909682f095e8d45923e0677566c1"
+}

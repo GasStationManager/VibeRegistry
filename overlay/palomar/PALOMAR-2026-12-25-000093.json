@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000093",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000093",
+  "version": 1,
+  "title": "Erdős Problem 660 (planar variant): Altman's n/2 distinct distances bound",
+  "abstract": "Every set P of n convex-independent points in ℝ² that affinely spans ℝ² (equivalently, the n ≥ 3 vertices of a strictly convex planar n-gon) determines at least ⌊n / 2⌋ distinct pairwise Euclidean distances. This formalization proves `Erdos660.erdos_660.variants.altman_planar` in Lean 4 via a modular elementary geometry pipeline: (1) a purely algebraic cross-product cyclic ordering around the lexicographically leftmost-bottommost vertex (`ConvexOrder.lean`), (2) strict convex quadrilateral diagonal inequalities, ray-order unoriented angle additivity, side-angle monotonicity, and 3-point/4-point chord merge inequalities on one side of a polygon diameter (`ChordGeometry.lean`), and (3) Altman's (1972) strictly increasing minimum-span chord length chain with antipodal diameter switching (`AltmanCore.lean`).",
+  "authors": [
+    "Inaccessible-Aleph"
+  ],
+  "repository": "https://github.com/Inaccessible-Aleph/erdos-660-altman-proofs",
+  "commit": "4e37b379c91893a074d837c2e62feff3190a6ca2",
+  "project_path": null,
+  "declarations": [
+    "Erdos660.erdos_660.variants.altman_planar"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.CO"
+    ],
+    "msc2020": [
+      "52C10",
+      "51M16"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T08:29:27Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "4e37b379c91893a074d837c2e62feff3190a6ca2",
+        "fork_repository": "PalomarArchive/Inaccessible-Aleph--erdos-660-altman-proofs--1b4d4a7055c1",
+        "source_repository": "Inaccessible-Aleph/erdos-660-altman-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a8037aa7e4fdc45ff9edd19164f277366c88778f7c2bc991edccdf5de166da8e"
+}

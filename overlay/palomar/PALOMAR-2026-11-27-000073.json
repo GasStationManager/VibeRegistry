@@ -1,0 +1,71 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-11-27-000073",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-11-27-000073",
+  "version": 2,
+  "title": "On the planes of Cartan's cubics and the missing seven",
+  "abstract": "For m≥1 complex fields, add one real trilinear term per unordered triple of distinct fields to Σᵢ Re(zᵢ³). If the real gradient norm depends only on |z|, then m is 1, 4 or 13. For m=4 and 13 such cubics exist and are, up to trace-form isometry, √6 times the trace of the Jordan cube on traceless Hermitian 3×3 matrices over ℂ and the octonions, respectively.\n\nLet W(x)=d(x,x,x) on a finite-dimensional real Euclidean space, d symmetric trilinear, ⟨x∘y,z⟩=d(x,y,z). Assume |x∘x|²=c|x|⁴, c>0 (eikonal). Closed subspaces contain x∘x for each member x; planes are closed, two-dimensional. Orthogonal decompositions of the space into at least two nonzero closed subspaces consist of four lines (W nonharmonic), four planes, thirteen planes, or nine planes and an eight-dimensional summand. All four occur.\n\nIn a decomposition into at least three planes, a triple's share is ½tr(PQ), P and Q projecting onto the third plane and the products of the first two. Shares lie in [0,1] and, for each pair, sum to two. For thirteen planes, at least 52 unordered triples have positive share; if exactly 52, all shares are 0 or 1.\n\nFor three pairwise unbiased bases of ℍ³, the share (README trace formula) has minimum 1−1/√3. At most five bases are pairwise unbiased. In the Albert algebra, twelve pairwise unbiased Jordan frames have a unique unordered thirteenth unbiased to all; twelve pairwise orthogonal planes likewise. Pairwise unbiased thirteen-frame systems with exactly 52 positive shares form one nonempty orbit under automorphisms and relabelling.\n\nFor decompositions into at least two planes and fixed c, scale the terms joining three planes by t. Given the planes, gradient norms on three-plane sums determine t and, up to sign, W, the latter exactly when t∉{0,1}. For positive t≠1, gradient norms determine the planes.\n\nThe README states all thirteen theorems. Paper: https://hexagonmath.org/abs/2611.01171v4.",
+  "authors": [
+    "Robert R. MacGregor"
+  ],
+  "repository": "https://github.com/macgregor-sudo/cartan-cubic-planes",
+  "commit": "57e1cbb71dc89b7a9d47c0560f742620fe6dc895",
+  "project_path": null,
+  "declarations": [
+    "Challenge.fields_classification",
+    "Challenge.fields_realizations",
+    "Challenge.closed_decomposition_classification",
+    "Challenge.closed_decomposition_realizations",
+    "Challenge.sum_rule",
+    "Challenge.energy_recovery_labeled",
+    "Challenge.energy_recovery_endpoints",
+    "Challenge.energy_recovery_unlabelled",
+    "Challenge.Quaternionic.quaternionicLowerBound",
+    "Challenge.Quaternionic.quaternionicFiveBound",
+    "Challenge.albertCompletion",
+    "Challenge.albertSparsestSystem",
+    "Challenge.thirteen_plane_share_support"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.RA",
+      "math.DG",
+      "quant-ph",
+      "math.RT",
+      "cs.LO"
+    ],
+    "msc2020": [
+      "17C40",
+      "53C42",
+      "17A75",
+      "17B20",
+      "81P16",
+      "35F20",
+      "11E76",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T15:39:50Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "57e1cbb71dc89b7a9d47c0560f742620fe6dc895",
+        "fork_repository": "PalomarArchive/macgregor-sudo--cartan-cubic-planes--83bf9d096afd",
+        "source_repository": "macgregor-sudo/cartan-cubic-planes"
+      }
+    ]
+  },
+  "statement_hash": "sha256:4bf655cc96f524d275cddb8fb397d417853319109e9eb02eac7e1ea24c8428c3"
+}

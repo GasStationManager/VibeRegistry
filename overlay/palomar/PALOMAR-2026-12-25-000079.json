@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000079",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000079",
+  "version": 1,
+  "title": "Confluence of the lambda calculus with left and right rules for surjective pairing",
+  "abstract": "A Lean 4 proof that the untyped lambda calculus with the left and right rules for surjective pairing is confluent. The rules are beta, the two projection rules, and two conditional rules for a pair: if its first component is the first projection of a term X and its second component is convertible with the second projection of X, the pair reduces to X (left), and symmetrically (right). Convertible means equal in the lambda calculus with surjective pairing. These rules generate the same conversion as the usual rule for surjective pairing, with which the calculus is not confluent. Pairing and projections are constants.",
+  "authors": [
+    "Maximiliano Onofre Martínez"
+  ],
+  "repository": "https://github.com/m-ow/cr-lambda-pi-lr",
+  "commit": "b2bde215d89e09e3c83252ce00e301861ad27761",
+  "project_path": null,
+  "declarations": [
+    "SpLr.confluence"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.LO",
+      "math.LO"
+    ],
+    "msc2020": [
+      "03B40",
+      "68Q42",
+      "68V20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T06:00:40Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "b2bde215d89e09e3c83252ce00e301861ad27761",
+        "fork_repository": "PalomarArchive/m-ow--cr-lambda-pi-lr--eeb1fc343d46",
+        "source_repository": "m-ow/cr-lambda-pi-lr"
+      }
+    ]
+  },
+  "statement_hash": "sha256:24a6c76df406a344c618c9e098385ad87617afbc3429bfca417d80d05c5264aa"
+}

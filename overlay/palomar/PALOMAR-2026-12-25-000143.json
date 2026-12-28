@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000143",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000143",
+  "version": 1,
+  "title": "Exact savings from ties in measurements of finite profile lists",
+  "abstract": "We determine the smallest number of observed maxima required to recover two indispensable real profiles against competing lists of size at most two. If the nonnegative integer tie words have real span of rank r, the minimum is min(2d, 2d − r + 2). For any indispensable finite family in dimension at least two, the two optimal panel counts are exact minima over finite selections of multiply won words. A single finite pool suffices, with at most the rank of each exact winner class in that class. We also prove the irrational-switch example, the rational pair formula, the simultaneous worst-case bounds and the exact planar count at capacity. The two tasks are forcing every true profile without a competitor size bound and determining the list at its original capacity.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "654c1c689c39da5369dfa3bb295b27db235e8499",
+  "project_path": "04-ties",
+  "declarations": [
+    "Graviterra.Ties.measurement_counts"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52A20",
+      "52B40"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T12:15:10Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "654c1c689c39da5369dfa3bb295b27db235e8499",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:3c7885a5b110ddd7389ac3230712d1e6f9ef1a582785e6a084c89e6dae28406a"
+}

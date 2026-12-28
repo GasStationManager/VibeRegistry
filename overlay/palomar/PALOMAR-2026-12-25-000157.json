@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000157",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000157",
+  "version": 1,
+  "title": "Weight 28 in binary codes of length 42 and minimum distance at least 20",
+  "abstract": "Consider binary linear codes of length 42 and minimum distance at least 20. A word of weight at least 32 forces at most four words of weight 28, with equality examples in dimensions five and six. In dimension six the possible counts are zero through five and seven. A count of at least six forces full support and exactly 49, 7 and 7 words of weights 20, 24 and 28. No divisibility, support, projectivity or symmetry hypothesis is imposed.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/three-weight-code-involutions",
+  "commit": "9751004c469015f77bfb67bb945adad39dc65884",
+  "project_path": "results/distance42",
+  "declarations": [
+    "FlatGap.high_weight_four",
+    "FlatGap.four_attained",
+    "FlatGap.four_attained_six",
+    "FlatGap.rigidity",
+    "FlatGap.distance_spectrum"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020": [
+      "94B05",
+      "05B25"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T13:10:48Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9751004c469015f77bfb67bb945adad39dc65884",
+        "fork_repository": "PalomarArchive/Ranbaixin--three-weight-code-involutions--4cf6d5c5c0cb",
+        "source_repository": "Ranbaixin/three-weight-code-involutions"
+      }
+    ]
+  },
+  "statement_hash": "sha256:26f3b4a8bab0dc5d7078303b2c528e01659d195d90e6556d180af41eef296e1d"
+}

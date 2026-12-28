@@ -1,0 +1,52 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000076",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000076",
+  "version": 1,
+  "title": "A Proof of the Big Line or Big Clique Conjecture",
+  "abstract": "Two distinct points of a finite set in the real plane see each other if the open segment joining them contains no point of the set. For any natural numbers k and ℓ, every sufficiently large such set contains k collinear points or ℓ pairwise visible points. The proof uses islands, obtained by intersecting the set with a convex region. For k ≥ 4 and M ≥ 1, every sufficiently large set with no k collinear points contains an island of exactly M points that a point of the set outside the island can see in its entirety. More generally, a clique of any prescribed positive size can see the whole island from outside it, with a threshold depending on the clique size as well.",
+  "authors": [
+    "Scott Duke Kominers"
+  ],
+  "repository": "https://github.com/scduko/Big-Line-or-Big-Clique",
+  "commit": "e6aebb854c46d8960dbc08d1721d680f36a1e06e",
+  "project_path": null,
+  "declarations": [
+    "BLBC.Palomar.big_line_big_clique",
+    "BLBC.Palomar.island_theorem",
+    "BLBC.Palomar.common_neighborhood"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020": [
+      "52C10",
+      "05D10"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T05:46:31Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "e6aebb854c46d8960dbc08d1721d680f36a1e06e",
+        "fork_repository": "PalomarArchive/scduko--Big-Line-or-Big-Clique--4de14a59cba3",
+        "source_repository": "scduko/Big-Line-or-Big-Clique"
+      }
+    ]
+  },
+  "statement_hash": "sha256:387dae4e51938dc5e72b518acd2033943534ccecc08c677af0f3652ec2eb491b"
+}

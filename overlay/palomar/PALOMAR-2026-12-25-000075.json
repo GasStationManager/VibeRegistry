@@ -1,0 +1,63 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000075",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000075",
+  "version": 1,
+  "title": "Uniform logarithmic Sobolev inequalities for periodic gases with measurable reference densities",
+  "abstract": "Lean formalization of particle-number-uniform logarithmic Sobolev and Poincaré inequalities for labeled periodic Riesz Gibbs measures in every dimension d ≥ 2 and for the complete sub-Coulomb and Coulomb range 0 ≤ s ≤ d − 2. For fixed kernel scale, finite inverse-temperature bound and positive lower and finite upper reference-density bounds, the constants are independent of N ≥ 2, inverse temperature within the bound, heat regularization ε ≥ 0, and the individual measurable normalized reference densities, which may vary by label. Both inequalities are stated on the closed graph of the full labeled gradient. The submission also includes the ten supporting theorem exports about closability, the collision-free core, entropy, the heat kernel and its Fourier characterization, and the Gibbs law.",
+  "authors": [
+    "Matias Delgadino",
+    "Rishabh Gvalani",
+    "Matthew Rosenzweig"
+  ],
+  "repository": "https://github.com/matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public",
+  "commit": "f636b708a21a0cd64c88e670f4adffb976fbd844",
+  "project_path": null,
+  "declarations": [
+    "PalomarUniformLSI.entropyExt_formula_nonneg",
+    "PalomarUniformLSI.gibbsLaw_collision_value",
+    "PalomarUniformLSI.gibbsLaw_wellDefined",
+    "PalomarUniformLSI.gradientForm_closable_and_core",
+    "PalomarUniformLSI.heatKernel_fourierCoeff",
+    "PalomarUniformLSI.heatKernel_summable",
+    "PalomarUniformLSI.kernel_characterization",
+    "PalomarUniformLSI.kernel_integrand_integrable",
+    "PalomarUniformLSI.labeledGradient_coverProj",
+    "PalomarUniformLSI.smooth_mem_smoothGraph",
+    "PalomarUniformLSI.uniform_labeled_inequalities"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "math.AP"
+    ],
+    "msc2020": [
+      "60E15",
+      "82B05",
+      "82B21"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T05:42:57Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "f636b708a21a0cd64c88e670f4adffb976fbd844",
+        "fork_repository": "PalomarArchive/matthewrosenzweigwork-max--DGR-Singular-LSI-Lean-Public--310025adbf42",
+        "source_repository": "matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7ef3dff739a6b17a7be83340dd46f2592201e506aa58133a12ca217bb37446da"
+}

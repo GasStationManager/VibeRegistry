@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000182",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000182",
+  "version": 1,
+  "title": "Pin-Free and Pinned Coupled Fair Reception Criteria, Negative Association of Nonzero Bernoulli Coins, and Analytic Pair Cores for Random-Graph Vizing",
+  "abstract": "Nine machine-checked Lean 4.37.0 theorems over Mathlib's SimpleGraph.boxProd and finite Bernoulli product spaces formalizing the deterministic single-set reception criteria and finite probabilistic/algebraic cores of Exact Vizing's Conjecture for Random Graphs Down to (ln n)^3 n^{-3/4} and Two-Point Concentration of gamma(G(n,m)). The library formalizes: (1) the complete Pin-Free Coupled Fair Reception criterion Theorem E_0 (vizing_of_theorem_E0) using an exact finite Bernoulli(kappa) product measure on Finset W mixed with uniform singletons; (2) the probability-free pinned weighted-CFR core Lemma E' (vizing_of_lemma_E_prime); (3) real- and rational-weighted Coupled Fair Reception (vizing_of_cfr_real, vizing_of_cfr_rat); (4) the three-line negative association theorem for independent Bernoulli coins conditioned on not all failing (negAssoc_bernoulli_nonzero); and (5) the finite analytic inequalities powering real-tilt transfer and unconditional sharp pair bounds (cf_modulus_sq_le_exp, lemma2_outside_bound, lemma2_inside_factor, lemma2b_outside_bound). All nine theorems are proved end-to-end in Lean 4.37.0 with zero sorry and strictly standard axioms [propext, Classical.choice, Quot.sound]. The companion manuscript's asymptotic probabilistic limit theorems (Theorems 1.1--1.5) are proved on paper and cross-checked by deterministic Python scripts in papers/10-random-graph-vizing-three-quarters/scripts/, outside this Lean formalization.",
+  "authors": [
+    "James Kurz"
+  ],
+  "repository": "https://github.com/jameskurz-filecoin/math",
+  "commit": "fc759ec0842a1a0f662bd129831cf490ebdaf121",
+  "project_path": "lean/random-vizing",
+  "declarations": [
+    "PalomarRandViz.vizing_of_theorem_E0",
+    "PalomarRandViz.vizing_of_lemma_E_prime",
+    "PalomarRandViz.vizing_of_cfr_real",
+    "PalomarRandViz.vizing_of_cfr_rat",
+    "PalomarRandViz.negAssoc_bernoulli_nonzero",
+    "PalomarRandViz.cf_modulus_sq_le_exp",
+    "PalomarRandViz.lemma2_outside_bound",
+    "PalomarRandViz.lemma2_inside_factor",
+    "PalomarRandViz.lemma2b_outside_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C80",
+      "05C76"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:04:41Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "fc759ec0842a1a0f662bd129831cf490ebdaf121",
+        "fork_repository": "PalomarArchive/jameskurz-filecoin--math--b52b5a3f7e44",
+        "source_repository": "jameskurz-filecoin/math"
+      }
+    ]
+  },
+  "statement_hash": "sha256:753909352c79347634c7d650e03429425c0cd15071e1405a1123d4858dffdcc7"
+}

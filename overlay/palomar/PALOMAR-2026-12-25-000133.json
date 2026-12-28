@@ -1,0 +1,56 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000133",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000133",
+  "version": 1,
+  "title": "Counterexamples to the Dividing-Edge Conjecture for Linear Compartmental Models",
+  "abstract": "Deleting a dividing edge can preserve generic local identifiability in a strongly connected linear compartmental model. For every n ≥ 6 we construct such a model with two inputs, one output and one leak, disproving Conjecture 2.20 of Chan, Johnston, Shiu, Sobieska and Spinner. For every admissible sequence of attachments to the six-compartment core, both graphs remain strongly connected. The deleted edge rate divides the coefficient Jacobian determinant exactly once. At zero rate the generic kernel direction is transverse to the deletion hyperplane (Section 4.1). All 3n−5 surviving rates remain locally identifiable at generic positive points. A field degree bound explains why the same construction cannot work for a square coefficient map with a rational inverse. https://mathdiscoveries.org/results/arxiv-2102-04417-identifiability-of-linear-compa-prove",
+  "authors": [
+    "Tyler B. Hughes"
+  ],
+  "repository": "https://github.com/mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove",
+  "commit": "037428557cf41e7dd123003ea313df181c1d795d",
+  "project_path": null,
+  "declarations": [
+    "DividingEdgeCounterexample.strong_connectivity_and_polynomial_degrees",
+    "DividingEdgeCounterexample.t_divides_parent_jacobian_det",
+    "DividingEdgeCounterexample.base_n6_exact_certificates",
+    "DividingEdgeCounterexample.counterexample_family_all_n_ge_6",
+    "DividingEdgeCounterexample.dividing_edge_field_degree_bound"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AG",
+      "math.CO",
+      "q-bio.QM"
+    ],
+    "msc2020": [
+      "93B30",
+      "13P25",
+      "05C20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:25:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "037428557cf41e7dd123003ea313df181c1d795d",
+        "fork_repository": "PalomarArchive/mathdiscoveries--arxiv-2102-04417-identifiability-of-linear-compa-prove--1f8ba59436be",
+        "source_repository": "mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove"
+      }
+    ]
+  },
+  "statement_hash": "sha256:e1166f5654e4397195656848b1fde0f5a87c3a505aeb1c0a7835cc5376a513da"
+}

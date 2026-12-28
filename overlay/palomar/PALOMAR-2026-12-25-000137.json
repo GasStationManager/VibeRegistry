@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000137",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000137",
+  "version": 1,
+  "title": "Every non-word-representable graph contains an induced gluing of polygons",
+  "abstract": "A finite simple graph is word-representable exactly when it contains no induced gluing of polygons satisfying the side-pairing and partition conditions. On n ≥ 3 vertices it suffices to use at most 2^n polygons before making copies, each of length at most n and weight less than (n³ + 1)^(2^n).",
+  "authors": [
+    "Adam Henriksson"
+  ],
+  "repository": "https://github.com/ad-he-nx/polygon-obstructions-lean",
+  "commit": "ff57c3494e0dc1544985e3943be5470326e66c01",
+  "project_path": null,
+  "declarations": [
+    "UP0511.theorem1_full"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C62",
+      "05C75",
+      "05C20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T11:42:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ff57c3494e0dc1544985e3943be5470326e66c01",
+        "fork_repository": "PalomarArchive/ad-he-nx--polygon-obstructions-lean--397e61da870b",
+        "source_repository": "ad-he-nx/polygon-obstructions-lean"
+      }
+    ]
+  },
+  "statement_hash": "sha256:374492a6f64301ac9209bd9226d8cd6091c0318bbe0a3b93558088c388323d33"
+}

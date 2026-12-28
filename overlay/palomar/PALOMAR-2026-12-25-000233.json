@@ -1,0 +1,85 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000233",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000233",
+  "version": 1,
+  "title": "Fiedler 1973: algebraic connectivity of graphs",
+  "abstract": "A Lean 4 formalization of Miroslav Fiedler, \"Algebraic connectivity of graphs\" (Czechoslovak Math. J. 23 (98), 298-305, 1973).\n\nThe algebraic connectivity a(G) of a finite simple graph G is the second smallest eigenvalue of its Laplacian matrix. Proved: a(G) is zero exactly when G is not connected; it grows with the edges, and removing k vertices lowers it by at most k; its value for a Cartesian product is the smaller of the two; it is at most n/(n-1) times the least valency and, if G is not complete, at most the vertex connectivity; it is at least 2 e(G) (1 - cos(pi/n)), where e(G) is the edge connectivity. The largest eigenvalue is studied through the complement, and a(G), both connectivities and the lower bound are computed for paths, circuits, stars, complete graphs and cubes.\n\nThe results from the literature that the proofs use are proved too: the simplicity of the Perron-Frobenius eigenvalue, Courant's theorem, the eigenvalues of a Kronecker sum, Whitney's theorem on disjoint paths and Fiedler's two bounds for symmetric stochastic matrices. The statements that fail as printed in a degenerate case, and a misprinted entry of the last table, are proved in corrected form.",
+  "authors": [
+    "The-Anh Vu-Le"
+  ],
+  "repository": "https://github.com/formal-network-science/lean4-fiedler1973",
+  "commit": "ba4c023817ef9b9a8e6021ead89b577588b3189e",
+  "project_path": null,
+  "declarations": [
+    "Fiedler1973Challenge.algebraicConnectivity_eq_zero_iff",
+    "Fiedler1973Challenge.algebraicConnectivity_isLeast",
+    "Fiedler1973Challenge.theorem3_1",
+    "Fiedler1973Challenge.corollary3_2",
+    "Fiedler1973Challenge.theorem3_3",
+    "Fiedler1973Challenge.theorem3_4",
+    "Fiedler1973Challenge.theorem3_5",
+    "Fiedler1973Challenge.lemma3_5",
+    "Fiedler1973Challenge.remark3_5",
+    "Fiedler1973Challenge.remark3_5_graph",
+    "Fiedler1973Challenge.theorem3_6",
+    "Fiedler1973Challenge.theorem3_7_1",
+    "Fiedler1973Challenge.equation5",
+    "Fiedler1973Challenge.inequality6",
+    "Fiedler1973Challenge.theorem3_7_2",
+    "Fiedler1973Challenge.theorem3_7_3",
+    "Fiedler1973Challenge.theorem3_7_4",
+    "Fiedler1973Challenge.theorem3_7_5",
+    "Fiedler1973Challenge.theorem3_8",
+    "Fiedler1973Challenge.theorem3_9",
+    "Fiedler1973Challenge.theorem3_10",
+    "Fiedler1973Challenge.theorem3_11",
+    "Fiedler1973Challenge.theorem3_12",
+    "Fiedler1973Challenge.theorem4_1",
+    "Fiedler1973Challenge.theorem4_2",
+    "Fiedler1973Challenge.theorem4_3_first",
+    "Fiedler1973Challenge.theorem4_3_second",
+    "Fiedler1973Challenge.theorem4_3_better",
+    "Fiedler1973Challenge.theorem4_4_path",
+    "Fiedler1973Challenge.theorem4_4_circuit",
+    "Fiedler1973Challenge.theorem4_4_star",
+    "Fiedler1973Challenge.theorem4_4_complete",
+    "Fiedler1973Challenge.theorem4_4_cube"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.SP"
+    ],
+    "msc2020": [
+      "05C50",
+      "05C40",
+      "15A18",
+      "15A42",
+      "15B51"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T19:31:17Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "ba4c023817ef9b9a8e6021ead89b577588b3189e",
+        "fork_repository": "PalomarArchive/formal-network-science--lean4-fiedler1973--b6e250a69e38",
+        "source_repository": "formal-network-science/lean4-fiedler1973"
+      }
+    ]
+  },
+  "statement_hash": "sha256:afc2168110de745178c51ce10b62b0b28d77c52e6982ad47ee3fe5aaa95ae98b"
+}

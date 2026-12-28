@@ -1,0 +1,53 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000124",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000124",
+  "version": 1,
+  "title": "Caro-Rogers (2016) Unrestricted Large-Lipschitz & Unconditional L^{3/2}-Potential 3D Calderon Uniqueness",
+  "abstract": "Standalone Lean 4 (v4.36.0) + Mathlib formalization of two low-regularity 3D Calderon uniqueness theorems without smallness assumptions: (1) Caro-Rogers (2016, Forum Math. Pi 4, e2) global uniqueness for continuous, uniformly elliptic, compactly supported perturbations gamma - 1 of arbitrary raw Lipschitz constant K >= 0 on the 3D cube Q_L in weak H^1(Q_L), via convex-weight Carleman estimates, lattice transfer, and Riesz CGO solutions, accompanied by a non-differentiable K = 10 cone witness violating the explicit small-Lipschitz contraction threshold (144 L / pi)(K / c_min) <= 1/4 at L = 3, K = 10, c_min = 1; and (2) global 3D Calderon uniqueness for arbitrary unbounded potentials q_1, q_2 in L^{3/2}(R^3) supported in closedBall 0 R without smallness (following Lavine and Nachman's removal of Chanillo's 1990 smallness assumption, as developed in Dos Santos Ferreira-Kenig-Salo 2013), formulated via one-sided inclusion (and equality) of exterior Cauchy data of very-weak L^6_loc solutions and proved via uniform L^{6/5} to L^6 Faddeev resolvent estimates (Kenig-Ruiz-Sogge 1987; Jerison-Kenig 1985).",
+  "authors": [
+    "Skyler Niedzielski"
+  ],
+  "repository": "https://github.com/ChironTheCentaur/rh-lab-caro-rogers-lipschitz-lp-calderon-3d",
+  "commit": "11f9222afe21af1aef25735de6987f28f7be4207",
+  "project_path": null,
+  "declarations": [
+    "CaroRogersLipschitzLpCalderon3DChallenge.caro_rogers_unrestricted_lipschitz_calderon_3D_H1",
+    "CaroRogersLipschitzLpCalderon3DChallenge.caro_rogers_large_lipschitz_nonC1_witness",
+    "CaroRogersLipschitzLpCalderon3DChallenge.calderon_uniqueness_L32_potentials_3D"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.AP",
+      "math.FA"
+    ],
+    "msc2020": [
+      "35R30",
+      "35J15",
+      "35B65"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:38:11Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "11f9222afe21af1aef25735de6987f28f7be4207",
+        "fork_repository": "PalomarArchive/ChironTheCentaur--rh-lab-caro-rogers-lipschitz-lp-calderon-3d--1f9af36cc6d9",
+        "source_repository": "ChironTheCentaur/rh-lab-caro-rogers-lipschitz-lp-calderon-3d"
+      }
+    ]
+  },
+  "statement_hash": "sha256:7d8667d9e68a5ea3894e95acf8b7516a4a62f39dde20bd0d8ccf613edb6a2d7c"
+}

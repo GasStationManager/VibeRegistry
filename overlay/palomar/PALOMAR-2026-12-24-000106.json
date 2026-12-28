@@ -1,0 +1,81 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-24-000106",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-24-000106",
+  "version": 2,
+  "title": "Large deviation local limit theorems and limits of biconditioned planar maps",
+  "abstract": "This entry gives the two theorems of the paper's introduction. Theorem 1.1 uses matched exponential tilts of walks with nonnegative integer steps and gives uniform Gaussian local limits in three regimes. At a limiting mean strictly inside the tilt range and with span one the square scale is the row length times the tilted variance. At a diverging sublinear endpoint, with positive zero and one atoms, it is the endpoint. At a superlinear endpoint, with span one and an algebraic generating-function pole of exponent alpha under the disk hypotheses, it is x_n squared divided by alpha n. Theorem 1.2 gives convergence in law to the Brownian sphere in the Gromov–Hausdorff–Prokhorov topology for uniform bipartite maps with prescribed numbers of edges and vertices, when the numbers of vertices and faces both diverge, with the explicit distance factor from the vertex proportion. The Brownian sphere is the metric quotient coded by the Brownian excursion with its Brownian labels, and no invariance principle for maps is assumed.",
+  "authors": [
+    "Igor Kortchemski"
+  ],
+  "repository": "https://github.com/igor-kortchemski/biconditioned-trees-maps",
+  "commit": "d8f75aa05a2e591aa2494d38d83694fa076c0f0d",
+  "project_path": null,
+  "declarations": [
+    "BiconditionedTreesMaps.theorem_1_1_i",
+    "BiconditionedTreesMaps.theorem_1_1_ii",
+    "BiconditionedTreesMaps.theorem_1_1_iii",
+    "BiconditionedTreesMaps.theorem_1_2",
+    "BGW.MetricMeasure.MeasuredGHSpace.dist_toMeasuredGHSpace",
+    "BGW.ContinuumTrees.BrownianBridge.maps_law_eq_iff",
+    "SimpleGraph.Connected.metricSpace_dist",
+    "BiconditionedTreesMaps.mapsRawConnected",
+    "BiconditionedTreesMaps.mapsRootedIso_equivalence",
+    "BiconditionedTreesMaps.mapsRootedFinite",
+    "BiconditionedTreesMaps.rawMapSpace_eq_of_iso",
+    "BiconditionedTreesMaps.rawHalfDegrees_iso",
+    "BiconditionedTreesMaps.weightRadius._proof_1",
+    "BiconditionedTreesMaps.WalkGaussianLLT._proof_1",
+    "BrownianMap.existsUnique_isLabelledExcursionLaw",
+    "BrownianMap.PseudometricCode.Point.instPseudoMetricSpace._proof_1",
+    "BrownianMap.PseudometricCode.Point.instPseudoMetricSpace._proof_2",
+    "BrownianMap.PseudometricCode.Point.instPseudoMetricSpace._proof_3",
+    "BrownianMap.PseudometricCode.Point.instPseudoMetricSpace._proof_4",
+    "BrownianMap.PseudometricCode.Point.instPseudoMetricSpace._proof_5",
+    "BrownianMap.PseudometricCode.Point.instPseudoMetricSpace._proof_6",
+    "BrownianMap.PseudometricCode.Point.instPseudoMetricSpace._proof_7",
+    "BrownianMap.PseudometricCode.Quotient.instCompactSpace",
+    "BrownianMap.PseudometricCode.Quotient.instNonempty",
+    "BrownianMap.PseudometricCode.mass._proof_1",
+    "BrownianMap.continuous_dStar",
+    "BrownianMap.cyclicCost._proof_1",
+    "BrownianMap.cyclicMin._proof_1",
+    "BrownianMap.cyclicMin._proof_2",
+    "BrownianMap.dStarCode._proof_1"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60F05",
+      "60F17",
+      "05C80",
+      "60D05",
+      "05C05"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T08:17:52Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "d8f75aa05a2e591aa2494d38d83694fa076c0f0d",
+        "fork_repository": "PalomarArchive/igor-kortchemski--biconditioned-trees-maps--d9b5f49e18ed",
+        "source_repository": "igor-kortchemski/biconditioned-trees-maps"
+      }
+    ]
+  },
+  "statement_hash": "sha256:2b979a1fdf96b684ccaca76e3ebed5154abff3927464fe29241476946d22cd5f"
+}

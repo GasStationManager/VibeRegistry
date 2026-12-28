@@ -1,0 +1,59 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000184",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000184",
+  "version": 1,
+  "title": "Uniform Poincaré inequalities for Riesz gases — periodic diffusive extension",
+  "abstract": "Uniform Poincaré inequalities for smooth tests of N≥2 labeled Riesz particles on the unit torus, with constants independent of N and 0≤β≤B. For d≥2, d−2<s<d and positive kernel coefficient, the canonical and prescribed modulated Gibbs laws admit such estimates uniformly over continuous log backgrounds b with ∫ exp(b)=1 and periodic lift b(x)+κ‖x‖²/2 convex for fixed κ. Under the same background condition, the expanded and literal modulated laws agree for every β≥0. The tagged-particle comparison assumes a measurable nonnegative density q of integral one, a shift c with g+c≥0, and an almost-everywhere bound (g+c)*q≤K. Each marginal is bounded below and above by exp(−BK exp(BK)) and exp(BK) times q-volume, respectively; a many-particle Poincaré constant C transfers to q-volume with constant exp(BK(1+exp(BK))) C. The separate bounded-profile estimates for d≥2 and 0<s<1 assume measurable normalized q with fixed 0<qlo≤q≤qhi almost everywhere. Either the distributional derivative of log q in one oriented coordinate is bounded below by −σ for almost every transverse slice, with one common finite positive measure σ of mass≤S, or the reciprocal of q has a nonnegative nondecreasing modulus w on the periodic lift with ∫₀¹ w(r)r^(−1−s) dr finite. The score-extension estimate in the principal exponent range uses a normalized log background b=b₁+b₂+b₃+c₀: all three periodic lifts are Lipschitz with common bound L, Δb₁≥−κ and D²b₂≤κI distributionally, and b₃=0 or 0≤α≤1, s+1−α<d, with differentiable lift and L-Hölder derivative of exponent α when α>0.",
+  "authors": [
+    "Matias Delgadino",
+    "Rishabh Gvalani",
+    "Matthew Rosenzweig"
+  ],
+  "repository": "https://github.com/matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public",
+  "commit": "91ae631e1d83aef39c8aaf1552e82c425469d666",
+  "project_path": null,
+  "declarations": [
+    "RieszPoincareDraft.cor_prescribed_torus_DRAFT",
+    "RieszPoincareDraft.pr_tag_torus_DRAFT",
+    "RieszPoincareDraft.th_pi_DRAFT",
+    "RieszPoincareDraft.th_planar_DRAFT",
+    "RieszPoincareDraft.thm_scoreextension_DRAFT",
+    "RieszPoincareDraft.torusModulatedLaw_agree_DRAFT"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020": [
+      "60E15",
+      "82B21",
+      "46E35",
+      "60K35"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:12:35Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "91ae631e1d83aef39c8aaf1552e82c425469d666",
+        "fork_repository": "PalomarArchive/matthewrosenzweigwork-max--DGR-Singular-LSI-Lean-Public--310025adbf42",
+        "source_repository": "matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public"
+      }
+    ]
+  },
+  "statement_hash": "sha256:0744d8279b2e1f1794c08a09fe8dceda96f7182c12eaf059adc1b42692af6a65"
+}

@@ -2,14 +2,14 @@
   "source": "palomar",
   "upstream_id": "PALOMAR-2026-12-20-000130",
   "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-20-000130",
-  "version": 1,
+  "version": 2,
   "title": "On Chebyshev's problem and the rigidity of Cartan's cubics",
-  "abstract": "How small can the peak of ‖T(x,x)‖² on the unit sphere be at fixed Frobenius norm? For a nonzero real symmetric cubic tensor T in dimension n ≥ 3, Theorem A gives the lower bound r = ‖T‖²/N, where N = n(n+2)/2. Equality holds exactly for Cartan’s cubics in dimensions 5, 8, 14 and 26, up to scale and orthogonal change of variables. Let C consist of zero and all equality cases. In other dimensions C = {0}. The deviation δ = max_{‖x‖=1} |‖T(x,x)‖²/r − 1| satisfies δ ≥ c dist(T,C)/‖T‖ with c = 1/100. Outside the four dimensions, δ has a minimum in each dimension. In dimension three it is 1/14, attained only by the ternary Chebyshev cubic up to scale and rotation. In every excluded dimension n ≥ 4 it exceeds 1/14.\n\nTheorem B assumes the rescaled one-loop Wess–Zumino equation. Its gradient potential A is bounded below by −N/(4(n+10)) on real symmetric couplings in n ≥ 3 dimensions, with equality exactly at Cartan cubics of squared norm 2N/(n+10). From nonzero symmetric initial data the forward solution exists uniquely and stays symmetric and nonzero. Write A₄ for the quartic part of A and T̂ = √N T/‖T‖. The quartic excess X = (4/3)(A₄(T̂) − N(n+10)/16) never increases. Initial X ≤ 1/196 forces one of the four dimensions and convergence to a single minimizer.\n\nFor a bilinear map μ from ℝᵈ × ℝᵈ to ℝᵈ, d ≥ 1, suppose |‖μ(x,y)‖² − ‖x‖²‖y‖²| ≤ ε‖x‖²‖y‖² for all x,y. Lean proves d ∈ {1,2,4,8} for ε ≤ 31/169 or ε < 1/d. The paper proves this dimension restriction for all ε < 1. For ε < 1/d or ε ≤ 1/16, one length-multiplying product satisfies both the Frobenius and operator bounds of Theorem 4.2.",
+  "abstract": "For a nonzero real symmetric trilinear form T in dimension n ≥ 3, Theorem A bounds the peak of ‖T(x,x)‖² on the unit sphere below by r = ‖T‖²/N, where ‖T‖ is the Frobenius norm and N = n(n+2)/2. Equality holds exactly for Cartan’s cubics (n = 5, 8, 14, 26), up to scale and orthogonal change of variables. Let C consist of zero and all equality cases. The deviation δ = max_{‖x‖=1} |‖T(x,x)‖²/r−1| satisfies δ ≥ dist(T,C)/(100‖T‖). In every other dimension C = {0} and δ has a minimum. It is 1/14 in dimension three, attained only by the Chebyshev form s³−3s‖y‖² up to scale and rotation, and exceeds 1/14 in the others.\n\nTheorem B concerns the rescaled one-loop Wess–Zumino equation, the gradient flow of a potential A on real symmetric couplings, n ≥ 3. A ≥ A* = −N/(4(n+10)), with equality exactly at Cartan cubics of squared norm 2N/(n+10). Outside the four dimensions A−A* > 1/(66(n+10)²). Nonzero symmetric data give a unique forward solution, always symmetric and nonzero. With A₄ the quartic part of A and T̂ = √N T/‖T‖, the excess X = (4/3)(A₄(T̂)−N(n+10)/16) is nonnegative and never increases. Initial X ≤ 1/196 forces one of the four dimensions and convergence to a single minimizer. For this X, the initial T̂ is within √X/2 of the normalized Cartan cubics and its path has length at most 2√X/3.\n\nFor bilinear μ on ℝᵈ, d ≥ 1, suppose |‖μ(x,y)‖² − ‖x‖²‖y‖²| ≤ ε‖x‖²‖y‖² for all x,y. Lean proves d ∈ {1,2,4,8} for ε ≤ 31/169 or ε < 1/d, the paper for ε < 1. For ε < 1/d or ε ≤ 1/16, one length-multiplying ν satisfies both distance bounds of Theorem 4.2. For ε ≤ 1/16, ‖μ−ν‖_F ≤ 4εd and ‖(μ−ν)(x,y)‖ ≤ 16ε at unit x, y.",
   "authors": [
     "Robert R. MacGregor"
   ],
   "repository": "https://github.com/macgregor-sudo/cartan-cubic-rigidity",
-  "commit": "1c921b988e92d1661df6d328449ff43a8aab879d",
+  "commit": "fce2f3123a0b163ea77b2ffdef16b5ba7fc977ee",
   "project_path": null,
   "declarations": [
     "Challenge.CartanRigidity.theorem_A",
@@ -31,7 +31,7 @@
     ]
   },
   "license": "",
-  "published_at": "2026-12-20T17:55:26Z",
+  "published_at": "2026-12-25T15:28:00Z",
   "status": "registered",
   "upstream_checks": {
     "comparator": true,
@@ -45,11 +45,11 @@
   "preservation": {
     "repositories": [
       {
-        "commit": "1c921b988e92d1661df6d328449ff43a8aab879d",
+        "commit": "fce2f3123a0b163ea77b2ffdef16b5ba7fc977ee",
         "fork_repository": "PalomarArchive/macgregor-sudo--cartan-cubic-rigidity--3363a4923a0c",
         "source_repository": "macgregor-sudo/cartan-cubic-rigidity"
       }
     ]
   },
-  "statement_hash": "sha256:adf7af5bc288e748223f061f1a25d398b94fbd12dbb3fb5fe52295497b744afb"
+  "statement_hash": "sha256:6131fc90f235ef308be1721f0a309e17ad8527322e4f9df4b4227a45b095c0d3"
 }

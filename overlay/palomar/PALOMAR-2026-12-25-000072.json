@@ -1,0 +1,58 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000072",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000072",
+  "version": 1,
+  "title": "Written-size lower bounds for prime-modular Frege pigeonhole refutations",
+  "abstract": "A formalization of the principal finite lower bounds in Ryan Kielhorn's 23 December 2026 preprint (Zenodo DOI 10.5281/zenodo.25571704). For each prime p and fixed depth d at least 2, refutations in the specified syntactic modular Frege calculus of unary pigeonhole formulas with N+1 pigeons and N holes have written size at least exponential in N to the power 1/(6d-9), uniformly in the clause subfamily. For N+B pigeons the entry also states the explicit two-term finite bound with the printed constants, for both written size and the number of distinct named subtrees. It includes the explicit witness bound and the direct finite unary, row-code and onto bounds of Proposition 8.1, with the onto surplus divisibility condition stated as a hypothesis. The distinct-name measure is not proof-line count. The scope is bounded-depth prime-modular Frege, not arbitrary Frege or P versus NP. The licensed version-one Zenodo theorem development is ported to Lean's module system, with independent local implementations of the mathematical calculus, polynomial-state and rank interfaces. The paper's other deductions are not all included in this entry.",
+  "authors": [
+    "Ryan Kielhorn"
+  ],
+  "repository": "https://github.com/rkielgpt-creator/modular-frege-lean-formalization",
+  "commit": "df764229c9a4427ae93ce2aba0a6b877180b6807",
+  "project_path": null,
+  "declarations": [
+    "PublishedFrege.functionalLog",
+    "PublishedFrege.functionalUniform",
+    "PublishedFrege.writtenSurplus",
+    "PublishedFrege.forestSurplus",
+    "PublishedFrege.functionalExplicit",
+    "PublishedFrege.directUnary",
+    "PublishedFrege.directCodes",
+    "PublishedFrege.directOnto"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.CC",
+      "math.LO"
+    ],
+    "msc2020": [
+      "03F20",
+      "03D15",
+      "68Q15"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T05:23:51Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "df764229c9a4427ae93ce2aba0a6b877180b6807",
+        "fork_repository": "PalomarArchive/rkielgpt-creator--modular-frege-lean-formalization--57d123b29b38",
+        "source_repository": "rkielgpt-creator/modular-frege-lean-formalization"
+      }
+    ]
+  },
+  "statement_hash": "sha256:5433401a8078dbabc724afb9ddc2ad2a8bdfdee52389f63f27ce380059bebd3a"
+}

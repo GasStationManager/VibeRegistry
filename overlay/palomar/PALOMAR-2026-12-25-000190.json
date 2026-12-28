@@ -1,0 +1,51 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000190",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000190",
+  "version": 1,
+  "title": "Isometric PL approximation in positive codimension",
+  "abstract": "Generalization of the Burago–Zalgaller PL variant of the Nash–Kuiper theorem: every 1-Lipschitz PL immersion f₀ : X → ℝᴺ of a finite piecewise Euclidean simplicial complex X of dimension at most n, with N > n, can be uniformly approximated by piecewise linear immersions f : X → ℝᴺ that are isometric on every simplex of some finite subdivision of X; if f₀ is an embedding, then f can be chosen to be an embedding.",
+  "authors": [
+    "Arseniy Akopyan"
+  ],
+  "repository": "https://github.com/akopjan/math",
+  "commit": "9073ca8642e762212bc749ae4e065d549c2ebb4d",
+  "project_path": "PL-Nash-Burago-Zalgaller",
+  "declarations": [
+    "PL.isometric_approximation"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.MG",
+      "math.GT"
+    ],
+    "msc2020": [
+      "57Q35",
+      "57Q55",
+      "52B70"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T16:36:23Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "9073ca8642e762212bc749ae4e065d549c2ebb4d",
+        "fork_repository": "PalomarArchive/akopjan--math--ed71df72bc0d",
+        "source_repository": "akopjan/math"
+      }
+    ]
+  },
+  "statement_hash": "sha256:d8875729d625848516e158887f15a130feb0c1f21471568934b170b85f5c0905"
+}

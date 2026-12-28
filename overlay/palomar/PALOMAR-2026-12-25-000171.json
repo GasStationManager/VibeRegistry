@@ -1,0 +1,50 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000171",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000171",
+  "version": 1,
+  "title": "Erdős Problem 1125: Laczkovich's theorem on Kemperman's inequality",
+  "abstract": "A complete Lean 4 / Mathlib formalization, with no sorry and only the standard axioms propext, Classical.choice and Quot.sound, of Miklós Laczkovich's 1984 theorem resolving Kemperman's functional inequality (Erdős Problem 1125): every function f : ℝ → ℝ satisfying 2 f(x) ≤ f(x + h) + f(x + 2h) for all x ∈ ℝ and h > 0 is monotone non-decreasing, without any measurability or continuity assumption. Following Laczkovich (1984), the proof reduces to F(0) ≤ F(1) by affine normalization, establishes the discrete dyadic bound g(0) ≤ g(n) + 10K/n for bounded finite sequences satisfying Kemperman's inequality (FiniteLemma.lean), defines explicit Pell convergents (p_i, q_i) of √2 with alternating bounds |q_i√2 − p_i| < 1/q_{i+1} (PellSqrt2.lean), propagates an upper bound from a finite seed box [-4, 4] × [-10, 120] onto all of ℤ[√2] ∩ (-∞, 1] by strong induction on |n| (Sqrt2Closure.lean), and applies FiniteLemma to the truncated function G(x) = max(F(x), F(1)) along two ℤ[√2] arithmetic progressions with steps c, d > 0 satisfying Nc + (N + 1)d = 1, letting N → ∞ (Laczkovich.lean).",
+  "authors": [
+    "liuhua (GitHub: liuhua3251)"
+  ],
+  "repository": "https://github.com/liuhua3251/erdos-1125-kemperman-monotonicity",
+  "commit": "c31f92965220ca3a90c16edd4e05cce988295391",
+  "project_path": null,
+  "declarations": [
+    "Erdos1125.erdos_1125"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CA",
+      "math.FA"
+    ],
+    "msc2020": [
+      "26A48",
+      "39B62"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T14:09:21Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "c31f92965220ca3a90c16edd4e05cce988295391",
+        "fork_repository": "PalomarArchive/liuhua3251--erdos-1125-kemperman-monotonicity--629cac635f12",
+        "source_repository": "liuhua3251/erdos-1125-kemperman-monotonicity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:6ec88c5679709646bf70a48cf4e0d0f818d9e1d22bf3c2d415b040a7e41d8b55"
+}

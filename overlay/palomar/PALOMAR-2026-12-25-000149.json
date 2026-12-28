@@ -1,0 +1,54 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000149",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000149",
+  "version": 1,
+  "title": "A sharp onset bound for exact-length state equivalence",
+  "abstract": "For an m-state deterministic machine compare two states by their outputs on every word of length exactly n. Assume a nonempty finite connected spanning family of non-loop edges. On each edge one letter maps its ends onto a designated successor edge in either order and every other letter merges them. Every eventual period of the resulting partitions works from length m-2, with a common positive period for all output assignments. This bound is sharp for each m >= 3. We prove a binary-output test for cyclic edge actions and construct a minimal reachable binary 14-state example with least positive period 120.",
+  "authors": [
+    "Ranbaixin"
+  ],
+  "repository": "https://github.com/Ranbaixin/tribonacci-shift-complexity",
+  "commit": "176f0ee3dc47337d934a1363215ab21042bfef7d",
+  "project_path": "results/edge-periods",
+  "declarations": [
+    "ExactWidth.uniform_shift",
+    "ExactWidth.onset_bound",
+    "ExactWidth.tight",
+    "ExactWidth.cyclic_test",
+    "ExactWidth.period_120"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "cs.FL",
+      "math.CO"
+    ],
+    "msc2020": [
+      "68Q45",
+      "05C20"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T12:38:56Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "176f0ee3dc47337d934a1363215ab21042bfef7d",
+        "fork_repository": "PalomarArchive/Ranbaixin--tribonacci-shift-complexity--25a7ecaaec0f",
+        "source_repository": "Ranbaixin/tribonacci-shift-complexity"
+      }
+    ]
+  },
+  "statement_hash": "sha256:aed075988dc22e6cef5c4be939948698b403ecd798d041993cf58e152446c4e7"
+}

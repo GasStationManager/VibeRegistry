@@ -1,0 +1,67 @@
+{
+  "source": "palomar",
+  "upstream_id": "PALOMAR-2026-12-25-000123",
+  "upstream_url": "https://palomar-registry.org/PALOMAR-2026-12-25-000123",
+  "version": 1,
+  "title": "One spare profile, the downward hull and the exact facet cost",
+  "abstract": "A finite nonempty set A of k real profiles in d dimensions realizes H on every nonnegative integer count vector by taking the maximum dot product. Each profile wins strictly at some vector with all coordinates positive. At profile cap m > k, a panel determines H if every set of at most m real profiles matching H on the panel matches H everywhere, even if the set differs from A. This holds exactly when each facet of the downward convex hull is the full contact set of a measured vector and, for each a in A and coordinate subset T with |T| + k ≤ m + 1, a single measured vector makes a the strict winner in A and is positive throughout T. For d ≥ 2 a budget of n measurements suffices exactly when every facet admits a nonnegative integer normal and the facet count plus k is at most n.",
+  "authors": [
+    "Michael J Reale"
+  ],
+  "repository": "https://github.com/graviterra/reconstruction-proofs",
+  "commit": "03968853b825fec266201037565d682025ca0ca7",
+  "project_path": "04-facets",
+  "declarations": [
+    "Graviterra.Facets.remove_strict",
+    "Graviterra.Facets.upper",
+    "Graviterra.Facets.lower",
+    "Graviterra.Facets.sharp",
+    "Graviterra.Facets.reduce",
+    "Graviterra.Facets.indexed",
+    "Graviterra.Facets.finite_facets",
+    "Graviterra.Facets.facet_cost",
+    "Graviterra.Facets.all_facets",
+    "Graviterra.Facets.downward",
+    "Graviterra.Facets.vertices_subset",
+    "Graviterra.Facets.vertices",
+    "Graviterra.Facets.extend_face",
+    "Graviterra.Facets.facets_iff",
+    "Graviterra.Facets.spare_facets",
+    "Graviterra.Facets.cuts_finite",
+    "Graviterra.Facets.panel_iff_normals",
+    "Graviterra.Facets.exact_price",
+    "Graviterra.Facets.expose_vertex"
+  ],
+  "informal": {},
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "06A15",
+      "52A01"
+    ]
+  },
+  "license": "",
+  "published_at": "2026-12-25T10:32:42Z",
+  "status": "registered",
+  "upstream_checks": {
+    "comparator": true,
+    "kernels": [
+      "lean",
+      "nanoda"
+    ],
+    "human_signoff": false,
+    "llm_review": true
+  },
+  "preservation": {
+    "repositories": [
+      {
+        "commit": "03968853b825fec266201037565d682025ca0ca7",
+        "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+        "source_repository": "graviterra/reconstruction-proofs"
+      }
+    ]
+  },
+  "statement_hash": "sha256:a8850d267ffa9cac0861afc5bdc938ca5568059ce6bc44de25f63ff3566cef43"
+}
